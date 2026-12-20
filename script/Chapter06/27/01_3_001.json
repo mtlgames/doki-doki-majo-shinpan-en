@@ -5,173 +5,173 @@
   {
    "id": "Chapter06/27/01_3_001:0016",
    "jp": "本日の天気は晴れだ。",
-   "en": "",
+   "en": "Today's weather is sunny.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_001:002F",
    "jp": "…もしかしたらくもり？",
-   "en": "",
+   "en": "...Or maybe cloudy?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_001:004A",
    "jp": "実のところ、{br}晴れとくもりの境界線がわからない。",
-   "en": "",
+   "en": "Truth is, I don't know where the line between{br}sunny and cloudy is.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_001:008F",
    "jp": "遠くに飛行機が{br}飛んでいるのが見える。",
-   "en": "",
+   "en": "I can see a plane flying in the distance.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_001:00BA",
    "jp": "（でも、飛行機雲は出てないみたいだ）",
-   "en": "",
+   "en": "(But it doesn't seem to be leaving a contrail.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_001:00E7",
    "jp": "遠くに紙飛行機が{br}飛んでいるのが見える。",
-   "en": "",
+   "en": "I can see a paper plane flying in the distance.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_001:0114",
    "jp": "ん？　紙飛行機？？",
-   "en": "",
+   "en": "Hm? A paper plane??",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_001:012F",
    "jp": "板のようなモノに乗っかって、{br}空を移動している人がいる。",
-   "en": "",
+   "en": "There's someone riding something like a board,{br}moving through the sky.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_001:016C",
    "jp": "そ、空でサーフィン？",
-   "en": "",
+   "en": "S-Surfing in the sky?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_001:0185",
    "jp": "（オレ、疲れてるのかな。{br}　それともアレは…）",
-   "en": "",
+   "en": "(Am I tired or something? Or is that...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_001:01DA",
    "jp": "空を見渡すと、{br}１つだけ段違いに大きい雲が{br}他の雲を取り込もうとしている。",
-   "en": "",
+   "en": "Looking across the sky, I see one cloud that's{br}way bigger than the rest, trying to absorb the{br}other clouds.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_001:0229",
    "jp": "雲が完全体になる…",
-   "en": "",
+   "en": "The cloud's going to reach its perfect form...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_001:0240",
    "jp": "本日の天気は、{br}{color2}くもりのち完全体{color1}{br}といったところか。",
-   "en": "",
+   "en": "I'd call today's weather {color2}cloudy, then Perfect{br}Form{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_001:0281",
    "jp": "同じような薄さの雲が、{br}青空を隠さない程度に、{br}小数でただよっている。",
-   "en": "",
+   "en": "A few clouds of the same thinness drift by, not{br}enough to hide the blue sky.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_001:02CC",
    "jp": "（雲が遠慮してるみたいだ）",
-   "en": "",
+   "en": "(It's like the clouds are holding back.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_001:02EB",
    "jp": "本日の天気は、{br}{color2}くもりになったらスイマセン{color1}{br}といったところか。",
-   "en": "",
+   "en": "I'd call today's weather {color2}sorry if it gets cloudy{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_001:0336",
    "jp": "白く厚い雲がある。{br}雪が地面に降り積もったように、{br}何層もあるようにみえる。",
-   "en": "",
+   "en": "There's a thick white cloud. It looks like it has{br}lots of layers, like snow piled up on the ground.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_001:0387",
    "jp": "（バニラのカップアイスみたいだ）",
-   "en": "",
+   "en": "(It looks like a cup of vanilla ice cream.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_001:03AC",
    "jp": "本日の天気は、{br}{color2}晴れの日にアイスはいかがですか？{color1}{br}といったところか。",
-   "en": "",
+   "en": "I'd call today's weather {color2}how about some ice{br}cream on a sunny day?{color1}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

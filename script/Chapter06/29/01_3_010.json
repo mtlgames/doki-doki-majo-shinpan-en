@@ -5,437 +5,437 @@
   {
    "id": "Chapter06/29/01_3_010:0008",
    "jp": "初めの方を読む",
-   "en": "",
+   "en": "Read the beginning",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter06/29/01_3_010:0017",
    "jp": "真ん中の方を読む",
-   "en": "",
+   "en": "Read the middle",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter06/29/01_3_010:0028",
    "jp": "終わりの方を読む",
-   "en": "",
+   "en": "Read the end",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter06/29/01_3_010:003D",
    "jp": "はっきりとしない視界。",
-   "en": "",
+   "en": "A hazy field of vision.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0058",
    "jp": "湖の上に二つの月が浮かんでいる。",
-   "en": "",
+   "en": "Two moons float above a lake.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:007D",
    "jp": "近付こうとした途端、世界が揺らぎ、{br}見慣れない荒野にいた。",
-   "en": "",
+   "en": "The moment he tried to approach, the world{br}wavered, and he found himself in an unfamiliar{br}wasteland.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:00BC",
    "jp": "自分の意志とは無関係に{br}周囲の人々を虐殺していく。",
-   "en": "",
+   "en": "Against his own will, he slaughters the people{br}around him one after another.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:00F3",
    "jp": "それは彼が度々見るという悪夢だった。",
-   "en": "",
+   "en": "It was the nightmare he said he often had.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:011C",
    "jp": "「{icon1}{icon2}ここは？」",
-   "en": "",
+   "en": "\"{icon1}{icon2}Where am I?\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0131",
    "jp": "どうやら森の途中で{br}倒れてしまったらしい。",
-   "en": "",
+   "en": "It seems he had collapsed partway through the{br}forest.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0160",
    "jp": "今は見慣れない場所に横になっていた。{br}傍には、二人の可愛らしい{br}エルフの少女が立っている。",
-   "en": "",
+   "en": "Now he was lying in an unfamiliar place. Beside{br}him stood two lovely elf girls.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:01BF",
    "jp": "「我々ライトエルフの集落です。{br}　この子があなたのケガを{br}　治療してくれたのよ」",
-   "en": "",
+   "en": "\"This is our Light Elf village. This girl here{br}treated your wounds.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0214",
    "jp": "「！！　…そうか、オレは{br}　深手を負って……ありがとう」",
-   "en": "",
+   "en": "\"!! ...I see, I was badly hurt... Thank you.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0251",
    "jp": "「礼なんかいらないわ」",
-   "en": "",
+   "en": "\"I don't need your thanks.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:026C",
    "jp": "「姉さんがどうしてもって言うから{br}　やったげただけ。{br}　じゃあ私、行くから」",
-   "en": "",
+   "en": "\"I only did it because my sister insisted. Well,{br}I'm going.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:02BD",
    "jp": "「素直じゃないんです、あの子」",
-   "en": "",
+   "en": "\"She's not very honest with her feelings,{br}that one.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:02E0",
    "jp": "「でも凄いな…。{br}　オレは死にかけてたっていうのに」",
-   "en": "",
+   "en": "\"But that's amazing... I was at death's door.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0319",
    "jp": "「大地には癒しの力があるのですよ」",
-   "en": "",
+   "en": "\"The earth holds the power to heal, you see.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0340",
    "jp": "「それにあの子はエルフの中でも{br}　飛び抜けて強い力を持っているから」",
-   "en": "",
+   "en": "\"And among the elves, that girl's power is{br}exceptionally strong.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0389",
    "jp": "「その子{icon1}{icon2}」",
-   "en": "",
+   "en": "\"That little one{icon1}{icon2}\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:039C",
    "jp": "エルフの少女は彼の肩辺りを{br}飛び回っている、タツノオトシゴの{br}ような生物に視線を配る。",
-   "en": "",
+   "en": "The elf girl glances at a seahorse-like creature{br}flitting around his shoulder.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:03F7",
    "jp": "「仲が良いのね」",
-   "en": "",
+   "en": "\"You two are close, aren't you?\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:040C",
    "jp": "「ああ、なんかわかんないけど、{br}　ずっとオレについてくるから{br}　自然に友達になったって感じかな」",
-   "en": "",
+   "en": "\"Yeah. I don't really get it, but it's been{br}following me around all this time, so I guess we{br}just naturally became friends.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0471",
    "jp": "「もしかしたら、その子、{br}　大地の力の加護を{br}　受けれるかも知れない」",
-   "en": "",
+   "en": "\"Perhaps that little one could receive the{br}blessing of the earth's power.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:04BC",
    "jp": "「クピ？」",
-   "en": "",
+   "en": "\"Kupi?\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:04CB",
    "jp": "「そうなれば旅も楽になるでしょう？{br}　迷いの森にある大樹にお願いすれば{br}　きっと力を貸してくれるわ」",
-   "en": "",
+   "en": "\"That would ease your journey, wouldn't it? Ask{br}the great tree in the Forest of Illusion, and it{br}will surely lend its power.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0534",
    "jp": "「本当か？　こいつ、ただいるだけで{br}　何も出来ないからな…。{br}　それなら心強くなる」",
-   "en": "",
+   "en": "\"Really? This guy just hangs around and can't{br}do anything... That would be a big help.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:058D",
    "jp": "「これをお貸しします」",
-   "en": "",
+   "en": "\"I'll lend you this.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:05A8",
    "jp": "そういって少女は彼に{br}小さな種子の入った包みを渡す。",
-   "en": "",
+   "en": "With that, the girl handed him a small pouch of{br}seeds.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:05E1",
    "jp": "「それがあれば、{br}　大地の加護を受けられるはずです」",
-   "en": "",
+   "en": "\"With that, you should be able to receive the{br}earth's blessing.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:061A",
    "jp": "タイトル通りエルフが出てきたな。{br}でもドラゴンは…？",
-   "en": "",
+   "en": "An elf showed up, just like the title says. But{br}where's the dragon...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0657",
    "jp": "「通しなさい。{br}　私はヴュルデ様直属のレインです」",
-   "en": "",
+   "en": "\"Let me through. I am Rain, who serves directly{br}under Lady Wurde.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:068E",
    "jp": "「レイン？{br}　…聞かない名前だな」",
-   "en": "",
+   "en": "\"Rain? ...Never heard of you.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:06B5",
    "jp": "「無理もないでしょう。{br}　普段は海底神殿におりここに姿を{br}　現すのは数十年ぶりです」",
-   "en": "",
+   "en": "\"Small wonder. I usually reside in the Undersea{br}Temple. This is the first time I've shown myself{br}here in decades.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:070E",
    "jp": "戸惑う衛兵。",
-   "en": "",
+   "en": "The guard hesitated.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:071F",
    "jp": "「信用出来ないのならば{br}　これをご覧なさい」",
-   "en": "",
+   "en": "\"If you cannot trust me, then behold this.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0750",
    "jp": "そう言ってレインと名乗った女は{br}族長、副族長しか{br}持っていない印章を見せる。",
-   "en": "",
+   "en": "So saying, the woman calling herself Rain{br}showed a seal that only the chieftain and{br}vice-chieftain possessed.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:07A1",
    "jp": "「し、失礼しました！{br}　お通り下さい！」",
-   "en": "",
+   "en": "\"F-Forgive me! Please, go on through!\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:07CE",
    "jp": "女は宝物庫へ入ると{br}目的のものを探し始めた。",
-   "en": "",
+   "en": "Entering the treasury, the woman began{br}searching for what she had come for.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:07FF",
    "jp": "あった、これだ！{br}女はナイフのような短剣を見つけると{br}懐にしまい、宝物庫を出る。",
-   "en": "",
+   "en": "There it is! Finding a short, knife-like blade, the{br}woman tucked it into her robes and left the{br}treasury.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0854",
    "jp": "そして、そのナイフを手に{br}海底神殿へと向かう。",
-   "en": "",
+   "en": "Then, knife in hand, she headed for the{br}Undersea Temple.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0887",
    "jp": "目的の物は手に入れた。{br}後は最後の始末をつけるだけだ。{br}しかし、どうするか…。",
-   "en": "",
+   "en": "She had what she came for. All that was left{br}was to finish the job. But how...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:08DA",
    "jp": "海底神殿内は警備が厳しく、{br}族長直属の兵には{br}さっきのような手段も使えない。",
-   "en": "",
+   "en": "Security in the Undersea Temple was tight, and{br}the trick from before wouldn't work on the{br}chieftain's personal guard.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:092B",
    "jp": "「！！　それはブリューナク！？{br}　なぜ貴様がそれを！？」",
-   "en": "",
+   "en": "\"!! Is that Brionac?! How do you have that?!\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0968",
    "jp": "考えても何も浮かばない。{br}こうなったら強硬手段しかない。",
-   "en": "",
+   "en": "No matter how she thought, nothing came to{br}mind. It had come to this: only force would do.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:09A5",
    "jp": "少し派手に要所の{br}マーメイドたちを倒し、{br}族長がいる最深部へ。",
-   "en": "",
+   "en": "Flashily cutting down the mermaids at key{br}points, she made for the deepest chamber,{br}where the chieftain was.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:09E8",
    "jp": "そこへ辿り着いたときには{br}既に傷だらけだったが、",
-   "en": "",
+   "en": "By the time she reached it, she was already{br}covered in wounds,",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0A1D",
    "jp": "最後の力を振り絞り背後から{br}族長をブリューナクで一突きにした。",
-   "en": "",
+   "en": "but she summoned the last of her strength and{br}ran the chieftain through from behind with{br}Brionac.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0A60",
@@ -449,173 +449,173 @@
   {
    "id": "Chapter06/29/01_3_010:0A6F",
    "jp": "「そなた…自分が何をしているのか{br}　わかっておるのであろうな…？」",
-   "en": "",
+   "en": "\"You... I trust you understand what it is you are{br}doing...?\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0AB6",
    "jp": "「こう、するしか…{br}　こうするしかなかったのよ！！{br}　あたしには！」",
-   "en": "",
+   "en": "\"It was the only... the only thing I could do!!{br}For me!\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0AFF",
    "jp": "マーメイドの族長、{br}ヴュルデは息絶えた。",
-   "en": "",
+   "en": "Wurde, chieftain of the mermaids, breathed{br}her last.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0B2C",
    "jp": "この瞬間ドラゴンを強く思う{br}レインの心がドラゴンに届いた。",
-   "en": "",
+   "en": "In that moment, Rain's heart, yearning so{br}strongly for the dragon, reached the dragon.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0B6B",
    "jp": "こうして…彼女は竜の守護者となった。",
-   "en": "",
+   "en": "And so... she became the dragon's guardian.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0B94",
    "jp": "「やった…、これであたしは{br}　彼とずっと…」",
-   "en": "",
+   "en": "\"I did it... Now I can be with him forever...\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0BC5",
    "jp": "マーメイド…？",
-   "en": "",
+   "en": "Mermaids...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0BD8",
    "jp": "でもタイトルにある{br}ドラゴンってのが出てきたな。",
-   "en": "",
+   "en": "But hey, the dragon from the title finally{br}showed up.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0C0D",
    "jp": "{color2}その{color1}ってのが意味不明だけれど。",
-   "en": "",
+   "en": "Still no clue what the \"{color2}That{color1}\" is about, though.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0C38",
    "jp": "「リゴーブやアンティデウスとの共存？{br}　笑わせるなッ！」",
-   "en": "",
+   "en": "\"Coexistence with the Rigove and the Antideus?{br}Don't make me laugh!\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0C75",
    "jp": "「この世界は我々のものだ。{br}　危険因子は排除し{br}　利用できるものは最大限利用する」",
-   "en": "",
+   "en": "\"This world belongs to us. Eliminate the threats,{br}and exploit whatever can be exploited to the{br}fullest.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0CCC",
    "jp": "「それこそが理想的な世界だ。{br}　そうだろう？」",
-   "en": "",
+   "en": "\"That is the ideal world. Wouldn't you agree?\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0CFF",
    "jp": "「虐げられる者のことは{br}　考えないのか！？」",
-   "en": "",
+   "en": "\"Don't you ever think about the ones being{br}oppressed?!\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0D30",
    "jp": "「綺麗事を…。{br}　誰しもお前や父のような{br}　考えを持っている訳ではない」",
-   "en": "",
+   "en": "\"Such pretty words... Not everyone thinks the{br}way you and Father do.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0D7D",
    "jp": "「事実、国は豊かになり{br}　民は喜んでいるだろう！」",
-   "en": "",
+   "en": "\"The fact is, the nation has grown rich, and the{br}people rejoice!\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0DB4",
    "jp": "「それで幸せか？{br}　笑顔の影でいくつもの涙が{br}　流される世界{icon1}{icon2}」",
-   "en": "",
+   "en": "\"And that makes them happy? A world where{br}countless tears are shed in the shadow of{br}those smiles{icon1}{icon2}\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0DFB",
    "jp": "「そんな仮初めの幸せなら{br}　オレはいらないッ！」",
-   "en": "",
+   "en": "\"If that's your counterfeit happiness, I don't{br}want it!\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0E30",
    "jp": "そう叫び、剣を構える男。",
-   "en": "",
+   "en": "So he shouted, raising his sword.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0E4D",
    "jp": "「お前の力は利用できると{br}　思ったのだが…仕方ない、{br}　消えてもらうぞ！！」",
-   "en": "",
+   "en": "\"I thought your power could be of use to me...{br}No matter. You'll have to disappear!!\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0E9E",
@@ -629,83 +629,83 @@
   {
    "id": "Chapter06/29/01_3_010:0EAD",
    "jp": "激しい戦いの末に…{br}若い、澄んだ目をした男が勝利した。",
-   "en": "",
+   "en": "After a fierce battle... the young man with clear{br}eyes was victorious.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0EE8",
    "jp": "「馬鹿な…私が負ける…だと……」",
-   "en": "",
+   "en": "\"Impossible... I... lost......?\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0F0D",
    "jp": "二人の戦いを物陰から{br}監視していた男がゆっくりと姿を現す。",
-   "en": "",
+   "en": "A man who had been watching the fight from the{br}shadows slowly revealed himself.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0F4C",
    "jp": "その男は敗北した男の方へ{br}歩きながらこう呟いた。",
-   "en": "",
+   "en": "Walking toward the defeated man, he{br}murmured this:",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0F81",
    "jp": "「せっかくお前に力を与えたのに、{br}　無様だな…もう少し使えると{br}　思っていたのに、がっかりだ」",
-   "en": "",
+   "en": "\"I went to the trouble of giving you power, and{br}you're this pathetic... I thought you'd be more{br}useful. What a letdown.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:0FE4",
    "jp": "そして、隠していたナイフを{br}男に突き立てる。",
-   "en": "",
+   "en": "Then he plunged a hidden knife into the man.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:1015",
    "jp": "「…！？　な、なんの…{br}　つもりだ…貴様ッ…！？」",
-   "en": "",
+   "en": "\"...?! Wh-What do you... think you're doing... you{br}bastard...?!\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:104C",
    "jp": "「使えない奴は{br}　この世界にいらないんだろう？」",
-   "en": "",
+   "en": "\"There's no place in this world for the useless,{br}right?\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:1081",
    "jp": "「お前の役目はもう終わりだ。{br}　あとは僕が{br}　最後の仕上げをしてやるよ」",
-   "en": "",
+   "en": "\"Your role is finished. I'll put the final touches{br}on things from here.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:10CE",
@@ -719,29 +719,29 @@
   {
    "id": "Chapter06/29/01_3_010:10DD",
    "jp": "これ以上続きのページがない。",
-   "en": "",
+   "en": "There are no more pages after this.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:10FE",
    "jp": "最後の一歩手前みたいなとこで{br}終わってるな…。",
-   "en": "",
+   "en": "It ends right before the finale...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/29/01_3_010:1131",
    "jp": "きっと何か、止むを得ない事情が{br}あったのだろう。",
-   "en": "",
+   "en": "There must have been some unavoidable{br}circumstances.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

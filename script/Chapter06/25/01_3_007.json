@@ -89,56 +89,56 @@
   {
    "id": "Chapter06/25/01_3_007:015C",
    "jp": "{icon1}{icon0}{icon0}{icon2}何とか逃れれたようだ。",
-   "en": "",
+   "en": "{icon1}{icon0}{icon0}{icon2}Looks like I somehow managed to{br}escape it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/25/01_3_007:017F",
    "jp": "ニオイがのぼってこなくて助かった…。",
-   "en": "",
+   "en": "Thank god the smell doesn't rise up this high...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/25/01_3_007:01A8",
    "jp": "しかし新たな問題が。",
-   "en": "",
+   "en": "But now there's a new problem.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/25/01_3_007:01C1",
    "jp": "…………。{br}（この状態からどうすりゃいいんだ？）",
-   "en": "",
+   "en": "...... (What am I supposed to do from here?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/25/01_3_007:01F6",
    "jp": "…………。{br}（ジッとしてても手がもたないし）",
-   "en": "",
+   "en": "...... (My arms won't hold out if I just hang here,{br}either.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/25/01_3_007:022B",
    "jp": "…………くっ。{br}（言ってるそばからキツくなってきた）",
-   "en": "",
+   "en": "......Ngh. (And right on cue, it's getting harder.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/25/01_3_007:0264",
@@ -152,74 +152,74 @@
   {
    "id": "Chapter06/25/01_3_007:027B",
    "jp": "限界だ！",
-   "en": "",
+   "en": "I can't take it anymore!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/25/01_3_007:0290",
    "jp": "そしてオレは地上に舞い降りた。",
-   "en": "",
+   "en": "And so I descended gracefully to the earth.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/25/01_3_007:02B3",
    "jp": "（カッコつけてる暇があったら、{br}　さっさとここから離れよう！）",
-   "en": "",
+   "en": "(If I've got time to act cool, I've got time to{br}get out of here!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/25/01_3_007:02FA",
    "jp": "（ここはガマンしよう…）",
-   "en": "",
+   "en": "(I'll just tough it out...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/25/01_3_007:031B",
    "jp": "（凄く普通な考えなのだろうが、{br}　今浮かんだのだから仕方がない）",
-   "en": "",
+   "en": "(It's probably a super ordinary idea, but it's{br}what popped into my head, so whatever.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/25/01_3_007:0360",
    "jp": "移動すっか…",
-   "en": "",
+   "en": "Guess I'll move...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/25/01_3_007:0375",
    "jp": "２階部分には特に人がいない。{br}無法地帯だ。",
-   "en": "",
+   "en": "There's nobody in particular up on the second{br}floor. It's a lawless zone.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/25/01_3_007:03A4",
    "jp": "（しかし悪さをすると、{br}　当然のように先生がやってくる。{br}　実のところ、ワナだ）",
-   "en": "",
+   "en": "(But if you get up to no good, a teacher shows{br}up like clockwork. Truth is, it's a trap.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

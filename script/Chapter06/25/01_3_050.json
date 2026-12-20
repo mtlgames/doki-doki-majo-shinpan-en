@@ -14,56 +14,56 @@
   {
    "id": "Chapter06/25/01_3_050:0042",
    "jp": "どこからか異臭がする…",
-   "en": "",
+   "en": "There's a funky smell coming from somewhere...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/25/01_3_050:006C",
    "jp": "またこのニオイか…{br}さっさとどこかへ移動しようか。",
-   "en": "",
+   "en": "This smell again... Let's hurry up and go{br}somewhere else.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/25/01_3_050:00AB",
    "jp": "（にしても{br}　異臭がキツくなってきた…{br}　こんな状況じゃ調べれない）",
-   "en": "",
+   "en": "(Man, the stench is getting worse... I can't{br}investigate in a situation like this.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/25/01_3_050:00F4",
    "jp": "シャレにならないぐらい、{br}ニオイが濃くなっている。",
-   "en": "",
+   "en": "The smell's gotten so thick it's no joke.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/25/01_3_050:0141",
    "jp": "ニオイで意識が遠のきそうだ。",
-   "en": "",
+   "en": "The smell's about to knock me out.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/25/01_3_050:0166",
    "jp": "これ以上はムリそうだ…{br}どこか別の場所へ移動しよう。",
-   "en": "",
+   "en": "I can't take any more of this... Let's go{br}somewhere else.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

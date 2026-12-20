@@ -23,47 +23,47 @@
   {
    "id": "Chapter07/20/01_3_004:0070",
    "jp": "天井はいつも通り{br}蛍光灯がつきっぱなしだ。",
-   "en": "",
+   "en": "As usual, the fluorescent lights on the ceiling{br}are left on.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/20/01_3_004:009F",
    "jp": "スイッチすらないからな…。",
-   "en": "",
+   "en": "There isn't even a switch, after all...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/20/01_3_004:00C2",
    "jp": "普段通りの天井だ。",
-   "en": "",
+   "en": "Just the usual ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/20/01_3_004:00DD",
    "jp": "普段通りの天井だ。",
-   "en": "",
+   "en": "Just the usual ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/20/01_3_004:00F4",
    "jp": "智の迷宮とかいうやつは{br}建物には影響しないのか？",
-   "en": "",
+   "en": "Does this \"Labyrinth of Wisdom\" thing not{br}affect the building?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/20/01_3_004:012D",
@@ -77,29 +77,29 @@
   {
    "id": "Chapter07/20/01_3_004:0140",
    "jp": "天井の人の顔のシミは健在だ。",
-   "en": "",
+   "en": "The face-shaped stain on the ceiling is alive{br}and well.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/20/01_3_004:0165",
    "jp": "天井の人の顔のシミは健在だ。",
-   "en": "",
+   "en": "The face-shaped stain on the ceiling is alive{br}and well.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/20/01_3_004:0188",
    "jp": "お払いしてみる",
-   "en": "",
+   "en": "Try exorcising it",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
@@ -115,83 +115,83 @@
   {
    "id": "Chapter07/20/01_3_004:01AA",
    "jp": "これはお払いしかないな。",
-   "en": "",
+   "en": "This calls for an exorcism.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/20/01_3_004:01C7",
    "jp": "塩でもくらえ！！",
-   "en": "",
+   "en": "Eat salt!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/20/01_3_004:01DC",
    "jp": "パッ！　パッ！",
-   "en": "",
+   "en": "*Toss!* *Toss!*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/20/01_3_004:01F0",
    "jp": "…シミに変化はない。",
-   "en": "",
+   "en": "...The stain hasn't changed.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/20/01_3_004:0209",
    "jp": "クソ…失敗したか。",
-   "en": "",
+   "en": "Damn... it didn't work.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/20/01_3_004:0226",
    "jp": "…何でオレは塩を持ってたんだ？",
-   "en": "",
+   "en": "...Why was I carrying salt, anyway?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/20/01_3_004:024D",
    "jp": "オレはシミをじっと見つめた。",
-   "en": "",
+   "en": "I stared intently at the stain.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/20/01_3_004:026E",
    "jp": "……ポッ。",
-   "en": "",
+   "en": "......*Blush*.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/20/01_3_004:027D",
    "jp": "って、なんでこんなに恥ずかしいんだ？",
-   "en": "",
+   "en": "Wait, why am I so embarrassed?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,11 +5,11 @@
   {
    "id": "Chapter06/40/01_3_010:0016",
    "jp": "黒板には何も書かれていない。{br}とてもキレイな状態だ。",
-   "en": "",
+   "en": "Nothing is written on the blackboard. It's{br}perfectly clean.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_010:004F",
@@ -32,76 +32,76 @@
   {
    "id": "Chapter06/40/01_3_010:0073",
    "jp": "何故かガッカリしてしまった。",
-   "en": "",
+   "en": "For some reason, I'm disappointed.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_010:009E",
    "jp": "黒板の粉受け板に、{br}水性ペンが何本か置いてある。",
-   "en": "",
+   "en": "A few water-based markers are sitting on the{br}blackboard's chalk tray.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_010:00D3",
    "jp": "（…黒板に使うのか？）",
-   "en": "",
+   "en": "(...For the blackboard?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_010:0101",
    "jp": "（なんか、{br}　お決まりのような気がするが…）",
-   "en": "",
+   "en": "(Feels like the usual routine, somehow...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_010:0134",
    "jp": "上下にスライドさせる",
-   "en": "",
+   "en": "Slide it up and down",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter06/40/01_3_010:0149",
    "jp": "別にスライドさせない",
-   "en": "",
+   "en": "Don't bother sliding it",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter06/40/01_3_010:0162",
    "jp": "ま、折角だしやってくか。",
-   "en": "",
+   "en": "Well, since I'm here, might as well.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_010:018E",
    "jp": "{color2}黒板の上側{color1}を手に入れた。",
-   "en": "",
+   "en": "Obtained the {color2}Upper Blackboard{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_010:01B4",
@@ -115,47 +115,47 @@
   {
    "id": "Chapter06/40/01_3_010:01C3",
    "jp": "（何故だかわからないけれど、{br}　ちょっぴり空しくなった）",
-   "en": "",
+   "en": "(I don't know why, but I feel a little empty.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_010:0204",
    "jp": "（別にしなくてもいいか）",
-   "en": "",
+   "en": "(Nah, no need.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_010:0225",
    "jp": "オレの黒板が、{br}理科室に飾ってある。",
-   "en": "",
+   "en": "My blackboard is on display in the science lab.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_010:024E",
    "jp": "（ハッハッハ…）",
-   "en": "",
+   "en": "(Ha ha ha...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_010:0267",
    "jp": "いらねぇ…。",
-   "en": "",
+   "en": "Don't want it...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

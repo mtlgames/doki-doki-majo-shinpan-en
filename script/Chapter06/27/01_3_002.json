@@ -5,104 +5,104 @@
   {
    "id": "Chapter06/27/01_3_002:0016",
    "jp": "外から丸見えの床だ。",
-   "en": "",
+   "en": "A floor in full view from outside.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_002:002F",
    "jp": "特に見えても問題はない。",
-   "en": "",
+   "en": "Not that there's any problem with it being seen.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_002:0057",
    "jp": "外から丸見えの床だ。",
-   "en": "",
+   "en": "A floor in full view from outside.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_002:0070",
    "jp": "特に見えても問題はない。",
-   "en": "",
+   "en": "Not that there's any problem with it being seen.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_002:008D",
    "jp": "そう、{br}この床こそが今話題の{color2}見せ床{color1}だ。",
-   "en": "",
+   "en": "That's right, this floor is the{br}much-talked-about {color2}show-off floor{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_002:00BC",
    "jp": "（…今も、そしてこれからも、{br}　話題になることはないだろうな）",
-   "en": "",
+   "en": "(...Nobody's talking about it now, and nobody{br}ever will.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_002:0103",
    "jp": "この床が全面トランポリンだったら{icon1}{icon0}",
-   "en": "",
+   "en": "If this whole floor were a trampoline{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_002:012F",
    "jp": "楽しい",
-   "en": "",
+   "en": "It'd be fun",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter06/27/01_3_002:0136",
    "jp": "危ない",
-   "en": "",
+   "en": "It'd be dangerous",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter06/27/01_3_002:013D",
    "jp": "試しに雰囲気だけだしてみる",
-   "en": "",
+   "en": "Try acting out the vibe",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter06/27/01_3_002:015C",
    "jp": "（楽しいはずだ、{br}　青空の下で跳ね放題だからな）",
-   "en": "",
+   "en": "(It'd have to be fun, bouncing all I want under{br}the blue sky.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_002:0191",
@@ -116,29 +116,29 @@
   {
    "id": "Chapter06/27/01_3_002:01A0",
    "jp": "（ホントか？{br}　なんだか自信がなくなってきた）",
-   "en": "",
+   "en": "(Would it, though? I'm starting to lose{br}confidence.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_002:01D3",
    "jp": "確かに、ある意味{br}楽しいような気はするのだけれど。",
-   "en": "",
+   "en": "Sure, I guess it would be fun in a way.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_002:020E",
    "jp": "（危ない危ない。{br}　間違えたら、トランポリンのつもりが{br}　ヒモなしバンジーになっちまう）",
-   "en": "",
+   "en": "(Dangerous, dangerous. One wrong move and my{br}trampoline turns into bungee jumping without{br}the cord.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_002:026B",
@@ -152,20 +152,20 @@
   {
    "id": "Chapter06/27/01_3_002:027A",
    "jp": "（ある意味楽し{icon1}{icon0}{br}　いやいや、ロクでもない）",
-   "en": "",
+   "en": "(Fun in a way{icon1}{icon0} No, no, it's a terrible idea.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_002:02B1",
    "jp": "（ちょっと演技してみようか）",
-   "en": "",
+   "en": "(Maybe I'll try acting it out a little.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_002:02D2",
@@ -179,11 +179,11 @@
   {
    "id": "Chapter06/27/01_3_002:02E1",
    "jp": "この思考に至った理由が思い出せない。",
-   "en": "",
+   "en": "I can't remember how I arrived at this train of{br}thought.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_002:030A",
@@ -197,38 +197,38 @@
   {
    "id": "Chapter06/27/01_3_002:0321",
    "jp": "ポヨン。",
-   "en": "",
+   "en": "*Boing.*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_002:032F",
    "jp": "わ、わーい。",
-   "en": "",
+   "en": "Wh-Wheee.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_002:0340",
    "jp": "（その場で跳ねてるのもなんだから、{br}　移動してみようか…）",
-   "en": "",
+   "en": "(Bouncing in one spot is kinda lame, so let's try{br}moving around...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_002:0383",
    "jp": "ポヨン。",
-   "en": "",
+   "en": "*Boing.*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_002:0391",
@@ -242,137 +242,137 @@
   {
    "id": "Chapter06/27/01_3_002:03A4",
    "jp": "ポヨン。",
-   "en": "",
+   "en": "*Boing.*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_002:03B2",
    "jp": "わわーい。{br}ひゃっほーい！",
-   "en": "",
+   "en": "Wheee-hee. Yahooo!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_002:03D5",
    "jp": "ポヨーン。",
-   "en": "",
+   "en": "*Boooing.*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_002:03E9",
    "jp": "こいつは気持ちイイー！{br}（ちょっと楽しくなってきた）",
-   "en": "",
+   "en": "This feels gooood! (It's actually getting{br}kinda fun.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_002:0426",
    "jp": "ポヨヨン。{br}ポヨヨン。{br}ポヨヨン。",
-   "en": "",
+   "en": "*Boing-oing.* *Boing-oing.* *Boing-oing.*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_002:0452",
    "jp": "うわっ、押すなって！{br}キャートマレない！",
-   "en": "",
+   "en": "Whoa, quit pushing! Eek, I can't stop!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_002:0483",
    "jp": "ポヨヨヨヨーン。",
-   "en": "",
+   "en": "*Boing-oing-oing-oiiing.*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_002:04A0",
    "jp": "浮いてる！　浮いてるぞ！{br}ドンつくつくつくドンつくつくつ{icon1}{icon0}",
-   "en": "",
+   "en": "I'm floating! I'm floating! Boom-tsk-tsk-tsk,{br}boom-tsk-tsk-ts{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_002:04E9",
    "jp": "ホップステップジャンプ…{br}かーるいす！！",
-   "en": "",
+   "en": "Hop, step, jump... Carl Lewiiis!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_002:0535",
    "jp": "ざんねん！！{br}わたしのぼうけんは{br}これでおわってしまった！！",
-   "en": "",
+   "en": "It's a sad thing that your adventures have{br}ended here!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_002:0585",
    "jp": "ん…………。",
-   "en": "",
+   "en": "Nn.........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_002:0596",
    "jp": "今って何してたんだっけ…？{br}こけたんだっけ？",
-   "en": "",
+   "en": "What was I just doing...? Did I trip?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_002:05CB",
    "jp": "くそっ、思い出せない…{br}まさか記憶喪失か！？",
-   "en": "",
+   "en": "Dammit, I can't remember... Don't tell me it's{br}amnesia?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_002:0600",
    "jp": "床に靴がそろえて置いてある。",
-   "en": "",
+   "en": "There's a pair of shoes neatly lined up on the{br}floor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_002:0621",
    "jp": "な、なんだ靴を乾かしてるだけか。{br}紛らわしいことしやがって…！",
-   "en": "",
+   "en": "Wh-What, somebody's just drying their shoes.{br}Don't go doing confusing stuff like that...!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,38 +5,38 @@
   {
    "id": "Chapter06/32/01_3_010:0016",
    "jp": "体育倉庫の壁だ。",
-   "en": "",
+   "en": "The gym storehouse wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/32/01_3_010:002B",
    "jp": "（この壁の色が、{br}　いかにもって感じだよな）",
-   "en": "",
+   "en": "(The color of this wall is just so storehouse-y.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/32/01_3_010:0066",
    "jp": "いくつか傷が入っている。{br}器具がぶつかったりしたのだろうか？",
-   "en": "",
+   "en": "There are a few scratches. Maybe equipment{br}banged into it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/32/01_3_010:00A7",
    "jp": "（倉庫だからって、{br}　傷つかないわけじゃないんだな）",
-   "en": "",
+   "en": "(Being a storehouse doesn't mean it can't get{br}scratched, I guess.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/32/01_3_010:00E8",
@@ -50,11 +50,11 @@
   {
    "id": "Chapter06/32/01_3_010:0109",
    "jp": "『{color2}ボールスター{color1}は{br}　{color2}右から３つめ{color1}ですわ』",
-   "en": "",
+   "en": "\"{color2}Ball Star{color1} is {color2}third from the right{color1}, if you please.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/32/01_3_010:015C",

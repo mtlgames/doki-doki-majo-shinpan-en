@@ -5,92 +5,92 @@
   {
    "id": "Chapter06/37/01_3_007:000E",
    "jp": "お客さんは人を傷つける武器が、{br}嫌いじゃなかったアルか？",
-   "en": "",
+   "en": "Customer, I think you not dislike weapons that{br}hurt people, aru ka?",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/37/01_3_007:004B",
    "jp": "！？{br}い、いや別に…。",
-   "en": "",
+   "en": "?! N-No, not really...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/37/01_3_007:0066",
    "jp": "{speed8}………………{speed2}{br}そうアルか。",
-   "en": "",
+   "en": "{speed8}..................{speed2}Is that so, aru.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/37/01_3_007:008D",
    "jp": "（今の質問といい、{br}　今の間といいなんなんだ…）",
-   "en": "",
+   "en": "(What's with that question, and that pause just{br}now...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/37/01_3_007:00C6",
    "jp": "素人があまり手を触れちゃいけないね。{br}カブれるね。",
-   "en": "",
+   "en": "Amateurs should not touch too much, ne. You{br}get rash, ne.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/37/01_3_007:00FD",
    "jp": "わかった、触らないでおく。",
-   "en": "",
+   "en": "Got it. I won't touch.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/37/01_3_007:011C",
    "jp": "チキンね。",
-   "en": "",
+   "en": "Chicken, ne.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/37/01_3_007:012F",
    "jp": "なんでそうなるんだよ！",
-   "en": "",
+   "en": "How does THAT follow?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/37/01_3_007:014E",
    "jp": "伝説系統はここには置いてないネ。",
-   "en": "",
+   "en": "Legendary-type items, I not keep here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/37/01_3_007:0173",
    "jp": "（…ここには？）",
-   "en": "",
+   "en": "(...\"Here\"?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

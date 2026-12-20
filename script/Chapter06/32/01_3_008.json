@@ -5,74 +5,74 @@
   {
    "id": "Chapter06/32/01_3_008:0016",
    "jp": "今にも崩れてきそうな箱がある。",
-   "en": "",
+   "en": "There's a pile of boxes that looks ready to{br}topple any second.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/32/01_3_008:0039",
    "jp": "（災いの詰まった箱だな…）",
-   "en": "",
+   "en": "(A box packed full of disaster...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/32/01_3_008:0063",
    "jp": "『中に入っている器具を{br}　{color2}かわいがってあげて下さい{color1}』{br}と書いてあるダンボール箱がある。",
-   "en": "",
+   "en": "There's a cardboard box with \"Please {color2}handle the{br}equipment inside with lots of love{color1}\" written on it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/32/01_3_008:00C2",
    "jp": "（紛らわしい書き方をするなよ…）",
-   "en": "",
+   "en": "(Don't write stuff that misleading...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/32/01_3_008:00EB",
    "jp": "収納用具だ。",
-   "en": "",
+   "en": "Storage supplies.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/32/01_3_008:00FC",
    "jp": "（別にこの体育倉庫は、{br}　引越ししてきたわけではない）",
-   "en": "",
+   "en": "(It's not like this gym storehouse just{br}moved in.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/32/01_3_008:013B",
    "jp": "ダンボールから、{br}ヒゲメガネがはみ出ている。",
-   "en": "",
+   "en": "A pair of joke glasses with a mustache is poking{br}out of a cardboard box.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/32/01_3_008:016C",
    "jp": "（…なんで{br}　パーティーグッズが入ってるんだ？）",
-   "en": "",
+   "en": "(...Why is there party stuff in here?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

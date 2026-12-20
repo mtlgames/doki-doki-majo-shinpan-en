@@ -5,38 +5,38 @@
   {
    "id": "Chapter06/30/01_3_001:0025",
    "jp": "キレイにされているピアノだ。",
-   "en": "",
+   "en": "A well-kept piano.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/30/01_3_001:0046",
    "jp": "（キレイなわりには、{br}　鍵盤が丸見えの状態だけれど…{br}　布とかで保護しなくていいのか？）",
-   "en": "",
+   "en": "(It's clean, but the keys are totally exposed...{br}Shouldn't they protect them with a cloth or{br}something?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/30/01_3_001:00A7",
    "jp": "ピアノは弾けないが、{br}どの鍵盤がどの音かは{br}なんとか知っている。",
-   "en": "",
+   "en": "I can't play the piano, but I sort of know which{br}key makes which note.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/30/01_3_001:00EC",
    "jp": "これがドの音…のはず。",
-   "en": "",
+   "en": "This is the C... I think.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/30/01_3_001:0110",
@@ -50,83 +50,83 @@
   {
    "id": "Chapter06/30/01_3_001:011F",
    "jp": "（ピアノってこんな音も鳴るのか？）",
-   "en": "",
+   "en": "(Pianos can make sounds like this?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/30/01_3_001:0152",
    "jp": "色々な音色があるピアノだ。",
-   "en": "",
+   "en": "A piano with all kinds of tones.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/30/01_3_001:0171",
    "jp": "（そもそも、{br}　これはピアノの括りにしてしまって{br}　いいのだろうか…）",
-   "en": "",
+   "en": "(Then again, is it even right to lump this thing in{br}with pianos...?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/30/01_3_001:01C0",
    "jp": "オレはピアノを弾けないが、{br}ピアノを使って{br}気持ちを伝えることができる。",
-   "en": "",
+   "en": "I can't play the piano, but I can use one to{br}express my feelings.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/30/01_3_001:020D",
    "jp": "（両手で力の限り鍵盤を叩きつければ、{br}　怒りの雰囲気が伝わることだろう）",
-   "en": "",
+   "en": "(If I slam the keys as hard as I can with both{br}hands, I'm sure the anger will come across.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/30/01_3_001:025E",
    "jp": "ピアノが弾けるからといって、{br}ピアニストではない。",
-   "en": "",
+   "en": "Being able to play the piano doesn't make you a{br}pianist.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/30/01_3_001:0295",
    "jp": "（楽器を修理できても、{br}　楽器屋さんではないのと同じ理屈だ）",
-   "en": "",
+   "en": "(Same logic as how being able to fix instruments{br}doesn't make you a music store.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/30/01_3_001:02DA",
    "jp": "鍵盤のふちにリンゴのかけらがある。",
-   "en": "",
+   "en": "There's a bit of apple on the edge of the{br}keyboard.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/30/01_3_001:0301",
    "jp": "（ピアノを机代わりにしたのか？{br}　食べながら弾くわけにも、{br}　いかないだろうし…）",
-   "en": "",
+   "en": "(Did someone use the piano as a desk? I mean,{br}you can't exactly eat while you play...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

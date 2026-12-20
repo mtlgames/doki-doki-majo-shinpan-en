@@ -5,161 +5,161 @@
   {
    "id": "Chapter06/33/01_3_004:0016",
    "jp": "壁というべきか、{br}手すりというべきか…",
-   "en": "",
+   "en": "Should I call it a wall, or should I call it a{br}handrail...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/33/01_3_004:004A",
    "jp": "手すり",
-   "en": "",
+   "en": "Handrail",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter06/33/01_3_004:0051",
    "jp": "手すり",
-   "en": "",
+   "en": "Handrail",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter06/33/01_3_004:0058",
    "jp": "手すり",
-   "en": "",
+   "en": "Handrail",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter06/33/01_3_004:0063",
    "jp": "（手すりと呼ぶことにしよう）",
-   "en": "",
+   "en": "(I'll call it a handrail.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/33/01_3_004:0088",
    "jp": "って選択権がねぇ！",
-   "en": "",
+   "en": "Wait, I don't even get a choice!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/33/01_3_004:00A6",
    "jp": "壁",
-   "en": "",
+   "en": "Wall",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter06/33/01_3_004:00A9",
    "jp": "壁",
-   "en": "",
+   "en": "Wall",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter06/33/01_3_004:00AC",
    "jp": "壁",
-   "en": "",
+   "en": "Wall",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter06/33/01_3_004:00B3",
    "jp": "（壁と呼ぶことにしよう）",
-   "en": "",
+   "en": "(I'll call it a wall.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/33/01_3_004:00D4",
    "jp": "って選択権がねぇ！",
-   "en": "",
+   "en": "Wait, I don't even get a choice!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/33/01_3_004:00EB",
    "jp": "（…でもさすがに壁と呼ぶのは{br}　違う感じがするな）",
-   "en": "",
+   "en": "(...But calling it a wall doesn't feel quite right.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/33/01_3_004:012C",
    "jp": "壁と同じ材質で作られた、{br}手すり部分がある。",
-   "en": "",
+   "en": "There's a handrail section made of the same{br}material as the wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/33/01_3_004:015D",
    "jp": "（多分、公園などの滑り台とも{br}　同じ材質なんだろう）",
-   "en": "",
+   "en": "(It's probably the same stuff they make park{br}slides out of.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/33/01_3_004:0196",
    "jp": "よって、{br}みんな滑らずにはいられない。",
-   "en": "",
+   "en": "So nobody can resist sliding down it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/33/01_3_004:01C5",
    "jp": "記録を競う上ではかかせない、{br}ショートカットゾーンだ。",
-   "en": "",
+   "en": "It's the shortcut zone, essential when you're{br}racing for a record.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/33/01_3_004:0200",
    "jp": "（しかし思わぬタイムロスも招くので、{br}　素人にはおすすめ出来ない）",
-   "en": "",
+   "en": "(But it can also cost you unexpected time, so{br}it's not recommended for amateurs.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

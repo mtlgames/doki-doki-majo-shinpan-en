@@ -5,101 +5,101 @@
   {
    "id": "Chapter06/40/01_3_006:0016",
    "jp": "天井に赤ペンでラクガキがしてある。",
-   "en": "",
+   "en": "There's graffiti in red pen on the ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_006:003D",
    "jp": "（何を強調したいんだ？）",
-   "en": "",
+   "en": "(What are they trying to emphasize?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_006:005A",
    "jp": "『{color2}ここは理科室です。{color1}』",
-   "en": "",
+   "en": "\"{color2}This is the science lab.{color1}\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_006:0079",
    "jp": "{speed8}………{speed2}ご親切にどうも。",
-   "en": "",
+   "en": "{speed8}.........{speed2}Thanks, very helpful.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_006:00A0",
    "jp": "『{color2}ここは理科室です。{color1}』",
-   "en": "",
+   "en": "\"{color2}This is the science lab.{color1}\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_006:00C7",
    "jp": "（このラクガキの上側に、{br}　{color2}壁Ａの発言{color1}とでも書いてやろうか？）",
-   "en": "",
+   "en": "(Maybe I should write {color2}said Wall A{color1} above this{br}graffiti?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_006:0112",
    "jp": "（もしかして、{br}　全部の教室にも…いや、ないか）",
-   "en": "",
+   "en": "(Could it be in every classroom too... Nah,{br}probably not.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_006:014B",
    "jp": "（どうせなら教室の配置図でも{br}　描いてくれりゃあいいのに…。{br}　それなら、調べるのが楽になる）",
-   "en": "",
+   "en": "(If they're gonna bother, they could at least{br}draw a map of the classrooms... That'd make{br}searching easier.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_006:01B2",
    "jp": "（…ん？）",
-   "en": "",
+   "en": "(...Hm?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_006:01C1",
    "jp": "その下にラクガキを消した跡がある。{br}どうやら{br}『{color2}…げぼ{color1}』と書いてあったようだ。",
-   "en": "",
+   "en": "Below it, there are traces of erased graffiti. It{br}looks like it said \"{color2}...barf{color1}.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_006:0218",
    "jp": "（…どういう意味なんだ？）",
-   "en": "",
+   "en": "(...What's that supposed to mean?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,56 +5,56 @@
   {
    "id": "Chapter06/37/01_3_011:000E",
    "jp": "お客さんいい目してるネ。{br}そのジュウタン結構値打ちモノね。",
-   "en": "",
+   "en": "Customer has good eye. That carpet is quite{br}valuable piece.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/37/01_3_011:004D",
    "jp": "そ、そうか。{br}（オレは一体どんな目で見てたんだ？）",
-   "en": "",
+   "en": "O-Oh yeah? (What kind of eyes was I looking at{br}it with?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/37/01_3_011:0088",
    "jp": "床は何もない…。",
-   "en": "",
+   "en": "There's nothing on the floor...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/37/01_3_011:009D",
    "jp": "（怪しいモノは、だけれど）",
-   "en": "",
+   "en": "(Nothing suspicious, anyway.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/37/01_3_011:00C0",
    "jp": "床を見ても、{br}鏡は設置されてないアルよ。",
-   "en": "",
+   "en": "Looking at floor, still no mirrors installed there,{br}aru yo.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/37/01_3_011:00ED",
    "jp": "探してないって。",
-   "en": "",
+   "en": "I wasn't looking for any.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,74 +5,74 @@
   {
    "id": "Chapter06/30/01_3_003:000E",
    "jp": "肖像画に並んで、{br}記念写真が飾ってある。",
-   "en": "",
+   "en": "Next to the portraits hangs a commemorative{br}photo.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/30/01_3_003:003B",
    "jp": "（モノクロの写真だ。{br}　ってこの学園そんな古いのか？）",
-   "en": "",
+   "en": "(It's black-and-white. Wait, this school's{br}that old?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/30/01_3_003:0076",
    "jp": "その記念写真に収められている生徒に、{br}見慣れた人が含まれている。",
-   "en": "",
+   "en": "Among the students in the photo is someone{br}familiar.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/30/01_3_003:00BB",
    "jp": "（…………購買部の店員！？）",
-   "en": "",
+   "en": "(............The School Store clerk?!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/30/01_3_003:00E0",
    "jp": "肖像画に知り合いはいない。",
-   "en": "",
+   "en": "I don't know anybody in the portraits.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/30/01_3_003:00FF",
    "jp": "（ここに飾ってある人達とは、{br}　オレが生まれる時には既に{br}　知り合う機会がなかったのだろう）",
-   "en": "",
+   "en": "(The people hanging here were already gone by{br}the time I was born, so I never had a chance to{br}meet them.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/30/01_3_003:0164",
    "jp": "肖像画に、{br}好みのタイプはいない。",
-   "en": "",
+   "en": "None of the portraits are my type.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/30/01_3_003:018B",
    "jp": "（…決して{br}　{color2}フォルティッシモ{color1}な意味ではない）",
-   "en": "",
+   "en": "(...And I definitely don't mean that in a{br}{color2}fortissimo{color1} way.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/30/01_3_003:01C2",
@@ -86,11 +86,11 @@
   {
    "id": "Chapter06/30/01_3_003:01D1",
    "jp": "（意味、違うのかな）",
-   "en": "",
+   "en": "(Or is that not what it means?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

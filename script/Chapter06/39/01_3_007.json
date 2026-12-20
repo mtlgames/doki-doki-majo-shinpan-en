@@ -5,164 +5,164 @@
   {
    "id": "Chapter06/39/01_3_007:000C",
    "jp": "バスケット等のコートが、{br}体育館の床には描かれている。",
-   "en": "",
+   "en": "Basketball and other courts are painted on the{br}gym floor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/39/01_3_007:0047",
    "jp": "（このぐらいのラインコートの数なら、{br}　本物のラインがどれか迷わなくても{br}　済むことだろう）",
-   "en": "",
+   "en": "(With only this many court lines, you won't get{br}confused about which lines are the real ones.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/39/01_3_007:00CA",
    "jp": "バスケ部が朝練をしている…{br}と思うのだけれど、{br}ボールは使っていない。",
-   "en": "",
+   "en": "The basketball team is doing morning practice...{br}or so I think, but they're not using a ball.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/39/01_3_007:0119",
    "jp": "バスケ部が昼練をしている。",
-   "en": "",
+   "en": "The basketball team is doing lunchtime practice.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/39/01_3_007:0138",
    "jp": "（…にしても、{br}　アレは何をやっているのだろう？）",
-   "en": "",
+   "en": "(...Still, what on earth are they doing?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/39/01_3_007:016F",
    "jp": "バスケ部が左右に移動しながら、{br}手を高速に動かしている。",
-   "en": "",
+   "en": "The basketball team is shuffling side to side,{br}moving their hands at high speed.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/39/01_3_007:01B0",
    "jp": "バスケ部が練習をしている。",
-   "en": "",
+   "en": "The basketball team is practicing.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/39/01_3_007:01CF",
    "jp": "…今、{br}人の頭上より高く跳んでなかったか？",
-   "en": "",
+   "en": "...Did that guy just jump higher than{br}someone's head?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/39/01_3_007:0202",
    "jp": "（ボールを使わずに、{br}　動きだけの練習なのだろうか？{br}　みんな真剣だしな）",
-   "en": "",
+   "en": "(Maybe it's practice for just the movements,{br}without a ball? Everyone's dead serious,{br}anyway.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/39/01_3_007:025E",
    "jp": "（…ん、{br}　今、手元にボールが見えた気が{br}　気のせいか？）",
-   "en": "",
+   "en": "(...Hm? I thought I just saw a ball in someone's{br}hands... Was it my imagination?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/39/01_3_007:02BF",
    "jp": "バレー部がアタックの練習をしている。",
-   "en": "",
+   "en": "The volleyball team is practicing spikes.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/39/01_3_007:02E8",
    "jp": "（朝から気合入ってるな…{br}　お、ボールが上がった）",
-   "en": "",
+   "en": "(They're fired up first thing in the morning... Oh,{br}the ball's going up.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/39/01_3_007:0323",
    "jp": "バレー部がこんな時間にも{br}練習をやっている。",
-   "en": "",
+   "en": "The volleyball team is practicing even at{br}this hour.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/39/01_3_007:0354",
    "jp": "（…青春真っ盛りだな。{br}　いや、オレも同年代なんだけれど）",
-   "en": "",
+   "en": "(...Youth in full bloom. Well, I'm the same age,{br}but still.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/39/01_3_007:0393",
    "jp": "アタックの練習だろうか？{br}今まさにボールがあがって{icon1}{icon0}",
-   "en": "",
+   "en": "Spike practice, maybe? The ball's going up{br}right n{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/39/01_3_007:03D3",
    "jp": "バレー部が試合をしている。{br}何故かネットが有刺鉄線だ。",
-   "en": "",
+   "en": "The volleyball team is having a match. For some{br}reason, the net is barbed wire.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/39/01_3_007:040E",
    "jp": "…これ、どこの団体？",
-   "en": "",
+   "en": "...What wrestling promotion is this?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/39/01_3_007:043D",
    "jp": "（{speed8}………{speed2}サッパリ見えなかった）",
-   "en": "",
+   "en": "({speed8}.........{speed2}I couldn't see it at all.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

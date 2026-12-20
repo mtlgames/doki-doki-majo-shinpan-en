@@ -5,83 +5,83 @@
   {
    "id": "Chapter06/27/01_3_004:0016",
    "jp": "プールには誰もいないみたいだ。",
-   "en": "",
+   "en": "Looks like there's nobody at the pool.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_004:0044",
    "jp": "夜になると、{br}体育館は沈んでしまう。",
-   "en": "",
+   "en": "At night, the gym sinks into the ground.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_004:006D",
    "jp": "（もちろんそんな仕掛けはない）",
-   "en": "",
+   "en": "(Of course, there's no such mechanism.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_004:0090",
    "jp": "夜になると、{br}体育館全体が{br}１ミリメートル浮上する。",
-   "en": "",
+   "en": "At night, the entire gym rises one millimeter.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_004:00C9",
    "jp": "（もちろんそんな仕掛けはない…はず）",
-   "en": "",
+   "en": "(Of course, there's no such mechanism... I think.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_004:00F6",
    "jp": "世を儚んでいるヤツはいないようだ。",
-   "en": "",
+   "en": "Doesn't look like anyone's up here thinking of{br}ending it all.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_004:0121",
    "jp": "プール側に飛び乗るのは、{br}諦めた方が良さそうだ。",
-   "en": "",
+   "en": "I'd better give up on jumping over to the{br}pool side.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_004:0156",
    "jp": "（別にプールは男子禁制ではない）",
-   "en": "",
+   "en": "(It's not like the pool is off-limits to guys.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_004:017B",
    "jp": "{speed8}………{speed2}別に変なことを{br}考えたわけでもない。",
-   "en": "",
+   "en": "{speed8}......{speed2}Not that I was thinking anything weird.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

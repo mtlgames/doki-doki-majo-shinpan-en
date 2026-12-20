@@ -110,7 +110,7 @@ English, and no Avoid spelling may.
 | 魔女裁判 | witch hunt | | Eve's term for baseless accusation (Ch.06) | Witch Trial, Witch Judgment |
 | 契約 | contract | | Binding pact with Angel Realm (Ch.00-07) | pact |
 | 契約者 | contractor | | Human or witch under contract (Ch.01-07) | pact holder |
-| 巫力 | spiritual power | | Sacred power opposing witch magic (Ch.03, 06-07) | magic, Shrine Power, Miko power, furyoku, Divine Power |
+| 巫力 | spiritual power | | Sacred power opposing witch magic (Ch.03, 06-07) | Shrine Power, Miko power, furyoku, Divine Power |
 | 式神 | shikigami | | Paper-talisman spirit familiar Ayame summons (Ch.03, 07) | paper spirit, spirit familiar |
 | 智の迷宮 | Labyrinth of Wisdom | | Noel's forbidden campus-rewriting spell (Ch.07) | Maze of Wisdom |
 | 本の壁 | Wall of Books | | Adaptive paper barrier blocking stairs (Ch.07) | Book Wall |
@@ -215,7 +215,7 @@ English, and no Avoid spelling may.
 | ＭＶＳ | MVS | | Neo Geo arcade board system (Ch.03, 08) | Multi Video System |
 | ＡＳＯ | ASO | | Classic SNK arcade shoot-'em-up (Ch.03, 08) | Alpha Mission |
 | サイコソルジャー | Psycho Soldier | | Classic SNK arcade action game (Ch.02-04) | Psycho Soldiers |
-| 怒～ＩＫＡＲＩ～ | Ikari Warriors | | Classic SNK military arcade game (Ch.07-08) | Ikari |
+| 怒～ＩＫＡＲＩ～ | Ikari Warriors | | Classic SNK military arcade game (Ch.07-08) | IKARI Warriors |
 | サムライスピリッツ | Samurai Shodown | | Classic SNK weapon-fighting series (Ch.08) | Samurai Spirits |
 | サムスピ | Samurai Shodown | | Shorthand for Samurai Shodown series (Ch.08) | SamSho, SamSpi, Samurai Spirits |
 | キングオブファイターズ | The King of Fighters | | Classic SNK fighting game series (Ch.03, 05, 08) | KOF, King of Fighters |

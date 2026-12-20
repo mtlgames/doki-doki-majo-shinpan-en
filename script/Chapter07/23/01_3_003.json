@@ -77,20 +77,20 @@
   {
    "id": "Chapter07/23/01_3_003:01AC",
    "jp": "オレはチョークを手に取った。",
-   "en": "",
+   "en": "I picked up a piece of chalk.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/23/01_3_003:01D3",
    "jp": "誰もいないよな？",
-   "en": "",
+   "en": "Nobody's watching, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/23/01_3_003:01EB",
@@ -179,11 +179,11 @@
   {
    "id": "Chapter07/23/01_3_003:02DE",
    "jp": "ここはひとつラクガキでも…。",
-   "en": "",
+   "en": "Maybe I'll do a little doodling...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/23/01_3_003:0303",
@@ -251,30 +251,30 @@
   {
    "id": "Chapter07/23/01_3_003:038D",
    "jp": "黒板消しか…。",
-   "en": "",
+   "en": "A blackboard eraser, huh...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/23/01_3_003:03A2",
    "jp": "はたく",
-   "en": "",
+   "en": "Clap it",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter07/23/01_3_003:03A9",
    "jp": "はたかない",
-   "en": "",
+   "en": "Don't clap it",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {

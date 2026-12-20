@@ -5,158 +5,158 @@
   {
    "id": "Chapter06/38/01_3_001:000B",
    "jp": "賽銭箱に手を入れると、{br}神の天罰が下って{br}手が抜けなくなるらしい。",
-   "en": "",
+   "en": "They say if you stick your hand in the offering{br}box, divine punishment strikes and your hand{br}gets stuck.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/38/01_3_001:0052",
    "jp": "（…奥に手を突っ込みすぎだろ）",
-   "en": "",
+   "en": "(...You'd have to shove it in way too deep.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/38/01_3_001:0079",
    "jp": "賽銭は、{br}遠くから投げ入れれば投げ入れるほど{br}ご利益がでるらしい。",
-   "en": "",
+   "en": "They say the farther away you toss in your{br}offering, the more blessings you get.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/38/01_3_001:00C0",
    "jp": "（都市伝説かも知れないけれど）",
-   "en": "",
+   "en": "(Might just be an urban legend, though.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/38/01_3_001:00E6",
    "jp": "遠くから投げ入れる",
-   "en": "",
+   "en": "Toss it from far away",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter06/38/01_3_001:00F9",
    "jp": "投げ入れない",
-   "en": "",
+   "en": "Don't toss it",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter06/38/01_3_001:0106",
    "jp": "後ろ向きで投げ入れる",
-   "en": "",
+   "en": "Toss it in backwards",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter06/38/01_3_001:011F",
    "jp": "（ちょっとやってみるか）",
-   "en": "",
+   "en": "(Guess I'll give it a shot.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/38/01_3_001:013C",
    "jp": "（{speed8}………………{speed2}{br}　これだけ離れれば十分だろう）",
-   "en": "",
+   "en": "({speed8}..................{speed2}This far back should be plenty.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/38/01_3_001:017F",
    "jp": "合宿ジャンプ！{br}そこだ！",
-   "en": "",
+   "en": "Training Camp Jump! There!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/38/01_3_001:01A2",
    "jp": "…って全然届いてねぇ！",
-   "en": "",
+   "en": "...Wait, it's nowhere close!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/38/01_3_001:01BD",
    "jp": "盛大に外した。",
-   "en": "",
+   "en": "I missed spectacularly.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/38/01_3_001:01D4",
    "jp": "（またの機会でいいかな）",
-   "en": "",
+   "en": "(Maybe another time.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/38/01_3_001:01F5",
    "jp": "（せっかくだし、{br}　後ろ向いてやってみるか）",
-   "en": "",
+   "en": "(While I'm at it, let's try it facing backwards.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/38/01_3_001:0226",
    "jp": "（{speed8}１……２……３……{speed2}よし）",
-   "en": "",
+   "en": "({speed8}One... two... three...{speed2}Okay.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/38/01_3_001:0255",
    "jp": "オレの早投げをみせてやる！{br}てい！",
-   "en": "",
+   "en": "Behold my lightning toss! Hyah!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/38/01_3_001:027E",
    "jp": "…どうなった？{br}音は聞こえなかっ{icon1}{icon0}{icon0}{icon0}",
-   "en": "",
+   "en": "...How'd it go? I didn't hear any{icon1}{icon0}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/38/01_3_001:02AF",
@@ -170,29 +170,29 @@
   {
    "id": "Chapter06/38/01_3_001:02BE",
    "jp": "さっき投げた５０円玉が、{br}空から降ってきた…。",
-   "en": "",
+   "en": "The 50-yen coin I just threw came falling out{br}of the sky...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/38/01_3_001:02F1",
    "jp": "（なんで上から？）",
-   "en": "",
+   "en": "(Why from above?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/38/01_3_001:0308",
    "jp": "もしかしたら、{br}真上に投げてたのかもな…。",
-   "en": "",
+   "en": "Maybe I threw it straight up...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

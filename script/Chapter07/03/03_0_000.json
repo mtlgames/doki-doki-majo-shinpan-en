@@ -5,38 +5,38 @@
   {
    "id": "Chapter07/03/03_0_000:001F",
    "jp": "ん？　なんでこんなものがここに…。",
-   "en": "",
+   "en": "Hm? Why's something like this here...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/03/03_0_000:0053",
    "jp": "あら、十字架じゃない。{br}私のものじゃないけど…{br}どうしたのかしら？",
-   "en": "",
+   "en": "Oh, it's a cross. It's not mine, though... I wonder{br}where it came from?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/03/03_0_000:009A",
    "jp": "さぁな。偶然…{br}にしちゃちょっと気持ち悪いな。",
-   "en": "",
+   "en": "Who knows. A coincidence... though that's a little{br}creepy.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/03/03_0_000:00D7",
    "jp": "ふふっ、あんたが{br}そんなこと言うなんて珍しいわね。",
-   "en": "",
+   "en": "Fufu, it's rare to hear you say something{br}like that.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/03/03_0_000:010E",
@@ -50,30 +50,30 @@
   {
    "id": "Chapter07/03/03_0_000:0121",
    "jp": "そうよ。{br}ここは特に変わったところもないし…{br}行こっか。",
-   "en": "",
+   "en": "That's right. There's nothing particularly{br}unusual here... Shall we go?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/03/03_0_000:0161",
    "jp": "ああ、そうだな",
-   "en": "",
+   "en": "Yeah, let's",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter07/03/03_0_000:0170",
    "jp": "その前に…",
-   "en": "",
+   "en": "Before that...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
@@ -89,47 +89,47 @@
   {
    "id": "Chapter07/03/03_0_000:0188",
    "jp": "ああ、そうだな。行こう。",
-   "en": "",
+   "en": "Yeah, you're right. Let's go.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/03/03_0_000:01A9",
    "jp": "マリア、それちょっと貸せ。",
-   "en": "",
+   "en": "Maria, lend me that for a sec.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/03/03_0_000:01CE",
    "jp": "…？　いいけど、どうしたの？",
-   "en": "",
+   "en": "...? Sure, but what for?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/03/03_0_000:01EF",
    "jp": "神様にお祈りってヤツをな。",
-   "en": "",
+   "en": "Gonna say a little prayer to God, that's all.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/03/03_0_000:0218",
    "jp": "ふぅん…。",
-   "en": "",
+   "en": "Hmm...",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/03/03_0_000:0227",
@@ -143,56 +143,56 @@
   {
    "id": "Chapter07/03/03_0_000:023C",
    "jp": "信心深いワケでもないのに{br}って思ってね。",
-   "en": "",
+   "en": "I was just thinking, it's not like you're the{br}devout type.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/03/03_0_000:0269",
    "jp": "ああ。まぁ、一応な。{br}これからどうなるかわかんないんだし。",
-   "en": "",
+   "en": "Yeah. Well, just in case. We don't know what's{br}gonna happen from here on.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/03/03_0_000:02A8",
    "jp": "少しでもプラスになるなら{br}やっておこうと思ってな。",
-   "en": "",
+   "en": "If it helps even a little, I figured I might{br}as well.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/03/03_0_000:02E9",
    "jp": "それもそうね。{br}わかったわ。{br}私も一緒にお祈りしてあげるわ！",
-   "en": "",
+   "en": "I guess that's true. All right. I'll pray with{br}you, then!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/03/03_0_000:032A",
    "jp": "ああ、頼むぜ、マリア。",
-   "en": "",
+   "en": "Yeah, thanks, Maria.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/03/03_0_000:035B",
    "jp": "じゃあ、いこうぜ。",
-   "en": "",
+   "en": "Then let's go.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/03/03_0_000:0379",
@@ -206,11 +206,11 @@
   {
    "id": "Chapter07/03/03_0_000:0396",
    "jp": "ねぇ、アクジ…？{br}アクジったら！",
-   "en": "",
+   "en": "Hey, Akuji...? Akuji!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/03/03_0_000:03BB",
@@ -224,20 +224,20 @@
   {
    "id": "Chapter07/03/03_0_000:03DC",
    "jp": "もう！　知らないわよ！？",
-   "en": "",
+   "en": "Geez! Fine, see if I care!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/03/03_0_000:03F9",
    "jp": "あ、悪ぃ、ちょっと考え込んでた。{br}よし、行こうぜ。",
-   "en": "",
+   "en": "Oh, sorry, I was lost in thought. All right,{br}let's go.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

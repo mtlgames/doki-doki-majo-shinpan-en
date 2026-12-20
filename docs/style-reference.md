@@ -38,7 +38,7 @@ House style baseline: `glossary.md` (binding names/terms, hyphenated honorifics,
 
 ## How Characters Address Each Other
 
-- **Lulu** calls Akuji `Akuji`, `minion` (`シモベ`), `peon` (`愚民`), or sleazy `boss` (`ダンナ`); calls the girls `Maho-san`, `Maria-san`, `Renge-san` (or `game otaku`), Masaru `Tubby-kun`, Archangel `Archangel-sama`, and herself `Lulu-sama`. **Akuji** calls her `Lulu` (or `idiot angel` / `dirty-old-man angel`).
+- **Lulu** calls Akuji `Akuji`, `minion` (`シモベ`), `peon` (`愚民`), or sleazy `boss` (`ダンナ`); calls the girls `Maho-san`, `Maria-san`, `Renge-san` (or `game otaku`), Masaru `Fatty-kun`, Archangel `Archangel-sama`, and herself `Lulu-sama`. **Akuji** calls her `Lulu` (or `idiot angel` / `dirty-old-man angel`).
 - **Maho** calls Akuji `Akuji-san` (`mister` as child form); calls allies `Lulu-san`, `Maria-san`, `Renge-san`, `Yuma-san`, `Merry-san`, `Ayame-san`/`Mido-san`, and animals/objects `Mr.`/`-san`; calls herself `Maho`. **Akuji** calls her `Maho`.
 - **Maria** calls Akuji `Nishimura` (Ch. 00--01; sarcastic `Nishimura-kun` once in Ch. 03), switching to `Akuji` after Ch. 01 epilogue; calls allies `Maho-chan` (rarely `Maho-chin`), `Renge-chin`, `Lulu-chin`, `Yuma-chin`, `Merry-chin`, `Minami-chin`, `Mido-san`, `Eve-sensei`. **Akuji** calls her `Maria`.
 - **Renge** calls Akuji `Ah-tan` (teasingly `Neo-Poke` at first); calls allies `Maho-tan`, `Maria-tan`, `Lu-tan`/`Lulu-tan`, `Ayame-tan`, `Yuma-tan`, `Merry-tan`, parents `Mother`/`Father`, and herself `Renge-don`. **Akuji** calls her `Renge`.

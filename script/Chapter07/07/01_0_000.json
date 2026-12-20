@@ -5,20 +5,20 @@
   {
    "id": "Chapter07/07/01_0_000:001B",
    "jp": "ふぅ…。{br}ちょっと休憩するか。",
-   "en": "",
+   "en": "Phew... Guess I'll take a short break.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/07/01_0_000:004F",
    "jp": "西村さん、隣いいですか？",
-   "en": "",
+   "en": "Nishimura-san, may I sit next to you?",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/07/01_0_000:006C",
@@ -32,112 +32,112 @@
   {
    "id": "Chapter07/07/01_0_000:0079",
    "jp": "いいぜ？",
-   "en": "",
+   "en": "Sure",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter07/07/01_0_000:0082",
    "jp": "今は一人にしてくれ",
-   "en": "",
+   "en": "Leave me alone for now",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter07/07/01_0_000:0099",
    "jp": "いいぜ？",
-   "en": "",
+   "en": "Sure.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/07/01_0_000:00AC",
    "jp": "ありがとうございます。",
-   "en": "",
+   "en": "Thank you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/07/01_0_000:00CB",
    "jp": "…で、どうしたんだ？",
-   "en": "",
+   "en": "...So, what's up?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/07/01_0_000:00EA",
    "jp": "何がです？",
-   "en": "",
+   "en": "What do you mean?",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/07/01_0_000:00F9",
    "jp": "話があるんじゃないのか？",
-   "en": "",
+   "en": "You've got something to tell me, don't you?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/07/01_0_000:0120",
    "jp": "バレちゃいましたか…。",
-   "en": "",
+   "en": "You saw right through me...",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/07/01_0_000:013F",
    "jp": "なんの話だ？",
-   "en": "",
+   "en": "What is it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/07/01_0_000:0156",
    "jp": "大した話じゃないですよ？",
-   "en": "",
+   "en": "It's nothing important, really.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/07/01_0_000:0173",
    "jp": "いいから言ってみろよ。",
-   "en": "",
+   "en": "Just say it already.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/07/01_0_000:0198",
    "jp": "ボク、西村さんに会えて良かったです。",
-   "en": "",
+   "en": "I'm glad I got to meet you, Nishimura-san.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/07/01_0_000:01C1",
@@ -151,11 +151,11 @@
   {
    "id": "Chapter07/07/01_0_000:01D8",
    "jp": "西村さんたちを残して行ってしまって{br}ちょっと心配だったんです。",
-   "en": "",
+   "en": "I was a little worried, after going off and{br}leaving you and the others behind,{br}Nishimura-san.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/07/01_0_000:021F",
@@ -169,47 +169,47 @@
   {
    "id": "Chapter07/07/01_0_000:0238",
    "jp": "でも、これから先は{br}何があっても一緒ですよ。",
-   "en": "",
+   "en": "But from now on, we're together no matter what{br}happens.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/07/01_0_000:0269",
    "jp": "西村さんはボクに一人じゃないって{br}教えてくれたじゃないですか。",
-   "en": "",
+   "en": "You're the one who taught me that I'm not{br}alone, Nishimura-san.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/07/01_0_000:02B2",
    "jp": "だから今度はボクが西村さんに{br}一人じゃないって教える番です。",
-   "en": "",
+   "en": "So now it's my turn to show you that you're not{br}alone, Nishimura-san.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/07/01_0_000:02FD",
    "jp": "なんて、偉そうなこと言ってますけど{br}ボクもまだまだですけどね。えへへ。",
-   "en": "",
+   "en": "Listen to me, acting all high and mighty, when{br}I've still got a long way to go myself. Ehehe.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/07/01_0_000:0348",
    "jp": "そうだな。さて…休憩は終わりだ。{br}行こうぜ？",
-   "en": "",
+   "en": "Yeah. Well... break's over. Let's go.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/07/01_0_000:0383",
@@ -223,29 +223,29 @@
   {
    "id": "Chapter07/07/01_0_000:0397",
    "jp": "悪ぃ、今は一人にしてくれ。",
-   "en": "",
+   "en": "Sorry, leave me alone for now.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/07/01_0_000:03C0",
    "jp": "あっ…ご、ごめんなさい…。",
-   "en": "",
+   "en": "Oh... I-I'm sorry...",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/07/01_0_000:03EB",
    "jp": "…？　あいつ…{br}オレに用があったのかな…？",
-   "en": "",
+   "en": "...? Did he... need something from me...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

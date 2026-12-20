@@ -5,85 +5,85 @@
   {
    "id": "Chapter07/05/01_0_001:0007",
    "jp": "入る",
-   "en": "",
+   "en": "Go in",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter07/05/01_0_001:000C",
    "jp": "入らない",
-   "en": "",
+   "en": "Don't go in",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter07/05/01_0_001:0054",
    "jp": "きゃはっ！　アクジさまぁ、{br}こんなところにぃ、メリィたんを{br}連れ込んでぇなにするんですかぁ？",
-   "en": "",
+   "en": "Kyaha! Akuji-samaaa, what are you gonna do to{br}Merry-tan, luring her into a place like this~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/05/01_0_001:00B5",
    "jp": "別に連れ込んだわけじゃないだろ…。",
-   "en": "",
+   "en": "I didn't lure you anywhere...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/05/01_0_001:00E6",
    "jp": "じゃあ、{br}ここには何もないみたいだし、{br}ほかを探しに行くぞ。",
-   "en": "",
+   "en": "Well, looks like there's nothing in here, so let's{br}go search somewhere else.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/05/01_0_001:0136",
    "jp": "ん？　扉が開かない？",
-   "en": "",
+   "en": "Hm? The door won't open?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/05/01_0_001:0160",
    "jp": "あわわっ！　きっとぉ{br}トラップですぅ…。",
-   "en": "",
+   "en": "Awawa! It must be a trap~...",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/05/01_0_001:018D",
    "jp": "っていうか、{br}殴ったような跡があるんだけれど…。",
-   "en": "",
+   "en": "Actually, it looks like somebody punched it...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/05/01_0_001:01C8",
    "jp": "でもこれでぇ、{br}アクジさまとぉふたりっきりですぅ！",
-   "en": "",
+   "en": "But now Merry's all alone with Akuji-sama~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/05/01_0_001:01FF",
@@ -97,92 +97,92 @@
   {
    "id": "Chapter07/05/01_0_001:021D",
    "jp": "誰か助けてくれー！",
-   "en": "",
+   "en": "Somebody help meee!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/05/01_0_001:023E",
    "jp": "アクジさまぁ、{br}メリィたんとイチャイチャするですぅ♪",
-   "en": "",
+   "en": "Akuji-samaaa, let's get all lovey-dovey, just{br}you and Merry-tan~♪",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/05/01_0_001:0281",
    "jp": "ピポッドハンマー！！",
-   "en": "",
+   "en": "Pipod Hammer!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "声",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/05/01_0_001:02D0",
    "jp": "アクジよ、無事でしたか？",
-   "en": "",
+   "en": "Akuji, are you unharmed?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/05/01_0_001:02ED",
    "jp": "ルル！　助かった。",
-   "en": "",
+   "en": "Lulu! You saved me.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/05/01_0_001:031F",
    "jp": "…ちぃ。",
-   "en": "",
+   "en": "...Tch.",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/05/01_0_001:0343",
    "jp": "まったく…トラップには{br}気をつけてくださいよー。",
-   "en": "",
+   "en": "Honestly... Watch out for traps, would you~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/05/01_0_001:0378",
    "jp": "お、おう！{br}それよりさっさと出ようぜ！",
-   "en": "",
+   "en": "S-sure! More importantly, let's get outta here{br}already!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/05/01_0_001:03A9",
    "jp": "一体どうしたのですかぁ？",
-   "en": "",
+   "en": "Whatever is the matter~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/05/01_0_001:03D2",
    "jp": "別に入らなくていいか。",
-   "en": "",
+   "en": "Guess I don't need to go in.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

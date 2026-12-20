@@ -5,20 +5,20 @@
   {
    "id": "Chapter06/32/01_3_021:0005",
    "jp": "逆パンダが{br}跳び箱に座っている。",
-   "en": "",
+   "en": "A Reverse Panda is sitting on a vaulting box.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/32/01_3_021:002A",
    "jp": "ここにもいる…神出鬼没だな。",
-   "en": "",
+   "en": "Here too... It pops up everywhere.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

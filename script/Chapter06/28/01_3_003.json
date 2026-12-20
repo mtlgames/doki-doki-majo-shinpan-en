@@ -5,29 +5,29 @@
   {
    "id": "Chapter06/28/01_3_003:0016",
    "jp": "食堂の壁だ。",
-   "en": "",
+   "en": "The cafeteria wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/28/01_3_003:0031",
    "jp": "食堂の壁だ。{br}チョコレートでは出来ていない。",
-   "en": "",
+   "en": "The cafeteria wall. It isn't made of chocolate.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/28/01_3_003:0062",
    "jp": "（遊園地でも、{br}　そこまではしないだろう）",
-   "en": "",
+   "en": "(Not even an amusement park would go{br}that far.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/28/01_3_003:0099",
@@ -41,11 +41,11 @@
   {
    "id": "Chapter06/28/01_3_003:00BA",
    "jp": "『{color2}青い地底湖{color1}は{br}　{color2}左から４つめ{color1}ですわ』",
-   "en": "",
+   "en": "\"{color2}The Blue Underground Lake{color1} is {color2}fourth from the{br}left{color1}, if you please.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/28/01_3_003:010B",

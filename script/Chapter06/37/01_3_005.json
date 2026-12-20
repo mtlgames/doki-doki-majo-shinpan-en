@@ -5,83 +5,83 @@
   {
    "id": "Chapter06/37/01_3_005:0016",
    "jp": "叩いてもイイアルが、{br}叩いたら買い取ってもらうネ。",
-   "en": "",
+   "en": "You can hit them, aru, but if you hit, you buy.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/37/01_3_005:004D",
    "jp": "試し打ちの出来ない太鼓だ。",
-   "en": "",
+   "en": "Drums you can't take for a test hit.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/37/01_3_005:006C",
    "jp": "べ、別に叩きたいってわけじゃねぇ！",
-   "en": "",
+   "en": "I-It's not like I WANT to hit them or anything!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/37/01_3_005:009E",
    "jp": "あまりお目にかかれないカタチの、{br}太鼓が並んでいる。",
-   "en": "",
+   "en": "A row of drums in shapes you don't often see.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/37/01_3_005:00D7",
    "jp": "（音楽室にもなさそうだよな…）",
-   "en": "",
+   "en": "(I doubt even the music room has these...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/37/01_3_005:00FE",
    "jp": "試し打ちの出来ない太鼓だ。",
-   "en": "",
+   "en": "Drums you can't take for a test hit.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/37/01_3_005:011D",
    "jp": "（お金をだしてまで、{br}　叩きたいってわけじゃない）",
-   "en": "",
+   "en": "(I don't want to hit them badly enough to pay{br}for it.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/37/01_3_005:0158",
    "jp": "この太鼓は隣の太鼓の２倍の値段で、{br}その隣の太鼓は、{br}この太鼓の６倍の値段アルよ。",
-   "en": "",
+   "en": "This drum is two times price of drum next to it,{br}and drum next to that is six times price of this{br}drum, aru yo.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/37/01_3_005:01AF",
    "jp": "（見た感じだと、{br}　どれも変わらないんだけどな…）",
-   "en": "",
+   "en": "(They all look the same to me, though...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

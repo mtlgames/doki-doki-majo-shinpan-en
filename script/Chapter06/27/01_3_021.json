@@ -5,20 +5,20 @@
   {
    "id": "Chapter06/27/01_3_021:0005",
    "jp": "向こうの校舎の屋上に逆パンダがいる。",
-   "en": "",
+   "en": "There's a Reverse Panda on the roof of the{br}other school building.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/27/01_3_021:002E",
    "jp": "あんなとこで何してんだ？",
-   "en": "",
+   "en": "What's it doing over there?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

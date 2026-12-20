@@ -5,92 +5,92 @@
   {
    "id": "Chapter06/40/01_3_005:0016",
    "jp": "実験の失敗で{br}器具から毒ガスが発生した場合に、{br}投げ込む場所だ。",
-   "en": "",
+   "en": "This is where you toss the equipment if a failed{br}experiment starts giving off poison gas.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_005:005B",
    "jp": "（さすがに投げ込みはしないだろうが、{br}　理科室から怪しい煙が出てるのは{br}　よくあることだ…）",
-   "en": "",
+   "en": "(Nobody would actually toss anything in there,{br}but weird smoke coming out of the science lab{br}happens all the time...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_005:00C7",
    "jp": "白い煙が空を泳いでいる。",
-   "en": "",
+   "en": "White smoke is swimming across the sky.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_005:00E4",
    "jp": "（高さを見れば、{br}　雲か煙の判別は出来る）",
-   "en": "",
+   "en": "(You can tell clouds from smoke by how high{br}they are.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_005:0113",
    "jp": "ちなみに、理科室から出る煙は{br}決まって色がカオスなので、{br}判別しやすい。",
-   "en": "",
+   "en": "By the way, smoke from the science lab is{br}always a chaotic color, so it's easy to tell{br}apart.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_005:0164",
    "jp": "（雲の質感と同じようなのが、{br}　理科室の窓から発生してたことも{br}　あったっけ…）",
-   "en": "",
+   "en": "(I think once, something with the same texture{br}as a cloud came out of the science lab window...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_005:01B9",
    "jp": "雲を作る授業というのがあったらしい。",
-   "en": "",
+   "en": "Apparently there was a class where they made{br}clouds.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_005:01E2",
    "jp": "（オレはサボってたからわからないが…{br}　そもそも雲なんて作れるのか？）",
-   "en": "",
+   "en": "(I skipped it, so I wouldn't know... Can you even{br}make clouds?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_005:0231",
    "jp": "（雲に乗ってみたいな…{br}　黄色いのじゃなくて、{br}　目に映っているようなのに）",
-   "en": "",
+   "en": "(I'd love to ride a cloud... Not one of those{br}yellow ones, but one like I'm seeing now.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_005:0282",
    "jp": "イルカの姿に似た雲が、{br}ゆっくりと流れていく。",
-   "en": "",
+   "en": "A cloud shaped like a dolphin drifts slowly by.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

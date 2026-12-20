@@ -5,38 +5,38 @@
   {
    "id": "Chapter06/38/01_3_004:0016",
    "jp": "様々な絵馬が飾っている。",
-   "en": "",
+   "en": "All sorts of wooden prayer plaques are{br}hanging here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/38/01_3_004:0033",
    "jp": "（何も書いてない絵馬もあるな。{br}　…雨で色が落ちたのか）",
-   "en": "",
+   "en": "(Some of the wooden prayer plaques are blank.{br}...Maybe the rain washed the ink off.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/38/01_3_004:007B",
    "jp": "絵馬には{color2}世界制服{color1}と書かれている。",
-   "en": "",
+   "en": "The wooden prayer plaque reads {color2}Uniform the{br}World{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/38/01_3_004:00A4",
    "jp": "また危ないことを書くヤツが…ん？{br}{color2}世界制服{color1}？",
-   "en": "",
+   "en": "Another nutcase writing dangerous stuff... Huh?{br}{color2}Uniform the World{color1}?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/38/01_3_004:00D9",
@@ -50,65 +50,65 @@
   {
    "id": "Chapter06/38/01_3_004:00E8",
    "jp": "（それはそれで危険だ）",
-   "en": "",
+   "en": "(That's dangerous in its own way.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/38/01_3_004:0107",
    "jp": "おみくじが結んである。",
-   "en": "",
+   "en": "There's an omikuji fortune tied here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/38/01_3_004:0122",
    "jp": "（こんなとこに結んでいいのか？）",
-   "en": "",
+   "en": "(Are you allowed to tie it here?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/38/01_3_004:014B",
    "jp": "絵馬には{color2}かわいい{color1}と書かれている。",
-   "en": "",
+   "en": "The wooden prayer plaque reads {color2}So cute{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/38/01_3_004:0174",
    "jp": "かわいい…？{br}って、まさか…。",
-   "en": "",
+   "en": "So cute...? Wait, don't tell me...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/38/01_3_004:0197",
    "jp": "猫がうとうと昼寝している絵が、{br}逆側に描かれている。",
-   "en": "",
+   "en": "On the back, there's a drawing of a cat dozing{br}off in a nap.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/38/01_3_004:01D4",
    "jp": "それはタダの感想だろ…。",
-   "en": "",
+   "en": "That's just a review...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

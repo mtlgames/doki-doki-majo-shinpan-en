@@ -5,83 +5,83 @@
   {
    "id": "Chapter06/32/01_3_003:0016",
    "jp": "{color2}粉入れ{color1}だ。",
-   "en": "",
+   "en": "A {color2}powder holder{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/32/01_3_003:0029",
    "jp": "（せめて、{br}　もっとマトモな言い方をしよう）",
-   "en": "",
+   "en": "(I should at least call it something more{br}normal.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/32/01_3_003:0065",
    "jp": "{color2}ロケットランチャー{color1}だ。",
-   "en": "",
+   "en": "A {color2}rocket launcher{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/32/01_3_003:0084",
    "jp": "（これをぶっ放したら、{br}　自分に被害が出るだけだぞ…）",
-   "en": "",
+   "en": "(Fire this thing and the only one getting hurt is{br}me...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/32/01_3_003:00C3",
    "jp": "{color2}ピタゴラインヒキ{color1}だ。",
-   "en": "",
+   "en": "A {color2}Rube Goldberg Line Marker{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/32/01_3_003:00E0",
    "jp": "（このライン引きのメカニズムは、{br}　凄く複雑だ…）",
-   "en": "",
+   "en": "(The mechanism on this line marker is super{br}complicated...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/32/01_3_003:0117",
    "jp": "そもそも、{br}メカニズムという単語の意味が{br}良くわかっていない。",
-   "en": "",
+   "en": "Then again, I don't really know what the word{br}\"mechanism\" means.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/32/01_3_003:015E",
    "jp": "（街とかで若い女の人とかが、{br}　これにそっくりなモノを{br}　引きずって歩いてるよな…）",
-   "en": "",
+   "en": "(Young women in town drag around stuff that{br}looks just like this, don't they...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/32/01_3_003:01B7",
    "jp": "…名前はわからないが。",
-   "en": "",
+   "en": "...I don't know what it's called, though.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

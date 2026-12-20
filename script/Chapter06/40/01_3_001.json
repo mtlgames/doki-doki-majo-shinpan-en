@@ -5,119 +5,119 @@
   {
    "id": "Chapter06/40/01_3_001:0016",
    "jp": "器具が出しっぱなしだ。",
-   "en": "",
+   "en": "The equipment's been left out.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_001:0031",
    "jp": "（片付けてないのか、{br}　一種の挑戦状なのか…）",
-   "en": "",
+   "en": "(Did they just not clean up, or is it some kind of{br}challenge...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_001:006F",
    "jp": "（プリントなども一切ないから、{br}　何が入っているかわからない）",
-   "en": "",
+   "en": "(There aren't any labels or anything, so I can't{br}tell what's in them.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_001:00B2",
    "jp": "何が入ってるかも言えない{br}こんなビーカーじゃ…",
-   "en": "",
+   "en": "A beaker that can't even say what's inside...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_001:00E5",
    "jp": "（毒薬かもしれない）",
-   "en": "",
+   "en": "(It might be poison.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_001:0114",
    "jp": "試験管の底にヒビが入っている。",
-   "en": "",
+   "en": "The bottom of the test tube is cracked.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_001:0137",
    "jp": "（危ねぇな…。{br}　てか、なんで液が漏れないんだ？）",
-   "en": "",
+   "en": "(That's dangerous... Wait, why isn't the liquid{br}leaking?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_001:016E",
    "jp": "試験管の底から泡が出ている。",
-   "en": "",
+   "en": "Bubbles are coming out of the bottom of the{br}test tube.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_001:01AC",
    "jp": "なんだ今の光！？{br}試験管から出たように…。{br}{speed8}………{speed2}ん？",
-   "en": "",
+   "en": "What was that light?! It looked like it came out{br}of the test tube... {speed8}.........{speed2}Hm?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_001:01EF",
    "jp": "多分、底が割れた試験管から{br}光が発せられたはずなのだけれど…。",
-   "en": "",
+   "en": "The light should have come from the test tube{br}with the cracked bottom, but...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_001:0232",
    "jp": "（…底の割れていない試験管しかない）",
-   "en": "",
+   "en": "(...All the test tubes have intact bottoms.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_001:025F",
    "jp": "底の割れている試験管は見当たらない。",
-   "en": "",
+   "en": "There's no test tube with a cracked bottom{br}anywhere.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_001:0288",
    "jp": "（お願いだから、{br}　こういうのは他でやってくれよ…）",
-   "en": "",
+   "en": "(Please, do this kind of thing somewhere else...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

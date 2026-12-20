@@ -23,47 +23,47 @@
   {
    "id": "Chapter07/20/01_3_006:0070",
    "jp": "床におかしいところはない。",
-   "en": "",
+   "en": "Nothing strange about the floor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/20/01_3_006:0093",
    "jp": "床は智の迷宮の{br}影響を受けていないみたいだな。",
-   "en": "",
+   "en": "Looks like the floor isn't affected by the{br}Labyrinth of Wisdom.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/20/01_3_006:00CA",
    "jp": "床は普段通りのふみ心地だ。",
-   "en": "",
+   "en": "The floor feels the same as always underfoot.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/20/01_3_006:00E9",
    "jp": "オレも踏まれてみたいぜ！",
-   "en": "",
+   "en": "I wanna get stepped on too!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/20/01_3_006:0106",
    "jp": "って、そんな趣味ねぇよ！",
-   "en": "",
+   "en": "Wait, I'm not into that!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/20/01_3_006:0127",
@@ -77,49 +77,49 @@
   {
    "id": "Chapter07/20/01_3_006:013A",
    "jp": "床にはいろいろと落ちている。",
-   "en": "",
+   "en": "All kinds of stuff are lying on the floor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/20/01_3_006:015D",
    "jp": "ひろう",
-   "en": "",
+   "en": "Pick it up",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter07/20/01_3_006:0164",
    "jp": "ほおっておく",
-   "en": "",
+   "en": "Leave it",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter07/20/01_3_006:017C",
    "jp": "ルーズリーフのノートを拾い上げた。",
-   "en": "",
+   "en": "I picked up a loose-leaf notebook.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/20/01_3_006:01A3",
    "jp": "バサバサバサ{icon1}{icon0}",
-   "en": "",
+   "en": "*Flap flap flap*{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/20/01_3_006:01B9",
@@ -133,101 +133,101 @@
   {
    "id": "Chapter07/20/01_3_006:01C8",
    "jp": "よし、オレは何も見なかった！",
-   "en": "",
+   "en": "Okay, I didn't see a thing!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/20/01_3_006:01ED",
    "jp": "オレはシャープペンをひろ{icon1}{icon0}",
-   "en": "",
+   "en": "I went to pick up a mechanical pencil{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/20/01_3_006:020F",
    "jp": "重いっ！！{br}何でできてんだよ！",
-   "en": "",
+   "en": "Heavy!! What's this thing made of?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/20/01_3_006:0236",
    "jp": "オレは消しゴムを拾った。",
-   "en": "",
+   "en": "I picked up an eraser.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/20/01_3_006:0253",
    "jp": "…固められた消しカスだったようだ。",
-   "en": "",
+   "en": "...Turns out it was a wad of eraser crumbs.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/20/01_3_006:027E",
    "jp": "見え透いた罠にかかる{br}オレじゃないぜ！",
-   "en": "",
+   "en": "I'm not about to fall for such an obvious trap!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/20/01_3_006:02AD",
    "jp": "こ、これは！？{br}まさか紫仔の{icon1}{icon0}",
-   "en": "",
+   "en": "Wh-what's this?! Don't tell me it's Shiko's{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/20/01_3_006:02D2",
    "jp": "に、匂いをかいでみようか…。",
-   "en": "",
+   "en": "M-maybe I'll take a sniff...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/20/01_3_006:02F3",
    "jp": "くんくん。",
-   "en": "",
+   "en": "*Sniff sniff*.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/20/01_3_006:0302",
    "jp": "い、いい匂いがするぅ……。",
-   "en": "",
+   "en": "I-it smells so goooood......",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/20/01_3_006:0321",
    "jp": "やっぱりにおい付き消しゴムは{br}普通のとは一味違うな。",
-   "en": "",
+   "en": "Scented erasers really are a cut above the{br}regular ones.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

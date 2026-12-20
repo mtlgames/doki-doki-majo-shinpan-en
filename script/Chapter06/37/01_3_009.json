@@ -5,92 +5,92 @@
   {
    "id": "Chapter06/37/01_3_009:0016",
    "jp": "プロペラは止まっている。",
-   "en": "",
+   "en": "The propeller isn't turning.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/37/01_3_009:0033",
    "jp": "このプロペラが回る時は、{br}{color2}空飛ぶ購買部{color1}になる時ネ。",
-   "en": "",
+   "en": "When this propeller turns, that is time we{br}become {color2}Flying School Store{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/37/01_3_009:006E",
    "jp": "…諦めることは、{br}悪いことじゃないと思うぞ。",
-   "en": "",
+   "en": "...I don't think giving up on something is a bad{br}thing, you know.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/37/01_3_009:009F",
    "jp": "（…ちょい悪が言うのもなんだけれど）",
-   "en": "",
+   "en": "(...Not that a mild delinquent should be saying{br}that.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/37/01_3_009:00D2",
    "jp": "天井は比較的マトモだ。",
-   "en": "",
+   "en": "The ceiling is relatively normal.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/37/01_3_009:00ED",
    "jp": "（学園の雰囲気からは、{br}　かけ離れているけれど）",
-   "en": "",
+   "en": "(Though it's still a far cry from the rest of the{br}school.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/37/01_3_009:0135",
    "jp": "アレはカメラか？",
-   "en": "",
+   "en": "Is that a camera?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/37/01_3_009:014A",
    "jp": "そうネ。{br}プロモーションビデオ撮影中ネ。",
-   "en": "",
+   "en": "Yes. Shooting promotional video now.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/37/01_3_009:0177",
    "jp": "プロモーションビデオって…{br}店の宣伝のためか？",
-   "en": "",
+   "en": "A promotional video... To advertise the store?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/37/01_3_009:01AA",
    "jp": "違うヨ。{br}ワタシを撮影してるネ。",
-   "en": "",
+   "en": "No. Is filming me.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/37/01_3_009:01CF",
@@ -104,38 +104,38 @@
   {
    "id": "Chapter06/37/01_3_009:01DE",
    "jp": "宣伝より効果的ヨ。{br}{color2}一石二両{color1}アルね。",
-   "en": "",
+   "en": "More effective than advertising. {color2}Two bucks with{br}one stone{color1}, aru ne.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/37/01_3_009:020B",
    "jp": "（…相変わらず侮れない）",
-   "en": "",
+   "en": "(...As sharp as ever.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/37/01_3_009:022C",
    "jp": "発売日の三日前ぐらいから、{br}購買部にも隠しメニューで販売するヨ。",
-   "en": "",
+   "en": "From about three days before release date, we{br}also sell it on secret menu at School Store.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/37/01_3_009:0271",
    "jp": "…オレは買わないから安心してくれ。",
-   "en": "",
+   "en": "...Relax, I'm not buying it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

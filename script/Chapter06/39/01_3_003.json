@@ -5,65 +5,65 @@
   {
    "id": "Chapter06/39/01_3_003:0016",
    "jp": "ステージ脇へのドアだ。",
-   "en": "",
+   "en": "It's a door to the side of the stage.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/39/01_3_003:003C",
    "jp": "このドアから、{br}ステージの周辺に行くことが出来る。",
-   "en": "",
+   "en": "Through this door, you can get to the area{br}around the stage.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/39/01_3_003:0073",
    "jp": "けど、大体のヤツは{br}ステージ側からよじ登るんだよな…。",
-   "en": "",
+   "en": "But most people just climb up from the front of{br}the stage...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/39/01_3_003:00B2",
    "jp": "普段はあまり中に入ることのない、{br}ステージ脇へのドアだ。",
-   "en": "",
+   "en": "It's a door to the side of the stage, one people{br}rarely go through.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/39/01_3_003:00EF",
    "jp": "（ステージ脇にある用具を{br}　取りに行く時ぐらいだ）",
-   "en": "",
+   "en": "(Only when you have to fetch equipment from{br}backstage.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/39/01_3_003:012A",
    "jp": "左の扉と右の扉。{br}ステージ脇へ繋がっているのは１つ。{br}もう１つは地獄へ繋がっています。",
-   "en": "",
+   "en": "A left door and a right door. One leads{br}backstage. The other leads to hell.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/39/01_3_003:0185",
    "jp": "（そしてそれぞれの扉には、{br}　正直者と嘘つきの番人が１人ずつ…{br}　ま、いないんだけれどな）",
-   "en": "",
+   "en": "(And at each door stands a guard, one honest{br}and one liar... Well, not really, but still.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,74 +5,74 @@
   {
    "id": "Chapter06/40/01_3_009:0016",
    "jp": "理科準備室へのドアだ。",
-   "en": "",
+   "en": "It's the door to the science prep room.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_009:0031",
    "jp": "（奥では先生達が、{br}　将棋や囲碁で遊んでいると{br}　噂されている）",
-   "en": "",
+   "en": "(Rumor has it the teachers play shogi and go in{br}there.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_009:0081",
    "jp": "理科準備室のドアだ。{br}奥にはヘビのホルマリン漬け等の、{br}資料が詰め込まれている。",
-   "en": "",
+   "en": "It's the door to the science prep room. Inside,{br}it's packed with specimens like snakes in{br}formaldehyde.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_009:00D6",
    "jp": "（そんな中で将棋したりするのか？{br}　なかなかシュールな光景だな…）",
-   "en": "",
+   "en": "(They play shogi surrounded by that? What a{br}surreal scene...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_009:0121",
    "jp": "上のランプは、{br}{color2}対局中{color1}の合図らしい。",
-   "en": "",
+   "en": "Apparently the lamp above means {color2}game in{br}progress{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_009:014E",
    "jp": "（まぁ、一度も点いてるトコを{br}　見たことはないんだけれど…）",
-   "en": "",
+   "en": "(Well, I've never once seen it lit, though...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_009:0193",
    "jp": "ドアには鍵がかかっている。",
-   "en": "",
+   "en": "The door is locked.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_009:01B2",
    "jp": "（まぁいいか。{br}　中に入る用事もないし）",
-   "en": "",
+   "en": "(Oh well. I've got no reason to go in anyway.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,122 +5,122 @@
   {
    "id": "Chapter06/40/01_3_007:0019",
    "jp": "理科室の床だ。{br}特に変わったところは{icon1}{icon0}",
-   "en": "",
+   "en": "It's the science lab floor. Nothing particularly{br}unusual{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_007:0046",
    "jp": "（{speed8}………{speed2}{br}　どこからつっこむべきか）",
-   "en": "",
+   "en": "({speed8}.........{speed2}Where do I even start with this?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_007:007A",
    "jp": "カラフルな床",
-   "en": "",
+   "en": "Colorful floor",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter06/40/01_3_007:0087",
    "jp": "水たまり",
-   "en": "",
+   "en": "Puddle",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter06/40/01_3_007:0090",
    "jp": "見たこともない花",
-   "en": "",
+   "en": "Never-before-seen flower",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter06/40/01_3_007:00AC",
    "jp": "凄くカラフルな床がある。",
-   "en": "",
+   "en": "There's an incredibly colorful floor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_007:00C9",
    "jp": "（どう薬品をこぼしたら、{br}　こんな床の色になるんだ…）",
-   "en": "",
+   "en": "(How do you spill chemicals to get a floor this{br}color...?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_007:0104",
    "jp": "匠の技の結晶がある。",
-   "en": "",
+   "en": "It's the fruit of a master craftsman's skill.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_007:0121",
    "jp": "せめて自分の家でやってくれ…。",
-   "en": "",
+   "en": "At least do it in your own house...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_007:0148",
    "jp": "毛虫が、{br}水たまりの中心で動かない。",
-   "en": "",
+   "en": "A caterpillar sits motionless in the middle of a{br}puddle.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_007:0171",
    "jp": "（…ここに迷い込んだのが、{br}　運のツキだったな）",
-   "en": "",
+   "en": "(...Your luck ran out when you wandered in here.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_007:01AA",
    "jp": "見たことのない花が、{br}床に咲いている…。",
-   "en": "",
+   "en": "A flower I've never seen before is blooming on{br}the floor...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/40/01_3_007:01D7",
    "jp": "（床に咲いてる花すら初めて見るぞ…。{br}　忘れていなければ、だけれど）",
-   "en": "",
+   "en": "(It's the first time I've even seen a flower{br}blooming on a floor... If I haven't forgotten,{br}that is.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }
