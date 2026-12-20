@@ -5,3 +5,4 @@
 - `references/emulator-qa.md`: `emu.py` launches DeSmuME with cwd set to `--out`, so helper Lua scripts that call `dofile(...)` must use absolute paths.
 - `references/emulator-qa.md`: `emu.py` route files parse every line as `<frames> <keys>` (`int(n)`), not bare `shot` commands; use `--shot-every N` for timed captures.
 - `SKILL.md` (guard): the Claude Code guard blocks a whole Bash call containing a quoted heredoc that writes a .sh file, so any `cp` in the same call never runs either; write scripts with the Write tool and keep other commands in a separate call.
+- `assets/batches.py` (check): the glossary Avoid test matched inside the required EN form ("The King of Fighters" holds Avoid "King of Fighters"), so no line could pass; blank the EN forms before the Avoid search (fixed in this repo tools/batches.py).

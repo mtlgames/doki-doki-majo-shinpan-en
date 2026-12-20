@@ -5,20 +5,20 @@
   {
    "id": "Chapter08/08/00_0_001:0005",
    "jp": "そうだ、ルルに買ったんだっけ。{br}このまま忘れてたら{br}ルルに怒られてただろうな…。",
-   "en": "",
+   "en": "That's right, I bought it for Lulu. If I'd{br}forgotten, Lulu would've chewed me out...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_001:0081",
    "jp": "ルル！　こんなとこにいたのか。",
-   "en": "",
+   "en": "Lulu! So this is where you were.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_001:00B5",
@@ -32,182 +32,182 @@
   {
    "id": "Chapter08/08/00_0_001:00D0",
    "jp": "ったく、そんな態度でいいのか？",
-   "en": "",
+   "en": "Sheesh, is that any way to talk to me?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_001:00F9",
    "jp": "な、なんですと？",
-   "en": "",
+   "en": "Wh-What did you say?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_001:010E",
    "jp": "今日が何の日だか知ってるか？",
-   "en": "",
+   "en": "Do you know what day it is today?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_001:0139",
    "jp": "ひひひ、今日は{br}『{color2}麻宮アテナ{color1}』の誕生日なのですよ。{br}そんなことも知らないんですか？",
-   "en": "",
+   "en": "Heh-heh-heh, today is \"{color2}Athena Asamiya{color1}\"'s{br}birthday, you know. You didn't even know that?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_001:0194",
    "jp": "これだから愚民だというのですよー。",
-   "en": "",
+   "en": "This is exactly why Lulu-sama calls you a peon,{br}you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_001:01BB",
    "jp": "…は？　誰だよ、それ。",
-   "en": "",
+   "en": "...Huh? Who the heck is that?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_001:01D6",
    "jp": "そんなことも知らないんですかー？{br}ダメダメですよぉ。",
-   "en": "",
+   "en": "You don't even know that~? You're hopeless,{br}you knooow.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_001:020F",
    "jp": "いや…それよりも、{br}オレはお前がそんな誰かの誕生日を{br}知っているほうが不思議だ！",
-   "en": "",
+   "en": "Nah... More to the point, what's weird is that{br}YOU know some random person's birthday!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_001:026A",
    "jp": "まったく、失礼ですねー。{br}ゲーオタから死ぬほど{br}聞かされて忘れられないのですよー。",
-   "en": "",
+   "en": "Honestly, how rude~. The game otaku told{br}Lulu-sama about it so many times, she couldn't{br}forget it if she tried~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_001:02C7",
    "jp": "それで何の用ですか？{br}ルル様は忙しいのです！！",
-   "en": "",
+   "en": "So what do you want? Lulu-sama is busy!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_001:02FA",
    "jp": "はいはい。{br}何に忙しいのか知らねぇけれど、{br}ほら、これやるよ…。",
-   "en": "",
+   "en": "Yeah, yeah. No idea what you're so busy with,{br}but here, take this...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_001:0345",
    "jp": "ん？　なんですかこの丸っこいのは？",
-   "en": "",
+   "en": "Hm? What's this little round thing?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_001:036C",
    "jp": "キャンディーだよ。",
-   "en": "",
+   "en": "It's candy.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_001:038D",
    "jp": "まさか…こ、これは{br}キャンディーという名の毒…！？{br}ルル様を暗殺しようというのですか！",
-   "en": "",
+   "en": "Don't tell me... th-this is poison going by the{br}name of \"candy\"...?! You're trying to assassinate{br}Lulu-sama!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_001:03EC",
    "jp": "なんでそうなるんだよ！{br}ったく、テレビの見すぎだっての。{br}今日はだな…ホワイトデーと{icon1}{icon0}",
-   "en": "",
+   "en": "How do you get that?! Jeez, you watch way{br}too much TV. Today happens to be... White{br}Day, and{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_001:0453",
    "jp": "しまった！！{br}忘れてたのですっ！{br}アクジ！　フェーブ豆１年分{icon1}{icon0}{icon0}",
-   "en": "",
+   "en": "Oh no!! Lulu-sama forgot! Akuji! Lulu-sama's{br}year's supply of feve beans{icon1}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_001:049E",
    "jp": "んなもんはねぇ！！{br}今、お前にやったキャンディーが{br}そのお返しだよ…。",
-   "en": "",
+   "en": "There's no such thing!! The candy I just gave{br}you IS your return gift...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_001:04F3",
    "jp": "キャンディーとは{br}これまたショボイですねぇ…。",
-   "en": "",
+   "en": "Candy, huh? How very cheap of you, you know...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_001:0526",
    "jp": "ちなみにそのキャンディは{br}うまいって評判の店のヤツだぞ？{br}いらないなら、オレが食う。",
-   "en": "",
+   "en": "For the record, that candy's from a shop that's{br}famous for being good, y'know? If you don't{br}want it, I'll eat it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_001:0585",
    "jp": "誰が食べないと言ったですかー！",
-   "en": "",
+   "en": "Who said Lulu-sama wasn't gonna eat it~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_001:05AC",
@@ -221,20 +221,20 @@
   {
    "id": "Chapter08/08/00_0_001:05D1",
    "jp": "もごもご…。",
-   "en": "",
+   "en": "*Munch munch*...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_001:05EC",
    "jp": "むむ…っ！！{br}こ、これは…。",
-   "en": "",
+   "en": "Mmm...!! Th-This is...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_001:0611",
@@ -248,74 +248,74 @@
   {
    "id": "Chapter08/08/00_0_001:0626",
    "jp": "おいしいのですー！！",
-   "en": "",
+   "en": "It's delicious~!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_001:063F",
    "jp": "そうか。ならよかった。",
-   "en": "",
+   "en": "Yeah? Good, then.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_001:0660",
    "jp": "アクジのクセにやるのです！{br}さすがルル様のシモベなのです！",
-   "en": "",
+   "en": "Not bad for a mere Akuji! As expected of{br}Lulu-sama's minion!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_001:06A3",
    "jp": "ほめてんのか{br}けなしてるのかどっちだよ！",
-   "en": "",
+   "en": "Are you praising me or insulting me? Which is it?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_001:06DA",
    "jp": "もちろんほめてるのですよー！",
-   "en": "",
+   "en": "Praising you, of course, you know~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_001:06FB",
    "jp": "（絶対そうは思えねぇ…）",
-   "en": "",
+   "en": "(Doesn't sound like it at all...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_001:071C",
    "jp": "ふむ…フェーブ豆以外にも{br}こんなにおいしい食べ物があったとは…{br}ルル様感激ですよぉ…。",
-   "en": "",
+   "en": "Hmm... To think there was food this delicious{br}besides feve beans... Lulu-sama is deeply moved,{br}you knooow...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_001:0777",
    "jp": "（まっ、気に入ったみたいだし、{br}　よかったかな）",
-   "en": "",
+   "en": "(Well, looks like she likes it, so I guess it{br}worked out.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

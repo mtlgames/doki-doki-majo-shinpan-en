@@ -5,83 +5,83 @@
   {
    "id": "Chapter08/10/00_0_000:0025",
    "jp": "アクジさん、あれを見てください！",
-   "en": "",
+   "en": "Akuji-san, look at that!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:0070",
    "jp": "ぶにぃ～…。",
-   "en": "",
+   "en": "Bunii~...",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:0085",
    "jp": "{color2}あれ{color1}って何もないですよ～？",
-   "en": "",
+   "en": "{color2}That{color1}? There's nothing to see there~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:00AC",
    "jp": "ん？　なにか変わったことでも{br}あったのか、まほ？",
-   "en": "",
+   "en": "Hm? Something unusual going on, Maho?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:00E5",
    "jp": "み、見えませんか？{br}れんげさんがまた{br}ゲーム屋さんに張り付いてます！",
-   "en": "",
+   "en": "C-Can't you see? Renge-san is stuck to the{br}game shop again!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:0132",
    "jp": "ぶにぶにぃ～。",
-   "en": "",
+   "en": "Bunibunii~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:0149",
    "jp": "いつものことだからな…{br}珍しくもねぇ…。",
-   "en": "",
+   "en": "That happens all the time... Nothing unusual{br}about it...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:019F",
    "jp": "{color2}見てください！　車が走ってます！{color2}{br}と言われたようなもんですねぇ。",
-   "en": "",
+   "en": "That's like saying {color2}Look! A car is driving by!{color2} you{br}know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:01E8",
    "jp": "まあいいか、注意してみるよ。",
-   "en": "",
+   "en": "Well, whatever. I'll go tell her off.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:020E",
@@ -95,542 +95,542 @@
   {
    "id": "Chapter08/10/00_0_000:023A",
    "jp": "ぶに？　…ねおぽ…あーたん？",
-   "en": "",
+   "en": "Buni? ...Neo-Po... Ah-tan?",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:025F",
    "jp": "オレはねおぽけくんじゃねぇ！！",
-   "en": "",
+   "en": "I'm not Neo-Poke!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:0286",
    "jp": "おまえはゲーム屋に{br}張り付くなって言ってるだろー？",
-   "en": "",
+   "en": "Haven't I told you not to glue yourself to the{br}game shop?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:02BD",
    "jp": "おじさんにも{br}迷惑がかかるんだからやめろっての。",
-   "en": "",
+   "en": "It bugs the old guy who runs the place, so{br}knock it off.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:02FC",
    "jp": "ちょい悪に、んなこと言う資格が{br}あるかしらんのですが、ルル様が{br}見てもみっともないと思いますよ。",
-   "en": "",
+   "en": "Not sure a mild delinquent has any right to say{br}that, but even Lulu-sama thinks it's{br}disgraceful, you know.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:036B",
    "jp": "ルルさんですら、{br}みっともないって言ってますし…{br}何か特別なとき以外はやらない方が…。",
-   "en": "",
+   "en": "Even Lulu-san says it's disgraceful... so unless{br}it's some special occasion, maybe you shouldn't...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:03D0",
    "jp": "{color2}ですら{color1}？{br}最近この乳魔女は{br}言うようになったですねぇ～！",
-   "en": "",
+   "en": "{color2}Even{color1}? This boob witch has gotten awfully{br}mouthy lately, you know~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:041B",
    "jp": "あ、ごめんなさい、そんな意味では…{br}って…ちちま{icon1}{icon2}！？",
-   "en": "",
+   "en": "Ah, I'm sorry, I didn't mean it like that... Wait...{br}boob wi{icon1}{icon2}?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:045E",
    "jp": "しょんぼり…。",
-   "en": "",
+   "en": "*Sulk*...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:0471",
    "jp": "そうだな。{br}特別なことでもない限りはゲーム屋に{br}張り付くのはどうかと思うぞ？",
-   "en": "",
+   "en": "Yeah. Unless it's something special, gluing{br}yourself to the game shop isn't a great look.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:04CC",
    "jp": "うにー、あーたん！{br}今日はその特別な日なのですよ！！",
-   "en": "",
+   "en": "Uni~, Ah-tan! Today IS that special day, y'see!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:0509",
    "jp": "へぇ？",
-   "en": "",
+   "en": "Oh yeah?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:051E",
    "jp": "ひひひ…まほさんの{color2}特別な日{color1}は{br}いつなのですか？",
-   "en": "",
+   "en": "Heh-heh-heh... And when is Maho-san's{br}{color2}special day{color1}?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:055F",
    "jp": "とくべつな…！{br}そ、それはもごもごもご{icon1}{icon0}{icon0}",
-   "en": "",
+   "en": "M-My special...! Th-That's mumble mumble{br}mumble{icon1}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:0594",
    "jp": "こらバカ天使！　さっきから{br}まほをいじめるんじゃねっての！{br}で、なにが特別な日なんだ？",
-   "en": "",
+   "en": "Hey, you idiot angel! Quit picking on Maho{br}already! So, what's so special about today?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:05F9",
    "jp": "うに！　今日のウルトラポテト{br}（注：ゲーム屋の名前）はなんと！{br}ＳＮＫゲーム特集なのですよ！！",
-   "en": "",
+   "en": "Uni! Today, Ultra Potato (Note: name of the{br}game shop) is having--get this! An SNK game{br}special, y'see!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:0660",
    "jp": "なに？　何Ｋだって？{br}…Ｎ○Ｋ？　ああ、ＴＶ局か。",
-   "en": "",
+   "en": "What? What-K? ...N*K? Oh, the TV network.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:06A1",
    "jp": "いーえ、{color2}ＡＤＫ{color1}じゃなくて{br}{color2}ＳＮＫ{color1}なのですよ！",
-   "en": "",
+   "en": "No-o, not {color2}ADK{color1}, {color2}SNK{color1}, y'see!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:06DE",
    "jp": "いや、そうは間違ってないぞ…。",
-   "en": "",
+   "en": "Hey, I wasn't THAT far off...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:0707",
    "jp": "はいっ！　質問です！{br}れんげさん{color2}ＳＮＫ{color1}とは何でしょうか？",
-   "en": "",
+   "en": "Yes! Question! Renge-san, what is {color2}SNK{color1}?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:0752",
    "jp": "みゅ！{br}よくぞ聞いてくださいましたですよ！",
-   "en": "",
+   "en": "Myu! Thank you ever so much for asking, yes{br}indeed!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:0787",
    "jp": "{color2}ＳＮＫ{color1}こそはれんげどんが{br}一番好きなゲーム会社の{br}ことなのですよ！",
-   "en": "",
+   "en": "{color2}SNK{color1} is Renge-don's very favorite game company,{br}y'see!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:07DC",
    "jp": "またゲーオタの解説が始まるですか…{br}はあぁぁ…。",
-   "en": "",
+   "en": "Here comes another one of the game otaku's{br}lectures... Haaah...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:0817",
    "jp": "ＳＮＫは元々は{br}新日本企画という名前の会社で{br}１９７３年に創業されたのですよ！",
-   "en": "",
+   "en": "SNK was originally a company called Shin Nihon{br}Kikaku, founded in 1973, y'see!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:0870",
    "jp": "新日本企画の頭文字を取って{br}『{color2}Ｓ{color1}・{color2}Ｎ{color1}・{color2}Ｋ{color1}』なのですよー！",
-   "en": "",
+   "en": "Take the initials of Shin Nihon Kikaku, and you{br}get \"{color2}S{color1}.{color2}N{color1}.{color2}K{color1}\"~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:08BF",
    "jp": "ちなみに『{color2}エスエヌケイ{color1}』と{br}社名変更する前から商標では{br}『{color2}ＳＮＫ{color1}』と使っていたのですよ。",
-   "en": "",
+   "en": "By the way, even before the company officially{br}renamed itself \"{color2}S-N-K{color1},\" its trademark was{br}already \"{color2}SNK{color1}.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:092A",
    "jp": "とても由緒正しい名前なのです！",
-   "en": "",
+   "en": "It's a name with a very distinguished pedigree!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:0953",
    "jp": "{speed1}処女作の『{color2}マイコンブロック{color1}』は{br}Ｚ８０という当時の最先端ＣＰＵが{br}使われていた傑作なのですよ。",
-   "en": "",
+   "en": "{speed1}Their very first title, \"{color2}Micon Block{color1},\" was a{br}masterpiece that used the Z80, a cutting-edge{br}CPU at the time, y'see.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:09C3",
    "jp": "{speed1}その後７０年代から８０年代初頭は{br}『{color2}オズマウォーズ{color1}』『{color2}サファリラリー{color1}』{br}『{color2}ヴァンガード{color1}』『{color2}ファンタジー{color1}』…",
-   "en": "",
+   "en": "{speed1}After that, from the '70s into the early '80s,{br}\"{color2}Ozma Wars{color1},\" \"{color2}Safari Rally{color1},\" \"{color2}Vanguard{color1},\"{br}\"{color2}Fantasy{color1}\"...",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:0A4B",
    "jp": "{speed1}などシンプルながら面白い作品を{br}次々とリリースしたのです！",
-   "en": "",
+   "en": "{speed1}They released one simple but fun game after{br}another!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:0A8D",
    "jp": "{speed1}そして、その後のＳＮＫは{br}様々な困難はあったものの{icon1}{icon0}{icon0}",
-   "en": "",
+   "en": "{speed1}And after that, though SNK went through all{br}sorts of hardships{icon1}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:0AD3",
    "jp": "{speed1}『{color2}ＡＳＯ{color1}』という傑作シューティングを{br}機に大きく羽ばたくことと{br}なったのですよ！！",
-   "en": "",
+   "en": "{speed1}a masterpiece shooter called \"{color2}ASO{color1}\" became{br}their chance to really spread their wings, y'see!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:0B37",
    "jp": "{speed1}『{color2}怒{color1}』『{color2}バミューダトライアングル{color1}』{br}そして{icon1}{icon0}{icon0}",
-   "en": "",
+   "en": "{speed1}\"{color2}Ikari Warriors{color1},\" \"{color2}Bermuda Triangle{color1},\" and{br}then{icon1}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:0B7D",
    "jp": "{speed1}れんげどんの知り合いなら誰でも{br}知ってる『{color2}アテナ{color1}』など傑作を{br}次々とリリース！",
-   "en": "",
+   "en": "{speed1}\"{color2}Athena{color1},\" which everyone who knows Renge-don{br}knows--masterpiece after masterpiece!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:0BDD",
    "jp": "{speed1}『{color2}怒{color1}』で使用されたループレバーは{br}色々な方向を狙える『{color2}怒{color1}』に{br}ぴったりのコンソールで、",
-   "en": "",
+   "en": "{speed1}The loop lever used in \"{color2}Ikari Warriors{color1}\" let you{br}aim in all directions, the perfect controls for{br}\"{color2}Ikari Warriors{color1},\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:0C49",
    "jp": "{speed1}当時のゲーマーは熱く燃えたのです！",
-   "en": "",
+   "en": "{speed1}and gamers back then got totally fired up!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:0C79",
    "jp": "{speed1}『{color2}アテナ{color1}』は当時のアーケードでも{br}珍しいビキニ美少女キャラで、",
-   "en": "",
+   "en": "{speed1}\"{color2}Athena{color1}\" starred a pretty girl in a bikini, which{br}was rare even in the arcades of the day,",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:0CC3",
    "jp": "{speed1}{color2}ランプティ先生{color1}の{br}攻略コミックはとても有名なのですよ！",
-   "en": "",
+   "en": "{speed1}and {color2}Lampty-sensei{color1}'s strategy comic is super{br}famous, y'see!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:0D0B",
    "jp": "{speed1}ＳＮＫの名前はゲーマーの間で{br}広く知れ渡ることとなったのですよ！！",
-   "en": "",
+   "en": "{speed1}The SNK name came to be widely known among{br}gamers, y'see!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:0D5B",
    "jp": "{speed1}そしてあのネオジオ（ＭＶＳ）を販売。",
-   "en": "",
+   "en": "{speed1}And then they released the one and only Neo{br}Geo (MVS).",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:0D87",
    "jp": "{speed1}『{color2}餓狼伝説{color1}』『{color2}サムライスピリッツ{color1}』{br}『{color2}キングオブファイターズ{color1}』などの{br}格闘ゲームで大ブレイク！",
-   "en": "",
+   "en": "{speed1}They hit it big with fighting games like \"{color2}Fatal{br}Fury{color1},\" \"{color2}Samurai Shodown{color1},\" and \"{color2}The King of{br}Fighters{color1}\"!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:0DF9",
    "jp": "{speed1}『{color2}餓狼伝説{color1}』はなんとアニメ映画にも{br}なって格闘ゲームファンの{br}度肝を抜いたのです！",
-   "en": "",
+   "en": "{speed1}\"{color2}Fatal Fury{color1}\" even got turned into an animated{br}movie, which blew fighting game fans away!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:0E61",
    "jp": "{speed1}れんげも生まれてたら{br}絶対に観に行っていたのですよ！",
-   "en": "",
+   "en": "{speed1}If Renge had been born back then, she would've{br}gone to see it for sure!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:0EA3",
    "jp": "{speed1}うにに！　ネオジオ後のＳＮＫの{br}活躍は言うまでもないのですよ！",
-   "en": "",
+   "en": "{speed1}Unini! SNK's achievements after the Neo Geo go{br}without saying, y'see!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:0EE9",
    "jp": "{speed1}ＳＮＫのチャレンジ精神が{br}あったからこそれんげ愛用の{br}ネオジオポケットが生まれ、",
-   "en": "",
+   "en": "{speed1}It's thanks to SNK's spirit of challenge that{br}Renge's beloved Neo Geo Pocket was born,",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:0F47",
    "jp": "{speed1}ねおぽけくんにも出会えたので{br}れんげはとても感謝しているのです！",
-   "en": "",
+   "en": "{speed1}and Renge got to meet Neo-Poke too, so Renge{br}is very grateful!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:0F95",
    "jp": "そして今は『{color2}ＳＮＫプレイモア{color1}』が{br}{color2}ＳＮＫの遺志{color1}を継ぎ{color2}ＳＮＫイズム{color1}{br}あふれる作品を作っているのです！",
-   "en": "",
+   "en": "And now, \"{color2}SNK Playmore{color1}\" carries on {color2}SNK's{br}legacy{color1}, making games overflowing with {color2}SNK-ism{color1}!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:1008",
    "jp": "…………圧巻だ…。",
-   "en": "",
+   "en": "............Overwhelming...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:1029",
    "jp": "うに！　そうなのですよ！{br}凄い会社なのです。{br}れんげどんも圧巻なのですよ！",
-   "en": "",
+   "en": "Uni! It sure is! It's an amazing company.{br}Renge-don is overwhelmed too, y'see!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:107C",
    "jp": "いや、お前の解説がだよ！！",
-   "en": "",
+   "en": "No, I meant your lecture!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:10A5",
    "jp": "まほは、勉強になった気が{br}するかもしれないと…{br}思いました…はずです。",
-   "en": "",
+   "en": "Maho feels like she maybe might have... learned{br}something... probably.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:10F4",
    "jp": "ほら、ルル、起きろ！{br}パンツがズレてるぞ。",
-   "en": "",
+   "en": "Come on, Lulu, wake up! Your panties are{br}crooked.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:1129",
    "jp": "ううん…むにゃむにゃ…{br}終わりましたかねぇ…。",
-   "en": "",
+   "en": "Mmm... mumble mumble... Is it over yet...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:1162",
    "jp": "とりあえず、ＳＮＫってのが{br}凄い会社だとわかったよ。",
-   "en": "",
+   "en": "Anyway, I get that this SNK is an amazing{br}company.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:119F",
    "jp": "お前も凄いヤツだとも思ったけれど、{br}本当にＳＮＫを尊敬してるんだな。",
-   "en": "",
+   "en": "I figured you were pretty amazing yourself, but{br}you really do look up to SNK, huh.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:11F2",
    "jp": "うに！{br}れんげの生みの親と言っても{br}過言ではないのですよー。",
-   "en": "",
+   "en": "Uni! It's no exaggeration to say they're the ones{br}who made Renge who she is~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:1239",
    "jp": "あーたんにもまほたんにもルーたんにも{br}このお話が聞かせられて{br}よかったのですよー！",
-   "en": "",
+   "en": "Renge-don is so glad she got to tell this story{br}to Ah-tan and Maho-tan and Lu-tan~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:1296",
    "jp": "というわけで作業に戻るのですよ。{br}ぶにぃ～。",
-   "en": "",
+   "en": "And so, back to work, y'see. Bunii~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:12D1",
    "jp": "ひゃあ！　またれんげさんが{br}張り付きなおしました！",
-   "en": "",
+   "en": "Hyaa! Renge-san stuck herself back on!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/10/00_0_000:1312",
    "jp": "ずるぅ！",
-   "en": "",
+   "en": "*Sliiip*!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

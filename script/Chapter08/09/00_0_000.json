@@ -5,11 +5,11 @@
   {
    "id": "Chapter08/09/00_0_000:0021",
    "jp": "おやおや皆さん。{br}ちょうどよいところにきましたねー。",
-   "en": "",
+   "en": "Well, well, everyone. You've come at just the{br}right time, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:005E",
@@ -23,56 +23,56 @@
   {
    "id": "Chapter08/09/00_0_000:0077",
    "jp": "今日は、ルル様の住む天使界の{br}素晴らしさについて教えるのですよー。",
-   "en": "",
+   "en": "Today, Lulu-sama shall teach you all about the{br}wonders of the Angel Realm where she lives~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:00BE",
    "jp": "いらねーよ！{br}別に知りたくもねぇしな。",
-   "en": "",
+   "en": "Don't need it! It's not like I wanna know anyway.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:00EF",
    "jp": "アクジは黙ってて！{br}私は興味あるわね。{br}さ、ルルちん、話して！！",
-   "en": "",
+   "en": "Akuji, zip it! I'm interested. Go on, Lulu-chin,{br}tell us!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:013E",
    "jp": "はい。まほも知りたいです！",
-   "en": "",
+   "en": "Yes. Maho wants to know too!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0167",
    "jp": "天使界の話なんて{br}滅多に聞けませんからね！",
-   "en": "",
+   "en": "We hardly ever get to hear about the Angel{br}Realm, after all!",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:01A0",
    "jp": "どんなところなんだ？",
-   "en": "",
+   "en": "What sort of place is it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:01B9",
@@ -86,20 +86,20 @@
   {
    "id": "Chapter08/09/00_0_000:01D4",
    "jp": "ぐへへへ。{br}愚民以外は興味あるみたいですねぇ？",
-   "en": "",
+   "en": "Guhehehe. Looks like everyone except the peon{br}is interested, hmm?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0207",
    "jp": "そんな愚民は一人寂しくどこか行ったら{br}いいんじゃないですかねぇ？",
-   "en": "",
+   "en": "Why doesn't a peon like that just wander off{br}somewhere all by his lonesome, hmm?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:024C",
@@ -123,48 +123,48 @@
   {
    "id": "Chapter08/09/00_0_000:0264",
    "jp": "ルルの話を聞く",
-   "en": "",
+   "en": "Listen to Lulu's story",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter08/09/00_0_000:0277",
    "jp": "ち…それじゃあ、{br}お前らだけで楽しめよ！{br}じゃあな！",
-   "en": "",
+   "en": "Tch... Fine, you guys have fun by yourselves!{br}Later!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:02C2",
    "jp": "いや…オレも聞くぜ。",
-   "en": "",
+   "en": "Nah... I'll listen too.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:02E5",
    "jp": "ふん…まぁいいでしょう。",
-   "en": "",
+   "en": "Hmph... Very well, then.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0308",
    "jp": "ルルちん！　早く早く！",
-   "en": "",
+   "en": "Lulu-chin! Hurry, hurry!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:032D",
@@ -178,266 +178,266 @@
   {
    "id": "Chapter08/09/00_0_000:0341",
    "jp": "ルルさん！",
-   "en": "",
+   "en": "Lulu-san!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0363",
    "jp": "コホン…。{br}まず、天使界には天使が{br}ゴチャゴチャいてですねー。",
-   "en": "",
+   "en": "Ahem... First off, the Angel Realm is a crammed,{br}cluttered jumble of angels, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:03AC",
    "jp": "みんなルル様にそっくりなんですよぉ。",
-   "en": "",
+   "en": "And every last one of them looks exactly like{br}Lulu-sama, you knooow.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:03D5",
    "jp": "訳：天使界には、自分のような{br}　　かわいい天使がたくさんいる。",
-   "en": "",
+   "en": "Translation: The Angel Realm has lots of cute{br}angels just like herself.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0422",
    "jp": "ふむふむ。ルルちんと同じ顔、{br}同じ性格の天使がいっぱい…。",
-   "en": "",
+   "en": "I see, I see. Tons of angels with Lulu-chin's{br}face and Lulu-chin's personality...",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:046B",
    "jp": "ひゃあ、すごいです！",
-   "en": "",
+   "en": "Hyaa, that's amazing!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:04B6",
    "jp": "（…なんかとんでもない光景を{br}　想像してしまったぞ…）",
-   "en": "",
+   "en": "(...I just pictured something absolutely{br}horrifying...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:04F1",
    "jp": "（…あやめが一瞬、すごい顔してたのは{br}　きっと気のせいだよ…な…）",
-   "en": "",
+   "en": "(...That crazy look on Ayame's face for a second{br}there was definitely just my imagination...{br}right...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:055D",
    "jp": "貧しいので、一切れのパンをみんなで{br}わけて食べるのですよっ！！",
-   "en": "",
+   "en": "We're so poor, everyone has to split a single{br}slice of bread between them, you know!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:05A0",
    "jp": "訳：貧しい者がいれば、みんなで{br}　　パンや食事をわけあって食べる。",
-   "en": "",
+   "en": "Translation: If anyone is poor, everyone shares{br}their bread and meals with them.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:05ED",
    "jp": "寂しい暮らしなんですね…。",
-   "en": "",
+   "en": "What a lonely way to live...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:060C",
    "jp": "（…ルルのヤツは絶対に{br}　そんなことしねぇだろうな…）",
-   "en": "",
+   "en": "(...Lulu would never do that in a million years...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:064D",
    "jp": "悲しいですね…。",
-   "en": "",
+   "en": "That's so sad...",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0668",
    "jp": "そんなに食生活に困ってるのかしら？",
-   "en": "",
+   "en": "Are they really that hard up for food?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0695",
    "jp": "さらに家には扉も何もないので、{br}盗まれる心配もありません。",
-   "en": "",
+   "en": "What's more, the houses don't have doors or{br}anything, so nobody even worries about getting{br}robbed.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:06D4",
    "jp": "訳：善人だけの温暖な気候の天使界には{br}　　鍵も扉も必要もない。",
-   "en": "",
+   "en": "Translation: In the mild climate of the Angel{br}Realm, where everyone is a Good Person, no one{br}needs locks or doors.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:071D",
    "jp": "想像するだけで{br}悲しくなってきちゃいました…。",
-   "en": "",
+   "en": "Just imagining it makes Maho feel sad...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0756",
    "jp": "どうですか？{br}この素晴らしい世界は！！",
-   "en": "",
+   "en": "Well? Isn't it a wonderful world!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0786",
    "jp": "人間界のほうがいい",
-   "en": "",
+   "en": "The Human World's better",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter08/09/00_0_000:0799",
    "jp": "い、いいんじゃない…のか？",
-   "en": "",
+   "en": "S-Sounds good... I guess?",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter08/09/00_0_000:07B4",
    "jp": "まぁ、頑張れ",
-   "en": "",
+   "en": "Well, hang in there",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter08/09/00_0_000:07CB",
    "jp": "さすがの私も、{br}生き地獄は遠慮したいわね。",
-   "en": "",
+   "en": "Even I'd rather pass on a living hell.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0804",
    "jp": "何を言っとるですかー。{br}天使界ほど素晴らしい{br}場所はありませんですよ！",
-   "en": "",
+   "en": "What are you talking about~? There's no place{br}more wonderful than the Angel Realm, you know!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:084F",
    "jp": "オレも人間界のほうがいいな。{br}少なくとも飯には困らないもんな。",
-   "en": "",
+   "en": "I'd take the Human World too. At least you don't{br}go hungry here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:089C",
    "jp": "あ、ルルさん。{br}今日も枝豆とビールは必要でしょうか？",
-   "en": "",
+   "en": "Oh, Lulu-san. Will you be needing edamame and{br}beer again today?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:08DF",
    "jp": "はぅ…。たしかにそれは、{br}天使界では貴重品ですからして{icon1}{icon0}",
-   "en": "",
+   "en": "Hau... Well, it's true those are rare treasures in{br}the Angel Realm, so{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0924",
    "jp": "じゃあ、用意しますね。",
-   "en": "",
+   "en": "Then Maho will get them ready.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:093F",
    "jp": "そうだな。これからはちゃんと{br}用意してやんねぇとな。",
-   "en": "",
+   "en": "Yeah. From now on, we'd better make sure we{br}have them ready for her.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:097E",
    "jp": "ど、どうしたのですか！？",
-   "en": "",
+   "en": "Wh-What's gotten into you all?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:099F",
@@ -451,218 +451,218 @@
   {
    "id": "Chapter08/09/00_0_000:09AE",
    "jp": "さ、ルルちん…たんとお食べ。",
-   "en": "",
+   "en": "Here, Lulu-chin... eat all you want, dear.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:09D5",
    "jp": "あ！　そ、それはトウモロコシ！！{br}食べるのですー！！",
-   "en": "",
+   "en": "Ah! Th-That's corn!! Lulu-sama shall eat it~!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0A0E",
    "jp": "もぐもぐ…。",
-   "en": "",
+   "en": "*Munch munch*...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0A29",
    "jp": "あの…ルルさん…これ…。",
-   "en": "",
+   "en": "Um... Lulu-san... this is for you...",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0A50",
    "jp": "おぉ！？{br}飴玉を持っているとは気が利くのです！",
-   "en": "",
+   "en": "Ooh?! Carrying candy around, how very{br}thoughtful!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0A8D",
    "jp": "ふむ…これをやる。",
-   "en": "",
+   "en": "Hmm... Take this.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0AAE",
    "jp": "な、な…。{br}こ、これはおまんじゃないですかっ！",
-   "en": "",
+   "en": "Wh-Wha... Th-This is a muff, isn't it?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0AE5",
    "jp": "いひひひひ！{br}愚民どもに貢物を差し出されるとは{br}今日はとてもハッピーな日なのです！",
-   "en": "",
+   "en": "Heh-heh-heh-heh-heh! Peons presenting{br}Lulu-sama with tribute! Today is a very happy{br}day indeed!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0B3C",
    "jp": "ルル…困ったことがあったら言えよな？",
-   "en": "",
+   "en": "Lulu... if you're ever in trouble, just tell{br}me, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0B6B",
    "jp": "まほたちで力になれるなら{br}いつでも言ってくださいね！",
-   "en": "",
+   "en": "If Maho and everyone can help, just say the{br}word anytime!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0BAA",
    "jp": "そうよ！{br}私もできる限り手伝うわ！",
-   "en": "",
+   "en": "That's right! I'll help as much as I can too!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0BD7",
    "jp": "ボクもです！",
-   "en": "",
+   "en": "Me too!",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0BEE",
    "jp": "あ、あたしもだ。",
-   "en": "",
+   "en": "A-As will I.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0C0D",
    "jp": "ぐふふふふ！{br}なんて忠実なルル様の{br}シモベ達なんでしょう！",
-   "en": "",
+   "en": "Guhuhuhuhu! What loyal minions Lulu-sama has!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0C4C",
    "jp": "いやー今日は素晴らしい日なのです！",
-   "en": "",
+   "en": "Man, today is a wonderful day!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0C73",
    "jp": "（ルル…オレたちの知らないところで{br}　お前も苦労してたんだな…）",
-   "en": "",
+   "en": "(Lulu... So you've been going through a lot where{br}we couldn't see, huh...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0CC6",
    "jp": "まぁ…い、いいんじゃないか？{br}絶対行きたくはないけれど…。",
-   "en": "",
+   "en": "Well... s-sounds good, I guess? Not that I'd ever{br}wanna go...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0D0B",
    "jp": "なんだか、ひどく現実的な世界ね…。",
-   "en": "",
+   "en": "It sounds like a painfully down-to-earth world,{br}somehow...",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0D38",
    "jp": "まだ天使界の素晴らしさが{br}わかってないのですかー？",
-   "en": "",
+   "en": "You still don't get how wonderful the Angel{br}Realm is~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0D6F",
    "jp": "どうやらあなたたちは、{br}ルル様の話を{br}信じていないようですねぇ？",
-   "en": "",
+   "en": "It seems you lot don't believe Lulu-sama's{br}story, hmm?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0DB5",
    "jp": "いや…お前のそんな話を聞くとな…{br}…なぁ？",
-   "en": "",
+   "en": "Nah... It's just, hearing you talk like that...{br}Right, guys?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0DF7",
    "jp": "そうねぇ…。{br}一度は行ってみたかったんだけど{icon1}{icon0}",
-   "en": "",
+   "en": "Well... I did want to visit at least once{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0E36",
    "jp": "はい…そんな寂しいところだなんて{icon1}{icon0}",
-   "en": "",
+   "en": "Yes... That it was such a lonely place{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0E65",
    "jp": "思いませんでした…。",
-   "en": "",
+   "en": "...I never would have imagined.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0E84",
@@ -676,20 +676,20 @@
   {
    "id": "Chapter08/09/00_0_000:0E99",
    "jp": "なに言ってるんですかー？{br}天使界は楽園ですよー？",
-   "en": "",
+   "en": "What are you talking about~? The Angel Realm{br}is paradise, you know~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0ED4",
    "jp": "天使界で音楽が奏でられれば{br}たちまち天使たちが集まり歌いだし、{br}愉快なパレードになるのです！",
-   "en": "",
+   "en": "Whenever music plays in the Angel Realm, the{br}angels instantly gather and start singing, and it{br}turns into a merry parade!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0F35",
@@ -703,38 +703,38 @@
   {
    "id": "Chapter08/09/00_0_000:0F4A",
    "jp": "うーん…。",
-   "en": "",
+   "en": "Hmmm...",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0F5F",
    "jp": "そんな悲惨なところだと{br}葬列のようにしか思えないな…。",
-   "en": "",
+   "en": "In a place that wretched, I can only picture it{br}as a funeral procession...",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0FA0",
    "jp": "です…。",
-   "en": "",
+   "en": "Mm-hm...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:0FB7",
    "jp": "失礼ですねー！！　もう、いいのです！{br}この素晴らしさが{br}わからない愚民どもめが！",
-   "en": "",
+   "en": "How rude~!! Fine, forget it! You peons who can't{br}appreciate how wonderful it is!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:1016",
@@ -748,191 +748,191 @@
   {
    "id": "Chapter08/09/00_0_000:1034",
    "jp": "あれで楽園と言ってるなんて…。",
-   "en": "",
+   "en": "And she calls that a paradise...",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:105D",
    "jp": "そうだな…。{br}意外と質素に暮らしてたんだな。",
-   "en": "",
+   "en": "Indeed... They live more frugally than I{br}expected.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:1094",
    "jp": "まほの暮らしより酷いです…。",
-   "en": "",
+   "en": "It's even worse than how Maho lives...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:10BB",
    "jp": "ルルさんにとって天使界は故郷。{br}だから、素晴らしいと{br}言ってるんでしょうかね？",
-   "en": "",
+   "en": "The Angel Realm is Lulu-san's hometown. Maybe{br}that's why she says it's wonderful?",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:110E",
    "jp": "ああ、そうかもしれねぇな。",
-   "en": "",
+   "en": "Yeah, could be.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:1133",
    "jp": "どんな酷いところでも{br}住めば都っていうしね…。",
-   "en": "",
+   "en": "They do say anywhere feels like home once you{br}live there, no matter how awful...",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:116C",
    "jp": "そうだな…。",
-   "en": "",
+   "en": "Indeed...",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:1187",
    "jp": "ルル…お前にとって、{br}ここが第二の故郷になるといいな…。",
-   "en": "",
+   "en": "Lulu... I hope this place can become your second{br}home...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:11C8",
    "jp": "まぁ…なんだ。強く生きてくれ。",
-   "en": "",
+   "en": "Well... y'know. Stay strong.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:11F5",
    "jp": "そうです。{br}きっといつか、いいことあります。{br}ルルさん。ふぁいと！",
-   "en": "",
+   "en": "That's right. Something good will happen{br}someday, for sure. Lulu-san, fight-o!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:1242",
    "jp": "そうよ！　ルルちん、{br}なにか辛いことがあったら言ってね！",
-   "en": "",
+   "en": "That's right! Lulu-chin, if anything rough ever{br}happens, tell us, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:1285",
    "jp": "そうですよ！{br}自分だけで抱え込んじゃダメですよ！",
-   "en": "",
+   "en": "That's right! You mustn't keep it all to yourself!",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:12C0",
    "jp": "希望は捨てるな。",
-   "en": "",
+   "en": "Do not abandon hope.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:12DB",
    "jp": "…？　なんだかよくわかりませんが、{br}応援されるのは気分がいいですねー。",
-   "en": "",
+   "en": "...? Lulu-sama doesn't really get it, but being{br}cheered on sure feels nice, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:132C",
    "jp": "ルルさん、なにかボクたちで{br}力になれることがあったら{br}言ってくださいね？",
-   "en": "",
+   "en": "Lulu-san, if there's anything we can do to help,{br}please tell us, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:137F",
    "jp": "そうですよ！",
-   "en": "",
+   "en": "That's right!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:1396",
    "jp": "そうだな。{br}多少なら手伝えるぞ。",
-   "en": "",
+   "en": "Indeed. I can help, a little.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:13C1",
    "jp": "ルルちん、なにかあったら言ってね。",
-   "en": "",
+   "en": "Lulu-chin, tell us if anything happens, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:13EE",
    "jp": "な、なんだか気持ち悪いのです…。",
-   "en": "",
+   "en": "Th-This is kinda creepy...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:141D",
    "jp": "でも、よい気分なのですー！{br}さぁ、愚民どもよ！{br}ルル様を崇め奉るのです！",
-   "en": "",
+   "en": "But it feels great~! Now, peons! Worship and{br}revere Lulu-sama!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/09/00_0_000:146A",
    "jp": "（ルル…たくましく生きろよ！）",
-   "en": "",
+   "en": "(Lulu... stay tough out there!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

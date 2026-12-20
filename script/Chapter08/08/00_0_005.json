@@ -5,11 +5,11 @@
   {
    "id": "Chapter08/08/00_0_005:0005",
    "jp": "そうだ、メリー用に買ったんだ！",
-   "en": "",
+   "en": "That's right, I bought it for Merry!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_005:004F",
@@ -23,47 +23,47 @@
   {
    "id": "Chapter08/08/00_0_005:006D",
    "jp": "あ、アクジさまぁ！　なんですかぁ！？",
-   "en": "",
+   "en": "Ah, Akuji-samaaa! What is it~?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_005:009A",
    "jp": "ああ、メリー、これ…。",
-   "en": "",
+   "en": "Yeah, Merry, here...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_005:00BF",
    "jp": "えぇ！？{br}こ、これはもしかしてぇ…？",
-   "en": "",
+   "en": "Whaaat?! C-Could this be...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_005:00EC",
    "jp": "ホワイトデーのお返しだ。{br}ちなみに中身はキャンディーだぞ。",
-   "en": "",
+   "en": "It's your White Day return gift. Just so you{br}know, it's candy inside.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_005:0131",
    "jp": "ぶーぶー。メリィたん、てっきり{br}婚約指輪かと期待してたのにぃ！！",
-   "en": "",
+   "en": "Boo, boo. And Merry-tan was sure it'd be an{br}engagement ring~!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_005:0176",
@@ -77,11 +77,11 @@
   {
    "id": "Chapter08/08/00_0_005:018D",
    "jp": "さっそく開けちゃいますねぇ？",
-   "en": "",
+   "en": "Merry's gonna open it right away, 'kay~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_005:01B1",
@@ -104,20 +104,20 @@
   {
    "id": "Chapter08/08/00_0_005:01D3",
    "jp": "ど、どうだ…？",
-   "en": "",
+   "en": "S-So, how is it...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_005:01F0",
    "jp": "きゃわぁ！　すっごいキレイですぅ！{br}まるでメリィたんみたいですぅ！！",
-   "en": "",
+   "en": "Kyaaah! It's sooo pretty~! Just like{br}Merry-tan~!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_005:0239",
@@ -131,74 +131,74 @@
   {
    "id": "Chapter08/08/00_0_005:0256",
    "jp": "アクジさまぁ！{br}あーんしてくださぁいっ！",
-   "en": "",
+   "en": "Akuji-samaaa! Say \"aaah\" for Merry~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_005:0283",
    "jp": "あ、あーん？",
-   "en": "",
+   "en": "S-Say \"aaah\"?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_005:0294",
    "jp": "はいっ！{br}アクジさまにぃ最初に食べてぇ{br}もらいたいんですぅ！",
-   "en": "",
+   "en": "Yes! Merry wants Akuji-sama to be the very{br}first to eat one~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_005:02D9",
    "jp": "わ、わかった。{br}あーん…。",
-   "en": "",
+   "en": "O-Okay. Aaah...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_005:02F8",
    "jp": "もごもご…。",
-   "en": "",
+   "en": "*Munch munch*...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_005:030F",
    "jp": "どうですかぁ？",
-   "en": "",
+   "en": "How is it~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_005:0322",
    "jp": "…うまい。",
-   "en": "",
+   "en": "...It's good.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_005:0337",
    "jp": "じゃあ、アクジさまぁ{br}メリィたんに食べさせてくだいですぅ！",
-   "en": "",
+   "en": "Then, Akuji-samaaa, now you feed one to{br}Merry-tan~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_005:0376",
@@ -212,56 +212,56 @@
   {
    "id": "Chapter08/08/00_0_005:0387",
    "jp": "はやくするですぅ！！",
-   "en": "",
+   "en": "Hurry up~!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_005:03A0",
    "jp": "わかった…。{br}ほら…。",
-   "en": "",
+   "en": "Okay... Here...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_005:03C1",
    "jp": "もごもご…。",
-   "en": "",
+   "en": "*Munch munch*...",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_005:03DC",
    "jp": "きゃはっ！　おいしいですぅ！{br}さすが、アクジさまですぅ！",
-   "en": "",
+   "en": "Kyahah! It's yummy~! That's Akuji-sama{br}for you~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_005:0419",
    "jp": "ははは、喜んでもらえて嬉しいぜ。",
-   "en": "",
+   "en": "Hahaha, glad you like it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_005:0444",
    "jp": "メリィたん全部、大切に食べるですぅ！",
-   "en": "",
+   "en": "Merry-tan's gonna savor every last one~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,11 +5,11 @@
   {
    "id": "Chapter08/08/00_0_004:0005",
    "jp": "そうだ、あやめのために買ったんだ！",
-   "en": "",
+   "en": "That's right, I bought it for Ayame!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_004:0053",
@@ -23,20 +23,20 @@
   {
    "id": "Chapter08/08/00_0_004:0071",
    "jp": "ん？　ああ、キミか。何か用か？",
-   "en": "",
+   "en": "Hm? Ah, it's you. Do you need something?",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_004:0098",
    "jp": "ああ、今日ってホワイトデーだろ？",
-   "en": "",
+   "en": "Yeah, today's White Day, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_004:00BD",
@@ -50,29 +50,29 @@
   {
    "id": "Chapter08/08/00_0_004:00CC",
    "jp": "だから、お前にこれを…。",
-   "en": "",
+   "en": "So, I got this for you...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_004:00E9",
    "jp": "あたしにか？",
-   "en": "",
+   "en": "For me?",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_004:00FE",
    "jp": "ああ。{br}バレンタインの時のお返しだ。",
-   "en": "",
+   "en": "Yeah. It's a return gift for Valentine's.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_004:012B",
@@ -86,29 +86,29 @@
   {
    "id": "Chapter08/08/00_0_004:0140",
    "jp": "（やべ、なにか気にさわったか…？）",
-   "en": "",
+   "en": "(Uh-oh, did I say something wrong...?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_004:0171",
    "jp": "ありがとう。{br}キミは義理堅いな。{br}…開けてもいいのか？",
-   "en": "",
+   "en": "Thank you. You are a dutiful one. ...May I{br}open it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_004:01AC",
    "jp": "ああ、いいぞ。",
-   "en": "",
+   "en": "Yeah, go ahead.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_004:01C2",
@@ -131,92 +131,92 @@
   {
    "id": "Chapter08/08/00_0_004:01E8",
    "jp": "ああ、キレイだろ？",
-   "en": "",
+   "en": "Yeah, pretty, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_004:0205",
    "jp": "そうだな。{br}とてもいい色だ。",
-   "en": "",
+   "en": "Indeed. A very nice color.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_004:0226",
    "jp": "巫女さんやってるお前には{br}ピッタリだと思ってな！",
-   "en": "",
+   "en": "I figured it'd be perfect for a shrine maiden{br}like you!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_004:025F",
    "jp": "そ、そうか…。{br}ありがたく貰っておくよ。",
-   "en": "",
+   "en": "I-Is that so... Then I will gratefully accept it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_004:0290",
    "jp": "おう！{br}食ったら感想聞かせろよ？",
-   "en": "",
+   "en": "Yeah! Tell me what you think after you eat{br}it, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_004:02BB",
    "jp": "…ふむ。{br}それならば一緒に食べないか？",
-   "en": "",
+   "en": "...Hmm. In that case, would you eat it with me?",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_004:02E6",
    "jp": "ん？　いいのか？　お前のだぞ？",
-   "en": "",
+   "en": "Hm? You sure? It's yours, y'know.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_004:030F",
    "jp": "ああ、構わない。{br}一人で食べるよりも{br}き、キミと一緒の方が{icon1}{icon0}{icon0}",
-   "en": "",
+   "en": "Yes, I do not mind. Rather than eating it alone,{br}w-with you would be{icon1}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_004:0355",
    "jp": "ん？　最後のほうが{br}聞き取れなかったんだけれど…。",
-   "en": "",
+   "en": "Hm? I couldn't catch that last part...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_004:0392",
    "jp": "な、なんでもないっ！",
-   "en": "",
+   "en": "I-It is nothing!",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_004:03AB",
@@ -230,11 +230,11 @@
   {
    "id": "Chapter08/08/00_0_004:03C2",
    "jp": "手を出せ。",
-   "en": "",
+   "en": "Hold out your hand.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_004:03D1",
@@ -248,101 +248,101 @@
   {
    "id": "Chapter08/08/00_0_004:03DE",
    "jp": "はい。",
-   "en": "",
+   "en": "There.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_004:03E9",
    "jp": "ん？　お前は食べないのか？",
-   "en": "",
+   "en": "Hm? You're not eating any?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_004:040E",
    "jp": "た、食べる！{br}しかしこういうものは{br}先にそっちが食べるものだろう？",
-   "en": "",
+   "en": "I-I am! But with things like this, you are{br}supposed to eat first, are you not?",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_004:0455",
    "jp": "なんだよ、オレは毒見ってワケか？",
-   "en": "",
+   "en": "What, so I'm your poison taster?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_004:0480",
    "jp": "…そんなところだ。",
-   "en": "",
+   "en": "...Something like that.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_004:0497",
    "jp": "おいおい。",
-   "en": "",
+   "en": "Hey, come on.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_004:04AC",
    "jp": "冗談だ。{br}ふむ、では頂くとしよう。",
-   "en": "",
+   "en": "A joke. Hmm, then I shall have some.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_004:04D9",
    "jp": "もごもご…。",
-   "en": "",
+   "en": "*Munch munch*...",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_004:04F0",
    "jp": "ふむ…。{br}なかなかの味だな。",
-   "en": "",
+   "en": "Hmm... Quite a fine flavor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_004:0511",
    "jp": "そいつはよかった。",
-   "en": "",
+   "en": "Glad to hear it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_004:052E",
    "jp": "ありがとう。",
-   "en": "",
+   "en": "Thank you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_004:0543",
@@ -356,38 +356,38 @@
   {
    "id": "Chapter08/08/00_0_004:0552",
    "jp": "礼を言ったのだ。{br}ちゃんと聞いていろ。",
-   "en": "",
+   "en": "I said thank you. Listen properly.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_004:0581",
    "jp": "ああ、すまん。オレのほうこそ{br}喜んでもらえてよかったぜ。",
-   "en": "",
+   "en": "Oh, sorry. And hey, I'm glad you liked it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_004:05C4",
    "jp": "ふふ…。じゃあ、あたしは{br}バイトだからもう行くぞ？",
-   "en": "",
+   "en": "Heh... Well, I have work at my part-time job, so I{br}will be going.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_004:05FF",
    "jp": "おう！　頑張れよ！",
-   "en": "",
+   "en": "Yeah! Good luck!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }
