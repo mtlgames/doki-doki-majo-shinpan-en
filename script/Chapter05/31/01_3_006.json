@@ -5,11 +5,11 @@
   {
    "id": "Chapter05/31/01_3_006:0025",
    "jp": "黒板を叩いてみる。",
-   "en": "",
+   "en": "I knock on the blackboard.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/31/01_3_006:003C",
@@ -23,20 +23,20 @@
   {
    "id": "Chapter05/31/01_3_006:004F",
    "jp": "別に何ともない。",
-   "en": "",
+   "en": "Nothing special happens.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/31/01_3_006:006B",
    "jp": "もう一度黒板を叩いてみる。",
-   "en": "",
+   "en": "I knock on the blackboard again.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/31/01_3_006:008A",
@@ -50,20 +50,20 @@
   {
    "id": "Chapter05/31/01_3_006:00A4",
    "jp": "…え！？　黒板が割れた！？",
-   "en": "",
+   "en": "...Huh?! The blackboard cracked?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/31/01_3_006:00DA",
    "jp": "黒板には四分音符、二部休符など{br}音楽記号が色々描かれている。",
-   "en": "",
+   "en": "All kinds of musical symbols are drawn on the{br}blackboard, like quarter notes and half rests.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

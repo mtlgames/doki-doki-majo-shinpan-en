@@ -5,47 +5,47 @@
   {
    "id": "Chapter05/22/01_3_004:003C",
    "jp": "いつも、空見てるけど、{br}朝の空が一番涼しい気がする。",
-   "en": "",
+   "en": "I look at the sky all the time, but the morning{br}sky always feels the coolest.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/22/01_3_004:007B",
    "jp": "昼時は太陽が昇りきって一番暑い。",
-   "en": "",
+   "en": "At noon the sun is at its peak, and it's the{br}hottest.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/22/01_3_004:00A0",
    "jp": "にしても、ちょっと暑いな。{br}この格好のせいか？",
-   "en": "",
+   "en": "Still, it's kinda hot. Is it 'cause of what I'm{br}wearing?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/22/01_3_004:00D9",
    "jp": "日が沈み、あとは涼しくなる一方だ。",
-   "en": "",
+   "en": "The sun is setting, and it'll only get cooler{br}from here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/22/01_3_004:0100",
    "jp": "今はこの時間帯が一番いいかな。",
-   "en": "",
+   "en": "Right now, I'd say this time of day is the best.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/22/01_3_004:012D",
@@ -77,11 +77,11 @@
   {
    "id": "Chapter05/22/01_3_004:0172",
    "jp": "今日もいい風だな。",
-   "en": "",
+   "en": "Nice breeze again today.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

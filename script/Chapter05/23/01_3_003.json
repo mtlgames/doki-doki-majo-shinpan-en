@@ -5,38 +5,38 @@
   {
    "id": "Chapter05/23/01_3_003:000D",
    "jp": "図書室の蛍光灯は{br}他の教室よりも少し光が強い気がする。",
-   "en": "",
+   "en": "The fluorescent lights in the library seem a{br}little brighter than in the other classrooms.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/23/01_3_003:0048",
    "jp": "きっと暗さで目を悪くさせまい{br}と言う図書室の配慮なのだろう。",
-   "en": "",
+   "en": "I bet it's the library's way of making sure{br}nobody ruins their eyes reading in the dark.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/23/01_3_003:008D",
    "jp": "天井も壁もよく光を{br}反射させている。",
-   "en": "",
+   "en": "The ceiling and walls reflect the light well.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/23/01_3_003:00B6",
    "jp": "これも生徒の目を気遣った{br}作りなのだろうか。",
-   "en": "",
+   "en": "Is this also built with the students' eyes{br}in mind?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

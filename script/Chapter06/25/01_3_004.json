@@ -5,38 +5,38 @@
   {
    "id": "Chapter06/25/01_3_004:0016",
    "jp": "天井だ。{br}お腹が空いている時は天丼に見える。",
-   "en": "",
+   "en": "It's the ceiling. When you're hungry, it reads as{br}\"veal-ing.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/25/01_3_004:0047",
    "jp": "場合によってはカツ丼にも見える。",
-   "en": "",
+   "en": "Sometimes it even reads as \"veal cutlet.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/25/01_3_004:006C",
    "jp": "（文字にすると、だけれど）",
-   "en": "",
+   "en": "(When written out, I mean.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/25/01_3_004:008B",
    "jp": "カツ丼に見えた時は、{br}多分手遅れだ。",
-   "en": "",
+   "en": "If it reads as \"veal cutlet,\" you're probably too{br}far gone.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/25/01_3_004:00BF",
@@ -59,38 +59,38 @@
   {
    "id": "Chapter06/25/01_3_004:00EB",
    "jp": "天丼だ。",
-   "en": "",
+   "en": "It's the veal-ing.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/25/01_3_004:00F8",
    "jp": "（オレ、お腹空いてんのかな…{br}　回りはこんなにクサイのに）",
-   "en": "",
+   "en": "(Am I hungry or something...? Even with it{br}stinking this bad around here.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/25/01_3_004:013B",
    "jp": "カツ丼だ。",
-   "en": "",
+   "en": "It's a veal cutlet.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/25/01_3_004:0150",
    "jp": "…………食堂へ行くか。",
-   "en": "",
+   "en": "............Guess I'll head to the cafeteria.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

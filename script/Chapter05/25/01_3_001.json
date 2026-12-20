@@ -5,29 +5,29 @@
   {
    "id": "Chapter05/25/01_3_001:000D",
    "jp": "パイプ式の椅子だ。",
-   "en": "",
+   "en": "It's a steel-pipe chair.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/25/01_3_001:0024",
    "jp": "けれど、折畳式ではない。",
-   "en": "",
+   "en": "But it doesn't fold.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/25/01_3_001:0045",
    "jp": "座り部分と背もたれは{br}木製でできている。{br}座り心地はなかなかいい。",
-   "en": "",
+   "en": "The seat and backrest are wooden. It's pretty{br}comfy to sit on.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

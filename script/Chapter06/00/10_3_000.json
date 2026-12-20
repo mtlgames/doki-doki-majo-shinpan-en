@@ -5,11 +5,11 @@
   {
    "id": "Chapter06/00/10_3_000:001C",
    "jp": "おかげで、記憶は大体取り戻した。{br}みんなには礼を言っておくぜ。",
-   "en": "",
+   "en": "Thanks to you guys, I've got most of my memory{br}back. I owe you all my thanks.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:005F",
@@ -23,56 +23,56 @@
   {
    "id": "Chapter06/00/10_3_000:0079",
    "jp": "……まだですか？",
-   "en": "",
+   "en": "......Well?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:008E",
    "jp": "なにがだよ？",
-   "en": "",
+   "en": "Well, what?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:00A5",
    "jp": "肝心の{color2}礼{color1}がまだ{br}聞こえてこないのですがねー？",
-   "en": "",
+   "en": "Lulu-sama has yet to hear the all-important{br}{color2}thank you{color1}, you know~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:00DA",
    "jp": "わかったよ！{br}言うよ。言えばいいんだろうがっ！",
-   "en": "",
+   "en": "Fine! I'll say it. That's what you want, isn't it?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:0117",
    "jp": "皆さんもよく聞いておくがいいですよ！{br}ちょい悪のお礼なんて、滅多に聞ける{br}ものではありませんからねー。",
-   "en": "",
+   "en": "Listen closely, everyone! It's not every day you{br}get to hear a mild delinquent say thank you, you{br}know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:0182",
    "jp": "うるせえな。{br}…まぁ、なんだ…助かった。",
-   "en": "",
+   "en": "Shut up. ...Well, uh... thanks. You saved me.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:01AF",
@@ -86,11 +86,11 @@
   {
    "id": "Chapter06/00/10_3_000:01C9",
    "jp": "…それだけですか？",
-   "en": "",
+   "en": "...That's it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:01E0",
@@ -104,335 +104,335 @@
   {
    "id": "Chapter06/00/10_3_000:01F3",
    "jp": "まあ、この辺で{br}許してやるとしますかねぇ。",
-   "en": "",
+   "en": "Well, I suppose Lulu-sama shall let it go{br}at that.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:0239",
    "jp": "うに…？{br}結局フロア２５には{br}宝はなしのようなのです…ふむむ。",
-   "en": "",
+   "en": "Uni...? Seems there was no treasure on Floor 25{br}after all... Hmmm.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:0293",
    "jp": "こやつは、またゲームか…。{br}相変わらずだな。",
-   "en": "",
+   "en": "This one is at her games again... Same as ever.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:02CA",
    "jp": "しかし思いのほか{br}簡単に記憶が戻ってよかったよ。",
-   "en": "",
+   "en": "Still, I am glad your memory came back more{br}easily than expected.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:0316",
    "jp": "西村さんも含めて、普段のままの{br}ボクたちでいればよかったなんて、{br}考えもしませんでした。",
-   "en": "",
+   "en": "I never imagined that all we had to do was be{br}our usual selves, Nishimura-san included.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:038A",
    "jp": "そうね。まほちゃんは{br}気づいていたみたいだけど？",
-   "en": "",
+   "en": "True. Though it seems Maho-chan had noticed?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:03DA",
    "jp": "はい。それにれんげさんも、{br}わかっていたみたいです。",
-   "en": "",
+   "en": "Yes. And it seems Renge-san knew, too.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:042A",
    "jp": "みゅ。フロア２５ではなにもしないのが{br}正解だったのですよ？",
-   "en": "",
+   "en": "Myu. On Floor 25, doing nothing was the right{br}answer, y'see?",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:0480",
    "jp": "ちょっと疑わしいわね…。",
-   "en": "",
+   "en": "That sounds a little fishy...",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:049D",
    "jp": "それでだ！{br}できればまた力を貸して欲しいんだ。",
-   "en": "",
+   "en": "So here's the thing! If you can, I'd like you to{br}lend me a hand again.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:04E7",
    "jp": "そんなこと聞かれるまでもないですよ。{br}みんなそう思うからここにいるんです。",
-   "en": "",
+   "en": "You don't even need to ask. Everyone's here{br}because they feel the same way.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:054D",
    "jp": "そぉですよぅ。{br}メリィはぁ、アクジさまのためならぁ、{br}どんなことでもするですぅ！！",
-   "en": "",
+   "en": "That's riiight. Merry will do aaanything for{br}Akuji-sama!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:05BB",
    "jp": "れんげどんはむしろ、{br}謎を解く為の２人同時プレイに{br}力を貸して欲しいのですよ？",
-   "en": "",
+   "en": "Renge-don would rather you lend her a hand in a{br}two-player co-op run to solve the mystery,{br}y'see?",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:060E",
    "jp": "れんげはともかく、{br}そう言ってもらえると助かる。",
-   "en": "",
+   "en": "Renge aside, it really helps to hear you{br}say that.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:065A",
    "jp": "…それで、何をするつもりなのだ？",
-   "en": "",
+   "en": "...So, what do you intend to do?",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:0696",
    "jp": "うみゅ。８周目のジャングル面の崖を{br}５連続でシンクロジャンプの裏技を使っ{br}て飛び越えなければならんのですが…。",
-   "en": "",
+   "en": "Umyu. On loop 8's jungle stage, one must clear{br}the cliff with the synchro-jump trick five times{br}in a row, but...",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:070D",
    "jp": "そんなことは聞いてねえよ！",
-   "en": "",
+   "en": "Nobody asked you that!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:0747",
    "jp": "ふふ。すっかり元通りみたいね？{br}やっぱりアクジはこうでなくちゃ！",
-   "en": "",
+   "en": "Fufu. Looks like you're totally back to normal,{br}huh? Akuji just wouldn't be Akuji otherwise!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:07A3",
    "jp": "あまーい！　この情けないシモベは{br}まだまだ大切なことを{br}思い出していないのですよー。",
-   "en": "",
+   "en": "Naive! This pathetic minion still hasn't{br}remembered something very important, you{br}know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:0813",
    "jp": "アクジさまはぁ、{br}まだどこか変なのですかぁ？",
-   "en": "",
+   "en": "Is Akuji-sama still weird somewheeere?",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:085B",
    "jp": "なに？　もしかして…あんたまだ、{br}まほちゃんの事思い出してないワケ！？{br}あっきれた…。",
-   "en": "",
+   "en": "What? Don't tell me... you still haven't{br}remembered Maho-chan?! Unbelievable...",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:08B6",
    "jp": "思い出せないものは仕方ないだろ？",
-   "en": "",
+   "en": "If I can't remember, I can't remember, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:08F2",
    "jp": "いいんですよ。{br}思い出そうって努力してくれてるだけで{br}…まほは嬉しいんです。本当ですよ？",
-   "en": "",
+   "en": "It's okay. Just knowing you're trying to{br}remember... makes Maho happy. Really, it does!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:0966",
    "jp": "いえ、ルル様のこともですねぇ…。",
-   "en": "",
+   "en": "No, Lulu-sama is ALSO, you see...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:09A2",
    "jp": "確かに赤井さんのことは{br}残念だと思います。",
-   "en": "",
+   "en": "It's true, it's a shame about Akai-san.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:09D7",
    "jp": "でも、他の記憶は戻ったわけですよね？{br}例えば、記憶をなくす前に{br}なにがあったのかとか。",
-   "en": "",
+   "en": "But the rest of your memories are back, right?{br}Like what happened before you lost them, for{br}example.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:0A32",
    "jp": "…記憶喪失の原因か？{br}確かに解決していない問題だったな。",
-   "en": "",
+   "en": "...What caused my memory loss? Yeah, that{br}problem's still unsolved.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:0A86",
    "jp": "そろそろ、ルル様のことを{br}思い出してですねぇ…。",
-   "en": "",
+   "en": "It's about time you remembered Lulu-sama, you{br}know...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:0AD2",
    "jp": "たしかあの日…アクジさんは{br}誰かに呼び出されたんでしたよね？",
-   "en": "",
+   "en": "If I recall, that day... someone called you out,{br}didn't they, Akuji-san?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:0B13",
    "jp": "イブ先生だよ。あの人に呼ばれてから、{br}帰るまでの記憶がまるでないんだ。",
-   "en": "",
+   "en": "Eve-sensei. From the time she called me in until I{br}got home, I don't remember a thing.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:0B5E",
    "jp": "犯人かどうかはともかく、{br}関係があるのは間違いないだろうな。",
-   "en": "",
+   "en": "Whether she's the culprit or not, she's{br}definitely involved somehow.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:0BB6",
    "jp": "聖夜先生ですか。{br}つかみどころのない人ですから、{br}素直に答えて貰えるかどうか…。",
-   "en": "",
+   "en": "Seiya-sensei, huh. She's hard to pin down, so I{br}wonder if she'll give us a straight answer...",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:0C11",
    "jp": "でも、やっぱり行くんですよね？",
-   "en": "",
+   "en": "But you're going anyway, aren't you?",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:0C4B",
    "jp": "そうだな…行くしかあるまい？",
-   "en": "",
+   "en": "Indeed... We have no choice but to go.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:0C87",
    "jp": "うう…。{br}この際ゲーオタでもいいですから、{br}ルル様の話を…。",
-   "en": "",
+   "en": "Ugh... At this point even the game otaku will do,{br}so please listen to Lulu-sama...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:0CE3",
    "jp": "今度はどこにいくのですかに？{br}ゆっくりゲームも{br}できやしないのですよ。",
-   "en": "",
+   "en": "Where are we going this time? One can't even{br}game in peace, y'see.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:0D2E",
    "jp": "たまには落ち着いて{br}プレイさせて欲しいのですが、{br}なんとかならんのですかね？",
-   "en": "",
+   "en": "Renge-don would like to play calmly once in a{br}while. Can't something be done?",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:0D7F",
@@ -446,38 +446,38 @@
   {
    "id": "Chapter06/00/10_3_000:0D8F",
    "jp": "…ね？　あーたん？",
-   "en": "",
+   "en": "...Right? Ah-tan?",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:0DB5",
    "jp": "うるせーよ！{br}お前はもう黙っとけ！",
-   "en": "",
+   "en": "Shut up! Just keep quiet already!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:0DEA",
    "jp": "うるせーよ！{br}お前はもう黙っとけ！",
-   "en": "",
+   "en": "Shut up! Just keep quiet already!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:0E1B",
    "jp": "じゃあ、放課後に保健室！{br}みんな忘れんなよ。",
-   "en": "",
+   "en": "Okay then, the nurse's office after school!{br}Nobody forget.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:0E5F",
@@ -491,65 +491,65 @@
   {
    "id": "Chapter06/00/10_3_000:0E78",
    "jp": "なんですか、揃いも揃って！{br}天使を大切にしないと{br}バチをあてますよっ！！",
-   "en": "",
+   "en": "What is with you, every last one of you?! If you{br}don't treasure your angel, she'll smite you, you{br}know!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:0EC5",
    "jp": "ああ、いい忘れてたけど…。{br}ルル、お前のことは随分前に{br}思い出してたんだ。",
-   "en": "",
+   "en": "Oh yeah, I forgot to mention... Lulu, I{br}remembered you a good while ago.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:0F14",
    "jp": "そこんとこよろしく。",
-   "en": "",
+   "en": "Just so you know.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:0F33",
    "jp": "んなぁ～んですとぉ～！！",
-   "en": "",
+   "en": "Wha-a-a-at did you sa-a-ay~?!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:0F67",
    "jp": "もう！　ふたりして{br}バカやってんじゃないわよ！",
-   "en": "",
+   "en": "Geez! Quit fooling around, you two!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:0F9A",
    "jp": "そんなに怒るなよ。{br}まだ時間はあるだろ？",
-   "en": "",
+   "en": "Don't get so mad. We've still got time, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:0FD1",
    "jp": "なに言ってんの、{br}久しぶりの魔女探しなのよ？{br}さっそく準備しなくっちゃ！",
-   "en": "",
+   "en": "What are you talking about? It's our first witch{br}hunt in ages! We have to get ready right away!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:102D",
@@ -563,11 +563,11 @@
   {
    "id": "Chapter06/00/10_3_000:103C",
    "jp": "まほ？　結局、お前のことは{br}思い出せなかったな…。",
-   "en": "",
+   "en": "Maho? In the end, I couldn't remember you...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:1080",
@@ -581,47 +581,47 @@
   {
    "id": "Chapter06/00/10_3_000:1093",
    "jp": "そんなに心配そうな顔するなよ！{br}絶対に思い出してやるからさ？",
-   "en": "",
+   "en": "Don't look so worried! I'll remember you for{br}sure, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:10DA",
    "jp": "…はい。",
-   "en": "",
+   "en": "...Okay.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:10F2",
    "jp": "まほ？",
-   "en": "",
+   "en": "Maho?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:1104",
    "jp": "なんですか…？",
-   "en": "",
+   "en": "What is it...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:1118",
    "jp": "まほ？",
-   "en": "",
+   "en": "Maho?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:112A",
@@ -635,11 +635,11 @@
   {
    "id": "Chapter06/00/10_3_000:1136",
    "jp": "ふぅ…。{br}お・ま・え・は{color2}赤井まほ{color1}なんだろ？{br}返事は？",
-   "en": "",
+   "en": "Phew... You-are-{color2}Maho Akai{color1}, right? What's your{br}answer?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:117A",
@@ -653,11 +653,11 @@
   {
    "id": "Chapter06/00/10_3_000:118A",
    "jp": "これからもよろしくな、まほ！！",
-   "en": "",
+   "en": "Glad to have you with us, Maho!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/10_3_000:11B7",

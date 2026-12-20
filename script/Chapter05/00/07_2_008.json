@@ -5,29 +5,29 @@
   {
    "id": "Chapter05/00/07_2_008:0043",
    "jp": "黒板には何やら文字が書かれている。{br}何かのレポートのようだ。",
-   "en": "",
+   "en": "Something's written on the blackboard. Looks{br}like some kind of report.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_008:0084",
    "jp": "何なに？",
-   "en": "",
+   "en": "What's this?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_008:0091",
    "jp": "{color2}魔女{color1}とは、悪魔と契約を{br}交わした女性のことである。",
-   "en": "",
+   "en": "A {color2}witch{color1} is a woman who has made a contract with{br}a demon.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_008:00CC",
@@ -41,110 +41,110 @@
   {
    "id": "Chapter05/00/07_2_008:00DB",
    "jp": "ここ、理科室だよな？",
-   "en": "",
+   "en": "This is the science room, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_008:00F8",
    "jp": "{color2}魔女{color1}のイメージとして{br}一般的なのは、ホウキにまたがり{br}空を駆ける者と想像されているが",
-   "en": "",
+   "en": "The common image of a {color2}witch{color1} is someone who{br}straddles a broom and soars across the sky, but",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_008:0155",
    "jp": "最近の私の研究によると{br}そういうものばかりではない{br}と思われる。",
-   "en": "",
+   "en": "according to my recent research, that does not{br}seem to be the whole story.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_008:019A",
    "jp": "魔女狩りの時代を乗り越えた魔女たちは{br}普通の人間の姿をし、現世に身を{br}隠している可能性が極めて高い。",
-   "en": "",
+   "en": "Witches who survived the age of witch hunts{br}very likely took on ordinary human form and are{br}hiding in our world.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_008:0203",
    "jp": "だとしたら、私たちが生きている{br}この世界に本物の魔女が{br}存在してるのかもしれない。",
-   "en": "",
+   "en": "If so, real witches may exist in this very world{br}we live in.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_008:025A",
    "jp": "この可能性は私の知的好奇心を{br}くすぐる大きな原動力になる。{br}早速街中を調査しに行ってみよう！",
-   "en": "",
+   "en": "This possibility is a great driving force that{br}tickles my intellectual curiosity. I shall go{br}investigate the town at once!",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_008:02BB",
    "jp": "秘技、黒板消し二刀流。",
-   "en": "",
+   "en": "Secret technique: Dual-Wielding Erasers.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_008:02E7",
    "jp": "ちょっと！{br}なに私の貴重なレポート{br}無断で消してるのよ！",
-   "en": "",
+   "en": "Hey! What do you think you're doing, erasing my{br}precious report without permission?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_008:0324",
    "jp": "どう考えてもまほと出会った{br}あとで書いたやつだろこれ！",
-   "en": "",
+   "en": "You obviously wrote this after we met Maho!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_008:035F",
    "jp": "だいたいこういう秘密事項を{br}堂々と公共器物に書き込むな！",
-   "en": "",
+   "en": "And quit writing secret stuff like this out in the{br}open on public property!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_008:03A2",
    "jp": "ぐっ……、仕方ないわ。{br}今回は見逃してあげる。",
-   "en": "",
+   "en": "Ngh...... Fine. I'll let it slide this time.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_008:03D5",
    "jp": "いや、今後も書くなって。",
-   "en": "",
+   "en": "No, don't write it from now on, either.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_008:0400",
@@ -158,74 +158,74 @@
   {
    "id": "Chapter05/00/07_2_008:044B",
    "jp": "（ここをこうして…こう描いて…）",
-   "en": "",
+   "en": "(Like this here... then draw it like this...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_008:0476",
    "jp": "（よし、可愛くできたな）",
-   "en": "",
+   "en": "(Good. That came out cute.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_008:0497",
    "jp": "あやめ、何してんだ？",
-   "en": "",
+   "en": "Ayame, what are you doing?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_008:0509",
    "jp": "何か用か？",
-   "en": "",
+   "en": "Do you need something?",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_008:0518",
    "jp": "今なにか消さなかったか？",
-   "en": "",
+   "en": "Did you just erase something?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_008:053B",
    "jp": "気のせいだろう。",
-   "en": "",
+   "en": "You must be imagining things.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_008:055A",
    "jp": "そ、そうか…。",
-   "en": "",
+   "en": "O-Oh, okay...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_008:057E",
    "jp": "（今は人目につくから止めておこう…）",
-   "en": "",
+   "en": "(Too many eyes around right now. I shall hold{br}off...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

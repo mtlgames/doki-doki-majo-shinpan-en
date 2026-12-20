@@ -5,38 +5,38 @@
   {
    "id": "Chapter05/23/01_3_002:000F",
    "jp": "床にはカーペットが敷かれている。",
-   "en": "",
+   "en": "The floor is carpeted.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/23/01_3_002:0034",
    "jp": "おそらく歩いても音が{br}立たないようにするためだろう。{br}さすがは図書室だ。",
-   "en": "",
+   "en": "Probably so your footsteps don't make noise.{br}That's a library for you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/23/01_3_002:0085",
    "jp": "この学園でカーペット張りの{br}床は図書室と校長室ぐらいな{br}もんだろう。",
-   "en": "",
+   "en": "The only carpeted floors in this school are{br}probably the library and the principal's office.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/23/01_3_002:00CE",
    "jp": "この床で思いっきり{br}大の字になって寝てみたい。",
-   "en": "",
+   "en": "I'd love to sprawl out spread-eagle on this floor{br}and take a nap.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

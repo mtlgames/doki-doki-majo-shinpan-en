@@ -5,20 +5,20 @@
   {
    "id": "Chapter06/00/03_0_021:0005",
    "jp": "逆パンダが{br}クラスプレートに座っている。",
-   "en": "",
+   "en": "A Reverse Panda is sitting on the classroom{br}nameplate.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/03_0_021:0032",
    "jp": "…どうやって登ったんだ？",
-   "en": "",
+   "en": "...How'd it even get up there?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

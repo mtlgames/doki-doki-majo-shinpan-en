@@ -5,11 +5,11 @@
   {
    "id": "Chapter05/24/01_3_008:000D",
    "jp": "窓から差す日差しは今日も強い。",
-   "en": "",
+   "en": "The sunlight through the window is strong again{br}today.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/24/01_3_008:0034",
@@ -23,20 +23,20 @@
   {
    "id": "Chapter05/24/01_3_008:0041",
    "jp": "よく見るとカーテンの{br}下の方に赤い液体が…！",
-   "en": "",
+   "en": "Looking closely, there's red liquid near the{br}bottom of the curtain...!",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/24/01_3_008:0072",
    "jp": "い、いったい何が…！？",
-   "en": "",
+   "en": "Wh-What on earth...?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

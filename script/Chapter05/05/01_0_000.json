@@ -5,29 +5,29 @@
   {
    "id": "Chapter05/05/01_0_000:0014",
    "jp": "グラウンドに行くと{br}朝練をしている{br}運動部員たちと、",
-   "en": "",
+   "en": "When I go out to the field, there are sports{br}club members doing morning practice,",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/01_0_000:004D",
    "jp": "大会に向けて励んでいる{br}その部員たちに声援を送っている{br}チアリーディング部がいた。",
-   "en": "",
+   "en": "and the cheerleading squad, cheering on those{br}club members as they train for their{br}tournaments.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/01_0_000:00B1",
    "jp": "この勢いで県大会突破も{br}頑張ってください！",
-   "en": "",
+   "en": "Keep up this momentum and make it through the{br}prefectural tournament!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/01_0_000:00E6",
@@ -41,56 +41,56 @@
   {
    "id": "Chapter05/05/01_0_000:010B",
    "jp": "まほのヤツ、朝から頑張ってるな。",
-   "en": "",
+   "en": "Maho's really giving it her all this early in the{br}morning.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/01_0_000:0141",
    "jp": "なんですか？{br}朝練中のまほさんに{br}萌え萌えですか？",
-   "en": "",
+   "en": "What's this? Getting all hot and bothered over{br}Maho-san at morning practice?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/01_0_000:0178",
    "jp": "はいはい、それはお前だろ？",
-   "en": "",
+   "en": "Yeah, yeah. That'd be you, wouldn't it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/01_0_000:019D",
    "jp": "失礼なのです！{br}それじゃルル様がまるで{br}オヤジみたいに{icon1}{icon0}{icon0}{icon0}{icon0}",
-   "en": "",
+   "en": "How rude! That makes Lulu-sama sound just like{br}some dirty old man{icon1}{icon0}{icon0}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/01_0_000:01E2",
    "jp": "オヤジだろ！",
-   "en": "",
+   "en": "You ARE a dirty old man!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/01_0_000:01F3",
    "jp": "ったく…。{br}ほら、朝練の邪魔になるから行くぞ？",
-   "en": "",
+   "en": "Sheesh... C'mon, we'll get in the way of their{br}practice. Let's go.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,38 +5,38 @@
   {
    "id": "Chapter05/28/01_3_003:000D",
    "jp": "壁に顔のようなシミがある。",
-   "en": "",
+   "en": "There's a stain on the wall that looks like{br}a face.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/28/01_3_003:002C",
    "jp": "ここの階段…。{br}本気で呪われてるんじゃねぇのか？",
-   "en": "",
+   "en": "These stairs... are they seriously cursed or{br}something?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/28/01_3_003:0065",
    "jp": "壁にはいくつか{br}シミのようなあとがある。",
-   "en": "",
+   "en": "There are a few stain-like marks on the wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/28/01_3_003:0092",
    "jp": "塗り直さねぇのかなここ。",
-   "en": "",
+   "en": "Don't they ever repaint this place?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

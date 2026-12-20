@@ -5,20 +5,20 @@
   {
    "id": "Chapter05/10/01_0_003:000E",
    "jp": "くつ箱に書かれている{br}名札を見てみる。",
-   "en": "",
+   "en": "I look at the name tags written on the shoe{br}lockers.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/10/01_0_003:0039",
    "jp": "『{color2}轟欄　炎炮{color1}』",
-   "en": "",
+   "en": "\"{color2}Goran Enpo{color1}\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/10/01_0_003:0050",
@@ -32,65 +32,65 @@
   {
    "id": "Chapter05/10/01_0_003:005F",
    "jp": "…いや、深くは触れないで置こう…。",
-   "en": "",
+   "en": "...No, better not dig too deep into that one...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/10/01_0_003:008A",
    "jp": "くつ箱に書かれている{br}名札を見てみる。",
-   "en": "",
+   "en": "I look at the name tags written on the shoe{br}lockers.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/10/01_0_003:00B5",
    "jp": "『ビーフシチュー』",
-   "en": "",
+   "en": "\"Beef Stew\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/10/01_0_003:00CC",
    "jp": "名前なのかよこれ！？",
-   "en": "",
+   "en": "That's a NAME?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/10/01_0_003:00E9",
    "jp": "くつ箱に書かれている{br}名札を見てみる。",
-   "en": "",
+   "en": "I look at the name tags written on the shoe{br}lockers.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/10/01_0_003:0114",
    "jp": "『メアリー・アドワード』",
-   "en": "",
+   "en": "\"Mary Adward\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/10/01_0_003:0131",
    "jp": "うちの学園に外国人の{br}生徒なんかいたっけか？",
-   "en": "",
+   "en": "Do we even have any foreign students at our{br}school?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -14,56 +14,56 @@
   {
    "id": "Chapter05/08/01_0_005:0025",
    "jp": "今の時間帯は確か連絡事項とかの{br}プリントが貼ってあるはずだ。",
-   "en": "",
+   "en": "Around this time, there should be some{br}printouts with announcements and stuff{br}pinned up.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/08/01_0_005:006A",
    "jp": "見ると体育祭の連絡事項の{br}プリントが貼られてある。",
-   "en": "",
+   "en": "Looking, I see a printout of announcements for{br}the sports festival.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/08/01_0_005:00A1",
    "jp": "今年の体育祭はなんの種目が{br}あるんだろうな…。",
-   "en": "",
+   "en": "I wonder what events they'll have at the sports{br}festival this year...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/08/01_0_005:00D4",
    "jp": "いや、サボるけれどな？",
-   "en": "",
+   "en": "Not that I won't skip it, mind you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/08/01_0_005:00F3",
    "jp": "印刷なのか、文字がまったく{br}かすれて読めないプリントが{br}貼られている。",
-   "en": "",
+   "en": "There's a printout pinned up whose letters are{br}so faded from bad printing that it's totally{br}unreadable.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/08/01_0_005:013E",
    "jp": "こんな読めねぇプリント貼るなよ…。",
-   "en": "",
+   "en": "Don't pin up printouts nobody can read...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

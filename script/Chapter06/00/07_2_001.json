@@ -5,193 +5,193 @@
   {
    "id": "Chapter06/00/07_2_001:0016",
    "jp": "おおっ！！　シモベよ！{br}あの建物の中から{br}衣擦れの音がしますよ！！",
-   "en": "",
+   "en": "Oooh!! Minion! Lulu-sama hears the rustle of{br}clothes coming from inside that building!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/07_2_001:005D",
    "jp": "ああ。あやめが着替えてんだろ？",
-   "en": "",
+   "en": "Yeah. Ayame's probably getting changed, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/07_2_001:008A",
    "jp": "いひひひひ。{br}これはもう覗くしかありませんねぇ？{br}シモベよ、行きますよ。",
-   "en": "",
+   "en": "Heh-heh-heh-heh. Now there's no choice but to{br}take a peek, is there? Come, minion, let's go.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/07_2_001:00D7",
    "jp": "はぁ？　何で{br}オレが行かなきゃならないんだよ？",
-   "en": "",
+   "en": "Huh? Why do I have to go?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/07_2_001:010A",
    "jp": "ちょい悪といったら覗き！{br}悪事を働いてちょい悪を磨くのです！",
-   "en": "",
+   "en": "When you think mild delinquent, you think{br}peeping! Polish your mild delinquency by doing{br}bad deeds!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/07_2_001:014D",
    "jp": "そうだな！！",
-   "en": "",
+   "en": "You're right!!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter06/00/07_2_001:015A",
    "jp": "いやいやいや…",
-   "en": "",
+   "en": "No, no, no...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter06/00/07_2_001:016D",
    "jp": "そうだな！！{br}ちょい悪は覗きくらいしないとな！",
-   "en": "",
+   "en": "You're right!! A mild delinquent's gotta do at{br}least a little peeping!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/07_2_001:01A6",
    "jp": "さすがは我がシモベ！{br}物分りがいいですね。",
-   "en": "",
+   "en": "That's my minion! You catch on quick.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/07_2_001:01D5",
    "jp": "それでは{br}ドアをそーっと開けるですよー。",
-   "en": "",
+   "en": "Now then, open the door reeeal quietly~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/07_2_001:020C",
    "jp": "そーっと、そーっと{icon1}{icon0}",
-   "en": "",
+   "en": "Quietly, quietly{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/07_2_001:022E",
    "jp": "っな！？",
-   "en": "",
+   "en": "Wha--?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/07_2_001:0245",
    "jp": "な、なにをしている！？",
-   "en": "",
+   "en": "Wh-what are you doing?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/07_2_001:0260",
    "jp": "違う！{br}ルルの覗きを止めようと{icon1}{icon0}",
-   "en": "",
+   "en": "It's not what it looks like! I was trying to stop{br}Lulu from peeping{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/07_2_001:0287",
    "jp": "あの天使ならいないぞ！",
-   "en": "",
+   "en": "That angel is not here!",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/07_2_001:02A2",
    "jp": "あっ、くそ。{br}消えやがったな…。{br}あやめ、誤解なんだ！",
-   "en": "",
+   "en": "Ah, dammit. She vanished on me... Ayame, it's a{br}misunderstanding!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/07_2_001:02E3",
    "jp": "問答無用！！",
-   "en": "",
+   "en": "No excuses!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/07_2_001:0320",
    "jp": "{icon1}{icon2}あれ？　ここどこだ？{br}一度来たことあるような…。",
-   "en": "",
+   "en": "{icon1}{icon2}Huh? Where am I? I feel like I've been here{br}before...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/07_2_001:0366",
    "jp": "なにしてるですかシモベよー！",
-   "en": "",
+   "en": "What are you doing, minion~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/07_2_001:0387",
    "jp": "ルル！？　お前さっきはよくも{icon1}{icon0}",
-   "en": "",
+   "en": "Lulu?! You've got some nerve after what you did{br}back there{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/07_2_001:03B2",
    "jp": "ほら、帰りますよー。",
-   "en": "",
+   "en": "C'mon, we're going back~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/07_2_001:03CB",
@@ -214,83 +214,83 @@
   {
    "id": "Chapter06/00/07_2_001:0415",
    "jp": "だ、大丈夫か？",
-   "en": "",
+   "en": "A-are you all right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/07_2_001:0428",
    "jp": "ああ、何とか…。",
-   "en": "",
+   "en": "Yeah, somehow...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/07_2_001:0443",
    "jp": "すまん、やりすぎた。",
-   "en": "",
+   "en": "Forgive me. I went too far.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/07_2_001:045C",
    "jp": "（…何か夢を見ていたような…）",
-   "en": "",
+   "en": "(...Feels like I was having some kind of dream...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/07_2_001:047F",
    "jp": "まあいいや、行こうぜあやめ。",
-   "en": "",
+   "en": "Whatever. Let's go, Ayame.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/07_2_001:04A0",
    "jp": "う、うむ。",
-   "en": "",
+   "en": "Y-yes.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/07_2_001:04B3",
    "jp": "いやいやいや、{br}それはもうちょい悪じゃねえよ。",
-   "en": "",
+   "en": "No, no, no, that's way past \"mild\" delinquent.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/07_2_001:04EC",
    "jp": "仕方ないですねー。{br}では、ルル様ひとりで行くですよ。",
-   "en": "",
+   "en": "Oh, fine~. Then Lulu-sama will just go by{br}herself.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/07_2_001:054F",
    "jp": "待たせたな。",
-   "en": "",
+   "en": "Sorry to keep you waiting.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/07_2_001:0560",
@@ -304,11 +304,11 @@
   {
    "id": "Chapter06/00/07_2_001:056F",
    "jp": "では行こうか。",
-   "en": "",
+   "en": "Shall we go, then?",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

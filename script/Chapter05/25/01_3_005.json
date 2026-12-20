@@ -5,38 +5,38 @@
   {
    "id": "Chapter05/25/01_3_005:000D",
    "jp": "食堂の蛍光灯だ。",
-   "en": "",
+   "en": "It's the cafeteria's fluorescent lights.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/25/01_3_005:0022",
    "jp": "光は強すぎず、{br}やんわりとした光を放っている。",
-   "en": "",
+   "en": "They're not too bright; they give off a{br}soft glow.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/25/01_3_005:0059",
    "jp": "一番向こうの蛍光灯が{br}切れかかっている。",
-   "en": "",
+   "en": "The farthest light is about to burn out.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/25/01_3_005:0086",
    "jp": "チカチカしていて少し気になるな…。",
-   "en": "",
+   "en": "It keeps flickering. Kinda bugs me...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

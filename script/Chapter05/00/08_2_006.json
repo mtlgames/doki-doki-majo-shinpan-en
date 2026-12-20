@@ -5,38 +5,38 @@
   {
    "id": "Chapter05/00/08_2_006:000D",
    "jp": "木製のしきりがある。",
-   "en": "",
+   "en": "There's a wooden partition.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/08_2_006:0026",
    "jp": "特に気になるものじゃない。",
-   "en": "",
+   "en": "Nothing special about it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/08_2_006:0049",
    "jp": "そういえば、この木製の仕切りは{br}どこで作られたんだろう。",
-   "en": "",
+   "en": "Now that I think about it, I wonder where this{br}wooden partition was made.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/08_2_006:0086",
    "jp": "たぶん日本だと思うけれど…。",
-   "en": "",
+   "en": "Probably Japan, I'd guess...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/08_2_006:00A7",
@@ -50,11 +50,11 @@
   {
    "id": "Chapter05/00/08_2_006:00B6",
    "jp": "仕切りを見ると製造元が{br}彫られていた。",
-   "en": "",
+   "en": "Looking at the partition, I saw the maker's name{br}carved into it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/08_2_006:00E1",
@@ -68,20 +68,20 @@
   {
    "id": "Chapter05/00/08_2_006:0102",
    "jp": "ど、どういうことだ！？",
-   "en": "",
+   "en": "Wh-What's that supposed to mean?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/08_2_006:011D",
    "jp": "お手製…なのだろうか。",
-   "en": "",
+   "en": "Homemade... I guess?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

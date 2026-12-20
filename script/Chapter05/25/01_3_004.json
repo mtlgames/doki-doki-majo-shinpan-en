@@ -5,29 +5,29 @@
   {
    "id": "Chapter05/25/01_3_004:000D",
    "jp": "食堂の壁は曲線を描いていて{br}何となく落ち着く。",
-   "en": "",
+   "en": "The cafeteria walls curve, which is somehow{br}soothing.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/25/01_3_004:0044",
    "jp": "壁に小さなラクガキが{br}刻まれている。",
-   "en": "",
+   "en": "There's a small doodle carved into the wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/25/01_3_004:006D",
    "jp": "犯人はあいつなんだろうな…。",
-   "en": "",
+   "en": "I bet I know who did it...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

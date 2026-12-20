@@ -5,65 +5,65 @@
   {
    "id": "Chapter06/00/11_2_001:002B",
    "jp": "あ、下に階段が…！？",
-   "en": "",
+   "en": "Oh, there are stairs going down...?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/11_2_001:005B",
    "jp": "地下室ですか…。多分、{br}聖夜先生もこの先にいるんでしょうね。",
-   "en": "",
+   "en": "A basement... Seiya-sensei is probably down{br}there too, I bet.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/11_2_001:00B7",
    "jp": "ようやく、雰囲気出て来たじゃない！？",
-   "en": "",
+   "en": "Now THIS is finally getting atmospheric!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/11_2_001:00F7",
    "jp": "…しかし、うかつに進んでも良いのか？{br}…ワナの可能性もある。",
-   "en": "",
+   "en": "...But is it wise to go in carelessly? ...It may be{br}a trap.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/11_2_001:014F",
    "jp": "…なら水でも流し込めっての…。",
-   "en": "",
+   "en": "...Then just flood it with water...",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/11_2_001:018D",
    "jp": "まるでＲＰＧのダンジョンなのです。{br}れんげどんが攻略するまで、{br}水攻めはいかんのですよ！",
-   "en": "",
+   "en": "It's just like an RPG dungeon. No flooding it{br}until Renge-don has cleared it!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/11_2_001:01F4",
    "jp": "悩んでても始まらねえしな…。{br}ほら、メリーも怖いこと言ってないで{br}先に進もうぜ？",
-   "en": "",
+   "en": "Worrying won't get us anywhere... C'mon, Merry,{br}quit saying scary stuff and let's keep going.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

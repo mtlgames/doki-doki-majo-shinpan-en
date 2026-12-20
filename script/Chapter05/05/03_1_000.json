@@ -5,20 +5,20 @@
   {
    "id": "Chapter05/05/03_1_000:0019",
    "jp": "ふぁぁぁあ…。",
-   "en": "",
+   "en": "*Yaaawn*...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/03_1_000:0039",
    "jp": "いやーいい天気ですねー。",
-   "en": "",
+   "en": "My, what lovely weather~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/03_1_000:0056",
@@ -32,11 +32,11 @@
   {
    "id": "Chapter05/05/03_1_000:006D",
    "jp": "世界征服するには{br}もってこいの天気ですよー。",
-   "en": "",
+   "en": "Perfect weather for conquering the world, you{br}know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/03_1_000:009E",
@@ -50,110 +50,110 @@
   {
    "id": "Chapter05/05/03_1_000:00B3",
    "jp": "ん？　あれはまほ…？",
-   "en": "",
+   "en": "Hm? Is that Maho...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/03_1_000:00EC",
    "jp": "まほさんですねぇ。{br}いやー上からの眺めも{br}悪くはないですねーぐへへ。",
-   "en": "",
+   "en": "It's Maho-san, all right~. My, the view from up{br}here isn't half bad either~, guhehehe.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/03_1_000:0135",
    "jp": "骨のずいまでオヤジだな、お前…。",
-   "en": "",
+   "en": "You're a dirty old man down to the bone...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/03_1_000:015A",
    "jp": "それにしても、{br}まほのやつ何してんだ？{br}チアリーディングの練習か？",
-   "en": "",
+   "en": "Anyway, what's Maho doing? Cheerleading{br}practice?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/03_1_000:01A1",
    "jp": "そうみたいですねー。{br}どうやら、振り付けの確認を{br}しているみたいなのですよ。",
-   "en": "",
+   "en": "Looks like it~. Seems she's going over her{br}choreography, you know.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/03_1_000:0212",
    "jp": "そういえばまほのヤツ…{br}このごろ忙しそうだけれど、{br}猫にはかまってやれてるのか…？",
-   "en": "",
+   "en": "Come to think of it, Maho's been pretty busy{br}lately... Has she had time to look after the{br}cats...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/03_1_000:026F",
    "jp": "ふふふ、それならこの前、{br}ルル様がエサをやってやったですよ。",
-   "en": "",
+   "en": "Fufufu, as for that, Lulu-sama fed them the{br}other day, you know.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/03_1_000:02B0",
    "jp": "へぇ、珍しいことするな。",
-   "en": "",
+   "en": "Huh, that's not like you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/03_1_000:02D3",
    "jp": "珍しいとは失礼ですね！{br}ルル様だってやる時はやるんですよ？",
-   "en": "",
+   "en": "\"Not like me\" is rude! When Lulu-sama puts her{br}mind to something, she gets it done, you know?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/03_1_000:0312",
    "jp": "じゃあ、いつもそうしてくれ…。",
-   "en": "",
+   "en": "Then do it all the time...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/03_1_000:033B",
    "jp": "気が向いたら{br}やってやらなくもないのですよー。",
-   "en": "",
+   "en": "If Lulu-sama is in the mood, she might just deign{br}to, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/03_1_000:036E",
    "jp": "相変わらずえらそうだ…。",
-   "en": "",
+   "en": "Bossy as ever...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

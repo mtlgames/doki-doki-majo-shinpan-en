@@ -5,29 +5,29 @@
   {
    "id": "Chapter05/21/01_3_005:000D",
    "jp": "２階の廊下も全く声や音がしない。",
-   "en": "",
+   "en": "The 2nd-floor hallway is totally silent too.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/21/01_3_005:0032",
    "jp": "何かここまで静かだと不気味だな…。",
-   "en": "",
+   "en": "It's kinda creepy when it's this quiet...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/21/01_3_005:005D",
    "jp": "２階を見てみるが、誰もいない。",
-   "en": "",
+   "en": "I look around the 2nd floor, but no one's here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

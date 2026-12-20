@@ -5,56 +5,56 @@
   {
    "id": "Chapter05/00/11_2_001:000E",
    "jp": "どこでも見かける建物だ。",
-   "en": "",
+   "en": "A building you'd see anywhere.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/11_2_001:002B",
    "jp": "気になることは特にない。",
-   "en": "",
+   "en": "Nothing in particular catches my eye.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/11_2_001:004C",
    "jp": "何の店だか分からない{br}建物が見える。",
-   "en": "",
+   "en": "I can see a building, but I can't tell what kind of{br}shop it is.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/11_2_001:0075",
    "jp": "この建物中には{br}一度も入ったことがない。",
-   "en": "",
+   "en": "I've never once been inside this building.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/11_2_001:00A6",
    "jp": "中から音楽が聴こえてくる。",
-   "en": "",
+   "en": "I can hear music coming from inside.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/11_2_001:00C5",
    "jp": "ミュージックショップ{br}なのだろうか？",
-   "en": "",
+   "en": "Maybe it's a music shop?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

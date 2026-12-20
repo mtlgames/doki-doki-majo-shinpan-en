@@ -14,38 +14,38 @@
   {
    "id": "Chapter05/08/03_1_004:0020",
    "jp": "今は昼休みなので廊下には{br}けっこう人がいる。",
-   "en": "",
+   "en": "It's lunch break, so there are quite a few people{br}in the hallway.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/08/03_1_004:0055",
    "jp": "廊下はピカピカに光っている。",
-   "en": "",
+   "en": "The hallway is sparkling clean.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/08/03_1_004:0076",
    "jp": "掃除が行き届いていていいことだ。",
-   "en": "",
+   "en": "Good to see the cleaning's so thorough.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/08/03_1_004:009B",
    "jp": "オレは掃除してないけどな？",
-   "en": "",
+   "en": "Not that I did any of it, mind you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

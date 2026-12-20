@@ -14,7 +14,7 @@
   {
    "id": "Chapter04/03/02_1_001:005B",
    "jp": "『購買部からのお知らせアル』",
-   "en": "\"A Notice from the School Store, aru\"",
+   "en": "\"Big Announcement from the School Store!\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
@@ -23,7 +23,7 @@
   {
    "id": "Chapter04/03/02_1_001:007C",
    "jp": "今、購買部では{color2}牛乳パン{color1}を買うと{br}ポイントシールがついてくるネ。{br}そのポイントシールを集めると{icon1}{icon0}",
-   "en": "Right now at School Store, when you buy {color2}Milk{br}Bread{color1}, you get a point sticker, aru. Collect{br}those point stickers and{icon1}{icon0}",
+   "en": "Right now at the School Store, every {color2}Milk Bread{color1}{br}comes with a point sticker! Collect enough of{br}those stickers, and{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
@@ -32,7 +32,7 @@
   {
    "id": "Chapter04/03/02_1_001:00E5",
    "jp": "な、な、なんとスペシャルなものを{br}プレゼントするネ！{br}詳細は購買部までくるネ！！",
-   "en": "We give you, gasp, something very special as{br}present, aru! For details, come to School{br}Store, aru!!",
+   "en": "Believe it or not, you'll score a super-special{br}prize! Step right up to the School Store for{br}details!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "",

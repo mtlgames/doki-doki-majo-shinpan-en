@@ -5,11 +5,11 @@
   {
    "id": "Chapter05/31/01_3_003:0025",
    "jp": "壁を叩いてみる。",
-   "en": "",
+   "en": "I knock on the wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/31/01_3_003:003A",
@@ -23,20 +23,20 @@
   {
    "id": "Chapter05/31/01_3_003:004D",
    "jp": "別に何ともない。",
-   "en": "",
+   "en": "Nothing special happens.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/31/01_3_003:0069",
    "jp": "もう一度壁を叩いてみる。",
-   "en": "",
+   "en": "I knock on the wall again.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/31/01_3_003:0086",
@@ -50,20 +50,20 @@
   {
    "id": "Chapter05/31/01_3_003:00A0",
    "jp": "…どっからか電話のコールが…。",
-   "en": "",
+   "en": "...A phone's ringing somewhere...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/31/01_3_003:00DA",
    "jp": "壁は壁であって壁以外の何物でもない。",
-   "en": "",
+   "en": "A wall is a wall and nothing but a wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,74 +5,74 @@
   {
    "id": "Chapter05/29/01_3_002:000D",
    "jp": "天井には色々なものが{br}突き刺さっている。",
-   "en": "",
+   "en": "All sorts of things are stuck in the ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/29/01_3_002:003A",
    "jp": "例えば、竹刀とかバドミントン{br}ラケットとか剣とか槍とか。",
-   "en": "",
+   "en": "Like bamboo swords, badminton rackets, swords{br}and spears.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/29/01_3_002:0077",
    "jp": "何でそんなもんがあんだよ…。",
-   "en": "",
+   "en": "Why is that stuff even up there...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/29/01_3_002:009C",
    "jp": "それにしても体育館の{br}天井はやたらと高い。",
-   "en": "",
+   "en": "Still, the gym ceiling is ridiculously high.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/29/01_3_002:00CB",
    "jp": "ボールを投げて届く距離なのだろうか。{br}少し試してみる。",
-   "en": "",
+   "en": "Could a thrown ball even reach it? I give it{br}a try.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/29/01_3_002:010A",
    "jp": "ライトニングシューッツ！！",
-   "en": "",
+   "en": "Lightning Shoooot!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/29/01_3_002:012D",
    "jp": "バスケットボールはあと少しで{br}天井に届きそうで届かない。",
-   "en": "",
+   "en": "The basketball comes so close to the ceiling,{br}but doesn't quite make it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/29/01_3_002:016A",
    "jp": "惜しいな。",
-   "en": "",
+   "en": "So close.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

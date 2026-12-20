@@ -5,56 +5,56 @@
   {
    "id": "Chapter05/07/02_1_000:002A",
    "jp": "あっ、西村さん！！",
-   "en": "",
+   "en": "Ah, Nishimura-san!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:0045",
    "jp": "おう、ゆーま！{br}…って、どうしたんだ{br}そのお菓子の群れは！？",
-   "en": "",
+   "en": "Hey, Yuma! ...Whoa, what's with that mountain of{br}sweets?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:0090",
    "jp": "あ、クラスの子にもらったんです。",
-   "en": "",
+   "en": "Oh, some kids in my class gave them to me.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:00B5",
    "jp": "今日、調理実習があったそうで…{br}ボクは授業に出れなかったんですけど、{br}余分に作っておいてくれたみたいで…。",
-   "en": "",
+   "en": "They had cooking class today... I couldn't{br}attend, but it seems they made extra for me...",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:0124",
    "jp": "へぇー手作りか。{br}（ゆーまって男女問わず{br}　人気なんだよな…）",
-   "en": "",
+   "en": "Huh, homemade, huh? (Yuma's popular with guys{br}and girls alike...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:0171",
    "jp": "よかったら一緒に食べませんか？",
-   "en": "",
+   "en": "Would you like to share them with me?",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:0194",
@@ -68,167 +68,167 @@
   {
    "id": "Chapter05/07/02_1_000:01A8",
    "jp": "いいぜ！",
-   "en": "",
+   "en": "Sure thing!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter05/07/02_1_000:01B1",
    "jp": "ちょうど甘いものが…",
-   "en": "",
+   "en": "I was just craving sweets...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter05/07/02_1_000:01C6",
    "jp": "ちょっと…",
-   "en": "",
+   "en": "I'll pass...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter05/07/02_1_000:01D9",
    "jp": "いいぜ！　ちょうど食べたかったんだ。",
-   "en": "",
+   "en": "Sure thing! I was just in the mood for some.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:0208",
    "jp": "よかったです！{br}ボク一人じゃ食べきれなくて…。{br}ありがとうございます、西村さん！",
-   "en": "",
+   "en": "I'm so glad! I could never eat them all by{br}myself... Thank you, Nishimura-san!",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:0261",
    "jp": "ちょうど甘いものが欲しかったんだ。",
-   "en": "",
+   "en": "I was just craving something sweet.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:028E",
    "jp": "よかった。{br}ボク一人じゃ食べきれなくて…。{br}ありがとうございます、西村さん！",
-   "en": "",
+   "en": "That's a relief. I could never eat them all by{br}myself... Thank you, Nishimura-san!",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:02DF",
    "jp": "タイミングいいな、ゆーまは。",
-   "en": "",
+   "en": "Your timing's perfect, Yuma.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:0300",
    "jp": "えへへ、喜んでもらえて{br}ボクもうれしいです。",
-   "en": "",
+   "en": "Ehehe, I'm happy you're happy.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:0339",
    "jp": "今はちょっと腹がいっぱいでな…。",
-   "en": "",
+   "en": "I'm kinda stuffed right now...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:0364",
    "jp": "そうですか…。{br}じゃあ、ルルさんや{br}赤井さんにも聞いてみますね。",
-   "en": "",
+   "en": "I see... Then I'll go ask Lulu-san and{br}Akai-san too.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:03A9",
    "jp": "ああ、そうだな。{br}ルルのヤツなんか喜んで食べそうだぞ？",
-   "en": "",
+   "en": "Yeah, good idea. Lulu'd probably wolf them down{br}happily.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:03EA",
    "jp": "はい。{br}じゃあ西村さん、ボクはこれで。",
-   "en": "",
+   "en": "Okay. Well then, Nishimura-san, I'll be going.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:0426",
    "jp": "いや、むしろオレの方こそありがとな！",
-   "en": "",
+   "en": "Nah, if anything, I should be thanking you!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:0455",
    "jp": "いえ、そんな…。",
-   "en": "",
+   "en": "Oh, no, not at all...",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:046A",
    "jp": "じゃあ、ここじゃなんですし、{br}屋上にでもいきませんか？",
-   "en": "",
+   "en": "Well, this isn't really the place... Shall we go up{br}to the roof?",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:04A5",
    "jp": "そうだな。{br}いいんじゃないか？",
-   "en": "",
+   "en": "Sure. Sounds good to me.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:04FD",
    "jp": "西村さん、クレープなんですけど{br}バナナとイチゴどっちがいいですか？",
-   "en": "",
+   "en": "Nishimura-san, these are crepes. Which would{br}you like, banana or strawberry?",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:0544",
@@ -242,21 +242,21 @@
   {
    "id": "Chapter05/07/02_1_000:0558",
    "jp": "バナナ！",
-   "en": "",
+   "en": "Banana!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter05/07/02_1_000:0561",
    "jp": "イチゴ！",
-   "en": "",
+   "en": "Strawberry!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
@@ -272,119 +272,119 @@
   {
    "id": "Chapter05/07/02_1_000:0575",
    "jp": "オレはバナナ派だ！",
-   "en": "",
+   "en": "I'm a banana guy!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:0592",
    "jp": "バナナですね。{br}はい、どうぞ。",
-   "en": "",
+   "en": "Banana it is. Here you go.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:05B5",
    "jp": "へぇ、チョコバナナクレープか。{br}悪くないな。",
-   "en": "",
+   "en": "Ooh, a chocolate banana crepe. Not bad.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:05E6",
    "jp": "では、ボクはイチゴをいただきますね。",
-   "en": "",
+   "en": "Then I'll have the strawberry one.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:060F",
    "jp": "もぐもぐ…。",
-   "en": "",
+   "en": "*Munch, munch...*",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:0620",
    "jp": "もぐもぐ…。",
-   "en": "",
+   "en": "*Munch, munch...*",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:0635",
    "jp": "ゆーま、バナナも食べるか？",
-   "en": "",
+   "en": "Yuma, want some of my banana too?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:065E",
    "jp": "え？　いいんですか？",
-   "en": "",
+   "en": "Huh? Are you sure?",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:067B",
    "jp": "ああ。ほら…口あけろよ？",
-   "en": "",
+   "en": "Yeah. Here... open wide.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:0698",
    "jp": "もぐもぐ…。",
-   "en": "",
+   "en": "*Munch, munch...*",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:06A9",
    "jp": "どうだ？",
-   "en": "",
+   "en": "How is it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:06C0",
    "jp": "これもおいしいですね！",
-   "en": "",
+   "en": "This one's delicious too!",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:06DB",
    "jp": "じゃあ、ボクのイチゴもどうぞ！",
-   "en": "",
+   "en": "Then please have some of my strawberry!",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:0702",
@@ -398,128 +398,128 @@
   {
    "id": "Chapter05/07/02_1_000:070D",
    "jp": "もぐもぐ…。",
-   "en": "",
+   "en": "*Munch, munch...*",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:0722",
    "jp": "イチゴが食いたいな。",
-   "en": "",
+   "en": "I could go for strawberry.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:0741",
    "jp": "イチゴですね。{br}はい、どうぞ。",
-   "en": "",
+   "en": "Strawberry it is. Here you go.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:0764",
    "jp": "へぇ、イチゴカスタードクレープか。{br}悪くないな。",
-   "en": "",
+   "en": "Ooh, a strawberry custard crepe. Not bad.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:0799",
    "jp": "では、ボクはバナナをいただきますね。",
-   "en": "",
+   "en": "Then I'll have the banana one.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:07C2",
    "jp": "もぐもぐ…。",
-   "en": "",
+   "en": "*Munch, munch...*",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:07D3",
    "jp": "もぐもぐ…。",
-   "en": "",
+   "en": "*Munch, munch...*",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:07E8",
    "jp": "ゆーま、イチゴも食うか？",
-   "en": "",
+   "en": "Yuma, want some of my strawberry too?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:080F",
    "jp": "え？　いいんですか？",
-   "en": "",
+   "en": "Huh? Are you sure?",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:082C",
    "jp": "ああ。ほら…口あけろよ。",
-   "en": "",
+   "en": "Yeah. Here... open wide.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:0849",
    "jp": "もぐもぐ…。",
-   "en": "",
+   "en": "*Munch, munch...*",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:085A",
    "jp": "どうだ？",
-   "en": "",
+   "en": "How is it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:0871",
    "jp": "これもおいしいですね！",
-   "en": "",
+   "en": "This one's delicious too!",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:088C",
    "jp": "じゃあ、西村さん。{br}ボクのバナナもどうぞ。",
-   "en": "",
+   "en": "Then, Nishimura-san, please have some of my{br}banana.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:08BF",
@@ -533,29 +533,29 @@
   {
    "id": "Chapter05/07/02_1_000:08CA",
    "jp": "もぐもぐ…。{br}（これがゆーまのバナナ…）",
-   "en": "",
+   "en": "*Munch, munch...* (So this is Yuma's banana...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:08FB",
    "jp": "両方とも食べたいな…。",
-   "en": "",
+   "en": "I kinda want both...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:091C",
    "jp": "それじゃあ、半分こしましょう！",
-   "en": "",
+   "en": "Then let's split them half and half!",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:093F",
@@ -569,47 +569,47 @@
   {
    "id": "Chapter05/07/02_1_000:094E",
    "jp": "もぐもぐ…。",
-   "en": "",
+   "en": "*Munch, munch...*",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:095F",
    "jp": "もぐもぐ…。",
-   "en": "",
+   "en": "*Munch, munch...*",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:097C",
    "jp": "西村さん、お味はどうですか？",
-   "en": "",
+   "en": "Nishimura-san, how does it taste?",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:099D",
    "jp": "そうだな…悪くないぜ！{br}それに手作りのお菓子が食えるなんて{br}滅多にない機会だからな！",
-   "en": "",
+   "en": "Lemme see... Not bad at all! Besides, it's not{br}every day I get to eat homemade sweets!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:0A00",
    "jp": "それじゃあ、{br}今度はボクが作ってきましょうか？",
-   "en": "",
+   "en": "In that case, shall I make some for you{br}next time?",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:0A37",
@@ -623,56 +623,56 @@
   {
    "id": "Chapter05/07/02_1_000:0A40",
    "jp": "ボク、そういうのも{br}嫌いじゃないんですよ。",
-   "en": "",
+   "en": "I don't dislike that sort of thing, actually.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:0A6F",
    "jp": "いいのか？",
-   "en": "",
+   "en": "You sure?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:0A88",
    "jp": "はい！{br}西村さんのためなら！",
-   "en": "",
+   "en": "Yes! For you, Nishimura-san, anything!",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:0AA9",
    "jp": "ゆーま…。{br}それなら魔女探しが{br}終わってからでいいぜ？",
-   "en": "",
+   "en": "Yuma... In that case, it can wait till we're done{br}hunting witches.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:0AE4",
    "jp": "お前もなんだかんだで{br}忙しいだろうしな。",
-   "en": "",
+   "en": "You've got your hands full too, one way or{br}another.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:0B15",
    "jp": "わかりました。{br}じゃあ、期待して待っててくださいね！",
-   "en": "",
+   "en": "Understood. Then look forward to it, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:0B52",

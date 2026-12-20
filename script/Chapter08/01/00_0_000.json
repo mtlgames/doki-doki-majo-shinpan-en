@@ -312,11 +312,11 @@
   {
    "id": "Chapter08/01/00_0_000:04E7",
    "jp": "図書室",
-   "en": "",
+   "en": "The library",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
@@ -341,11 +341,11 @@
   {
    "id": "Chapter08/01/00_0_000:051B",
    "jp": "体育倉庫",
-   "en": "",
+   "en": "Gym storehouse",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {

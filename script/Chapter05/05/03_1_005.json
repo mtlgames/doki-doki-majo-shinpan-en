@@ -5,74 +5,74 @@
   {
    "id": "Chapter05/05/03_1_005:000C",
    "jp": "向こうの屋上から{br}雄たけびが聞こえてくる。",
-   "en": "",
+   "en": "I can hear a war cry coming from the other roof.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/03_1_005:003B",
    "jp": "いったい向こうで誰が何を{br}やっているのだろうか。",
-   "en": "",
+   "en": "Who on earth is over there, and what are they{br}doing?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/03_1_005:0074",
    "jp": "向こうの屋上から{br}プールに落ちた音と水しぶきが{br}あがっている。",
-   "en": "",
+   "en": "From the other roof comes the sound of{br}something falling into the pool, and a big splash.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/03_1_005:00B7",
    "jp": "誰か落ちたのだろうか？",
-   "en": "",
+   "en": "Did somebody fall in?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/03_1_005:00D6",
    "jp": "向こうの屋上に耳をすませてみる。",
-   "en": "",
+   "en": "I strain my ears toward the other roof.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/03_1_005:00FB",
    "jp": "フィーシュ！！",
-   "en": "",
+   "en": "Fiiiish on!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "声",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/03_1_005:010E",
    "jp": "って誰だ！！{br}ワニなんか放流したのは！？{br}うわぁ、うわぁ、うわああぁー！！",
-   "en": "",
+   "en": "Wait, who the hell let an alligator loose in{br}here?! Whoa, whoa, whoaaaaa!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "声",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/03_1_005:015D",
    "jp": "（な、何が起こったんだ！？）",
-   "en": "",
+   "en": "(Wh-What the heck just happened?!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

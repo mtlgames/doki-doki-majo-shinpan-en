@@ -14,38 +14,38 @@
   {
    "id": "Chapter05/05/03_1_002:0051",
    "jp": "一部のフェンスに拳一つ分ほど{br}ほつれているところがある。",
-   "en": "",
+   "en": "Part of the fence has come loose, leaving a gap{br}about the size of a fist.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/03_1_002:008E",
    "jp": "これ、広がったら穴開いて{br}危ないんじゃねぇのか？",
-   "en": "",
+   "en": "If that gets any bigger it'll turn into a hole.{br}Isn't that dangerous?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/03_1_002:00C7",
    "jp": "フェンスの隙間から{br}涼しい風が流れ込んでくる。",
-   "en": "",
+   "en": "A cool breeze flows in through the gap in the{br}fence.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/03_1_002:00FA",
    "jp": "気持ちいい風だな…。{br}このまま寝ちまおうかな？",
-   "en": "",
+   "en": "Nice breeze... Maybe I'll just nod off right here?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,38 +5,38 @@
   {
    "id": "Chapter05/00/08_2_002:0016",
    "jp": "テーブルの上には{br}メニューが置いてある。",
-   "en": "",
+   "en": "There's a menu on the table.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/08_2_002:0043",
    "jp": "そういえば、{br}『おかえりなさいまセット』以外{br}何があるんだ？",
-   "en": "",
+   "en": "Come to think of it, what else do they have{br}besides the \"Welcome-Home-Master Set\"?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/08_2_002:0088",
    "jp": "ピンク色のテーブルと{br}木製の椅子が置かれている。",
-   "en": "",
+   "en": "A pink table and wooden chairs.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/08_2_002:00BD",
    "jp": "店とは合っているが、{br}何とも落ち着かない。",
-   "en": "",
+   "en": "They suit the place, but I just can't relax.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

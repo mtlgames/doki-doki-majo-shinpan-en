@@ -5,20 +5,20 @@
   {
    "id": "Chapter05/10/02_4_000:000E",
    "jp": "そういえばなにか{br}忘れてる気がするけれど{icon1}{icon0}",
-   "en": "",
+   "en": "Come to think of it, I feel like I'm forgetting{br}something{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/10/02_4_000:003F",
    "jp": "まぁいいか。{br}忘れてるくらいだから{br}重要なことじゃねぇよな。",
-   "en": "",
+   "en": "Oh well. If I forgot it, it can't have been that{br}important.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

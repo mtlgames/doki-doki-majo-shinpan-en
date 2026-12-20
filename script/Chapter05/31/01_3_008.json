@@ -5,11 +5,11 @@
   {
    "id": "Chapter05/31/01_3_008:0025",
    "jp": "準備室の扉を叩いてみる。",
-   "en": "",
+   "en": "I knock on the prep room door.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/31/01_3_008:0042",
@@ -23,20 +23,20 @@
   {
    "id": "Chapter05/31/01_3_008:0055",
    "jp": "別に何ともない。",
-   "en": "",
+   "en": "Nothing special happens.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/31/01_3_008:0071",
    "jp": "もう一度扉を叩いてみる。",
-   "en": "",
+   "en": "I knock on the door again.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/31/01_3_008:008E",
@@ -50,11 +50,11 @@
   {
    "id": "Chapter05/31/01_3_008:00A1",
    "jp": "入ってま～す♪",
-   "en": "",
+   "en": "Occupie~d♪",
    "max": 127,
    "box": "dialogue",
    "speaker": "声",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/31/01_3_008:00B4",
@@ -68,20 +68,20 @@
   {
    "id": "Chapter05/31/01_3_008:00DA",
    "jp": "音楽準備室の扉がある。",
-   "en": "",
+   "en": "There's the door to the music prep room.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/31/01_3_008:00F5",
    "jp": "タンバリンやカスタネット、{br}ハーモニカなどあの中には{br}色々な楽器が置かれていた。",
-   "en": "",
+   "en": "All kinds of instruments were kept in there, like{br}tambourines, castanets and harmonicas.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

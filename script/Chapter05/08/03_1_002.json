@@ -5,38 +5,38 @@
   {
    "id": "Chapter05/08/03_1_002:000D",
    "jp": "全学年共通の開閉式くつ箱だ。",
-   "en": "",
+   "en": "These are the shoe lockers with doors, shared{br}by every grade.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/08/03_1_002:002E",
    "jp": "思いっきり力を込めるて閉めると{br}扉が変形して開かなくなるという{br}現象がしばしば…。",
-   "en": "",
+   "en": "Slam one shut with all your might, and the door{br}often warps so it won't open anymore...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/08/03_1_002:0089",
    "jp": "くつ箱を開けると何も入っていない。",
-   "en": "",
+   "en": "I open the shoe locker. There's nothing inside.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/08/03_1_002:00B0",
    "jp": "っていうか、くつ箱もなんか最近{br}減ってきてる気がするな…。",
-   "en": "",
+   "en": "Come to think of it, feels like there've been{br}fewer shoe lockers lately...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

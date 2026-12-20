@@ -5,11 +5,11 @@
   {
    "id": "Chapter06/00/01_0_000:001E",
    "jp": "おい、こんなところに集まって…{br}お前らなにしてるんだ？",
-   "en": "",
+   "en": "Hey, what are you guys all doing, crowding{br}around here?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:006A",
@@ -23,74 +23,74 @@
   {
    "id": "Chapter06/00/01_0_000:0098",
    "jp": "ふむ…見た目は{br}いつもと変わらないようだが…。",
-   "en": "",
+   "en": "Hmm... on the outside, he seems no different{br}than usual...",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:00CB",
    "jp": "ん？　なんの話だ？",
-   "en": "",
+   "en": "Huh? What are you talking about?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:00F9",
    "jp": "アクジさまのぉ、{br}きおくの話をしていたんですぅ！",
-   "en": "",
+   "en": "We were talking about Akuji-sama's memory~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:012E",
    "jp": "…またその話かよ。",
-   "en": "",
+   "en": "...That again?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:015C",
    "jp": "もう一度聞くけど、あんた本当に{br}魔女のこと忘れちゃったの？",
-   "en": "",
+   "en": "I'll ask one more time. Did you really forget all{br}about the witches?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:019F",
    "jp": "お前もしつこいな…。{br}忘れたんじゃなくて、{br}最初から知らないんだよ！",
-   "en": "",
+   "en": "You don't give up, do you... I didn't forget, I{br}never knew about them in the first place!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:01FF",
    "jp": "それじゃ、やっぱり赤井さんのことも{br}忘れてしまったのですか？",
-   "en": "",
+   "en": "Then... you've forgotten about Akai-san too,{br}after all?",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:0240",
    "jp": "まほのこと？　…ああ、こいつと{br}赤井まほが同一人物って話か？",
-   "en": "",
+   "en": "About Maho? ...Oh, you mean how this girl and{br}Maho Akai are supposedly the same person?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:0298",
@@ -104,317 +104,317 @@
   {
    "id": "Chapter06/00/01_0_000:02A7",
    "jp": "確かに…似てるよな？",
-   "en": "",
+   "en": "I mean... they do look alike, I guess?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:02D7",
    "jp": "それだけ？",
-   "en": "",
+   "en": "That's it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:02EA",
    "jp": "ああ。オレの知ってる赤井まほは、{br}もっと元気なヤツだしな。",
-   "en": "",
+   "en": "Yeah. The Maho Akai I know is way more{br}energetic.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:0340",
    "jp": "っ！？",
-   "en": "",
+   "en": "...?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:0362",
    "jp": "あんたね！{br}一体、誰のせいで{br}まほちゃんの元気がないと{icon1}{icon0}",
-   "en": "",
+   "en": "Why, you...! Whose fault do you think it is that{br}Maho-chan's been so down{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:03BC",
    "jp": "マリアさん、もういいんです。{br}まほはなにをすればいいのか{br}わかった気がします。",
-   "en": "",
+   "en": "It's all right, Maria-san. Maho thinks she knows{br}what she should do now.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:0426",
    "jp": "うに？　れんげどんはフロア２５の{br}宝の出し方がいまだにわからんで{br}困り果てたのですよ？",
-   "en": "",
+   "en": "Uni? Renge-don still can't figure out how to get{br}the treasure on Floor 25, and she's at her wits'{br}end, y'see?",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:0498",
    "jp": "もう！　ゲームなんか{br}してる場合じゃないでしょ？{br}マイペースにも程があるわよ…。",
-   "en": "",
+   "en": "Honestly! This is no time to be playing games, is{br}it? There's marching to your own beat, and then{br}there's this...",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:0504",
    "jp": "多分、れんげさんには{br}わかってるんじゃないかと思います。{br}じゃあ、まほはそろそろ行きますね？",
-   "en": "",
+   "en": "I think Renge-san probably understands already.{br}Well then, Maho should get going, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:0584",
    "jp": "それにしても、西村さんに{br}一体なにがあったんですか？",
-   "en": "",
+   "en": "Still, what on earth happened to Nishimura-san?",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:05D4",
    "jp": "それが、私にもわからないのよね…。",
-   "en": "",
+   "en": "That's the thing. I don't know either...",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:0616",
    "jp": "おや、マリアさんも記憶喪失ですかー？",
-   "en": "",
+   "en": "Oho, has Maria-san come down with amnesia too,{br}you know~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:0656",
    "jp": "もう！　冗談言ってる{br}場合じゃないでしょ？",
-   "en": "",
+   "en": "Come on! This is no time for jokes, is it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:069C",
    "jp": "うう～。アクジさまのためにぃ、{br}メリィも分身してぇ{br}いろいろ考えてみるですぅ…！",
-   "en": "",
+   "en": "Uuu~. For Akuji-sama's sake, Merry's gonna{br}clone herself and think up all kinds of ideas~...!",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:0708",
    "jp": "え！？　メリーちん。{br}今…なんて言った？",
-   "en": "",
+   "en": "Huh?! Merry-chin. What... did you just say?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:0750",
    "jp": "…気安く呼んでんじゃねぇよ…、{br}…てめぇには何も言ってねぇだろ…。",
-   "en": "",
+   "en": "...Don't get chummy with me... I wasn't talkin' to{br}you...",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:07AE",
    "jp": "そう…そうよ！　このバカに{br}魔法を見せればいいんじゃない！？{br}どうして気付かなかったのかしら。",
-   "en": "",
+   "en": "That's... that's it! We just have to show this{br}idiot some magic! Why didn't I think of that?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:0828",
    "jp": "ムダだ。…彼自身が{br}信じていなければ意味がない。",
-   "en": "",
+   "en": "Pointless. ...It means nothing unless he himself{br}believes.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:0874",
    "jp": "ボクもそう思います。{br}今の西村さんでは、トリックの一言で{br}済まされて終わりですね。",
-   "en": "",
+   "en": "I think so too. The way Nishimura-san is now,{br}he'd just write it off as a trick and that would{br}be the end of it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:08E2",
    "jp": "そっか…。{br}信じない人には無意味だもんね…。",
-   "en": "",
+   "en": "I see... It's meaningless to someone who doesn't{br}believe...",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:0913",
    "jp": "それじゃ、バカ話もこれで終わりだな。{br}はははっ。大体なんでオレの{br}知り合いばっかりが魔女なんだよ？",
-   "en": "",
+   "en": "Well then, guess that's the end of the{br}nonsense. Hahaha. Besides, why would all my{br}friends just happen to be witches?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:0991",
    "jp": "…逆だ。あたしは魔女だからこそ{br}キミと知り合えたんだ。",
-   "en": "",
+   "en": "...You have it backwards. It is precisely because{br}I am a witch that I came to know you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:09EB",
    "jp": "言いたいことは色々あります。{br}でも、今はボク以上に言いたい人が{br}いるはずですから…。",
-   "en": "",
+   "en": "There's a lot I'd like to say. But right now,{br}there should be someone who wants to say it{br}even more than I do...",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:0A4A",
    "jp": "ボクは…。{br}…失礼します！",
-   "en": "",
+   "en": "I'm... ...Excuse me!",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:0A84",
    "jp": "ち、ちょっと二人とも！？",
-   "en": "",
+   "en": "H-Hey, you two?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:0AA1",
    "jp": "なんなんだよ…あいつら？",
-   "en": "",
+   "en": "What's with them...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:0AD5",
    "jp": "…てめぇのせいだろうがクズ…。",
-   "en": "",
+   "en": "...It's your fault, you piece of trash...",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:0B02",
    "jp": "{icon1}{icon2}じゃなくてぇ。{br}メリィはぁアクジさまをぉ{br}信じてるのですぅ。",
-   "en": "",
+   "en": "{icon1}{icon2}I mean~. Merry believes in Akuji-sama~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:0B62",
    "jp": "そして誰もいなくなった…。",
-   "en": "",
+   "en": "And then there were none...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:0B98",
    "jp": "ルルちん…。{br}あなたの場合、人ごとじゃないのよ？",
-   "en": "",
+   "en": "Lulu-chin... In your case, this isn't somebody{br}else's problem, you know?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:0BE8",
    "jp": "まぁまぁ。ルル様としては{br}魔女探しさえやってもらえれば、{br}なんの文句もありませんよー。",
-   "en": "",
+   "en": "Now, now. As far as Lulu-sama's concerned, as{br}long as he does the witch hunting, she has no{br}complaints at all, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:0C43",
    "jp": "おまえ人の話を聞いてたか？{br}そんなもん、やるわけねえだろ？",
-   "en": "",
+   "en": "Were you even listening? Like hell I'm doing that.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:0C88",
    "jp": "な、な、なんですとー！？{br}大天使さまの崇高な使命を{br}忘れたというですかー！！",
-   "en": "",
+   "en": "Wh-wh-whaaat?! You mean you've forgotten the{br}Archangel-sama's noble mission?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:0CD9",
    "jp": "ふっ、オレは{br}過去を振り返らない男だからな。",
-   "en": "",
+   "en": "Heh. I'm a man who never looks back on the past.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:0D21",
    "jp": "仕方ないか…。{br}肝心のアクジがこんなんだものね…。",
-   "en": "",
+   "en": "Guess it can't be helped... Not when Akuji{br}himself is like this...",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:0D58",
@@ -428,20 +428,20 @@
   {
    "id": "Chapter06/00/01_0_000:0D71",
    "jp": "もうっ！　魔女探しをしない{br}あんたになんか{br}興味はないって言ってるのよ！！",
-   "en": "",
+   "en": "Ugh! I'm telling you, I've got no interest in you if{br}you won't hunt witches!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/01_0_000:0DCE",
    "jp": "ったく…{br}なんなんだよ……。",
-   "en": "",
+   "en": "Sheesh... What is with everybody...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -23,56 +23,56 @@
   {
    "id": "Chapter05/10/01_0_001:003E",
    "jp": "学園窓口がある。",
-   "en": "",
+   "en": "It's the school reception window.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/10/01_0_001:0053",
    "jp": "中をのぞくと事務の人たちが{br}慌しく走り回っている。",
-   "en": "",
+   "en": "Peeking inside, I see the office staff bustling{br}around.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/10/01_0_001:008A",
    "jp": "初めて中の人を見た気がする…。",
-   "en": "",
+   "en": "I think this is the first time I've seen the{br}people in there...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/10/01_0_001:00B1",
    "jp": "学園窓口の前に小さな掲示板の{br}ようなものが置いてある。",
-   "en": "",
+   "en": "Something like a small notice board has been set{br}out in front of the reception window.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/10/01_0_001:00EC",
    "jp": "『ただいま鎖国中』",
-   "en": "",
+   "en": "\"Closed to the outside world: national isolation{br}in effect\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/10/01_0_001:0103",
    "jp": "いや、意味が違うだろ…。",
-   "en": "",
+   "en": "No, that's the wrong kind of \"closed\"...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

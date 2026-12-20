@@ -5,47 +5,47 @@
   {
    "id": "Chapter05/08/01_0_002:000C",
    "jp": "教室の床はショック吸収と{br}防音対策、傷がつきにくい{br}素材でできている。",
-   "en": "",
+   "en": "The classroom floor is made of a{br}shock-absorbing, soundproof, scratch-resistant{br}material.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/08/01_0_002:0057",
    "jp": "確か素材の名前は…。",
-   "en": "",
+   "en": "I think the material's called...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/08/01_0_002:0070",
    "jp": "って、オレが知ってるわけないか。",
-   "en": "",
+   "en": "Like I'd know something like that.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/08/01_0_002:00B1",
    "jp": "床には一つの紙くずが落ちている。",
-   "en": "",
+   "en": "There's a crumpled piece of paper on the floor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/08/01_0_002:00D6",
    "jp": "ん？　なんか書いてある？",
-   "en": "",
+   "en": "Hm? Something's written on it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/08/01_0_002:00F6",
@@ -59,29 +59,29 @@
   {
    "id": "Chapter05/08/01_0_002:0105",
    "jp": "『バーカ』",
-   "en": "",
+   "en": "\"Dumbass\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/08/01_0_002:0118",
    "jp": "ふざけるなコノヤロォ！！",
-   "en": "",
+   "en": "Screw you, you jerk!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/08/01_0_002:013D",
    "jp": "教室の床に特に目立ったものはない。",
-   "en": "",
+   "en": "Nothing stands out on the classroom floor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,29 +5,29 @@
   {
    "id": "Chapter05/05/04_2_003:000C",
    "jp": "いい天気で気持ちがいい。",
-   "en": "",
+   "en": "Nice weather. Feels good.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/04_2_003:002D",
    "jp": "（こんな気持ちいい日は{br}　のんびり猫と遊ぶってのも{br}　なんとなくいいかもな…）",
-   "en": "",
+   "en": "(On a nice day like this, just lazing around{br}playing with the cats might not be so bad...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/04_2_003:0084",
    "jp": "なんとなく、空が穏やかに感じる…。",
-   "en": "",
+   "en": "Somehow, the sky feels peaceful...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

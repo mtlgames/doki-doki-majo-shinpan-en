@@ -5,29 +5,29 @@
   {
    "id": "Chapter05/00/11_2_006:0016",
    "jp": "色とりどりな旗がつるされている。",
-   "en": "",
+   "en": "Colorful flags are hanging up.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/11_2_006:003B",
    "jp": "そういえば、祭りでもないのに{br}ここはいつもにぎやかだな。",
-   "en": "",
+   "en": "Come to think of it, it's always lively here even{br}when there's no festival.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/11_2_006:007C",
    "jp": "赤や黄色、緑や青の旗が{br}つるされている。",
-   "en": "",
+   "en": "Red, yellow, green and blue flags are hanging up.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,38 +5,38 @@
   {
    "id": "Chapter05/00/08_2_009:0016",
    "jp": "台にはレジと手振りベルがある。{br}ここで会計するらしい。",
-   "en": "",
+   "en": "There's a register and a hand bell on the{br}counter. Looks like you pay here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/08_2_009:0051",
    "jp": "手振りのベルでメイドを呼ぶのか。{br}なんかオシャレだ。",
-   "en": "",
+   "en": "So you call a maid with a hand bell. Kinda fancy.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/08_2_009:008E",
    "jp": "（やたらベルを鳴らしたくなる{br}　衝動が来るがやめておこう）",
-   "en": "",
+   "en": "(I've got this crazy urge to ring the bell, but I'd{br}better not.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/08_2_009:00CD",
    "jp": "（用がないのに鳴らしたら、{br}　あそこの巫女魔女メイドに何を{br}　されるか分かったもんじゃない…）",
-   "en": "",
+   "en": "(If I ring it for no reason, who knows what that{br}shrine maiden witch maid over there will do to{br}me...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

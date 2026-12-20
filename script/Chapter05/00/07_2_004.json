@@ -14,38 +14,38 @@
   {
    "id": "Chapter05/00/07_2_004:0021",
    "jp": "まだ新しいのか、光が強い。",
-   "en": "",
+   "en": "It must still be new. The light's bright.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_004:0044",
    "jp": "夏場に近づくにつれ、{br}教室など部屋は蛍光灯を点ける{br}必要がなくなっていく。",
-   "en": "",
+   "en": "As summer gets closer, classrooms and other{br}rooms stop needing the fluorescent lights on.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_004:0093",
    "jp": "なので蛍光灯が切れるということが{br}あまりなくなってくる。",
-   "en": "",
+   "en": "So the bulbs don't burn out very often anymore.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_004:00D4",
    "jp": "黒板の文字を見やすくするために{br}黒板の前に蛍光灯が設置されている。{br}これは他の教室と異なる点だ。",
-   "en": "",
+   "en": "Fluorescent lights are set up in front of the{br}blackboard to make the writing easier to see.{br}Other classrooms don't have that.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

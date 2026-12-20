@@ -5,20 +5,20 @@
   {
    "id": "Chapter05/25/01_3_007:000D",
    "jp": "食堂の床は教室と同じ材質で{br}傷がつきにくく、ショック吸収材が{br}入っているものだ。",
-   "en": "",
+   "en": "The cafeteria floor is the same material as the{br}classrooms: scratch-resistant, with{br}shock-absorbing padding.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/25/01_3_007:0066",
    "jp": "床の色も天井と同じで{br}目に優しい色、ということで{br}緑色になっているのか？",
-   "en": "",
+   "en": "Is the floor green like the ceiling because it's{br}supposed to be easy on the eyes?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

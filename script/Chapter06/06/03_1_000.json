@@ -14,239 +14,239 @@
   {
    "id": "Chapter06/06/03_1_000:0039",
    "jp": "（ちょっと聞いてやるか）",
-   "en": "",
+   "en": "(Guess I'll ask her what's up.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:0056",
    "jp": "おい、れんげ、どうしたんだ？",
-   "en": "",
+   "en": "Hey, Renge, what's wrong?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:0081",
    "jp": "あーたん…。",
-   "en": "",
+   "en": "Ah-tan...",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:0092",
    "jp": "（ん…？　れんげ、{br}　いつもとなにか違う印象が…）",
-   "en": "",
+   "en": "(Hm...? Something about Renge seems different{br}from usual...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:00C9",
    "jp": "れんげ、お前なにか足りてないよな？",
-   "en": "",
+   "en": "Renge, you're missing something, aren't you?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:00F6",
    "jp": "うみゅ！",
-   "en": "",
+   "en": "Umyu!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:0103",
    "jp": "そうだ、あれだ！！",
-   "en": "",
+   "en": "That's it, I know what it is!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:011D",
    "jp": "胸だ！",
-   "en": "",
+   "en": "Your boobs!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter06/06/03_1_000:0124",
    "jp": "携帯ゲーム機だ！",
-   "en": "",
+   "en": "Your handheld game!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter06/06/03_1_000:0135",
    "jp": "笑顔だ！",
-   "en": "",
+   "en": "Your smile!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter06/06/03_1_000:0142",
    "jp": "それは胸だ！",
-   "en": "",
+   "en": "It's your boobs!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:0159",
    "jp": "うみゅー…。{br}れんげどんは忙しいのです。{br}放っておいてくれなのですー。",
-   "en": "",
+   "en": "Umyuu... Renge-don is busy. Please just leave{br}her alone.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:01A4",
    "jp": "そ、そうか…。",
-   "en": "",
+   "en": "O-Oh, okay...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:01C1",
    "jp": "あーたん…。{br}あーたんはまだ{br}あーたんではないのですかに？",
-   "en": "",
+   "en": "Ah-tan... Is Ah-tan still not Ah-tan yet?",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:0200",
    "jp": "オレ…？",
-   "en": "",
+   "en": "Me...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:020D",
    "jp": "れんげどんはもういくのですよー。",
-   "en": "",
+   "en": "Renge-don is going now, yes indeed.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:023E",
    "jp": "オレがオレでないって…？",
-   "en": "",
+   "en": "What does she mean, I'm not me...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:0262",
    "jp": "携帯ゲーム機だ！",
-   "en": "",
+   "en": "It's your handheld game!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:027D",
    "jp": "そうなのですー。{br}れんげどんのネオポケが…{br}ネオポケがないのです…ううぅ…。",
-   "en": "",
+   "en": "That's right... Renge-don's Neo-Poke... Her{br}Neo-Poke is gone... Uuuu...",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:02CE",
    "jp": "どこでなくしたんだ？",
-   "en": "",
+   "en": "Where'd you lose it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:02ED",
    "jp": "うみゅ。わからんとですよ…。{br}一緒に探してくれるのですか？",
-   "en": "",
+   "en": "Umyu. Renge-don dunno, y'see... Will you help her{br}look for it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:032C",
    "jp": "ああ。元気のないれんげなんて{br}気持ち悪いからな。",
-   "en": "",
+   "en": "Yeah. A Renge with no pep is just creepy.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:036B",
    "jp": "ありがとうなのです、あーたん！",
-   "en": "",
+   "en": "Thank you, Ah-tan!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:038E",
    "jp": "で、最後にゲームで{br}遊んだのはいつだ？",
-   "en": "",
+   "en": "So when was the last time you played with it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:03BF",
    "jp": "うにに…。{br}覚えてないのです…。",
-   "en": "",
+   "en": "Unini... She doesn't remember...",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:03E8",
    "jp": "仕方ねぇ。{br}上から順にいくか。",
-   "en": "",
+   "en": "Can't be helped. Let's search from the top{br}floor down.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:0439",
@@ -269,164 +269,164 @@
   {
    "id": "Chapter06/06/03_1_000:045B",
    "jp": "れんげどん思い出したのです！！",
-   "en": "",
+   "en": "Renge-don remembers now!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:047E",
    "jp": "なにを？",
-   "en": "",
+   "en": "Remembers what?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:048B",
    "jp": "体育倉庫なのです！",
-   "en": "",
+   "en": "The gym storehouse!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:04A2",
    "jp": "体育倉庫？",
-   "en": "",
+   "en": "The gym storehouse?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:04BB",
    "jp": "うに！{br}あーたん、行くのです！",
-   "en": "",
+   "en": "Uni! Ah-tan, let's go!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:0508",
    "jp": "うにに！！{br}あったのですっ！",
-   "en": "",
+   "en": "Unini!! Found it!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:0529",
    "jp": "よかったな、れんげ！{br}でもどうしてこんなところで…？",
-   "en": "",
+   "en": "Good for you, Renge! But how'd it end up in a{br}place like this...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:0568",
    "jp": "みゅー。細かいことは{br}気にしないのですよー。",
-   "en": "",
+   "en": "Myuu. Don't sweat the little things, yes indeed.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:059D",
    "jp": "れんげどんは{br}今のあーたんも好きですが…。",
-   "en": "",
+   "en": "Renge-don likes the Ah-tan of now too, but...",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:05D2",
    "jp": "前のあーたんの方が好きなのです。{br}探してくれてありがとうなのです！",
-   "en": "",
+   "en": "she likes the old Ah-tan better. Thank you for{br}finding it!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:0625",
    "jp": "前のオレ…？",
-   "en": "",
+   "en": "The old me...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:063D",
    "jp": "それは笑顔だ！{br}女の子に笑顔は欠かせないぜ！",
-   "en": "",
+   "en": "It's your smile! A girl's gotta have a smile!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:0678",
    "jp": "うみゅみゅ…。{br}れんげどんは今、{br}笑顔になれる気がしないのですー。",
-   "en": "",
+   "en": "Umyumyu... Renge-don doesn't feel like she can{br}smile right now...",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:06BF",
    "jp": "そ、そうか。",
-   "en": "",
+   "en": "I-I see.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:06DA",
    "jp": "あーたんは{br}まだあーたんではないのですか？",
-   "en": "",
+   "en": "Is Ah-tan still not Ah-tan yet?",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:0709",
    "jp": "オレ…？",
-   "en": "",
+   "en": "Me...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:0716",
    "jp": "れんげどんはもういくのですー。",
-   "en": "",
+   "en": "Renge-don is going now...",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/06/03_1_000:0745",
    "jp": "オレがオレでないって…？",
-   "en": "",
+   "en": "What does she mean, I'm not me...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

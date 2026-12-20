@@ -5,20 +5,20 @@
   {
    "id": "Chapter05/28/01_3_100:001A",
    "jp": "こんなところで油を売ってないで{br}早く屋上プールに向かうのですよー。",
-   "en": "",
+   "en": "Quit dawdling around here and hurry to the{br}rooftop pool, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/28/01_3_100:0061",
    "jp": "分かってるって。{br}ただ寄り道しただけだ。",
-   "en": "",
+   "en": "I know, I know. I just made a little detour.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

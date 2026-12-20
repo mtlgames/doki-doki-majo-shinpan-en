@@ -5,20 +5,20 @@
   {
    "id": "Chapter05/00/07_2_006:000E",
    "jp": "放課後なのに日差しが強い。",
-   "en": "",
+   "en": "The sun's strong even though it's after school.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_006:002D",
    "jp": "この時季なら当たり前か。",
-   "en": "",
+   "en": "Guess that's normal for this time of year.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_006:004E",
@@ -32,29 +32,29 @@
   {
    "id": "Chapter05/00/07_2_006:006F",
    "jp": "（マリアが掃除しているのか？）",
-   "en": "",
+   "en": "(Is Maria the one cleaning in here?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_006:0096",
    "jp": "窓の外を見ると部活で{br}練習をしている生徒たちがいる。",
-   "en": "",
+   "en": "Looking out the window, I can see students{br}practicing for their clubs.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_006:00CF",
    "jp": "今日は結構暑いのに…。{br}大変だな。",
-   "en": "",
+   "en": "It's pretty hot today, too... Rough for them.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

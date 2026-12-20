@@ -14,38 +14,38 @@
   {
    "id": "Chapter05/13/02_0_000:003B",
    "jp": "なんだよ？{br}また図書室のオバケの話か？",
-   "en": "",
+   "en": "What? The library ghost story again?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/13/02_0_000:006C",
    "jp": "わかってるじゃない！{br}さぁ、聞き込み調査しに行くわよ！",
-   "en": "",
+   "en": "You catch on quick! Come on, we're going to{br}gather testimony!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/13/02_0_000:00A7",
    "jp": "げ…。",
-   "en": "",
+   "en": "Ugh...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/13/02_0_000:00BC",
    "jp": "逃がさないわよ。",
-   "en": "",
+   "en": "You're not getting away.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/13/02_0_000:00D1",
@@ -59,65 +59,65 @@
   {
    "id": "Chapter05/13/02_0_000:010E",
    "jp": "それで、{br}その時の状況ってどうだったの？",
-   "en": "",
+   "en": "So, what exactly happened back then?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/13/02_0_000:015D",
    "jp": "どうもこうもないですよー！{br}放課後、図書室に行ったら{br}いたんですよー。",
-   "en": "",
+   "en": "What happened? It was just there! I went to{br}the library after school, and there it was~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "狩枝えりか",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/13/02_0_000:01A8",
    "jp": "そうなんですー。",
-   "en": "",
+   "en": "Totally~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "浪丘オミナ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/13/02_0_000:01BD",
    "jp": "どんなオバケだったの？",
-   "en": "",
+   "en": "What kind of ghost was it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/13/02_0_000:01D8",
    "jp": "白くて大きくて…{br}ばさーっ！　って感じですー。",
-   "en": "",
+   "en": "It was all white and big and... like, WHOOSH! You{br}know~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "狩枝えりか",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/13/02_0_000:0222",
    "jp": "そうそう！{br}いかにもオバケーって感じで…。",
-   "en": "",
+   "en": "Right, right! Like, a total classic ghost...",
    "max": 127,
    "box": "dialogue",
    "speaker": "浪丘オミナ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/13/02_0_000:0268",
    "jp": "怖くてすぐ逃げちゃったんですけど、{br}確かめようともう１回　図書室に{br}行ったらいなかったんですよー！",
-   "en": "",
+   "en": "I got scared and ran off right away, but when I{br}went back to the library to check, it was gone~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "狩枝えりか",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/13/02_0_000:02CF",
@@ -131,155 +131,155 @@
   {
    "id": "Chapter05/13/02_0_000:02F1",
    "jp": "先輩たちも気をつけてください。",
-   "en": "",
+   "en": "You be careful too, Senpai!",
    "max": 127,
    "box": "dialogue",
    "speaker": "浪丘オミナ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/13/02_0_000:0314",
    "jp": "わかったわ。{br}貴重な話、ありがとね！",
-   "en": "",
+   "en": "Got it. Thanks, that was really valuable info!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/13/02_0_000:0344",
    "jp": "それで何かわかったのか？",
-   "en": "",
+   "en": "So, figure anything out?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/13/02_0_000:036E",
    "jp": "まだ情報が足りないわ！{br}私はもう少し調査してくるから{br}そっちもよろしくね！",
-   "en": "",
+   "en": "Not enough info yet! I'm going to investigate{br}some more, so you handle your end, okay?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/13/02_0_000:03C6",
    "jp": "はぁ！？{br}よろしくって…ちょっと待て！{br}勝手に任せるなよ！！",
-   "en": "",
+   "en": "Huh?! \"Handle my end\"... Hold it! Don't just dump{br}this on me!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/13/02_0_000:0410",
    "jp": "……ったく。",
-   "en": "",
+   "en": "......Sheesh.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/13/02_0_000:0421",
    "jp": "くすっ。",
-   "en": "",
+   "en": "*Chuckle.*",
    "max": 127,
    "box": "dialogue",
    "speaker": "声",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/13/02_0_000:042E",
    "jp": "ん…司書さん？",
-   "en": "",
+   "en": "Hm... Ms. Librarian?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/13/02_0_000:044E",
    "jp": "正解よ。",
-   "en": "",
+   "en": "Correct.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/13/02_0_000:045B",
    "jp": "なんだよ、笑いにきたのか？",
-   "en": "",
+   "en": "What, you come here to laugh at me?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/13/02_0_000:0480",
    "jp": "違うわ。{br}オバケ騒動で迷惑しているのよ。",
-   "en": "",
+   "en": "No. This ghost fuss is a nuisance to me.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/13/02_0_000:04AD",
    "jp": "あなたたちみたいなのが{br}図書室に聞き込みにやってくるの。{br}だからやめてくれない？",
-   "en": "",
+   "en": "People like you keep coming into the library to{br}ask questions. So would you mind stopping?",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/13/02_0_000:0506",
    "jp": "そう言われてもな…。",
-   "en": "",
+   "en": "Even if you put it that way...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/13/02_0_000:0525",
    "jp": "くすっ。{br}そういうことだから、警告はしたわよ。",
-   "en": "",
+   "en": "*Chuckle.* So that's that. Consider yourself{br}warned.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/13/02_0_000:0558",
    "jp": "警告？",
-   "en": "",
+   "en": "Warned?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/13/02_0_000:0569",
    "jp": "わかったなら{br}もう調べなくていいでしょ？{br}じゃあね。",
-   "en": "",
+   "en": "If you understand, there's no need to keep{br}digging, is there? Bye now.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/13/02_0_000:05B7",
    "jp": "どういうことだ…？",
-   "en": "",
+   "en": "What's that supposed to mean...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -14,29 +14,29 @@
   {
    "id": "Chapter05/10/01_0_007:0032",
    "jp": "天井には購買部のチラシが{br}貼られている。",
-   "en": "",
+   "en": "A School Store flyer is stuck to the ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/10/01_0_007:005F",
    "jp": "『ダインスレイフ　今だけ１９８０円！{br}　ある有名鑑定士のお墨付き！！{br}　これを逃したらもうないアルよ！』",
-   "en": "",
+   "en": "\"Dainsleif, now only 1,980 yen! Certified by a{br}famous appraiser!! Miss this and it's gone for{br}good, aru yo!\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/10/01_0_007:00CC",
    "jp": "そんな恐ろしい魔剣を安価で売るな！！{br}つーか本物なのかよ！？",
-   "en": "",
+   "en": "Don't sell a terrifying cursed sword like that on{br}the cheap!! Wait, is it even real?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

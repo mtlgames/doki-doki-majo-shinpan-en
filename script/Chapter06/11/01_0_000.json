@@ -5,303 +5,303 @@
   {
    "id": "Chapter06/11/01_0_000:0022",
    "jp": "どうしたルル？{br}またなにか企んでるのか？",
-   "en": "",
+   "en": "What's up, Lulu? Scheming something again?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0055",
    "jp": "失礼な！！{br}企んでなどいないのですよー。",
-   "en": "",
+   "en": "How rude!! Lulu-sama is not scheming anything,{br}you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0082",
    "jp": "ルル様は人間界に降臨した際には{br}ぜひ食べてみたいものがあったのです！",
-   "en": "",
+   "en": "There's something Lulu-sama has been dying to{br}eat ever since she descended to the Human{br}World!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:00CB",
    "jp": "へぇ。ビールと枝豆以外にも{br}お前の好きなものがあるのか？",
-   "en": "",
+   "en": "Huh. So there's something you like besides beer{br}and edamame?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0112",
    "jp": "そうなのですよ。{br}一度だけ味わったことがあるのですが{br}あれはたまりません～！",
-   "en": "",
+   "en": "That's right. Lulu-sama only got to taste it{br}once, but oh, it's irresistible~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0163",
    "jp": "で、なんだよそれは？",
-   "en": "",
+   "en": "So what is it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0182",
    "jp": "その名はずばり{color2}おまん{color1}！！",
-   "en": "",
+   "en": "Its name is none other than... {color2}muff{color1}!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:01A7",
    "jp": "お、おま…{br}な、なに言ってんだよお前！？",
-   "en": "",
+   "en": "M-Muff... Wh-What the hell are you saying?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:01DA",
    "jp": "おや、アクジは知らないのですか？{br}さすがは愚民、知識も浅いとはー。{br}あーやれやれ。",
-   "en": "",
+   "en": "Oya, Akuji doesn't know? As expected of a{br}peon, his knowledge is so shallow. Ah, good grief.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0231",
    "jp": "そ、それくらいわかるっての！",
-   "en": "",
+   "en": "O-Of course I know what that is!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0256",
    "jp": "ほほぅ。ならばシモベよ。{br}ぜひともルル様のために{br}{color2}おまん{color1}を用意するのです。",
-   "en": "",
+   "en": "Hoho~. Then, minion, you shall procure some{br}{color2}muff{color1} for Lulu-sama without fail.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:02AC",
    "jp": "わ、わかったよ",
-   "en": "",
+   "en": "F-Fine, I got it",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter06/11/01_0_000:02BB",
    "jp": "そんなことできるか！",
-   "en": "",
+   "en": "Like I could do that!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter06/11/01_0_000:02D0",
    "jp": "ちょっと考えさせてくれ…",
-   "en": "",
+   "en": "Lemme think about it...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter06/11/01_0_000:02ED",
    "jp": "わ、わかったよ。{br}用意してやるからちょっと待ってろ。",
-   "en": "",
+   "en": "F-Fine, I got it. I'll get you some, so just wait{br}a bit.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:032C",
    "jp": "さすがは我がシモベ！{br}ものわかりがよくて助かるですよ。",
-   "en": "",
+   "en": "As expected of Lulu-sama's minion! Such a quick{br}study, how helpful.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:036B",
    "jp": "そんなことできるか！{br}勝手にしろ！",
-   "en": "",
+   "en": "Like I could do that! Do whatever you want!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:03A4",
    "jp": "ちょっと考えさせてくれ…。{br}ほ、ほら、すぐには無理だから、な？",
-   "en": "",
+   "en": "Lemme think about it... L-Look, I can't do it right{br}away, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:03ED",
    "jp": "そうですねー。すぐにというわけには{br}いかないのはルル様も承知の上です。{br}待つとしますよー。",
-   "en": "",
+   "en": "True~. Lulu-sama is well aware it can't happen{br}right away. She shall wait, then~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:045C",
    "jp": "{color2}おまん{color1}…。{color2}おまん{color1}ねぇ…。",
-   "en": "",
+   "en": "{color2}Muff{color1}... {color2}Muff{color1}, huh...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0481",
    "jp": "仕方ねぇ、誰かに聞くしかないか。{br}適当にあたってみよう。",
-   "en": "",
+   "en": "Can't be helped. Guess I'll have to ask someone.{br}I'll just try whoever.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:04C3",
    "jp": "まほ",
-   "en": "",
+   "en": "Maho",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter06/11/01_0_000:04C8",
    "jp": "マリア",
-   "en": "",
+   "en": "Maria",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter06/11/01_0_000:04CF",
    "jp": "他の人",
-   "en": "",
+   "en": "Someone else",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter06/11/01_0_000:04DD",
    "jp": "れんげ",
-   "en": "",
+   "en": "Renge",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter06/11/01_0_000:04E4",
    "jp": "あやめ",
-   "en": "",
+   "en": "Ayame",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter06/11/01_0_000:04EB",
    "jp": "他の人",
-   "en": "",
+   "en": "Someone else",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter06/11/01_0_000:04F9",
    "jp": "ゆーま",
-   "en": "",
+   "en": "Yuma",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter06/11/01_0_000:0500",
    "jp": "メリー",
-   "en": "",
+   "en": "Merry",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter06/11/01_0_000:0507",
    "jp": "他の人",
-   "en": "",
+   "en": "Someone else",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter06/11/01_0_000:0514",
    "jp": "イブ先生",
-   "en": "",
+   "en": "Eve-sensei",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter06/11/01_0_000:051D",
    "jp": "他の人",
-   "en": "",
+   "en": "Someone else",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
@@ -316,191 +316,191 @@
   {
    "id": "Chapter06/11/01_0_000:0571",
    "jp": "なんですか、アクジさん？",
-   "en": "",
+   "en": "What is it, Akuji-san?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:058E",
    "jp": "い、いや、なんでもねぇ！{br}（まほにこんなこと聞けるわけねぇ…）",
-   "en": "",
+   "en": "N-Nah, it's nothing! (No way I can ask Maho{br}something like this...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:05D7",
    "jp": "そうですか？{br}なにか悩みごとがあるなら、{br}ちゃんと言ってくださいね…？",
-   "en": "",
+   "en": "Really? If something's bothering you, please{br}tell me, okay...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0622",
    "jp": "ああ、大丈夫だって。",
-   "en": "",
+   "en": "Yeah, I'm fine, really.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:063B",
    "jp": "じゃあ、まほは行きますね？",
-   "en": "",
+   "en": "Then Maho will get going, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0668",
    "jp": "…仕方ない。{br}ほかのヤツに聞くか…。",
-   "en": "",
+   "en": "...Can't be helped. Guess I'll ask someone else...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0698",
    "jp": "まほには聞けないな…。{br}他のヤツにあたってみよう。",
-   "en": "",
+   "en": "Can't ask Maho... Let's try someone else.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0701",
    "jp": "なぁ、マリア…お前、{br}{color2}おまん{color1}って知ってるか？",
-   "en": "",
+   "en": "Hey, Maria... Do you know what {color2}muff{color1} is?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0740",
    "jp": "おま{icon1}{icon2}ちょ、ちょっと{br}なに言ってんのよヘンタイっ！！{br}いい加減にしてよね！",
-   "en": "",
+   "en": "Muf{icon1}{icon2}Wh-What are you saying, you pervert!!{br}Knock it off already!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:079D",
    "jp": "怒ってどこかに行ってしまった…。",
-   "en": "",
+   "en": "She stormed off in a huff...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:07C2",
    "jp": "まぁ…そうだよ…な。",
-   "en": "",
+   "en": "Well... figures... huh.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:07DB",
    "jp": "…仕方ない。{br}ほかのヤツに聞くか…。",
-   "en": "",
+   "en": "...Can't be helped. Guess I'll ask someone else...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:080B",
    "jp": "今はあいつに{br}近寄らないほうがいいだろう。",
-   "en": "",
+   "en": "Better not go near her for now.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:086C",
    "jp": "こいつにはダメもとで{br}聞くしかねぇけれど…よう、れんげ！",
-   "en": "",
+   "en": "Asking her is a long shot, but... Yo, Renge!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:08AF",
    "jp": "うみゅ！{br}れんげどんとエンカウントなのです。",
-   "en": "",
+   "en": "Umyu! You have encountered Renge-don.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:08E0",
    "jp": "ちょっと聞きたいんだけれど…{br}お前、{color2}おまん{color1}って知ってるか？",
-   "en": "",
+   "en": "I wanna ask you something... Do you know what{br}{color2}muff{color1} is?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:092D",
    "jp": "超電子戦隊のことですかに？",
-   "en": "",
+   "en": "You mean Muffman, of the Super Electron{br}Squad?",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:094C",
    "jp": "ちょうでんし{icon1}{icon2}いや、{br}ルルの性格からいって{br}そんなものは欲しがらねぇだろ…。",
-   "en": "",
+   "en": "Super Electron{icon1}{icon2}Nah, knowing Lulu, she{br}wouldn't want something like that...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:09A5",
    "jp": "む？　ちがうのですか？",
-   "en": "",
+   "en": "Myu? That's not it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:09C0",
    "jp": "他に何か思い当たるものはないか？",
-   "en": "",
+   "en": "Anything else come to mind?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:09EF",
    "jp": "むー、ざんねんながら{br}れんげどんの辞書には{br}ほかの{color2}おまん{color1}はないのですよ。",
-   "en": "",
+   "en": "Hmm, sadly, Renge-don's dictionary has no other{br}{color2}muff{color1} in it, y'see.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0A40",
@@ -514,470 +514,470 @@
   {
    "id": "Chapter06/11/01_0_000:0A55",
    "jp": "れんげどんはもういくのですよ？",
-   "en": "",
+   "en": "Renge-don is going now, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0A78",
    "jp": "ああ、悪かったな。",
-   "en": "",
+   "en": "Yeah, sorry about that.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0A9B",
    "jp": "…仕方ない。{br}ほかのヤツに聞くか…。",
-   "en": "",
+   "en": "...Can't be helped. Guess I'll ask someone else...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0ACB",
    "jp": "れんげに聞いても仕方ないな…。{br}他のヤツにあたってみよう。",
-   "en": "",
+   "en": "No use asking Renge... Let's try someone else.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0B53",
    "jp": "よう、ゆーま！",
-   "en": "",
+   "en": "Yo, Yuma!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0B70",
    "jp": "西村さん、どうしたんですか？",
-   "en": "",
+   "en": "Nishimura-san, what's the matter?",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0B91",
    "jp": "ちょっとな、聞きたいことがあるんだ。",
-   "en": "",
+   "en": "Well, there's something I wanna ask you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0BBA",
    "jp": "はい、なんでしょう？{br}ボクにわかることだったら{br}いいんですけど…。",
-   "en": "",
+   "en": "Sure, what is it? I hope it's something I'd know...",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0C01",
    "jp": "{color2}おまん{color1}…って知ってるか？",
-   "en": "",
+   "en": "Do you know what... {color2}muff{color1} is?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0C2C",
    "jp": "！！　西村さん！{br}こんなところで{br}なんてこと言うんですか！！",
-   "en": "",
+   "en": "!! Nishimura-san! How could you say something{br}like that in a place like this?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0C6D",
    "jp": "やっぱり…そういうことなのか？",
-   "en": "",
+   "en": "So it really... is that kind of thing?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0C96",
    "jp": "あんまりルルさんに毒されないように{br}気を付けたほうがいいですよ。",
-   "en": "",
+   "en": "You should be careful not to let Lulu-san{br}corrupt you too much.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0CDB",
    "jp": "あ、あぁ…悪りぃ。{br}じゃあ、オレ行くわ…。",
-   "en": "",
+   "en": "Y-Yeah... my bad. Well, I'll be off...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0D29",
    "jp": "…仕方ない。{br}ほかのヤツに聞くか…。",
-   "en": "",
+   "en": "...Can't be helped. Guess I'll ask someone else...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0D59",
    "jp": "ゆーまは真面目だからな…。{br}他のヤツにあたってみよう。",
-   "en": "",
+   "en": "Yuma's such a straight arrow... Let's try{br}someone else.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0DD2",
    "jp": "きゃわぁ！！　アクジさまぁ～～！！！",
-   "en": "",
+   "en": "Kyawaa!! Akuji-samaaa~~!!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0E0B",
    "jp": "ぐぇっ…！",
-   "en": "",
+   "en": "Gweh...!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0E2B",
    "jp": "あわわわ…メリィ、{br}あまりの感動にアクジさまに{br}全力で抱きついてしまったですぅ…！",
-   "en": "",
+   "en": "Eep, eep... Merry was so moved, she hugged{br}Akuji-sama with all her might~...!",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0E82",
    "jp": "……め、メリー…か…。",
-   "en": "",
+   "en": "......M-Merry... huh...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0EA3",
    "jp": "アクジさまぁ！　これは運命ですぅ！{br}さっそく役所に行って婚姻届を{icon1}{icon0}",
-   "en": "",
+   "en": "Akuji-sama! This is destiny~! Let's go to city{br}hall right now and file our marriage{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0EEC",
    "jp": "そ、それより！！　ちょうどよかった。{br}聞きたいことがあったんだ。",
-   "en": "",
+   "en": "M-More importantly!! Perfect timing. There's{br}something I wanted to ask you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0F31",
    "jp": "アクジさまからぁ、メリィたんに{br}聞きたいことってなんですぅ？",
-   "en": "",
+   "en": "What does Akuji-sama want to ask Merry-tan~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0F72",
    "jp": "{color2}おまん{color1}…って知ってるか？",
-   "en": "",
+   "en": "Do you know what... {color2}muff{color1} is?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0F9D",
    "jp": "きゃわぁ！　アクジさまがぁ～～！！{br}これってメリィたんロックオン～！{br}みたいな感じですぅ！？",
-   "en": "",
+   "en": "Kyawaa! Akuji-sama is asking Merry~~!! Is this{br}like a \"Merry-tan, locked on~!\" kind of thing~?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:0FFE",
    "jp": "いや、あの、ちょっと…。",
-   "en": "",
+   "en": "No, um, hold on...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:1021",
    "jp": "いいですぅ…ちょっとぉ…{br}恥ずかしいけどぉ…{br}アクジさまのためならぁ…。",
-   "en": "",
+   "en": "It's okay~... It's a little~... embarrassing~... but{br}for Akuji-sama~...",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:1074",
    "jp": "でもぉその前にっ！！{br}役所に行くですぅ！！",
-   "en": "",
+   "en": "But firrrst!! We're going to city hall~!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:10AD",
    "jp": "お、おい、こらっ！{br}放せ！　ちょっと！！",
-   "en": "",
+   "en": "H-Hey, cut it out! Let go! Hey!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:10F9",
    "jp": "はぁはぁ…なんとか逃げ切った…。",
-   "en": "",
+   "en": "*pant, pant*... Somehow I got away...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:111E",
    "jp": "…仕方ない。{br}ほかのヤツに聞くか…。",
-   "en": "",
+   "en": "...Can't be helped. Guess I'll ask someone else...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:114E",
    "jp": "これ以上メリーに触れないほうが{br}オレ自身のためだ…。{br}他のヤツにあたってみよう。",
-   "en": "",
+   "en": "For my own sake, I'd better not mess with Merry{br}any more... Let's try someone else.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:11D5",
    "jp": "な、なぁ…イブ先生。{br}お、{color2}おまん{color1}って知ってるか？",
-   "en": "",
+   "en": "H-Hey... Eve-sensei. D-Do you know what{br}{color2}muff{color1} is?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:1218",
    "jp": "あら？　大胆ね、西村クン？{br}先生の……見たいの？",
-   "en": "",
+   "en": "My? How bold of you, Nishimura-kun. You want{br}to see Sensei's...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:124D",
    "jp": "ち、違うって！！　多分。",
-   "en": "",
+   "en": "N-No, that's not it!! Probably.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:1270",
    "jp": "多分？　どうかしたの？{br}熱でもあるのかしら…{br}計ってあげるから大人しくしててね？",
-   "en": "",
+   "en": "Probably? Is something wrong? Maybe you{br}have a fever... I'll check it for you, so hold{br}still, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:12CF",
    "jp": "あ、あぁ…。{br}（イブ先生がこんなに近くに…）",
-   "en": "",
+   "en": "Y-Yeah... (Eve-sensei's so close to me...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:1300",
    "jp": "ってこんなことしてる{br}場合じゃないんだ！",
-   "en": "",
+   "en": "Wait, this is no time for this!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:133E",
    "jp": "もう！　暴れちゃダメよ？",
-   "en": "",
+   "en": "Oh, honestly! No squirming, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:135B",
    "jp": "イブ先生すまねぇ！{br}続きはまた今度！",
-   "en": "",
+   "en": "Sorry, Eve-sensei! We'll pick this up next time!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:13A3",
    "jp": "…仕方ない。{br}ほかのヤツに聞くか…。",
-   "en": "",
+   "en": "...Can't be helped. Guess I'll ask someone else...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:13D3",
    "jp": "イブ先生…どこまで本気なんだろう？{br}いや、ダメだ！{br}他のヤツにあたろう！",
-   "en": "",
+   "en": "Eve-sensei... how serious was she? No, stop it!{br}I'll try someone else!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:1443",
    "jp": "よう、あやめ。",
-   "en": "",
+   "en": "Yo, Ayame.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:1456",
    "jp": "なにか用か？",
-   "en": "",
+   "en": "What do you want?",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:1467",
    "jp": "その…なんだ…、{br}{color2}おまん{color1}って知ってるか？",
-   "en": "",
+   "en": "So... um... Do you know what {color2}muff{color1} is?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:14A2",
    "jp": "ん？　{color2}おまん{color1}、食べたいのか？",
-   "en": "",
+   "en": "Hm? You want to eat {color2}muff{color1}?",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:14C7",
    "jp": "（食べる…！？{br}　あ、あやめも見た目と違って{br}　大胆だな…けれどそこがいい…）",
-   "en": "",
+   "en": "(Eat...?! A-Ayame's way bolder than she looks...{br}but I kinda like that...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:1520",
    "jp": "どうしたのだ？",
-   "en": "",
+   "en": "What is the matter?",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:1537",
    "jp": "い、いや、あの、その…。",
-   "en": "",
+   "en": "N-Nah, um, well...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:155E",
    "jp": "いいぞ？　食べさせてやる。{br}ただし、ちゃんと金は払えよ？",
-   "en": "",
+   "en": "Very well. I will let you eat some. But you had{br}better pay for it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:159B",
    "jp": "（金銭を要求するのか！？{br}　やっぱりメイド喫茶で働いてるだけの{br}　ことはあるってわけ…か？）",
-   "en": "",
+   "en": "(She wants money?! Guess that's what you get{br}from someone who works at a maid cafe...?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:1602",
    "jp": "…？　おかしな奴だな…。{br}ただ、取り寄せねばならんからな。",
-   "en": "",
+   "en": "...? You are a strange one... In any case, I will{br}have to order it in.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:1641",
    "jp": "あとでキミの家に{br}着払いで届くようにしておく。{br}それでいいか？",
-   "en": "",
+   "en": "I will have it delivered to your house later, cash{br}on delivery. Is that acceptable?",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/11/01_0_000:1688",
@@ -991,11 +991,11 @@
   {
    "id": "Chapter06/11/01_0_000:16A5",
    "jp": "ってノリで返事しちまったけれど…{br}着払い？　オレの家に届く…？{br}結局なんなんだ？",
-   "en": "",
+   "en": "I just went along with it, but... cash on{br}delivery? Delivered to my house...? What is it,{br}anyway?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

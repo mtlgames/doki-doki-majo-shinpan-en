@@ -5,221 +5,221 @@
   {
    "id": "Chapter05/06/01_2_000:001D",
    "jp": "ん？　あれは…ゆーまか？{br}おーい、ゆーま！",
-   "en": "",
+   "en": "Hm? Is that... Yuma? Hey, Yuma!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:005D",
    "jp": "あっ…西村さん…。",
-   "en": "",
+   "en": "Ah... Nishimura-san...",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:0074",
    "jp": "どうしたんだ？　調子、悪そうだぞ？",
-   "en": "",
+   "en": "What's up? You don't look so good.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:00A1",
    "jp": "えへへっ…元気は元気なんですけど…{br}お昼食べてなくて…。",
-   "en": "",
+   "en": "Ehehe... I'm fine, really... I just haven't eaten{br}lunch...",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:00DE",
    "jp": "そうか…もうこの時間じゃ{br}食堂もやってねぇしな。",
-   "en": "",
+   "en": "I see... The cafeteria's already closed at this{br}hour, too.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:0116",
    "jp": "どこか食いに行こうぜ？",
-   "en": "",
+   "en": "Let's go grab a bite somewhere!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter05/06/01_2_000:012D",
    "jp": "身体には気をつけろよ？",
-   "en": "",
+   "en": "Take care of yourself, okay?",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter05/06/01_2_000:0144",
    "jp": "うちに来いよ！",
-   "en": "",
+   "en": "Come over to my place!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter05/06/01_2_000:0157",
    "jp": "そうだ、ゆーま！{br}一緒にどこか食いに行こうぜ？{br}オレもちょうど腹減ってたんだ。",
-   "en": "",
+   "en": "I know, Yuma! Let's go grab a bite somewhere{br}together. I was just getting hungry myself.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:01B4",
    "jp": "えっ、でも……。",
-   "en": "",
+   "en": "Huh? But......",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:01C9",
    "jp": "いいから行こうぜ？　な？",
-   "en": "",
+   "en": "Never mind that, let's go. C'mon.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:01F0",
    "jp": "は、はい。",
-   "en": "",
+   "en": "O-Okay.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:021C",
    "jp": "お待たせしました。{br}エビドリアのセットと{br}クリームサーモンパピヨットです。",
-   "en": "",
+   "en": "Sorry for the wait. One shrimp doria set and one{br}creamy salmon papillote.",
    "max": 127,
    "box": "dialogue",
    "speaker": "ウェイター",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:027C",
    "jp": "西村さん、いいんですか？{br}いただいちゃって…。",
-   "en": "",
+   "en": "Nishimura-san, are you sure? Letting me eat on{br}you like this...",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:02B3",
    "jp": "遠慮するなって。{br}ここのドリアはうまいんだぜ？",
-   "en": "",
+   "en": "Don't be shy. The doria here's really good,{br}you know.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:02E6",
    "jp": "それに、ゆーまが腹ペコで{br}倒れたりしたら大変だからな。",
-   "en": "",
+   "en": "Besides, it'd be bad news if you collapsed from{br}hunger.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:0327",
    "jp": "それじゃあ、いただきます。",
-   "en": "",
+   "en": "Well then, thank you for the meal.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:034C",
    "jp": "…熱っ！！",
-   "en": "",
+   "en": "...Hot!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:035B",
    "jp": "大丈夫か、ゆーま？{br}熱いから気をつけろよ？",
-   "en": "",
+   "en": "You okay, Yuma? It's hot, so be careful.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:0390",
    "jp": "はい…あの、ボク猫舌で…冷めるまで{br}食べれないかもしれません…。",
-   "en": "",
+   "en": "Yes... Um, I can't handle hot food... I might not{br}be able to eat until it cools down...",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:03D5",
    "jp": "じゃあオレが冷ましてやるよ。{br}ほら、貸してみろよ？",
-   "en": "",
+   "en": "Then I'll cool it off for you. Here, hand it over.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:040C",
    "jp": "ふー、ふーっ、ふー、ふーっ、{br}ほれ、あーん{icon1}{icon0}",
-   "en": "",
+   "en": "Fuu, fuuu, fuu, fuuu... Here, say \"aah\"{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:0445",
    "jp": "あーん{icon1}{icon0}",
-   "en": "",
+   "en": "Aah{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:0454",
    "jp": "…お、おいしいです。{br}でも…西村さん…。",
-   "en": "",
+   "en": "...I-It's delicious. But... Nishimura-san...",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:0485",
@@ -233,155 +233,155 @@
   {
    "id": "Chapter05/06/01_2_000:0498",
    "jp": "ちょっと恥ずかしいです…。",
-   "en": "",
+   "en": "This is a little embarrassing...",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:04B7",
    "jp": "なに言ってんだよ、男同士だろ？{br}恥ずかしがるなよ。",
-   "en": "",
+   "en": "What're you talking about? We're both guys,{br}aren't we? Don't be embarrassed.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:04EE",
    "jp": "こんなの女の子相手じゃ{br}恥ずかしくて出来ねぇよ。",
-   "en": "",
+   "en": "If it was a girl, I'd be way too embarrassed to{br}do this.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:0523",
    "jp": "どんどん食べさせてやるから{br}口、開けろよ？",
-   "en": "",
+   "en": "I'll keep feeding you, so open up, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:0558",
    "jp": "は、はい。",
-   "en": "",
+   "en": "O-Okay.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:0583",
    "jp": "ふぅー、食った食った。",
-   "en": "",
+   "en": "Phew, I'm stuffed.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:05A4",
    "jp": "ごちそうさまでした、西村さん。",
-   "en": "",
+   "en": "Thank you for the meal, Nishimura-san.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:05C7",
    "jp": "うるさい天使もいないし、{br}たまにはこういうのもいいな。",
-   "en": "",
+   "en": "No noisy angel around, either. This kinda thing's{br}nice once in a while.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:0608",
    "jp": "えへへっ、そうですね。",
-   "en": "",
+   "en": "Ehehe, it is.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:0623",
    "jp": "よし、じゃあそろそろ行くか。",
-   "en": "",
+   "en": "Okay, guess we should get going.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:0644",
    "jp": "はい！",
-   "en": "",
+   "en": "Okay!",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:0656",
    "jp": "まぁ、ケガしてるんだし、{br}身体には気をつけろよ？",
-   "en": "",
+   "en": "Well, you're still hurt, so take care of{br}yourself, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:0695",
    "jp": "はい、心配してくれて{br}ありがとうございます、西村さん。",
-   "en": "",
+   "en": "I will. Thank you for worrying about me,{br}Nishimura-san.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:06D0",
    "jp": "なに言ってんだよ。{br}仲間なんだし、当然だろ？",
-   "en": "",
+   "en": "What're you talking about? We're friends. Of{br}course I'd worry.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:0707",
    "jp": "えへへ、そうですね。",
-   "en": "",
+   "en": "Ehehe, you're right.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:0726",
    "jp": "それでは、失礼します。",
-   "en": "",
+   "en": "Well then, I'll be going.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:0741",
    "jp": "じゃあ、気をつけて帰れよ。",
-   "en": "",
+   "en": "Okay, get home safe.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:0766",
@@ -395,92 +395,92 @@
   {
    "id": "Chapter05/06/01_2_000:0797",
    "jp": "んじゃ、オレも帰るとするか。",
-   "en": "",
+   "en": "Well, guess I'll head home too.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:07BC",
    "jp": "じゃあさ、うちに来いよ！{br}朝、まほが作ったおかずが{br}残ってるんだ。",
-   "en": "",
+   "en": "Hey, then come over to my place! There's some{br}leftovers Maho cooked this morning.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:080D",
    "jp": "えっ、でもそんな…{br}急にお邪魔するなんて悪いですよ。",
-   "en": "",
+   "en": "Huh? But... It'd be rude of me to just drop in all{br}of a sudden.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:0846",
    "jp": "そんなことねぇって。",
-   "en": "",
+   "en": "Nah, it wouldn't.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:0869",
    "jp": "あの…でも…。",
-   "en": "",
+   "en": "Um... but...",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:087C",
    "jp": "（なんかあんまり乗り気じゃない{br}　みたいだな…ムリに誘うのも悪いか）",
-   "en": "",
+   "en": "(He doesn't seem too into it... Guess I shouldn't{br}push him.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:08C5",
    "jp": "そっか、まぁ急すぎたよな。{br}また今度きたくなったら来いよ？",
-   "en": "",
+   "en": "Yeah, I guess that was kinda sudden. Come by{br}sometime if you feel like it, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:090A",
    "jp": "はい、すいません西村さん、{br}ぜひそうします！",
-   "en": "",
+   "en": "Okay. Sorry, Nishimura-san. I'll definitely take{br}you up on that!",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:0941",
    "jp": "それでは失礼しますね。",
-   "en": "",
+   "en": "Well then, I'll be going.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/06/01_2_000:096A",
    "jp": "オレもそろそろ帰るかな。",
-   "en": "",
+   "en": "Guess I'll head home too.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,110 +5,110 @@
   {
    "id": "Chapter05/20/01_3_004:0013",
    "jp": "飛び込み台が８つ並んでいる。",
-   "en": "",
+   "en": "There are eight diving blocks in a row.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/20/01_3_004:0034",
    "jp": "危ない飛び込み方は{br}自分にも他の人に大変{br}危険なので十分に注意しよう。",
-   "en": "",
+   "en": "Reckless diving is very dangerous to yourself{br}and others, so be careful.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/20/01_3_004:0083",
    "jp": "飛び込み台には遮熱塗装は{br}されていないので{br}ものすごく熱い。",
-   "en": "",
+   "en": "The diving blocks don't have heat-shield{br}coating, so they're scorching hot.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/20/01_3_004:00C4",
    "jp": "うっかり突っ立てると{br}火傷を負いかねないな。",
-   "en": "",
+   "en": "If you just stand on one without thinking, you{br}could get burned.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/20/01_3_004:0108",
    "jp": "し、シモベ～～…。",
-   "en": "",
+   "en": "M-Miniooon~~...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/20/01_3_004:011F",
    "jp": "ん？　どうしたルル{icon1}{icon0}",
-   "en": "",
+   "en": "Hm? What's wrong, Lulu{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/20/01_3_004:0152",
    "jp": "{icon1}{icon2}って、うわ！！{br}何で真っ黒なんだよお前！？",
-   "en": "",
+   "en": "{icon1}{icon2}Whoa!! Why are you all charred black?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/20/01_3_004:0185",
    "jp": "飛び込み台で寝転がったら{br}こんな風になってしまったですよー…。",
-   "en": "",
+   "en": "Lulu-sama lay down on the diving block and{br}ended up like this, you know~...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/20/01_3_004:01C8",
    "jp": "あー…、飛び込み台は{br}遮熱塗装されてないから、{br}下手にジッとしてると火傷するぞ？",
-   "en": "",
+   "en": "Ah... the diving blocks don't have heat-shield{br}coating, so if you stay still on them, you'll get{br}burned.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/20/01_3_004:0223",
    "jp": "それを早く言うのです！{br}ルル様に大事があったら{br}いったいどうしてくれるですか！？",
-   "en": "",
+   "en": "Say that sooner! What exactly would you do if{br}something happened to Lulu-sama?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/20/01_3_004:0278",
    "jp": "例え火の海に放り込んでも、{br}お前なら生きてそうだから{br}安心しろ！",
-   "en": "",
+   "en": "Relax! Even if I threw you into a sea of fire,{br}you'd probably live!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/20/01_3_004:02E6",
    "jp": "飛び込み台は{br}危険でいっぱいなので{br}近寄りたくないのですよー。",
-   "en": "",
+   "en": "The diving blocks are full of danger, so{br}Lulu-sama doesn't want to go near them, you{br}know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

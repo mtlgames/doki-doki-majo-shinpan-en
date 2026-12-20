@@ -14,38 +14,38 @@
   {
    "id": "Chapter05/08/02_1_003:0041",
    "jp": "今はルル様たちの{br}プチ貸切状態ですねー。",
-   "en": "",
+   "en": "Right now Lulu-sama and company have the{br}place all to themselves~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/08/02_1_003:006E",
    "jp": "確かに誰もいないな。",
-   "en": "",
+   "en": "Yeah, nobody's here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/08/02_1_003:008D",
    "jp": "では、これを記念に{br}さっそく床に芸術的アートを{icon1}{icon0}{icon0}",
-   "en": "",
+   "en": "Then, to commemorate the occasion, Lulu-sama{br}shall create an artistic masterpiece on the{br}floor{icon1}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/08/02_1_003:00C7",
    "jp": "{icon1}{icon2}描くなっての！！",
-   "en": "",
+   "en": "{icon1}{icon2}Don't you dare draw on it!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

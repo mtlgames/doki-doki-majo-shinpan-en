@@ -5,11 +5,11 @@
   {
    "id": "Chapter05/00/13_3_000:0026",
    "jp": "アクジよ、機は熟したのです！{br}今日こそあのきぐるみ魔女を{br}お縄につけるのですよ！",
-   "en": "",
+   "en": "Akuji, the time is ripe! Today we finally bring{br}that mascot suit witch to justice!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/13_3_000:007B",
@@ -23,103 +23,103 @@
   {
    "id": "Chapter05/00/13_3_000:0094",
    "jp": "よし、みんなを集めるか",
-   "en": "",
+   "en": "Okay, let's gather everyone",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter05/00/13_3_000:00AB",
    "jp": "いや、まだ…",
-   "en": "",
+   "en": "No, not yet...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter05/00/13_3_000:00BC",
    "jp": "よし、じゃあみんなを集めるか！",
-   "en": "",
+   "en": "Okay, let's get everybody together!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/13_3_000:00E5",
    "jp": "ふふふふ、これできゃつも{br}年貢の納め時なのですよー。",
-   "en": "",
+   "en": "Fufufufu, now the jig is up for that varmint,{br}you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/13_3_000:011E",
    "jp": "どうでもいいけれど…、{br}お前、昨日時代劇か何か見たのか？",
-   "en": "",
+   "en": "Not that I care, but... did you watch a samurai{br}drama or something yesterday?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/13_3_000:0162",
    "jp": "いや、まだいいだろ。",
-   "en": "",
+   "en": "Nah, there's no rush yet.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/13_3_000:0181",
    "jp": "なにをそんなにのんびりと{br}しているのですか！",
-   "en": "",
+   "en": "Why are you dawdling so much?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/13_3_000:01B2",
    "jp": "ルル様が職務怠慢だと{br}思われるじゃないですか！！",
-   "en": "",
+   "en": "People will think Lulu-sama is slacking on{br}the job!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/13_3_000:01E7",
    "jp": "実際そうだろ？{br}まぁ枝豆買ってやるから怒るなよ。",
-   "en": "",
+   "en": "Well, aren't you? Look, I'll buy you some{br}edamame, so don't get mad.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/13_3_000:0222",
    "jp": "それでは早速商店街へ行くですよー。",
-   "en": "",
+   "en": "Then let's head to the shopping district right{br}away~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/13_3_000:0249",
    "jp": "現金なやつだな…。",
-   "en": "",
+   "en": "Talk about mercenary...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,38 +5,38 @@
   {
    "id": "Chapter05/31/01_3_007:0025",
    "jp": "ピアノの鍵盤を叩いてみる。",
-   "en": "",
+   "en": "I hit a piano key.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/31/01_3_007:0044",
    "jp": "ポロ～ン♪",
-   "en": "",
+   "en": "*Plinnng*♪",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/31/01_3_007:0053",
    "jp": "いい音だ。",
-   "en": "",
+   "en": "Nice sound.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/31/01_3_007:0069",
    "jp": "もう一度鍵盤を叩いてみる。",
-   "en": "",
+   "en": "I hit the keys again.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/31/01_3_007:0090",
@@ -50,20 +50,20 @@
   {
    "id": "Chapter05/31/01_3_007:009F",
    "jp": "…いや、空耳だな…。",
-   "en": "",
+   "en": "...Nah, I'm just hearing things...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/31/01_3_007:00CF",
    "jp": "音楽室の象徴、ピアノが置かれている。",
-   "en": "",
+   "en": "There's a piano, the symbol of the music room.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

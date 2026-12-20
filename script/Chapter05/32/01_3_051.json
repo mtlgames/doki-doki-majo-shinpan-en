@@ -14,29 +14,29 @@
   {
    "id": "Chapter05/32/01_3_051:05F8",
    "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}むやみに鉄塔に近づかない{color1}！？）",
-   "en": "",
+   "en": "(Today's weather is{speed8}...{speed2} {color2}Do not go near steel{br}towers{color1}?!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_051:0643",
    "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}帽子の中に{br}　雑誌を入れておきましょう{color1}！？）",
-   "en": "",
+   "en": "(Today's weather is{speed8}...{speed2} {color2}Keep a magazine inside{br}your hat{color1}?!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_051:069C",
    "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}移動は時速６０ｋｍ以上で{color1}！？）",
-   "en": "",
+   "en": "(Today's weather is{speed8}...{speed2} {color2}Travel at speeds above 60{br}km/h{color1}?!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_051:06E7",
@@ -59,20 +59,20 @@
   {
    "id": "Chapter05/32/01_3_051:0747",
    "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}ネズミには気をつけて{color1}！？）",
-   "en": "",
+   "en": "(Today's weather is{speed8}...{speed2} {color2}Watch out for rats{color1}?!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_051:078E",
    "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}ロードローラーに注意{color1}！？）",
-   "en": "",
+   "en": "(Today's weather is{speed8}...{speed2} {color2}Beware of road rollers{color1}?!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

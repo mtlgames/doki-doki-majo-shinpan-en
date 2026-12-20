@@ -5,38 +5,38 @@
   {
    "id": "Chapter05/00/07_2_012:000E",
    "jp": "掃除がされたばかりなのか、{br}机はゴミどころかほこり一つない。",
-   "en": "",
+   "en": "Maybe it was just cleaned. There's not a speck{br}of dust on the desk, let alone trash.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_012:0053",
    "jp": "机は隅々までキレイにされている。",
-   "en": "",
+   "en": "The desk's been cleaned down to every last{br}corner.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_012:007C",
    "jp": "いつも何か妙な液体がこぼれている{br}理科室の机も、なぜか今日は{br}キレイになっている。",
-   "en": "",
+   "en": "The science room desks always have some weird{br}liquid spilled on them, but for some reason{br}they're clean today.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_012:00D3",
    "jp": "これが嵐の前の静けさでは{br}ないことを祈ろう。",
-   "en": "",
+   "en": "Let's pray this isn't the calm before the storm.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

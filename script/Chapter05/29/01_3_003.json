@@ -5,38 +5,38 @@
   {
    "id": "Chapter05/29/01_3_003:000D",
    "jp": "壁には垂直跳びの計測器が{br}置かれている。",
-   "en": "",
+   "en": "There's a vertical jump gauge on the wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/29/01_3_003:003A",
    "jp": "ただその計測器の最低ラインが{br}３メートル以上に設定されているのは{br}いったいどういうことだろう…。",
-   "en": "",
+   "en": "But what on earth is the deal with its lowest{br}mark being set at over three meters...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/29/01_3_003:00A3",
    "jp": "何かで斬りつけたような切り傷が{br}壁に刻まれている。",
-   "en": "",
+   "en": "There are gashes carved into the wall, like{br}something slashed it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/29/01_3_003:00DA",
    "jp": "何の傷跡なのだろうか…。",
-   "en": "",
+   "en": "What made these marks, I wonder...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

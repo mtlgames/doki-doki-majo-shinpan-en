@@ -5,29 +5,29 @@
   {
    "id": "Chapter05/05/04_2_000:001D",
    "jp": "さて、そろそろ帰るかな。",
-   "en": "",
+   "en": "Well, guess I'll head home soon.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/04_2_000:003B",
    "jp": "っと、思ったらまほが{br}すごい勢いで教室に入ってきた。",
-   "en": "",
+   "en": "Or so I thought, when Maho came bursting into{br}the classroom.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/04_2_000:0080",
    "jp": "アクジさん！！{br}た、たたた大変ですっ！！",
-   "en": "",
+   "en": "Akuji-san!! Th-Th-This is terrible!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/04_2_000:00AD",
@@ -41,11 +41,11 @@
   {
    "id": "Chapter05/05/04_2_000:00C4",
    "jp": "猫ちゃんたちがいないんです！",
-   "en": "",
+   "en": "The kitties are gone!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/04_2_000:00E5",
@@ -59,38 +59,38 @@
   {
    "id": "Chapter05/05/04_2_000:00F2",
    "jp": "ど、どうしましょう、アクジさん…。",
-   "en": "",
+   "en": "Wh-What should Maho do, Akuji-san...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/04_2_000:0119",
    "jp": "よし、探すぞ！",
-   "en": "",
+   "en": "All right, let's look for them!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/04_2_000:0132",
    "jp": "ど、どこを探しましょう！？",
-   "en": "",
+   "en": "Wh-Where should we look?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/04_2_000:0151",
    "jp": "とりあえず体育倉庫辺りだな。{br}いつもはそこにいるんだろ？",
-   "en": "",
+   "en": "Around the gym storehouse, for starters.{br}That's where they usually hang out, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/04_2_000:0194",
@@ -104,65 +104,65 @@
   {
    "id": "Chapter05/05/04_2_000:01C2",
    "jp": "…いないな…。{br}どっか遠くへ行っちまったのか？",
-   "en": "",
+   "en": "...They're not here... Did they wander off{br}somewhere far away?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/04_2_000:0202",
    "jp": "猫ちゃん……。",
-   "en": "",
+   "en": "Kitties......",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/04_2_000:0215",
    "jp": "ニャー。",
-   "en": "",
+   "en": "Meow.",
    "max": 127,
    "box": "dialogue",
    "speaker": "こねこ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/04_2_000:0222",
    "jp": "ん？　まほ！{br}今鳴き声が聞こえなかったか！？",
-   "en": "",
+   "en": "Hm? Maho! Did you just hear a meow?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/04_2_000:0259",
    "jp": "えっ！？{br}本当ですか！？",
-   "en": "",
+   "en": "Huh?! Really?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/04_2_000:0276",
    "jp": "ああ、確かに猫の{br}鳴き声がしたぞ！",
-   "en": "",
+   "en": "Yeah, I definitely heard a cat meow!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/04_2_000:029D",
    "jp": "ちょっと耳をすませてみようぜ。",
-   "en": "",
+   "en": "Let's listen closely for a sec.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/04_2_000:02C6",
@@ -185,155 +185,155 @@
   {
    "id": "Chapter05/05/04_2_000:02EA",
    "jp": "ニャーン。",
-   "en": "",
+   "en": "Mew~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "こねこ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/04_2_000:02FF",
    "jp": "聞こえましたっ！{br}あそこからです！",
-   "en": "",
+   "en": "Maho heard it! It came from over there!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/04_2_000:0326",
    "jp": "屋根の上か！？{br}昇ったはいいけれど{br}怖くて降りれないってヤツか…。",
-   "en": "",
+   "en": "On the roof?! Guess it climbed up fine but got{br}too scared to come down...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/04_2_000:036D",
    "jp": "…よし、まほ、待ってろ。",
-   "en": "",
+   "en": "...Okay, Maho, wait here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/04_2_000:0390",
    "jp": "あ、アクジさん、気をつけてください！",
-   "en": "",
+   "en": "A-Akuji-san, please be careful!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/04_2_000:03B9",
    "jp": "まかせとけって。",
-   "en": "",
+   "en": "Leave it to me.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/04_2_000:03E7",
    "jp": "これでもう大丈夫だ。{br}こいつ、なんかタオルをくわえてたぞ？",
-   "en": "",
+   "en": "There, you're safe now. Huh, this little guy had{br}a towel in its mouth.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/04_2_000:042C",
    "jp": "あっ！　それ、まほのタオルです！{br}この前の練習のときに{br}風に飛ばされて…。",
-   "en": "",
+   "en": "Ah! That's Maho's towel! The wind blew it away{br}during practice the other day...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/04_2_000:0481",
    "jp": "取ってきてくれたんだね！{br}えらいぞっ！",
-   "en": "",
+   "en": "You went and got it for me! Good kitty!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/04_2_000:04AC",
    "jp": "ははは、よかったな、まほ。",
-   "en": "",
+   "en": "Hahaha, good for you, Maho.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/04_2_000:04CB",
    "jp": "もしかしたら{br}まほにかまって欲しかったのかもな。",
-   "en": "",
+   "en": "Maybe it just wanted some attention from you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/04_2_000:0506",
    "jp": "え…？{br}そ、そうなの…猫ちゃん？",
-   "en": "",
+   "en": "Huh...? I-Is that right... kitty?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/04_2_000:052B",
    "jp": "ニャー…。",
-   "en": "",
+   "en": "Meow...",
    "max": 127,
    "box": "dialogue",
    "speaker": "こねこ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/04_2_000:053A",
    "jp": "最近、まほ忙しかったろ？{br}だからあんまり{br}遊んでやれてないんじゃないか？",
-   "en": "",
+   "en": "Maho, you've been busy lately, right? So{br}you probably haven't had much time to play{br}with them.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/04_2_000:058D",
    "jp": "ごめんね…寂しい思いさせて…。",
-   "en": "",
+   "en": "I'm sorry... for making you feel lonely...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/04_2_000:05B0",
    "jp": "でも、こいつらもまほのこと大好きだし{br}まほも大好きなんだろ？{br}そういう気持ち、大切だと思うぜ？",
-   "en": "",
+   "en": "But these guys love you, and you love them too,{br}right? I think feelings like that are important.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/05/04_2_000:0619",
    "jp": "はい！　アクジさん、{br}見つけてくれて{br}ありがとうございます！",
-   "en": "",
+   "en": "Yes! Akuji-san, thank you for finding them!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

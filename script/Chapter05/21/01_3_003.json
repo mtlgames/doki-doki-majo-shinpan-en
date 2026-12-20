@@ -5,65 +5,65 @@
   {
    "id": "Chapter05/21/01_3_003:000D",
    "jp": "こっちのくつ箱は{br}隣のクラスのヤツだ。",
-   "en": "",
+   "en": "These shoe lockers belong to the class{br}next door.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/21/01_3_003:003C",
    "jp": "隣のクラスのくつ箱を見てみる。",
-   "en": "",
+   "en": "I check the shoe lockers of the class next door.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/21/01_3_003:005F",
    "jp": "『○リー・ボ○ー○』",
-   "en": "",
+   "en": "\"*erry Bo*ar*\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/21/01_3_003:0078",
    "jp": "『○ン○ィ・○ガー○』",
-   "en": "",
+   "en": "\"*n*y *ogar*\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/21/01_3_003:0093",
    "jp": "『ジョー○』",
-   "en": "",
+   "en": "\"Joe *\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/21/01_3_003:00A4",
    "jp": "『ブ○○・マ○ー』",
-   "en": "",
+   "en": "\"Bl** M*ry\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/21/01_3_003:00BB",
    "jp": "…名前の部分がかすれてて{br}はっきりと見えないけれど、{br}たぶん狼組だと思われる…。",
-   "en": "",
+   "en": "...The names are too faded to make out clearly,{br}but I'm guessing this is the Wolf Class...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

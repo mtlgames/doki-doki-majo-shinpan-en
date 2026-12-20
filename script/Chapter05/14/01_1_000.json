@@ -5,196 +5,196 @@
   {
    "id": "Chapter05/14/01_1_000:0022",
    "jp": "さて…昼飯にでも{icon1}{icon0}{icon0}",
-   "en": "",
+   "en": "Okay... time to grab some lun{icon1}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/14/01_1_000:004A",
    "jp": "ちょっと来て！",
-   "en": "",
+   "en": "Come here a moment!",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/14/01_1_000:005D",
    "jp": "し、司書さん！？　どうしたんだ？",
-   "en": "",
+   "en": "M-Ms. Librarian?! What's wrong?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/14/01_1_000:0082",
    "jp": "いいから来るの！",
-   "en": "",
+   "en": "Just come!",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/14/01_1_000:009A",
    "jp": "大人しくついていく",
-   "en": "",
+   "en": "Follow her quietly",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter05/14/01_1_000:00AD",
    "jp": "事情を聞く",
-   "en": "",
+   "en": "Ask what's going on",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter05/14/01_1_000:00B8",
    "jp": "飯が食いたいと主張",
-   "en": "",
+   "en": "Insist on eating lunch",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter05/14/01_1_000:00CF",
    "jp": "仕方ねぇな…。",
-   "en": "",
+   "en": "Fine, whatever...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/14/01_1_000:00E9",
    "jp": "おい、どうしたんだよ？",
-   "en": "",
+   "en": "Hey, what's going on?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/14/01_1_000:010A",
    "jp": "私じゃ手に負えないのよ！{br}だから、なんとかして！",
-   "en": "",
+   "en": "It's more than I can handle! So do something{br}about it!",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/14/01_1_000:0141",
    "jp": "はぁ…",
-   "en": "",
+   "en": "Sigh...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter05/14/01_1_000:0148",
    "jp": "嫌だ！",
-   "en": "",
+   "en": "No way!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter05/14/01_1_000:0153",
    "jp": "はぁ…、何なんだよ一体…。",
-   "en": "",
+   "en": "Sigh... What the heck is this about...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/14/01_1_000:0179",
    "jp": "嫌だ。どうせ面倒くさいことだろ？",
-   "en": "",
+   "en": "No way. It's gonna be a pain anyway, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/14/01_1_000:01A4",
    "jp": "そう…、わかったわ。",
-   "en": "",
+   "en": "I see... Fine.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/14/01_1_000:01CE",
    "jp": "…さて、食堂で{br}サンドイッチでも買ってくるか。",
-   "en": "",
+   "en": "...Okay, guess I'll go buy a sandwich at the{br}cafeteria.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/14/01_1_000:0208",
    "jp": "オレは飯が食いたいんだ！",
-   "en": "",
+   "en": "I want to eat lunch!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/14/01_1_000:0225",
    "jp": "そんなのはあとでいいわ。{br}我慢しなさい。",
-   "en": "",
+   "en": "That can wait. Be patient.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/14/01_1_000:0252",
    "jp": "今、腹減ってるんだよ！",
-   "en": "",
+   "en": "But I'm hungry now!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/14/01_1_000:026D",
    "jp": "もう！　じゃあいいわ。",
-   "en": "",
+   "en": "Honestly! Fine, forget it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/14/01_1_000:0299",
    "jp": "さてと、食堂で{br}おにぎりでも買ってくるか。",
-   "en": "",
+   "en": "Okay, guess I'll go buy a rice ball at the{br}cafeteria.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

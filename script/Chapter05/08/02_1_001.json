@@ -5,38 +5,38 @@
   {
    "id": "Chapter05/08/02_1_001:000D",
    "jp": "向こうには屋上プールが見える。",
-   "en": "",
+   "en": "I can see the rooftop pool over there.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/08/02_1_001:0030",
    "jp": "数人の人影が動いているけれど、{br}誰か使っているのだろうか。",
-   "en": "",
+   "en": "A few figures are moving around. Is someone{br}using it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/08/02_1_001:0080",
    "jp": "ぬぅ、オナゴが見当たらないのです。{br}今は誰も泳いでいないのですかねー？",
-   "en": "",
+   "en": "Nnngh, there's not a dame in sight. Is nobody{br}swimming right now~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/08/02_1_001:00CB",
    "jp": "だからのぞき見るなっつーの！！",
-   "en": "",
+   "en": "I said quit peeping, dammit!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,95 +5,95 @@
   {
    "id": "Chapter05/09/02_1_000:0019",
    "jp": "司書さんに疑われたままだよな…。{br}どうしようか…。",
-   "en": "",
+   "en": "The Librarian still suspects me... What should{br}I do...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/09/02_1_000:0050",
    "jp": "そうか…、そうだ！",
-   "en": "",
+   "en": "That's it... I've got it!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/09/02_1_000:008A",
    "jp": "…あら、また来たのね。",
-   "en": "",
+   "en": "...Oh, you're back.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/09/02_1_000:00A9",
    "jp": "ああ、司書さんに{br}言いたいことがあってな。",
-   "en": "",
+   "en": "Yeah, there's something I wanna tell you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/09/02_1_000:00D8",
    "jp": "なにかしら？",
-   "en": "",
+   "en": "What might that be?",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/09/02_1_000:00EC",
    "jp": "デートしないか？",
-   "en": "",
+   "en": "Wanna go on a date?",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter05/09/02_1_000:00FD",
    "jp": "何かオススメの本はないか？",
-   "en": "",
+   "en": "Got any book recommendations?",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter05/09/02_1_000:0118",
    "jp": "あれは誤解だ！",
-   "en": "",
+   "en": "That was a misunderstanding!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter05/09/02_1_000:012B",
    "jp": "オレとデートしないか？",
-   "en": "",
+   "en": "Wanna go on a date with me?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/09/02_1_000:0146",
    "jp": "くすっ、何を言っているのかしら？{br}冗談でもそういうことを口にしないで。",
-   "en": "",
+   "en": "*Chuckle*. What are you talking about? Don't{br}say things like that, even as a joke.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/09/02_1_000:0191",
@@ -107,146 +107,146 @@
   {
    "id": "Chapter05/09/02_1_000:01A6",
    "jp": "それに、もうあんな本は{br}持ち込まないでちょうだい。",
-   "en": "",
+   "en": "And kindly don't bring in any more books{br}like that.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/09/02_1_000:01DD",
    "jp": "（くそ…疑いは晴れないままか…）",
-   "en": "",
+   "en": "(Dammit... She still suspects me...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/09/02_1_000:0209",
    "jp": "何かオススメの本はないか？",
-   "en": "",
+   "en": "Got any book recommendations?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/09/02_1_000:022E",
    "jp": "あら、どういう風の吹き回しかしら？",
-   "en": "",
+   "en": "Oh? And what brought this on?",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/09/02_1_000:0259",
    "jp": "いや…。ただ、あの本は{br}オレが持ってきたものじゃないって{br}ことを言いたくてな…。",
-   "en": "",
+   "en": "Nah... I just wanted you to know that I wasn't{br}the one who brought that book in...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/09/02_1_000:02B4",
    "jp": "くすっ。{br}それで本を借りにきたの？",
-   "en": "",
+   "en": "*Chuckle*. So that's why you came to borrow{br}a book?",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/09/02_1_000:02DF",
    "jp": "ああ。まともな本を読めば{br}信じてくれるかと思ってな。",
-   "en": "",
+   "en": "Yeah. I figured if I read a decent book, you'd{br}believe me.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/09/02_1_000:0318",
    "jp": "くすっ。{br}それならこれなんてどうかしら？",
-   "en": "",
+   "en": "*Chuckle*. In that case, how about this one?",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/09/02_1_000:0345",
    "jp": "どれ…？{br}『{color2}車の谷で永遠の富を{color1}』…？",
-   "en": "",
+   "en": "Lemme see...? \"{color2}Eternal Wealth in the Valley of{br}Cars{color1}\"...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/09/02_1_000:0372",
    "jp": "オススメの本よ。",
-   "en": "",
+   "en": "It's one I recommend.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/09/02_1_000:0387",
    "jp": "へぇ、じゃあ、これ借りてくぜ。",
-   "en": "",
+   "en": "Huh. Okay, I'll borrow this one.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/09/02_1_000:03AA",
    "jp": "また何かあったら聞きに来なさい。",
-   "en": "",
+   "en": "If anything else comes up, come and ask.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/09/02_1_000:03CF",
    "jp": "（よし…疑いは晴れた…）",
-   "en": "",
+   "en": "(All right... Suspicion cleared...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/09/02_1_000:03F3",
    "jp": "あのさ、前のあの{br}雑誌のことなんだけれど…{br}あれは誤解だ！",
-   "en": "",
+   "en": "Listen, about that magazine the other day...{br}That was a misunderstanding!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/09/02_1_000:0438",
    "jp": "しつこいわね。{br}私の図書室に{br}そんな下品な本はありません。",
-   "en": "",
+   "en": "You're persistent. There are no such vulgar{br}books in my library.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/09/02_1_000:0477",
    "jp": "（…くそっ、やっぱりダメか…）",
-   "en": "",
+   "en": "(...Dammit, no good after all...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

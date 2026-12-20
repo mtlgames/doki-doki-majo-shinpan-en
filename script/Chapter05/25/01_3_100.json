@@ -5,20 +5,20 @@
   {
    "id": "Chapter05/25/01_3_100:001A",
    "jp": "アクジよ。{br}ご飯は先ほど食べたじゃないですか。{br}もうボケたのですかー？",
-   "en": "",
+   "en": "Akuji. You just ate a little while ago, didn't{br}you? Going senile already~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/25/01_3_100:0065",
    "jp": "ボケてねぇよ！{br}ったく、分かったよ。{br}屋上プールに行けばいいんだろ？",
-   "en": "",
+   "en": "I'm not senile! Sheesh, fine, I get it. I just{br}gotta go to the rooftop pool, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

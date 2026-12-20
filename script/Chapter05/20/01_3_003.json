@@ -5,38 +5,38 @@
   {
    "id": "Chapter05/20/01_3_003:0013",
    "jp": "プールの壁だ。",
-   "en": "",
+   "en": "It's the pool wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/20/01_3_003:0026",
    "jp": "今日もまた一段と白い…。",
-   "en": "",
+   "en": "Extra white again today...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/20/01_3_003:0047",
    "jp": "壁を良く見ると一点の{br}穴が空いていて、上に{br}『のぞき穴』と書かれている。",
-   "en": "",
+   "en": "Looking closely, there's a single hole in the wall,{br}and above it is written \"Peephole\".",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/20/01_3_003:0094",
    "jp": "ここからいったい何が{br}見えるんだよ…。",
-   "en": "",
+   "en": "What the heck are you supposed to see through{br}this...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/20/01_3_003:00D6",
@@ -59,74 +59,74 @@
   {
    "id": "Chapter05/20/01_3_003:0100",
    "jp": "ここにのぞき穴があったので{br}のぞいてみたのですが、{br}全然オナゴが見えないのです！",
-   "en": "",
+   "en": "There was a peephole here, so Lulu-sama{br}peeped, but she can't see a single dame!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/20/01_3_003:0155",
    "jp": "まぁ向こうにあるのは{br}時計塔だけだからな。",
-   "en": "",
+   "en": "Well, there's nothing over there but the clock{br}tower.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/20/01_3_003:018E",
    "jp": "ルル様のロマンが{br}ブチ壊されたのですよー…。",
-   "en": "",
+   "en": "Lulu-sama's romantic dreams have been smashed{br}to bits, you know~...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/20/01_3_003:01DA",
    "jp": "この真っ白な壁…、{br}なかなかアートスピリッツを{br}燃やすキャンバスなのですよー。",
-   "en": "",
+   "en": "This pure white wall... It's quite the canvas for{br}setting one's artistic spirit ablaze, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/20/01_3_003:0233",
    "jp": "ではでは早速{icon1}{icon0}",
-   "en": "",
+   "en": "So without further ado{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/20/01_3_003:0248",
    "jp": "油性ペン取り出して{br}何しようとしてんだよ！？",
-   "en": "",
+   "en": "What are you pulling out a permanent{br}marker for?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/20/01_3_003:027F",
    "jp": "芸術的アートです！！",
-   "en": "",
+   "en": "For artistic art!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/20/01_3_003:0298",
    "jp": "ただのラクガキだろうが！！",
-   "en": "",
+   "en": "That's just graffiti!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

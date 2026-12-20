@@ -221,7 +221,7 @@
   {
    "id": "Chapter03/12/01_1_000:05A8",
    "jp": "お前、勉強ができたのか！",
-   "en": "You can actually study?!",
+   "en": "You're actually good at studying?!",
    "max": 127,
    "box": "choice",
    "speaker": "",
@@ -251,7 +251,7 @@
   {
    "id": "Chapter03/12/01_1_000:05FF",
    "jp": "お、お前、勉強が出来たのか？",
-   "en": "Y-You can actually study?",
+   "en": "Y-You're actually good at studying?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
@@ -260,7 +260,7 @@
   {
    "id": "Chapter03/12/01_1_000:0626",
    "jp": "うげげげげげげげげー！{br}やめてくださいなのです！　勉強の{br}{color2}べ{color1}の字も聞きたくないのですよ！！",
-   "en": "Ugegegegegegegegeh! Stop it, please! I don't{br}want to hear so much as the {color2}s{color1} in \"study\"!!",
+   "en": "Ugegegegegegegegeh! Stop it, please! Renge-don{br}doesn't want to hear so much as the {color2}s{color1} in{br}\"study,\" y'see!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
@@ -341,7 +341,7 @@
   {
    "id": "Chapter03/12/01_1_000:093C",
    "jp": "ゲーム以外の知識なんて{br}一切いれたくないのですよー！{br}頭ががんがんする～！",
-   "en": "Renge-don doesn't want to cram in any{br}knowledge that isn't about games! My head is{br}pounding~!",
+   "en": "Renge-don doesn't want to cram in any{br}knowledge that isn't about games! Renge-don's{br}head is pounding~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
@@ -485,7 +485,7 @@
   {
    "id": "Chapter03/12/01_1_000:0DD0",
    "jp": "頑張ってください！{br}れんげさんファイト！",
-   "en": "Do your best! Fight, Renge-san!",
+   "en": "Do your best! Go for it, Renge-san!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",

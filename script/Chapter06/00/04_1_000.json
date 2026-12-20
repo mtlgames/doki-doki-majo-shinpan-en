@@ -5,20 +5,20 @@
   {
    "id": "Chapter06/00/04_1_000:0019",
    "jp": "さすがにここなら、{br}ルルもメリーもいないだろ。",
-   "en": "",
+   "en": "Surely neither Lulu nor Merry will find me here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/04_1_000:0050",
    "jp": "…ん？　あいつは{icon1}{icon0}",
-   "en": "",
+   "en": "...Hm? Isn't that{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/04_1_000:0076",
@@ -32,29 +32,29 @@
   {
    "id": "Chapter06/00/04_1_000:0085",
    "jp": "よぅ！　なにしてるんだ？",
-   "en": "",
+   "en": "Yo! What're you up to?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/04_1_000:00A8",
    "jp": "アクジさんこそ…。{br}こんなところでどうしたんですか？",
-   "en": "",
+   "en": "I could ask you the same, Akuji-san... What are{br}you doing in a place like this?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/04_1_000:00E1",
    "jp": "ええと、まほ…だよな？",
-   "en": "",
+   "en": "Uh, you're... Maho, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/04_1_000:0106",
@@ -68,29 +68,29 @@
   {
    "id": "Chapter06/00/04_1_000:0111",
    "jp": "悪いな。お前のこと覚えてなくて…。",
-   "en": "",
+   "en": "Sorry. I don't remember you...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/04_1_000:013E",
    "jp": "アクジさんは悪くなんかないですよ。{br}だから、謝ったりしないでください。",
-   "en": "",
+   "en": "You haven't done anything wrong, Akuji-san. So{br}please don't apologize.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/04_1_000:0189",
    "jp": "あ、ああ。{br}（悪かったな…ほんとに）",
-   "en": "",
+   "en": "Y-yeah. (I really am sorry, though...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/04_1_000:01BC",
@@ -113,20 +113,20 @@
   {
    "id": "Chapter06/00/04_1_000:01DA",
    "jp": "まほのこと覚えてなくても{br}やっぱりアクジさんは{br}優しいんだなって。",
-   "en": "",
+   "en": "Even if you don't remember Maho, Akuji-san,{br}you're still kind after all, Maho thinks.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/04_1_000:0221",
    "jp": "そっか…。",
-   "en": "",
+   "en": "I see...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/04_1_000:023A",
@@ -140,20 +140,20 @@
   {
    "id": "Chapter06/00/04_1_000:0248",
    "jp": "あのさ…オレ、お前と{icon1}{icon0}",
-   "en": "",
+   "en": "Hey, listen... Were you and I{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/04_1_000:028D",
    "jp": "私、決めたわ！",
-   "en": "",
+   "en": "I've made up my mind!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/04_1_000:02B7",
@@ -167,155 +167,155 @@
   {
    "id": "Chapter06/00/04_1_000:02C6",
    "jp": "い、いきなり何なんだよ？",
-   "en": "",
+   "en": "Wh-what's with you all of a sudden?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/04_1_000:02FA",
    "jp": "あんたの記憶を戻すのよ！{br}私の趣味に文句はないんでしょ！？",
-   "en": "",
+   "en": "I'm getting your memory back! You said you had{br}no complaints about my hobby, didn't you?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/04_1_000:0339",
    "jp": "だから、オレを巻き込むなって。{br}人に迷惑をかけるのは{br}趣味とは言わねえんだよ！",
-   "en": "",
+   "en": "I told you, leave me out of it. Making trouble{br}for other people doesn't count as a hobby!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/04_1_000:0396",
    "jp": "あんたの記憶が戻らない方が{br}私にとっては迷惑なの！",
-   "en": "",
+   "en": "Your memory NOT coming back is what's making{br}trouble for me!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/04_1_000:03CD",
    "jp": "相変わらず{br}わけのわからないヤツだな…。",
-   "en": "",
+   "en": "You make as little sense as ever...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/04_1_000:0400",
    "jp": "たとえどんな手を使ってでも{br}あんたの記憶を戻して見せるわ！",
-   "en": "",
+   "en": "I'll get your memory back, no matter what it{br}takes!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/04_1_000:043F",
    "jp": "お前な…。{br}人権って言葉、知らないだろ？",
-   "en": "",
+   "en": "Listen, you... You've never heard of human{br}rights, have you?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/04_1_000:0483",
    "jp": "それは、アクジさんが{br}嫌だって言っても…ですか？",
-   "en": "",
+   "en": "Even if... Akuji-san says he doesn't want to?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/04_1_000:04CF",
    "jp": "そうね…。{br}今のアクジは普通じゃないもの。",
-   "en": "",
+   "en": "Well... The Akuji we've got now isn't normal.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/04_1_000:0504",
    "jp": "いちいち気にしてなんかいられないわ！",
-   "en": "",
+   "en": "I can't afford to worry about every little thing!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/04_1_000:0544",
    "jp": "違います！{br}今だってアクジさんは、{br}アクジさんのままなんですっ！",
-   "en": "",
+   "en": "That's not true! Even now, Akuji-san is still the{br}same Akuji-san!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/04_1_000:05A0",
    "jp": "まほちゃん…。",
-   "en": "",
+   "en": "Maho-chan...",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/04_1_000:05B3",
    "jp": "こいつの言うとおりだ、マリア。{br}お前も少しは人の都合ってヤツを{icon1}{icon0}",
-   "en": "",
+   "en": "She's right, Maria. You could stand to think{br}about other people's circumstances a{br}little{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/04_1_000:0600",
    "jp": "なによ。自分だけが{br}被害者みたいな顔しちゃって！",
-   "en": "",
+   "en": "What? Don't act like you're the only victim here!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/04_1_000:0635",
    "jp": "どうみても、被害者はオレだろうが！",
-   "en": "",
+   "en": "Any way you look at it, I'm the victim here!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/04_1_000:0662",
    "jp": "はぁ…。あんた、{br}頭まで悪くなっちゃったの？",
-   "en": "",
+   "en": "Sigh... Did your brains go bad too?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/04_1_000:0693",
    "jp": "大体、オレの記憶はオレのものだ！{br}それをだな{icon1}{icon0}",
-   "en": "",
+   "en": "Besides, my memory belongs to me! And you're{br}trying to{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/04_1_000:06DF",
@@ -329,11 +329,11 @@
   {
    "id": "Chapter06/00/04_1_000:06F2",
    "jp": "…ったく、わかったよ。勝手にしろ！",
-   "en": "",
+   "en": "...Sheesh, fine. Do whatever you want!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/04_1_000:071F",
@@ -347,38 +347,38 @@
   {
    "id": "Chapter06/00/04_1_000:0749",
    "jp": "それじゃ、遠慮なく{br}勝手にさせてもらうわね？",
-   "en": "",
+   "en": "Then I'll go right ahead and do whatever I want,{br}all right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/04_1_000:077A",
    "jp": "それで、一体なにをすればいいんだ？",
-   "en": "",
+   "en": "So, what exactly am I supposed to do?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/04_1_000:07A7",
    "jp": "まずは記憶の治し方を調べないとね。{br}誰か知ってる人がいれば早いんだけど？",
-   "en": "",
+   "en": "First we need to look up how to cure memory{br}loss. It'd be quicker if we knew somebody who{br}knows, though...",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/00/04_1_000:07F4",
    "jp": "知らないのかよ…。{br}お前はそんなんで{br}なにをしようとしてたんだよ！",
-   "en": "",
+   "en": "You don't even know?! What were you planning{br}to do with a plan like that?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

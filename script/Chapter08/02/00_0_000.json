@@ -234,11 +234,11 @@
   {
    "id": "Chapter08/02/00_0_000:0419",
    "jp": "へいへい。",
-   "en": "",
+   "en": "Yeah, yeah.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/02/00_0_000:0432",
@@ -495,11 +495,11 @@
   {
    "id": "Chapter08/02/00_0_000:08C9",
    "jp": "アクジさん！",
-   "en": "",
+   "en": "Akuji-san!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/02/00_0_000:08DA",
@@ -1805,21 +1805,21 @@
   {
    "id": "Chapter08/02/00_0_000:1F11",
    "jp": "メリー",
-   "en": "",
+   "en": "Merry",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter08/02/00_0_000:1F18",
    "jp": "ゆーま",
-   "en": "",
+   "en": "Yuma",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
@@ -2168,11 +2168,11 @@
   {
    "id": "Chapter08/02/00_0_000:2535",
    "jp": "そ、そうか…。",
-   "en": "",
+   "en": "O-Oh, okay...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/02/00_0_000:254E",
@@ -2492,11 +2492,11 @@
   {
    "id": "Chapter08/02/00_0_000:2C80",
    "jp": "西村さん…。",
-   "en": "",
+   "en": "Nishimura-san...",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/02/00_0_000:2C91",
@@ -2646,11 +2646,11 @@
   {
    "id": "Chapter08/02/00_0_000:2EF2",
    "jp": "れんげ",
-   "en": "",
+   "en": "Renge",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {

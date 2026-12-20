@@ -5,38 +5,38 @@
   {
    "id": "Chapter05/24/01_3_010:000D",
    "jp": "机の上には何かの液体が{br}こぼれている。",
-   "en": "",
+   "en": "Some kind of liquid has been spilled on the desk.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/24/01_3_010:0038",
    "jp": "こぼれた液体から何か音を{br}立てて湯気が立ち込めている{br}けれど…、あれ、大丈夫なのか？",
-   "en": "",
+   "en": "The spilled liquid is making noises and giving off{br}steam... Is that okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/24/01_3_010:0095",
    "jp": "机の上にはゴミや消しカスはないけれど{br}傷や焦げ後がよく目立つ。",
-   "en": "",
+   "en": "There's no trash or eraser crumbs on the desk,{br}but the scratches and scorch marks really{br}stand out.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/24/01_3_010:00D8",
    "jp": "理科室ならでは…か？",
-   "en": "",
+   "en": "Just a science room thing...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

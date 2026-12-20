@@ -5,29 +5,29 @@
   {
    "id": "Chapter05/08/02_1_004:000D",
    "jp": "いい天気だ…。",
-   "en": "",
+   "en": "Nice weather...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/08/02_1_004:0031",
    "jp": "あぁ、あんなところに{br}おいしそうな綿アメが{br}流れているのですよー…。",
-   "en": "",
+   "en": "Ahh, there's some delicious-looking cotton{br}candy floating by over there~...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/08/02_1_004:0082",
    "jp": "だあぁ！！{br}わかった分かった！！{br}何か食わすから幻覚を見るな！！",
-   "en": "",
+   "en": "Gaaah!! Fine, fine!! I'll feed you something, so{br}quit hallucinating!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

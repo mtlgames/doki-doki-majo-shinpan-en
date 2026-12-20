@@ -5,65 +5,65 @@
   {
    "id": "Chapter05/25/01_3_002:003C",
    "jp": "この時間帯は誰も食堂にいない。",
-   "en": "",
+   "en": "Nobody's in the cafeteria at this hour.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/25/01_3_002:005F",
    "jp": "みんな真っ直ぐ{br}教室に向かうからな。",
-   "en": "",
+   "en": "Everyone heads straight to class.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/25/01_3_002:0092",
    "jp": "やっぱりここは昼になると{br}人でいっぱいになる。",
-   "en": "",
+   "en": "Sure enough, at noon this place is packed.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/25/01_3_002:00C5",
    "jp": "うちの学園は弁当と学食{br}両方あるので好きな方を{br}選べるのだけれど…。",
-   "en": "",
+   "en": "Our school has both packed lunches and a{br}cafeteria, so you can pick whichever you like,{br}but...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/25/01_3_002:010E",
    "jp": "食堂の利用者数って{br}結構多いよなぁ。",
-   "en": "",
+   "en": "A whole lot of people use the cafeteria, huh.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/25/01_3_002:013B",
    "jp": "食券を見ている。",
-   "en": "",
+   "en": "I look at the meal tickets.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/25/01_3_002:0150",
    "jp": "Ａランチ：ハンバーグ定食{br}Ｂランチ：焼き魚定食{br}Ｃランチ：アンゴルモツ鍋",
-   "en": "",
+   "en": "A Lunch: Hamburg Steak Set{br}B Lunch: Grilled Fish Set{br}C Lunch: Angolmois Tripe Hotpot",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/25/01_3_002:019D",
@@ -77,65 +77,65 @@
   {
    "id": "Chapter05/25/01_3_002:01AC",
    "jp": "……Ｃランチかな。",
-   "en": "",
+   "en": "......The C Lunch, I guess.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/25/01_3_002:01CD",
    "jp": "放課後になると{br}ここで話をしている{br}生徒が少しばかりいる。",
-   "en": "",
+   "en": "After school, there are a few students{br}chatting here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/25/01_3_002:0210",
    "jp": "食堂のおばちゃんが{br}テーブルを拭いている。",
-   "en": "",
+   "en": "The cafeteria lady is wiping the tables.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/25/01_3_002:023F",
    "jp": "ここにあるテーブル全部拭くってのは{br}なかなか大変そうだ。",
-   "en": "",
+   "en": "Wiping every single table in here sounds like a{br}real chore.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/25/01_3_002:0286",
    "jp": "テーブルの上には{br}特に何も置かれていない。",
-   "en": "",
+   "en": "There's nothing in particular on the table.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/25/01_3_002:02B9",
    "jp": "テーブルの上には{br}ゴミくずや食べカスなど{br}全くない。",
-   "en": "",
+   "en": "There's not a single scrap of trash or crumb on{br}the table.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/25/01_3_002:02F2",
    "jp": "１日に２度掃除してんだから{br}当たり前なのか。",
-   "en": "",
+   "en": "They clean twice a day, so I guess that's a{br}given.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,419 +5,419 @@
   {
    "id": "Chapter06/13/01_2_000:0026",
    "jp": "おや？　あれは{br}ゲーオタ魔女ではないのですか？",
-   "en": "",
+   "en": "Oya? Isn't that the game otaku witch?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:007C",
    "jp": "うにー、うにー、{br}これは貴重な代物ですよぉ…。",
-   "en": "",
+   "en": "Uni~, uni~, this is a rare piece of merchandise,{br}y'see...",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:00AF",
    "jp": "れんげちゃん、勘弁してよー！",
-   "en": "",
+   "en": "Renge-chan, gimme a break already!",
    "max": 127,
    "box": "dialogue",
    "speaker": "おっちゃん",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:00D0",
    "jp": "またゲームショップに{br}張り付いてるのか…。",
-   "en": "",
+   "en": "She's glued to the game shop again...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:011F",
    "jp": "おい！　れんげ！",
-   "en": "",
+   "en": "Hey! Renge!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:0145",
    "jp": "うに？　あーたん？{br}れんげどんになにかごようですかに？",
-   "en": "",
+   "en": "Uni? Ah-tan? Have you some business with{br}Renge-don?",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:0180",
    "jp": "またゲームショップの店長に{br}迷惑かけてるのかお前は。{br}今度はなにを欲しがってるんだ？",
-   "en": "",
+   "en": "Are you bugging the game shop owner again?{br}What are you after this time?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:01DF",
    "jp": "{color2}サスケＶＳコマンダ{color1}の{br}基板なのですよー！",
-   "en": "",
+   "en": "The {color2}Sasuke vs. Commander{color1} board, yes indeed!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:0213",
    "jp": "基板ってなんだ？",
-   "en": "",
+   "en": "What's a \"board\"?",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter06/13/01_2_000:0224",
    "jp": "サスケＶＳコマンダって何だ？",
-   "en": "",
+   "en": "What's Sasuke vs. Commander?",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter06/13/01_2_000:0241",
    "jp": "買えないくせに張り付くな！",
-   "en": "",
+   "en": "Don't cling if you can't buy it!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter06/13/01_2_000:0260",
    "jp": "基板ってなんだ？{br}このゲジゲジみたいなのが{br}くっついてる緑の変なのか？",
-   "en": "",
+   "en": "What's a \"board\"? This weird green thing with{br}centipede-looking stuff stuck all over it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:02B1",
    "jp": "ふふ、あーたん、これこそ！{br}アーケードゲームを動かすための{br}ゲーム機のようなものなのですよー！",
-   "en": "",
+   "en": "Fufu, Ah-tan, this right here is basically the{br}game console that runs an arcade game!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:032B",
    "jp": "シモベの家のゲーム機とは{br}全然、違うんですねぇー？",
-   "en": "",
+   "en": "It's totally different from the game console at{br}the minion's house, huh~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:0362",
    "jp": "ゲームの交換とかどうやるんだ？",
-   "en": "",
+   "en": "So how do you swap games?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:03A0",
    "jp": "ここについているゲジゲジを{br}交換するのですよ。{br}引っこ抜いて、またくっつけてー。",
-   "en": "",
+   "en": "You swap out these centipedes stuck on here,{br}y'see. Pull 'em out, then stick 'em back in~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:03F5",
    "jp": "めんどくせーな…カセットで{br}交換とかにすりゃいいじゃねーか？",
-   "en": "",
+   "en": "What a pain... Why not just swap cartridges or{br}something?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:0440",
    "jp": "あーたん、いいところに{br}気がついたのですよー！",
-   "en": "",
+   "en": "Ah-tan, you've hit on a good point, yes indeed!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:0473",
    "jp": "ネオジオはそういう{br}コンセプトで生まれた{br}アーケードゲーム機なのです！",
-   "en": "",
+   "en": "The Neo Geo is an arcade machine born from{br}exactly that concept!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:04D5",
    "jp": "死ぬほどマニアックな会話に{br}ルル様は眠くなってきましたよ～。",
-   "en": "",
+   "en": "This mind-numbingly nerdy talk is putting{br}Lulu-sama to sleep~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:051D",
    "jp": "{color2}サスケＶＳコマンダ{color1}って何だ？",
-   "en": "",
+   "en": "What's {color2}Sasuke vs. Commander{color1}?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:054C",
    "jp": "ＳＮＫが１９８０年に出した{br}シューティングゲームなのですよ～！",
-   "en": "",
+   "en": "It's a shooting game SNK put out in 1980~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:058F",
    "jp": "当時は珍しい{color2}ボスキャラクター{color1}の概念や{br}打ち返しのアイディアなどが光る{br}超画期的なゲームなのです！",
-   "en": "",
+   "en": "It's a super groundbreaking game that shines{br}with ideas like {color2}boss characters{color1}, rare back then,{br}and knocking shots back!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:05F8",
    "jp": "すごいなそれは。{br}（まったくわからないけれど）",
-   "en": "",
+   "en": "That's amazing. (I have no clue what she's{br}talking about.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:0631",
    "jp": "倒すと死体が降って来る斬新な世界観も{br}いかにもレゲーで{br}気に入っているのですよ！",
-   "en": "",
+   "en": "Renge-don also loves its bold world where{br}defeated enemies' corpses rain down. So{br}retro-game!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:069D",
    "jp": "ゲーオタ魔女よ。{br}今時そんな古いゲームが{br}遊べるんですかね？",
-   "en": "",
+   "en": "Game otaku. Can you even play such an old game{br}these days?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:06F5",
    "jp": "置いてあるレトロゲー専門の{br}ゲーセンがあるのですよ！",
-   "en": "",
+   "en": "There's an arcade that specializes in retro{br}games and has one, yes indeed!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:0732",
    "jp": "あーたん、ルルたん、{br}ぜひ今から行こうなのです！",
-   "en": "",
+   "en": "Ah-tan, Lulu-tan, let's go there right now!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:0767",
    "jp": "別にいいけれど、どこにあるんだ？",
-   "en": "",
+   "en": "Sure, I guess, but where is it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:0792",
    "jp": "新幹線でたった３時間の場所に{br}あるのですよ～！",
-   "en": "",
+   "en": "It's just three hours away by bullet train~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:07DC",
    "jp": "丁重に{icon1}{icon0}",
-   "en": "",
+   "en": "We respectfully{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:07EC",
    "jp": "お断りする！",
-   "en": "",
+   "en": "decline!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:0818",
    "jp": "うにー…しくしく。",
-   "en": "",
+   "en": "Uni~... *sob, sob*.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:0833",
    "jp": "買えないくせに張り付くな！",
-   "en": "",
+   "en": "Don't cling to it if you can't even buy it!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:085C",
    "jp": "あううぅぅぅ…{br}少しでも近くにいたいのですよぉ…。",
-   "en": "",
+   "en": "Auuuuu... Renge-don just wants to be near it,{br}even a little...",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:089F",
    "jp": "くそ…すごい力だぞ…。はがれん！！",
-   "en": "",
+   "en": "Dammit... She's crazy strong... She won't{br}come off!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:08C6",
    "jp": "わかった、買ってやるから！{br}で、{color2}サスケＶＳコマンドー{color1}だっけ？{br}いくらなんだ？",
-   "en": "",
+   "en": "Fine, I'll buy it for you! So, it was {color2}Sasuke vs.{br}Commando{color1}? How much?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:0925",
    "jp": "{color2}サスケＶＳコマンダ{color1}ですよ、あーたん。",
-   "en": "",
+   "en": "It's {color2}Sasuke vs. Commander{color1}, Ah-tan.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:0952",
    "jp": "どっちでもいいんだよ！",
-   "en": "",
+   "en": "Who cares which!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:0977",
    "jp": "うにー。{br}値段はたった７万ポッキリなのですよ。",
-   "en": "",
+   "en": "Uni~. The price is a mere 70,000 yen flat, y'see.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:09AA",
    "jp": "たけええええぇぇぇぇ！！",
-   "en": "",
+   "en": "Way too expensiiiiive!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:09CD",
    "jp": "なら、このＦＣソフトの{br}ゲバラでも我慢するですよ？",
-   "en": "",
+   "en": "Then Renge-don will settle for this Famicom{br}game, Guevara?",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:0A04",
    "jp": "これのおまけゲームに{br}サスケＶＳコマンダが入ってるです。",
-   "en": "",
+   "en": "It has Sasuke vs. Commander as a bonus game.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:0A41",
    "jp": "ん、ゲバラは…。{br}やっぱたけえっつーの！！",
-   "en": "",
+   "en": "Hm, Guevara is... Still way too expensive, dammit!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:0A8B",
    "jp": "ゲーオタはセレブでも見つけて{br}買ってもらうんですねぇ。",
-   "en": "",
+   "en": "Game otaku, go find yourself some celebrity to{br}buy it for you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/13/01_2_000:0ADD",
    "jp": "あううぅぅぅぅぅ。",
-   "en": "",
+   "en": "Auuuuuuu.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

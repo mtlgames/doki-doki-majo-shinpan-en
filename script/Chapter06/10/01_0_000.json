@@ -5,622 +5,622 @@
   {
    "id": "Chapter06/10/01_0_000:002A",
    "jp": "あ～、アクジさまぁ！！",
-   "en": "",
+   "en": "Ah~, Akuji-samaaa!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0045",
    "jp": "おう、メリー。ちょうどいいや。{br}すこし話を聞きたかったんだ。",
-   "en": "",
+   "en": "Hey, Merry. Perfect timing. There's something I{br}wanted to ask you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:008C",
    "jp": "メリィはぁ、ほんとうに{br}魔女なのぉ！？　って話ですよねぇ？",
-   "en": "",
+   "en": "It's the \"Is Merry reeeally a witch?!\" talk,{br}right~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:00CF",
    "jp": "いや、今のところ{br}魔女かどうかってのは{br}どうでもいいんだ。",
-   "en": "",
+   "en": "Nah, right now I don't really care whether you're{br}a witch or not.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:010E",
    "jp": "それより、メリーのことを{br}もう少し知りたいと思ってさ。",
-   "en": "",
+   "en": "More like, I wanted to get to know you a little{br}better, Merry.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:014F",
    "jp": "メリィのことぉ…？",
-   "en": "",
+   "en": "Get to know Merry~...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0166",
    "jp": "なぁ？　メリーはどうして{br}いつもきぐるみを着てるんだ？",
-   "en": "",
+   "en": "Say, Merry, why do you always wear that{br}mascot suit?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:01AB",
    "jp": "う゛～…もごもご…。",
-   "en": "",
+   "en": "Uuu~... *mumble mumble*...",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:01C4",
    "jp": "（なんだか言いたくなさそうだな）",
-   "en": "",
+   "en": "(Looks like she doesn't wanna talk about it.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:01EB",
    "jp": "無理して言わなくていい",
-   "en": "",
+   "en": "You don't have to tell me",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter06/10/01_0_000:0202",
    "jp": "もしかして…",
-   "en": "",
+   "en": "Wait, could it be...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter06/10/01_0_000:0213",
    "jp": "いや、言いたくなければ{br}言わなくてもいいさ。",
-   "en": "",
+   "en": "Nah, if you don't wanna say, you don't have to.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:024E",
    "jp": "そぉですかぁ？{br}…メリィも少しホッとしましたぁ！",
-   "en": "",
+   "en": "Really~? ...Merry's a little relieved, too~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0289",
    "jp": "でも、アクジさまのために{br}なにもできないんですねぇ…？",
-   "en": "",
+   "en": "But that means Merry can't do anything for you,{br}Akuji-sama~...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:02C4",
    "jp": "気にするなよ。{br}とにかく、引き止めて悪かったな。",
-   "en": "",
+   "en": "Don't worry about it. Anyway, sorry for holding{br}you up.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:030E",
    "jp": "もしかしてオレは{br}前にも聞いたことがあるのか…？",
-   "en": "",
+   "en": "Wait, could it be I've asked you this before...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0349",
    "jp": "！？　メリィとのこと{br}覚えてるんですかぁ！？",
-   "en": "",
+   "en": "?! You remember stuff about you and Merry~?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0384",
    "jp": "…わかりましたぁ！！{br}でもぉ、アクジさまとぉ、メリィだけの{br}ないしょのヒミツですよぉ？",
-   "en": "",
+   "en": "...Okaaay!! But it's a super-duper secret just{br}between you and Merry, Akuji-sama, okay~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:03DF",
    "jp": "まかせとけって。{br}誰にも言わねえよ。",
-   "en": "",
+   "en": "Leave it to me. I won't tell a soul.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:040E",
    "jp": "…ママに言われたんですぅ。{br}特別な女の子にぃなりなさぁいってぇ。",
-   "en": "",
+   "en": "...Mama told Merry~, \"Become a special girl~.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0453",
    "jp": "そうすればぁ、王子様が{br}ちゃ～んと迎えに来てくれるよぉって！",
-   "en": "",
+   "en": "\"Then a prince will come for you, for sure~!\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0498",
    "jp": "待てよ？　みんなが言うように{br}メリーが魔女なら{br}それだけで特別じゃないのか？",
-   "en": "",
+   "en": "Wait a sec. If you're a witch like everyone says,{br}Merry, doesn't that already make you special?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:04EF",
    "jp": "そうなんですぅ。",
-   "en": "",
+   "en": "That's right~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0504",
    "jp": "メリィは魔女だからぁ普通の人よりもぉ{br}うーんと特別な{br}思い切った服にしてみたんですぅ！！",
-   "en": "",
+   "en": "Since Merry's a witch, she's gotta be waaay{br}more special than normal people, so she tried a{br}really bold outfit~!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0561",
    "jp": "（思い切りすぎだろ…）",
-   "en": "",
+   "en": "(Way too bold...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0583",
    "jp": "な、なるほど…",
-   "en": "",
+   "en": "I-I see...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter06/10/01_0_000:0592",
    "jp": "ちょっと待て！",
-   "en": "",
+   "en": "Hold on a sec!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter06/10/01_0_000:05A5",
    "jp": "な、なるほどな…。{br}まぁ、なんとなくわかったよ。",
-   "en": "",
+   "en": "I-I see... Well, I kinda get it now.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:05DA",
    "jp": "今すぐ直せるものでもないだろうし、{br}好きにさせるしかないか。",
-   "en": "",
+   "en": "It's not something she can change overnight, so{br}I guess I just gotta let her be.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0625",
    "jp": "メリィ、似合ってないですかぁ？",
-   "en": "",
+   "en": "Doesn't it suit Merry~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0648",
    "jp": "ん？{br}ああ、まぁ別にいいんじゃないか？{br}引き止めて悪かったな。",
-   "en": "",
+   "en": "Hm? Ah, well, I guess it's fine? Sorry for{br}holding you up.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:06A0",
    "jp": "ちょっと待て！{br}そうすると、お前がいつも{br}怒ってる理由は別にあるのか？",
-   "en": "",
+   "en": "Hold on a sec! So then, there's some other{br}reason you're always so angry?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:06EB",
    "jp": "メリーが怒ってばかりじゃ…その、{br}お、王子様も大変だろ？",
-   "en": "",
+   "en": "Merry, if you're angry all the time... um, your{br}p-prince would have a rough time, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:072E",
    "jp": "それはぁ、ウソをつかないでぇ、{br}正直に生きなさぁいってぇ！",
-   "en": "",
+   "en": "That's 'cause she said, \"Never tell lies~, and{br}live honestly~!\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0771",
    "jp": "それも、ママに言われたってわけか。{br}（ほんと罪つくりな母親だな…）",
-   "en": "",
+   "en": "So your mama told you that too, huh. (What a{br}troublemaker of a mother...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:07B8",
    "jp": "やっとわかったよ。{br}それでメリーは{br}そんな格好をしていたんだな？",
-   "en": "",
+   "en": "Now I finally get it. So that's why you dress like{br}that, Merry?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0807",
    "jp": "はいですぅ。そしたらぁ、{br}本当に王子様に出会えたんですぅ！！",
-   "en": "",
+   "en": "Yes~. And then, Merry really did meet her{br}prince~!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0848",
    "jp": "王子様って{br}やっぱりオレのことだよな…？",
-   "en": "",
+   "en": "By \"prince,\" she means me... right...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:087C",
    "jp": "まぁ、いいか",
-   "en": "",
+   "en": "Well, whatever",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter06/10/01_0_000:0889",
    "jp": "ガラじゃない",
-   "en": "",
+   "en": "Not prince material",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter06/10/01_0_000:089A",
    "jp": "まぁ、いいさ。お前には、{br}お前なりの言い分があるんだろ？",
-   "en": "",
+   "en": "Well, whatever. You've got your own reasons,{br}right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:08DD",
    "jp": "メリィのことぉ、{br}子供っぽいって笑わないんですかぁ？",
-   "en": "",
+   "en": "You're not gonna laugh at Merry for being{br}childish~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:091A",
    "jp": "なんでだよ？{br}笑うようなことじゃないだろ？",
-   "en": "",
+   "en": "Why would I? It's nothing to laugh at, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0949",
    "jp": "もっとヒドイ趣味の{br}連中だっているんだし…な。",
-   "en": "",
+   "en": "There are folks out there with way worse{br}hobbies... y'know.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0983",
    "jp": "ぷぷっ…オレは王子様なんて{br}ガラじゃないだろ？",
-   "en": "",
+   "en": "Pfft... Come on, I'm not exactly prince material,{br}right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:09C0",
    "jp": "どうして笑うんですかぁ！{br}アクジさまはぁ、{br}メリィの王子様なんですぅ！！",
-   "en": "",
+   "en": "Why are you laughing~! Akuji-sama is Merry's{br}prince~!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0A0D",
    "jp": "わかったよ。わかったから、{br}その王子様に対してあんまり怒るなよ。",
-   "en": "",
+   "en": "Okay, okay. I get it, so don't get so mad at this{br}prince of yours.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0A58",
    "jp": "…はぁい。メリィもぉ{br}わかってもらえればいいんですぅ！",
-   "en": "",
+   "en": "...Okaaay. As long as you understand, that's all{br}Merry wants~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0A98",
    "jp": "さて、そろそろ行くとするか。{br}引き止めて悪かったな。",
-   "en": "",
+   "en": "Well, guess I'd better get going. Sorry for{br}holding you up.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0AD1",
    "jp": "どっちにしても、またなにか{br}聞かせてもらうことになるんだろうな。",
-   "en": "",
+   "en": "Either way, I'm probably gonna end up asking you{br}more stuff later.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0B20",
    "jp": "それなら今度はぁ、{br}もっとも～っとメリィのこと、{br}教えてあげちゃうですぅ！！",
-   "en": "",
+   "en": "Then next time, Merry will tell you even mooore{br}about herself~!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0BAA",
    "jp": "おや？　シモベよ。{br}一体どこに行っていたのですか？",
-   "en": "",
+   "en": "Oya? Minion. Just where have you been?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0BE1",
    "jp": "ああ、メリーのヤツとちょっと…な。",
-   "en": "",
+   "en": "Oh, just with Merry for a bit... y'know.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0C08",
    "jp": "あのきぐるみとねぇ…。{br}一体なにを話していたのですかー？",
-   "en": "",
+   "en": "With that mascot suit, huh... And what exactly{br}were you two talking about~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0C47",
    "jp": "答える",
-   "en": "",
+   "en": "Tell her",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter06/10/01_0_000:0C4E",
    "jp": "答えない",
-   "en": "",
+   "en": "Don't tell her",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter06/10/01_0_000:0C5B",
    "jp": "ああ、メリーが{br}きぐるみを着ている理由とかな…。",
-   "en": "",
+   "en": "Oh, about why Merry wears the mascot suit and{br}stuff...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0C9A",
    "jp": "建設的な話をしてるのかと思えば…{br}アホですか！",
-   "en": "",
+   "en": "And here Lulu-sama thought you were talking{br}about something constructive... Are you an{br}idiot?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0CCD",
    "jp": "そんな話をしているヒマがあったら{br}さっさと記憶を戻しに行くですよー！！",
-   "en": "",
+   "en": "If you've got time for that kind of chitchat, go{br}get your memory back already~!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0D18",
    "jp": "へいへい。",
-   "en": "",
+   "en": "Yeah, yeah.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0D2E",
    "jp": "別になんだっていいだろ？{br}（人には言わない約束だからな）",
-   "en": "",
+   "en": "Doesn't matter what, does it? (I promised not{br}to tell anyone.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0D75",
    "jp": "さては人には言えないような{icon1}{icon0}",
-   "en": "",
+   "en": "Aha, so it was the kind of thing you can't tell{br}anyone{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0D99",
    "jp": "な、そんなんじゃねえよ！！{br}メリーがきぐるみを着ているわけとか、{br}そういう話だ！",
-   "en": "",
+   "en": "Wh-, it's nothing like that!! It was just stuff{br}like why Merry wears the mascot suit!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0DEE",
    "jp": "どーだか。あやしいものですね～。",
-   "en": "",
+   "en": "Who knows~. Sounds pretty suspicious~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0E17",
    "jp": "本当だって！　あいつはあの格好で{br}いれば王子様が迎えに来てくれるって{br}信じてるんだよ。",
-   "en": "",
+   "en": "It's true! She believes that if she dresses like{br}that, a prince will come for her.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0E78",
    "jp": "王子…この大変な時に{br}そんなくだらない話をしているとはー！",
-   "en": "",
+   "en": "A prince... At a time like this, you're chatting{br}about such nonsense?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0EC1",
    "jp": "ふん、まほさんたちに話して{br}叱ってもらうですよー！！",
-   "en": "",
+   "en": "Hmph, Lulu-sama will tell Maho-san and the{br}others, and they'll give you a good scolding~!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/10/01_0_000:0F04",
    "jp": "お、おい。待てよ！　こら！！",
-   "en": "",
+   "en": "H-Hey, wait up! Get back here!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

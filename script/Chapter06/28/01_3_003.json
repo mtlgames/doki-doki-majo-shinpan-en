@@ -32,11 +32,11 @@
   {
    "id": "Chapter06/28/01_3_003:0099",
    "jp": "メモのようなラクガキがある。",
-   "en": "",
+   "en": "There's some graffiti that looks like a memo.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/28/01_3_003:00BA",
@@ -50,20 +50,20 @@
   {
    "id": "Chapter06/28/01_3_003:010B",
    "jp": "（…なんだコレ？）",
-   "en": "",
+   "en": "(...What's this?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/28/01_3_003:0126",
    "jp": "（あの本のことだよな…）",
-   "en": "",
+   "en": "(It's about that book, right...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

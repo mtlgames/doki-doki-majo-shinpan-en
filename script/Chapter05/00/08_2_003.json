@@ -5,38 +5,38 @@
   {
    "id": "Chapter05/00/08_2_003:0016",
    "jp": "壁に貼られた紙には{br}この店の宣伝のようなものが{br}書かれていた。",
-   "en": "",
+   "en": "The paper on the wall had what looked like an ad{br}for this place written on it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/08_2_003:0059",
    "jp": "『マッサージサービス！{br}　開始するかも！？』",
-   "en": "",
+   "en": "\"Massage service! Maybe coming soon?!\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/08_2_003:008A",
    "jp": "かも、なんだ。",
-   "en": "",
+   "en": "\"Maybe,\" huh.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/08_2_003:00A1",
    "jp": "宣伝広告紙が貼られている。",
-   "en": "",
+   "en": "There's an advertising flyer on the wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }
