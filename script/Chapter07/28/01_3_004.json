@@ -14,56 +14,56 @@
   {
    "id": "Chapter07/28/01_3_004:005C",
    "jp": "証明は付けっぱなしだ。",
-   "en": "",
+   "en": "The lights are left on.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/28/01_3_004:0082",
    "jp": "天井に智の迷宮の影響は見られない。",
-   "en": "",
+   "en": "The ceiling shows no sign of the Labyrinth of{br}Wisdom's influence.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/28/01_3_004:00AD",
    "jp": "普通の天井みたいだ。",
-   "en": "",
+   "en": "It looks like an ordinary ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/28/01_3_004:00C6",
    "jp": "建物には効力がないのか？",
-   "en": "",
+   "en": "Does it have no effect on buildings?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/28/01_3_004:00E7",
    "jp": "天井に智の迷宮の影響はない。",
-   "en": "",
+   "en": "The ceiling isn't affected by the Labyrinth of{br}Wisdom.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/28/01_3_004:0108",
    "jp": "…物体自体を作り変えることは{br}出来ないってことか…？",
-   "en": "",
+   "en": "...So it can't remake the objects themselves...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/28/01_3_004:0145",
@@ -77,94 +77,94 @@
   {
    "id": "Chapter07/28/01_3_004:0158",
    "jp": "屋根裏に忍者がいるのは{br}今や常識だ。",
-   "en": "",
+   "en": "These days, it's common knowledge that there{br}are ninjas in the attic.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/28/01_3_004:0187",
    "jp": "って、んなわけあるかっ！！",
-   "en": "",
+   "en": "Like that's true!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/28/01_3_004:01AA",
    "jp": "今も気配を消して{br}潜んでいるのかもしれない。",
-   "en": "",
+   "en": "They may be lurking up there even now, masking{br}their presence.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/28/01_3_004:01DF",
    "jp": "天井といえば…",
-   "en": "",
+   "en": "Speaking of ceilings...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/28/01_3_004:01F4",
    "jp": "忍者だ！",
-   "en": "",
+   "en": "Ninjas!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter07/28/01_3_004:01FD",
    "jp": "天丼だ！",
-   "en": "",
+   "en": "Flan!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter07/28/01_3_004:020A",
    "jp": "そう、天井といえば忍者。",
-   "en": "",
+   "en": "Yes, speaking of ceilings: ninjas.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/28/01_3_004:0227",
    "jp": "しかし今の時代に{br}まだいるのだろうか…。",
-   "en": "",
+   "en": "But I wonder if there are still any around these{br}days...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/28/01_3_004:0258",
    "jp": "そう、天井といえば天丼。",
-   "en": "",
+   "en": "Yes, speaking of ceilings: flan.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/28/01_3_004:0275",
    "jp": "でも、天井に点を付けても{br}天丼にならないんだよな…。",
-   "en": "",
+   "en": "Then again, sticking an L into \"ceiling fan\"{br}doesn't really make it flan...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

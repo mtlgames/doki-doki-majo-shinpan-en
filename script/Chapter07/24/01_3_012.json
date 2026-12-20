@@ -5,11 +5,11 @@
   {
    "id": "Chapter07/24/01_3_012:0039",
    "jp": "カギ置き場ですよー。",
-   "en": "",
+   "en": "It's the key rack~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/24/01_3_012:0056",
@@ -23,29 +23,29 @@
   {
    "id": "Chapter07/24/01_3_012:0086",
    "jp": "カギ置き場に{br}変化はないようだ。",
-   "en": "",
+   "en": "The key rack doesn't seem to have changed.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/24/01_3_012:00AF",
    "jp": "カギは基本的に{br}どこも開けっ放しなので{br}あまり必要性はない。",
-   "en": "",
+   "en": "Pretty much every room is left unlocked{br}anyway, so the keys aren't really needed.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/24/01_3_012:00F4",
    "jp": "それにしてもカギの管理甘いよな。",
-   "en": "",
+   "en": "Still, they sure are lax about keeping track{br}of keys.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/24/01_3_012:011D",

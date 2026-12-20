@@ -5,11 +5,11 @@
   {
    "id": "Chapter07/34/01_3_001:0045",
    "jp": "空ですよー。",
-   "en": "",
+   "en": "It's the sky~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/34/01_3_001:005A",
@@ -50,20 +50,20 @@
   {
    "id": "Chapter07/34/01_3_001:00F5",
    "jp": "空間的に隔離されてるってことは{br}空にも境界線があるんだろうか？",
-   "en": "",
+   "en": "If we're cut off from the rest of space, does{br}the sky have a boundary line too?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/34/01_3_001:0138",
    "jp": "こんなこと考えても仕方ないな…。",
-   "en": "",
+   "en": "No point thinking about this stuff...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/34/01_3_001:0161",
@@ -86,11 +86,11 @@
   {
    "id": "Chapter07/34/01_3_001:01A3",
    "jp": "たぶん見間違いだ。",
-   "en": "",
+   "en": "I'm probably seeing things.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/34/01_3_001:01BE",
@@ -113,20 +113,20 @@
   {
    "id": "Chapter07/34/01_3_001:0214",
    "jp": "未確認飛行物体を確認！！",
-   "en": "",
+   "en": "Unidentified flying object identified!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/34/01_3_001:0231",
    "jp": "……あれ？　なんかおかしいな？",
-   "en": "",
+   "en": "......Huh? Something's off about that.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

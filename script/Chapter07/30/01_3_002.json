@@ -5,11 +5,11 @@
   {
    "id": "Chapter07/30/01_3_002:0045",
    "jp": "音楽家の肖像画ですよー。",
-   "en": "",
+   "en": "It's the musician portraits~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/30/01_3_002:0066",
@@ -23,47 +23,47 @@
   {
    "id": "Chapter07/30/01_3_002:007A",
    "jp": "音楽家たちの肖像画だ。",
-   "en": "",
+   "en": "Portraits of musicians.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/30/01_3_002:0099",
    "jp": "音楽家たちの肖像画だ。",
-   "en": "",
+   "en": "Portraits of musicians.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/30/01_3_002:00B4",
    "jp": "智の迷宮の影響なのか{br}よく見ると文字で描かれている。",
-   "en": "",
+   "en": "Maybe it's the Labyrinth of Wisdom's doing, but{br}up close they're drawn with letters.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/30/01_3_002:00F1",
    "jp": "音楽家たちの肖像画だ。",
-   "en": "",
+   "en": "Portraits of musicians.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/30/01_3_002:010C",
    "jp": "見られてるみたいで気分悪いな。",
-   "en": "",
+   "en": "It's creepy, like they're watching me.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/30/01_3_002:0133",
@@ -77,149 +77,149 @@
   {
    "id": "Chapter07/30/01_3_002:0146",
    "jp": "これはもうラクガキするしかないな。",
-   "en": "",
+   "en": "Now I've got no choice but to doodle on them.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/30/01_3_002:0170",
    "jp": "ヒゲを描こう",
-   "en": "",
+   "en": "Draw a mustache",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter07/30/01_3_002:017D",
    "jp": "眉毛をりりしく",
-   "en": "",
+   "en": "Give them bold eyebrows",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter07/30/01_3_002:018C",
    "jp": "ひたいにあの字を…",
-   "en": "",
+   "en": "THAT word on the forehead...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter07/30/01_3_002:01A3",
    "jp": "やっぱり男のダンディズム、{br}ヒゲを描かないとな。",
-   "en": "",
+   "en": "A man's dandyism, after all. Gotta draw a{br}mustache.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/30/01_3_002:01D8",
    "jp": "キュッ、キュッ。",
-   "en": "",
+   "en": "*Squeak, squeak.*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/30/01_3_002:01ED",
    "jp": "…似合わないな。",
-   "en": "",
+   "en": "...Doesn't suit him.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/30/01_3_002:0206",
    "jp": "ここはりりしい眉毛を…。",
-   "en": "",
+   "en": "Time for some bold, manly eyebrows...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/30/01_3_002:0223",
    "jp": "キュッ、キュッ。",
-   "en": "",
+   "en": "*Squeak, squeak.*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/30/01_3_002:0238",
    "jp": "…どこの殺し屋だ？",
-   "en": "",
+   "en": "...What kind of hitman is this?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/30/01_3_002:0253",
    "jp": "ひたいにあの字を書く…{br}この誘惑には勝てないぜ。",
-   "en": "",
+   "en": "Writing THAT word on the forehead... There's no{br}resisting this temptation.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/30/01_3_002:0288",
    "jp": "キュッ、キュキュッ。",
-   "en": "",
+   "en": "*Squeak, squeak-squeak.*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/30/01_3_002:02A1",
    "jp": "…『中』でよかったっけ？",
-   "en": "",
+   "en": "...It's spelled \"MEET,\" right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/30/01_3_002:02C2",
    "jp": "肖像画の偉人たちが{br}こちらを見ている。",
-   "en": "",
+   "en": "The great men in the portraits are looking at me.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/30/01_3_002:02F3",
    "jp": "そんなに見つめられると照れるぜ。",
-   "en": "",
+   "en": "It's embarrassing when you stare at me{br}like that.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/30/01_3_002:031C",
    "jp": "ふっ、にらめっこなら負けないぜ！",
-   "en": "",
+   "en": "Heh, I'm not losing a staring contest!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

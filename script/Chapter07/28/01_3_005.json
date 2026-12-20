@@ -14,11 +14,11 @@
   {
    "id": "Chapter07/28/01_3_005:005A",
    "jp": "マユの破片が散らばっている。",
-   "en": "",
+   "en": "Pieces of the cocoon are scattered around.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/28/01_3_005:0086",
@@ -41,20 +41,20 @@
   {
    "id": "Chapter07/28/01_3_005:00C8",
    "jp": "智の迷宮は影響していないのか…。",
-   "en": "",
+   "en": "So the Labyrinth of Wisdom isn't affecting it...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/28/01_3_005:00F1",
    "jp": "いつのまにか{br}マユの破片がなくなっている。",
-   "en": "",
+   "en": "At some point, the cocoon pieces have{br}disappeared.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/28/01_3_005:0124",
@@ -68,65 +68,65 @@
   {
    "id": "Chapter07/28/01_3_005:0137",
    "jp": "この地下には{br}給食戦隊オバチャンダーの基地がある。",
-   "en": "",
+   "en": "Beneath this place lies the base of the{br}Lunch-Lady Squadron Obachander.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/28/01_3_005:016E",
    "jp": "たぶん入り口はない。",
-   "en": "",
+   "en": "There's probably no entrance.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/28/01_3_005:018B",
    "jp": "食堂で巻き起こる仁義なき戦い。",
-   "en": "",
+   "en": "A battle without honor or humanity rages in the{br}cafeteria.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/28/01_3_005:01AE",
    "jp": "相手はあの黒い悪魔だ。",
-   "en": "",
+   "en": "The enemy: that black devil.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/28/01_3_005:01C9",
    "jp": "やつの回避能力は凄まじく{br}攻撃をかすらせることすらできない。",
-   "en": "",
+   "en": "Its evasion is terrifying. I can't even land a{br}glancing blow.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/28/01_3_005:020A",
    "jp": "そういうときは{br}空間攻撃…殺虫剤を使う。",
-   "en": "",
+   "en": "At times like that, I use an area attack... bug{br}spray.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/28/01_3_005:0237",
    "jp": "これは換気が悪いと{br}痛み分けになるから注意が必要だ。",
-   "en": "",
+   "en": "Careful, though: with poor ventilation, it ends in{br}mutual damage.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

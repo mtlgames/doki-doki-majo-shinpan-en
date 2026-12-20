@@ -5,11 +5,11 @@
   {
    "id": "Chapter07/26/01_3_009:0045",
    "jp": "救急箱ですよー。",
-   "en": "",
+   "en": "It's the first-aid kit~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_009:005E",
@@ -23,38 +23,38 @@
   {
    "id": "Chapter07/26/01_3_009:0072",
    "jp": "この救急箱には{br}あらゆる状況に対応できる{br}治療道具が入っている。",
-   "en": "",
+   "en": "This first-aid kit holds treatment supplies for{br}any situation imaginable.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_009:00BB",
    "jp": "この救急箱には{br}あらゆる状況に対応できる{br}治療道具が入っている。",
-   "en": "",
+   "en": "This first-aid kit holds treatment supplies for{br}any situation imaginable.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_009:0100",
    "jp": "…らしい。（　イブ先生談　）",
-   "en": "",
+   "en": "...Or so I'm told. (Source: Eve-sensei)",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_009:0125",
    "jp": "この救急箱は{br}使われたことがないのか{br}新品同様だ。",
-   "en": "",
+   "en": "This first-aid kit looks brand new, like it's never{br}been used.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_009:0160",
@@ -68,29 +68,29 @@
   {
    "id": "Chapter07/26/01_3_009:0173",
    "jp": "この中には{br}数々の生徒からむしりとられた{br}かさぶたが収められている。",
-   "en": "",
+   "en": "Inside are scabs picked off countless students.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_009:01BC",
    "jp": "…なんてことはない。",
-   "en": "",
+   "en": "...Not really.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_009:01D9",
    "jp": "救急箱が置かれている。",
-   "en": "",
+   "en": "There's a first-aid kit here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_009:01F6",
@@ -105,48 +105,48 @@
   {
    "id": "Chapter07/26/01_3_009:0205",
    "jp": "興味ないな",
-   "en": "",
+   "en": "Not interested",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter07/26/01_3_009:0214",
    "jp": "よし！　開けてみ…るか…？",
-   "en": "",
+   "en": "All right! Let's open it... or... not...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_009:023D",
    "jp": "な…んだ？{br}急に…眠…気が……。",
-   "en": "",
+   "en": "Wh...at? I'm suddenly... so... sleepy......",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_009:026B",
    "jp": "あれ？{br}オレは何してたんだっけ？",
-   "en": "",
+   "en": "Huh? What was I doing again?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_009:0294",
    "jp": "まあ、バンソウコウとかが{br}入ってるだけだろうし、{br}別に開けなくていいか。",
-   "en": "",
+   "en": "Well, it's probably just bandages and stuff in{br}there, so I don't need to open it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

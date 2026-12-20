@@ -5,11 +5,11 @@
   {
    "id": "Chapter07/21/01_3_002:0045",
    "jp": "グラウンドですよー。",
-   "en": "",
+   "en": "It's the field~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/21/01_3_002:0062",
@@ -23,38 +23,38 @@
   {
    "id": "Chapter07/21/01_3_002:0076",
    "jp": "誰もいないグラウンドは静かだ。",
-   "en": "",
+   "en": "With nobody on it, the field is quiet.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/21/01_3_002:009D",
    "jp": "なんかすごく寂しいな。",
-   "en": "",
+   "en": "It's really kind of lonely.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/21/01_3_002:00BC",
    "jp": "オレたち以外は{br}この空間にはいないようだ。",
-   "en": "",
+   "en": "It seems there's nobody in this space but us.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/21/01_3_002:00EB",
    "jp": "智の迷宮って{br}誰を引き込むとか指定できるのか？",
-   "en": "",
+   "en": "Can the Labyrinth of Wisdom choose who gets{br}pulled in?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/21/01_3_002:0122",
@@ -68,104 +68,104 @@
   {
    "id": "Chapter07/21/01_3_002:0135",
    "jp": "グラウンドといえば{icon1}{icon0}",
-   "en": "",
+   "en": "Speaking of the field{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/21/01_3_002:0153",
    "jp": "チアリーディング部",
-   "en": "",
+   "en": "Cheerleading club",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter07/21/01_3_002:0166",
    "jp": "陸上部",
-   "en": "",
+   "en": "Track team",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter07/21/01_3_002:016D",
    "jp": "水泳部",
-   "en": "",
+   "en": "Swim team",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter07/21/01_3_002:0178",
    "jp": "やっぱりチア部だろうか。",
-   "en": "",
+   "en": "It's gotta be the cheer squad, I guess.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/21/01_3_002:0195",
    "jp": "ルル曰く、{br}荒地に舞い降りた天使らしい。",
-   "en": "",
+   "en": "According to Lulu, they're angels descended{br}upon a barren wasteland.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/21/01_3_002:01C6",
    "jp": "当然、陸上部だ。",
-   "en": "",
+   "en": "The track team, obviously.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/21/01_3_002:01DB",
    "jp": "グラウンドを使わない{br}陸上部なんていないしな。",
-   "en": "",
+   "en": "There's no such thing as a track team that{br}doesn't use the field.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/21/01_3_002:0212",
    "jp": "あの水泳部……",
-   "en": "",
+   "en": "That swim team......",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/21/01_3_002:0225",
    "jp": "グラウンドでクロールの練習は{br}見てて痛々しかったな…。",
-   "en": "",
+   "en": "Watching them practice the front crawl on the{br}field was just painful...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/21/01_3_002:0264",
    "jp": "グラウンドが二つに割れて{br}宇宙船が出てきたりはしない。",
-   "en": "",
+   "en": "The field doesn't split in two for a spaceship to{br}come out.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

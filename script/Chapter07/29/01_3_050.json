@@ -581,29 +581,29 @@
   {
    "id": "Chapter07/29/01_3_050:0F09",
    "jp": "んー、大天使のやつはいいとして{br}あいつらのことは{br}ほっとくわけにもいかないしな。",
-   "en": "",
+   "en": "Hmm, the Archangel aside, I can't just leave{br}those guys to fend for themselves either.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:0F75",
    "jp": "そうですね、みなさんは{br}大天使さんのこととか{br}知らないですし…。",
-   "en": "",
+   "en": "You're right. Everyone else doesn't know about{br}the Archangel-san or anything...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:0FBA",
    "jp": "とりあえずは迷子探し続行だな。",
-   "en": "",
+   "en": "For now, we keep searching for the strays.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:0FEF",
@@ -617,184 +617,184 @@
   {
    "id": "Chapter07/29/01_3_050:1013",
    "jp": "いやー、やっと{br}みんなさんそろいましたねー。",
-   "en": "",
+   "en": "Well, well, everyone's finally all together~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1044",
    "jp": "おいおい…。{br}まだゆーまが残ってるだろうが。",
-   "en": "",
+   "en": "Hey, hey... Yuma's still missing, isn't he?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:107B",
    "jp": "んん？　やはりシモベは{br}男の子じゃないと不満なんですか？",
-   "en": "",
+   "en": "Hmm? So my minion isn't satisfied unless there's{br}a boy around after all?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:10BC",
    "jp": "どういう意味だよ？",
-   "en": "",
+   "en": "What's that supposed to mean?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:10D9",
    "jp": "まったく、このハーレム状態で{br}男の子がほしいなんて……{br}どこで教育を間違えたのやら。",
-   "en": "",
+   "en": "Honestly, wanting a boy when you've got a whole{br}harem right here... Where did Lulu-sama go wrong{br}raising you?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1132",
    "jp": "んなこと言ってねぇだろがっ！！",
-   "en": "",
+   "en": "I never said anything like that!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:115B",
    "jp": "ほう？　では{br}アクジのお気に入りは{br}一体、誰なんですかねぇ？",
-   "en": "",
+   "en": "Oh-ho? Then just who is Akuji's{br}favorite, hmm~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:11A5",
    "jp": "赤井まほ",
-   "en": "",
+   "en": "Maho Akai",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter07/29/01_3_050:11AE",
    "jp": "安倍マリア",
-   "en": "",
+   "en": "Maria Abe",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter07/29/01_3_050:11B9",
    "jp": "次のふたり",
-   "en": "",
+   "en": "Next two",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter07/29/01_3_050:11CB",
    "jp": "小田れんげ",
-   "en": "",
+   "en": "Renge Oda",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter07/29/01_3_050:11D6",
    "jp": "御堂あやめ",
-   "en": "",
+   "en": "Ayame Mido",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter07/29/01_3_050:11E1",
    "jp": "次のふたり",
-   "en": "",
+   "en": "Next two",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter07/29/01_3_050:11F3",
    "jp": "綿引メリー",
-   "en": "",
+   "en": "Merry Watabiki",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter07/29/01_3_050:11FE",
    "jp": "聖夜イブ",
-   "en": "",
+   "en": "Eve Seiya",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter07/29/01_3_050:1207",
    "jp": "次のふたり",
-   "en": "",
+   "en": "Next two",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter07/29/01_3_050:1219",
    "jp": "紫仔ゆかり",
-   "en": "",
+   "en": "Yukari Shiko",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter07/29/01_3_050:1224",
    "jp": "代千ちよ",
-   "en": "",
+   "en": "Chiyo Daisen",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter07/29/01_3_050:122D",
    "jp": "次のふたり",
-   "en": "",
+   "en": "Next two",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
@@ -810,247 +810,247 @@
   {
    "id": "Chapter07/29/01_3_050:1244",
    "jp": "望月ゆーま",
-   "en": "",
+   "en": "Yuma Mochizuki",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter07/29/01_3_050:124F",
    "jp": "次のふたり",
-   "en": "",
+   "en": "Next two",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter07/29/01_3_050:125E",
    "jp": "…まほだよ。",
-   "en": "",
+   "en": "...It's Maho.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1279",
    "jp": "ほうほう。{br}つるぺたもえ～なわけですな？",
-   "en": "",
+   "en": "Ho ho. So you've got a thing for the{br}flat-and-cute type~, eh?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:12AC",
    "jp": "あっ、それとも巨乳のほうですか？",
-   "en": "",
+   "en": "Oh, or is it the busty version you're after?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:12D5",
    "jp": "…マリアだよ。",
-   "en": "",
+   "en": "...It's Maria.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:12F2",
    "jp": "長い付き合いだとは聞きましたが{br}しっかり愛は育まれてたわけですな？",
-   "en": "",
+   "en": "Lulu-sama heard you two go way back, so love's{br}been blossoming all along, eh?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:133D",
    "jp": "…れんげだよ。",
-   "en": "",
+   "en": "...It's Renge.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:135A",
    "jp": "あのゲーオタの{br}どこに魅力があるのですか？",
-   "en": "",
+   "en": "And just what is so attractive about that game{br}otaku?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:138D",
    "jp": "…あやめだよ。",
-   "en": "",
+   "en": "...It's Ayame.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:13AA",
    "jp": "ほうほう。{br}こすぷれもえ～なわけですな？",
-   "en": "",
+   "en": "Ho ho. So you've got a thing for cosplay~, eh?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:13DB",
    "jp": "…メリーだよ。",
-   "en": "",
+   "en": "...It's Merry.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:13F8",
    "jp": "あれを許せるとは…{br}シモベは守備範囲広いですねぇ。",
-   "en": "",
+   "en": "You can actually handle *that*...? My minion{br}sure has a wide strike zone.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1433",
    "jp": "…イブ先生だよ。",
-   "en": "",
+   "en": "...It's Eve-sensei.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1452",
    "jp": "ほうほう。{br}やっぱりあの胸には勝てないと…。",
-   "en": "",
+   "en": "Ho ho. So there's just no beating that chest{br}after all...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1487",
    "jp": "…紫仔だよ。",
-   "en": "",
+   "en": "...It's Shiko.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:14A2",
    "jp": "ほうほう。{br}これは意外な伏兵でしたね～。",
-   "en": "",
+   "en": "Ho ho. Now that's a dark horse nobody saw{br}coming~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:14D3",
    "jp": "…ちよちゃんだよ。",
-   "en": "",
+   "en": "...It's Chiyo-chan.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:14F4",
    "jp": "ほうほう。{br}頭足りてないほうがカワイイと…。",
-   "en": "",
+   "en": "Ho ho. So the airheaded ones are cuter, you{br}say...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:152F",
    "jp": "まあ、アクジがオナゴ好きで{br}ルル様も一安心なのですよー。",
-   "en": "",
+   "en": "Well, Lulu-sama is relieved to know Akuji likes{br}the dames, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:156C",
    "jp": "…もういいだろ！{br}さっさと行こうぜ。",
-   "en": "",
+   "en": "...That's enough already! Let's get moving.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:15A7",
    "jp": "…ルルだよ。",
-   "en": "",
+   "en": "...It's Lulu.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:15C2",
    "jp": "こ、こんなところで言われても{br}困るのですよー。",
-   "en": "",
+   "en": "Y-You can't just tell Lulu-sama that in a place{br}like this, you know~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:15F5",
    "jp": "気にするなよ、冗談だ。{br}さっさと行こうぜ。",
-   "en": "",
+   "en": "Relax, I'm kidding. Let's get moving.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1636",
    "jp": "…やっぱりゆーま…かな？",
-   "en": "",
+   "en": "...Yuma, I guess... after all?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:165D",
    "jp": "シ、シモベ…{br}もう戻れないところまで{br}行ってしまったのですね…。",
-   "en": "",
+   "en": "M-Minion... You've gone somewhere there's no{br}coming back from...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:16A2",
    "jp": "そんなわけないだろ！{br}さっさと行こうぜ。",
-   "en": "",
+   "en": "As if! Let's get moving.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:16E1",
@@ -1064,299 +1064,299 @@
   {
    "id": "Chapter07/29/01_3_050:1705",
    "jp": "ここにはいないみたいね。",
-   "en": "",
+   "en": "Looks like nobody's here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1739",
    "jp": "いやー、それにしても{br}きぐるみがドッペルだったとは～。",
-   "en": "",
+   "en": "Well, who'd have guessed the mascot suit was a{br}doppelganger~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1778",
    "jp": "イブ先生…{br}なんで教えてくれないんだよ。",
-   "en": "",
+   "en": "Eve-sensei... why didn't you tell us?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:17BC",
    "jp": "うふふっ、{br}聞かれなかったから…かしら？",
-   "en": "",
+   "en": "Ufufu, because nobody asked... I suppose?",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:17E9",
    "jp": "そんな現代っ子みたいな{br}言い訳はいいよ…。",
-   "en": "",
+   "en": "Spare me the kids-these-days excuses...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1833",
    "jp": "大体、気付かないシモベに{br}問題があるのですよー。",
-   "en": "",
+   "en": "Besides, the real problem is my minion not{br}noticing, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1868",
    "jp": "くっ、それは否定できないけれど。",
-   "en": "",
+   "en": "Ngh, I can't deny that, but...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1893",
    "jp": "ルル様なんか{br}ドッペルを残して去っていくのを{br}この目で見てましたからね！",
-   "en": "",
+   "en": "Why, Lulu-sama saw her leave the doppel behind{br}and walk off with her very own eyes!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:18E0",
    "jp": "って、お前は見てたから{br}知ってるだけかよ！",
-   "en": "",
+   "en": "Wait, so you only know because you saw it?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1915",
    "jp": "そりゃそうですよ。{br}あんな露出度の低いきぐるみなんか{br}注意して見ませんからねー。",
-   "en": "",
+   "en": "Well, of course. Nobody bothers watching a{br}mascot suit that shows so little skin~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1985",
    "jp": "もう！　いつまでやってるのよ。{br}終わったことはもういいでしょ？",
-   "en": "",
+   "en": "Honestly! How long are you going to keep this{br}up? What's done is done, isn't it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:19CE",
    "jp": "ほら、メリーちんを捜すわよ！",
-   "en": "",
+   "en": "Come on, we're looking for Merry-chin!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1A12",
    "jp": "シモベとふたりで始めた{br}魔女探しでしたが…{br}まさかこんなことになるとは{icon1}{icon0}",
-   "en": "",
+   "en": "Lulu-sama and her minion started this witch{br}hunt together... Who'd have thought it would{br}come to this{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1A61",
    "jp": "そうだな…{br}反逆の手伝いさせられてたなんてな。",
-   "en": "",
+   "en": "Yeah... Turns out we were helping with a rebellion{br}the whole time.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1A9A",
    "jp": "まぁ、アクジたちのことは{br}ルル様が守ってやるですから{br}安心するがいいですよ。",
-   "en": "",
+   "en": "Well, Lulu-sama will protect Akuji and the{br}others, so you may rest easy, you know.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1AEB",
    "jp": "なんだ？{br}いやに真面目なこと言うじゃねぇか。",
-   "en": "",
+   "en": "What's this? That's awfully serious, coming{br}from you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1B22",
    "jp": "こうなってしまった以上は{br}ルル様もふざけていられないのですよ。",
-   "en": "",
+   "en": "Now that it's come to this, even Lulu-sama can't{br}keep fooling around.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1B65",
    "jp": "いざというときは{br}禁じられたアレを使ってでも{br}逃がしてやりますですよ。",
-   "en": "",
+   "en": "When push comes to shove, Lulu-sama will get{br}you out, even if she has to use that forbidden{br}thing.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1BB4",
    "jp": "ん？　アレってなんだよ？",
-   "en": "",
+   "en": "Hm? What \"thing\"?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1BDB",
    "jp": "アクジは気にしなくてもいいのですよ。{br}これは天使界の{icon1}{icon0}{br}ルル様の問題なわけなのです。",
-   "en": "",
+   "en": "Akuji needn't worry about it. This is a matter{br}for the Angel Realm{icon1}{icon0} for Lulu-sama.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1C36",
    "jp": "ルル…お前なにする気だ？",
-   "en": "",
+   "en": "Lulu... what are you planning?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1C5D",
    "jp": "大丈夫ですよ。{br}アクジには{br}まほさんがいるではないですか。",
-   "en": "",
+   "en": "It'll be fine. Akuji has Maho-san, doesn't he?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1C9C",
    "jp": "まさかお前{icon1}{icon0}",
-   "en": "",
+   "en": "Don't tell me you{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1CB0",
    "jp": "アクジさん、危ない！",
-   "en": "",
+   "en": "Akuji-san, look out!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1CDA",
    "jp": "おおっとぉ！！",
-   "en": "",
+   "en": "Whoopsie!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1D0B",
    "jp": "ぐあっ！！",
-   "en": "",
+   "en": "Gwaagh!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1D37",
    "jp": "ふぅ～、本が飛んでくるとは…{br}危機一髪でしたよー。",
-   "en": "",
+   "en": "Phew~, flying books... That was a close one~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1D74",
    "jp": "{icon1}{icon2}てっめぇ、ルル！！{br}オレたちを守るとかなんとか{br}言ってただろうがっ！！",
-   "en": "",
+   "en": "{icon1}{icon2}Why you, Lulu!! Weren't you just going on{br}about protecting us or whatever?!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1DC9",
    "jp": "はて？　そんなこと言いましたかねぇ？",
-   "en": "",
+   "en": "Hm? Did Lulu-sama say something like that?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1DF2",
    "jp": "今言ったばかりだろうがっ！",
-   "en": "",
+   "en": "You JUST said it!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1E1B",
    "jp": "あれはストーリー的に{br}盛り上がると思ったからで、{br}ルル様の本心ではないのですよ。",
-   "en": "",
+   "en": "Lulu-sama only said that because she thought{br}it'd liven up the story. It wasn't how she really{br}feels, you know.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1E70",
    "jp": "じゃあ、アレっていうのは？",
-   "en": "",
+   "en": "Then what about that \"thing\"?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1E95",
    "jp": "ないんじゃないですか？",
-   "en": "",
+   "en": "There's probably no such thing, is there?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1EB0",
@@ -1370,29 +1370,29 @@
   {
    "id": "Chapter07/29/01_3_050:1EC3",
    "jp": "お前を信じたオレがバカだったよ…。",
-   "en": "",
+   "en": "I was an idiot for believing in you...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1EF0",
    "jp": "まあまあ。{br}ホイホイッと終わらせて{br}さっさと帰るですよー！",
-   "en": "",
+   "en": "Now, now. Let's wrap this up lickety-split and{br}hurry on home~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1F59",
    "jp": "ったく、それじゃあ、{br}さっさと決着つけに行こうぜ。",
-   "en": "",
+   "en": "Sheesh. All right, then let's go settle this{br}already.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1FB6",
@@ -1406,38 +1406,38 @@
   {
    "id": "Chapter07/29/01_3_050:1FCB",
    "jp": "とっさにごまかしてしまいましたが…",
-   "en": "",
+   "en": "Lulu-sama played it off on the spot, but...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:1FF3",
    "jp": "本当にいざというときには{icon1}{icon0}",
-   "en": "",
+   "en": "If it truly comes down to it{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:2019",
    "jp": "なにしてんだ、ルル？{br}さっさと行くぞ。",
-   "en": "",
+   "en": "What are you doing, Lulu? Let's go.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/29/01_3_050:204E",
    "jp": "はいはい！{br}いま行きますよー！",
-   "en": "",
+   "en": "Okay, okay! Coming~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

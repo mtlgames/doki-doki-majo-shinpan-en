@@ -5,11 +5,11 @@
   {
    "id": "Chapter07/26/01_3_008:0045",
    "jp": "ボードですよー。",
-   "en": "",
+   "en": "It's the board~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_008:005E",
@@ -23,38 +23,38 @@
   {
    "id": "Chapter07/26/01_3_008:0072",
    "jp": "このプリント…{br}ちゃんと読める？　どうして…？",
-   "en": "",
+   "en": "This handout... I can actually read it? But{br}why...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_008:00A9",
    "jp": "このプリント…{br}ちゃんと読める？　どうして…？",
-   "en": "",
+   "en": "This handout... I can actually read it? But{br}why...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_008:00DC",
    "jp": "この部屋だけ{br}智の迷宮の影響を受けてないのか？",
-   "en": "",
+   "en": "Is this room the only one the Labyrinth of{br}Wisdom hasn't affected?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_008:0113",
    "jp": "ボードに貼ってあるプリントは{br}文字化けもしておらず{br}印刷されたままの状態だ。",
-   "en": "",
+   "en": "The handouts pinned to the board aren't{br}garbled; they're exactly as they were printed.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_008:0168",
@@ -68,47 +68,47 @@
   {
    "id": "Chapter07/26/01_3_008:017B",
    "jp": "なになに？{br}体質改善のツボ？",
-   "en": "",
+   "en": "Let's see... Pressure points to improve your{br}constitution?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_008:019C",
    "jp": "ここと、ここと、{br}こことかを同時に押すのか…。",
-   "en": "",
+   "en": "So you press here, here, and here all at the{br}same time...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_008:01CF",
    "jp": "効果もいまいちわからないし、{br}やめといたほうが良さそうだな。",
-   "en": "",
+   "en": "I can't really tell what it does, so I'd{br}better not.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_008:0214",
    "jp": "なになに？{br}読まないでください？",
-   "en": "",
+   "en": "Let's see... \"Please do not read\"?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_008:0239",
    "jp": "じゃあ、書くんじゃねえよっ！！",
-   "en": "",
+   "en": "Then don't write it in the first place!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

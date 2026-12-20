@@ -23,47 +23,47 @@
   {
    "id": "Chapter07/26/01_3_004:006E",
    "jp": "イブ先生のデスクがある。",
-   "en": "",
+   "en": "There's Eve-sensei's desk.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_004:008F",
    "jp": "イブ先生の机は{br}キレイに整頓されている。",
-   "en": "",
+   "en": "Eve-sensei's desk is neat and tidy.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_004:00BC",
    "jp": "結構、几帳面なんだな。",
-   "en": "",
+   "en": "She's pretty meticulous, huh.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_004:00DB",
    "jp": "イブ先生の机だ。{br}中には{icon1}{icon0}",
-   "en": "",
+   "en": "It's Eve-sensei's desk. Inside is{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_004:00FC",
    "jp": "…ダメだ！{br}これ以上は見ちゃいけない気がする！",
-   "en": "",
+   "en": "...No! I feel like I shouldn't look any further!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_004:0133",
@@ -77,38 +77,38 @@
   {
    "id": "Chapter07/26/01_3_004:0146",
    "jp": "オレもイブ先生の椅子になりたい…。",
-   "en": "",
+   "en": "I wish I could be Eve-sensei's chair too...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_004:0173",
    "jp": "って、なに言ってんだオレ！？",
-   "en": "",
+   "en": "Wait, what am I saying?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_004:0198",
    "jp": "って、大丈夫かオレ！？",
-   "en": "",
+   "en": "Wait, am I okay?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_004:01B7",
    "jp": "ま、まさかイブ先生が{br}こんな物を持ってるなんて…。",
-   "en": "",
+   "en": "N-No way... Eve-sensei has something like this...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

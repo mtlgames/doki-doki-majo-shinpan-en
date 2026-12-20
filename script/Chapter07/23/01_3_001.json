@@ -23,38 +23,38 @@
   {
    "id": "Chapter07/23/01_3_001:0070",
    "jp": "この窓もいつもと同じみたいだな。",
-   "en": "",
+   "en": "This window looks the same as always, too.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/23/01_3_001:0099",
    "jp": "窓は智の迷宮の影響を{br}受けていないようだ。",
-   "en": "",
+   "en": "The windows don't seem to be affected by the{br}Labyrinth of Wisdom.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/23/01_3_001:00CC",
    "jp": "窓の外には校門が見えるが{br}その先は白一色だ。",
-   "en": "",
+   "en": "I can see the school gate out the window, but{br}beyond it is nothing but white.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/23/01_3_001:00FD",
    "jp": "メイドさんがキレイに掃除しようと{br}頑張って、こうなったのかもしれない。",
-   "en": "",
+   "en": "Maybe some maid worked so hard at cleaning it{br}spotless that it ended up like this.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/23/01_3_001:014C",
@@ -68,11 +68,11 @@
   {
    "id": "Chapter07/23/01_3_001:015F",
    "jp": "３階の窓の外には{br}巨人の胴体が見える。",
-   "en": "",
+   "en": "Outside the third-floor window, I can see the{br}torso of a giant.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/23/01_3_001:018A",
@@ -95,11 +95,11 @@
   {
    "id": "Chapter07/23/01_3_001:0213",
    "jp": "…そんなわけないな。",
-   "en": "",
+   "en": "...Nah, no way.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/23/01_3_001:0230",
@@ -113,11 +113,11 @@
   {
    "id": "Chapter07/23/01_3_001:0251",
    "jp": "コックピットシートは{br}マッサージチェアーだ。",
-   "en": "",
+   "en": "The cockpit seat is a massage chair.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/23/01_3_001:0282",
@@ -140,29 +140,29 @@
   {
    "id": "Chapter07/23/01_3_001:02D6",
    "jp": "ユ、ユウレイ！？",
-   "en": "",
+   "en": "A-A ghost?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/23/01_3_001:02EF",
    "jp": "窓にオレの姿が映っているようだ。{br}オレが右手を上げると{br}窓の外のオレは左手を上げる。",
-   "en": "",
+   "en": "My reflection is showing in the window. When{br}I raise my right hand, the me outside raises{br}his left.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/23/01_3_001:0348",
    "jp": "…オレの後ろに映ってるのは誰だ？",
-   "en": "",
+   "en": "...Then who's that reflected behind me?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

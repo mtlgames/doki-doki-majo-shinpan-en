@@ -5,11 +5,11 @@
   {
    "id": "Chapter07/26/01_3_005:0045",
    "jp": "薬品棚ですよー。",
-   "en": "",
+   "en": "It's the medicine cabinet~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_005:005E",
@@ -23,29 +23,29 @@
   {
    "id": "Chapter07/26/01_3_005:0072",
    "jp": "…薬品のことなんて{br}知らないからなんともいえないな。",
-   "en": "",
+   "en": "...I don't know anything about medicine, so I{br}can't really say.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_005:00AF",
    "jp": "完璧に専門外だ…{br}オレにはわからねぇ。",
-   "en": "",
+   "en": "Totally outside my field... I've got no idea.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_005:00DE",
    "jp": "薬品のラベル…{br}普通に書いてないか？",
-   "en": "",
+   "en": "The medicine labels... aren't they written{br}normally?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_005:010B",
@@ -59,121 +59,121 @@
   {
    "id": "Chapter07/26/01_3_005:011E",
    "jp": "この棚の下には{br}何が入ってるんだっけ？",
-   "en": "",
+   "en": "What was in the bottom of this cabinet again?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_005:014B",
    "jp": "開ける",
-   "en": "",
+   "en": "Open it",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter07/26/01_3_005:0152",
    "jp": "開けない",
-   "en": "",
+   "en": "Don't open it",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter07/26/01_3_005:016E",
    "jp": "って、開かないな…。",
-   "en": "",
+   "en": "Huh, it won't open...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_005:018B",
    "jp": "まあ、開ければ{icon1}{icon0}",
-   "en": "",
+   "en": "Well, if I open it{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_005:01A2",
    "jp": "って…何か声がするぞ？",
-   "en": "",
+   "en": "Wait... do I hear a voice?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_005:01BD",
    "jp": "ボーイもまさか我が入ってるとは{br}思ってもみないはずザマス…。",
-   "en": "",
+   "en": "Surely the boy would never dream that I'm in{br}here, darling...",
    "max": 127,
    "box": "dialogue",
    "speaker": "マッドマン",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_005:01FE",
    "jp": "開けた瞬間の驚く顔が{br}目に浮かぶザマスよ。",
-   "en": "",
+   "en": "I can already picture his shocked face the{br}moment he opens it, darling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "マッドマン",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_005:022D",
    "jp": "（粗大ゴミは{br}　どうすればいいんだったっけ？）",
-   "en": "",
+   "en": "(How do you get rid of bulky trash again?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_005:0264",
    "jp": "まあ、何が入ってようが関係ないか。",
-   "en": "",
+   "en": "Well, it doesn't matter what's inside.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_005:028F",
    "jp": "棚には焼酎が入っている。",
-   "en": "",
+   "en": "There's shochu in the cabinet.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_005:02AC",
    "jp": "って、焼酎！？",
-   "en": "",
+   "en": "Wait, shochu?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/26/01_3_005:02BF",
    "jp": "あ、消毒用…なのか？",
-   "en": "",
+   "en": "Oh, is it... for disinfecting?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,11 +5,11 @@
   {
    "id": "Chapter07/24/01_3_007:0045",
    "jp": "ドアですよー。",
-   "en": "",
+   "en": "It's the door~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/24/01_3_007:005C",
@@ -23,38 +23,38 @@
   {
    "id": "Chapter07/24/01_3_007:0070",
    "jp": "智の迷宮の影響なのか{br}ドアは{icon1}{icon0}",
-   "en": "",
+   "en": "Maybe it's the Labyrinth of Wisdom's doing, but{br}the door{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/24/01_3_007:0095",
    "jp": "って、ここは開かないんだよ！",
-   "en": "",
+   "en": "Wait, this one never opens anyway!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/24/01_3_007:00BA",
    "jp": "もともと開かないドアだ。",
-   "en": "",
+   "en": "It's a door that never opened in the first place.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/24/01_3_007:00DB",
    "jp": "なんで開かないんだ？",
-   "en": "",
+   "en": "Why won't it open?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/24/01_3_007:00F8",
@@ -77,74 +77,74 @@
   {
    "id": "Chapter07/24/01_3_007:0127",
    "jp": "そう…{br}このドアは自動ドアだったのだ。",
-   "en": "",
+   "en": "Yes... this door was an automatic door.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/24/01_3_007:0152",
    "jp": "そりゃあ、{br}コンセント刺さなきゃ{br}開くわけないよな？",
-   "en": "",
+   "en": "Well, of course it won't open if it isn't plugged{br}in, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/24/01_3_007:018B",
    "jp": "と、自分を納得させてみた。",
-   "en": "",
+   "en": "Or so I try to convince myself.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/24/01_3_007:01AE",
    "jp": "このドアは二重構造で{br}ドアをひとつ開けるとまたドアがある。{br}それを開けることでやっと廊下に出る。",
-   "en": "",
+   "en": "This door is a double door: open one, and there's{br}another. Only after opening that do you finally{br}reach the hall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/24/01_3_007:0213",
    "jp": "そして６時６６分には、{br}ドアとドアの間に{br}魔界への入り口が開かれる。",
-   "en": "",
+   "en": "And at 6:66, a gateway to the Demon World{br}opens between the two doors.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/24/01_3_007:025C",
    "jp": "というのが、オカ研の主張だが{br}根拠も証拠もありはしない。",
-   "en": "",
+   "en": "Or so the Occult Club claims, without any basis{br}or evidence whatsoever.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/24/01_3_007:029D",
    "jp": "真実を知ることが{br}必ずしも幸せではない。",
-   "en": "",
+   "en": "Knowing the truth doesn't always bring{br}happiness.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/24/01_3_007:02CE",
    "jp": "このドアが開かない理由を知った物は{br}よく交通事故に遭うらしい。",
-   "en": "",
+   "en": "They say those who learn why this door won't{br}open often get hit by cars.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

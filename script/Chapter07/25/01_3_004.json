@@ -23,38 +23,38 @@
   {
    "id": "Chapter07/25/01_3_004:0070",
    "jp": "天井におかしな点はないようだ。",
-   "en": "",
+   "en": "Nothing seems strange about the ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/25/01_3_004:0097",
    "jp": "天井におかしな点はないようだ。",
-   "en": "",
+   "en": "Nothing seems strange about the ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/25/01_3_004:00BA",
    "jp": "さっきはマユがあったけれど…。",
-   "en": "",
+   "en": "There was a cocoon here earlier, though...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/25/01_3_004:00E1",
    "jp": "廊下にもずっと続いている天井に{br}異常は見られない。",
-   "en": "",
+   "en": "I don't see anything abnormal about the ceiling{br}that runs on down the hallway.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/25/01_3_004:011C",
@@ -68,38 +68,38 @@
   {
    "id": "Chapter07/25/01_3_004:012F",
    "jp": "オカ研の『学園の怪談報告書』。",
-   "en": "",
+   "en": "The Occult Club's \"Report on School Ghost{br}Stories.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/25/01_3_004:0152",
    "jp": "その中に天井を歩く人々がある。",
-   "en": "",
+   "en": "Among them is \"The People Who Walk on the{br}Ceiling.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/25/01_3_004:0175",
    "jp": "これは１階なら天井だけれど{br}２階では床になっているという、{br}建物の構造を逆手にとった怪談だ。",
-   "en": "",
+   "en": "It's a ghost story that exploits the building's{br}layout: what's the ceiling on the first floor is{br}the floor on the second.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/25/01_3_004:01D6",
    "jp": "その証拠に天井を{color2}逆さま{color1}で歩いている。{br}とは一つも書かれてはいない。",
-   "en": "",
+   "en": "The proof: nowhere does it say they walk on the{br}ceiling {color2}upside down{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/25/01_3_004:0225",
@@ -113,11 +113,11 @@
   {
    "id": "Chapter07/25/01_3_004:0234",
    "jp": "…天井を走り去る男なんて{br}オレは見てない見てない。",
-   "en": "",
+   "en": "...I didn't see any man run off across the ceiling.{br}Didn't see a thing.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,11 +5,11 @@
   {
    "id": "Chapter07/30/01_3_001:0045",
    "jp": "ピアノですよー。",
-   "en": "",
+   "en": "It's the piano~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/30/01_3_001:005E",
@@ -41,29 +41,29 @@
   {
    "id": "Chapter07/30/01_3_001:00A8",
    "jp": "オレは弾けないからどうでもいいな。",
-   "en": "",
+   "en": "I can't play, so whatever.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/30/01_3_001:00D3",
    "jp": "ただのピアノだ。",
-   "en": "",
+   "en": "It's just a piano.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/30/01_3_001:00E8",
    "jp": "音がでる以外の機能はない。",
-   "en": "",
+   "en": "It has no function other than making sound.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/30/01_3_001:010B",
@@ -77,59 +77,59 @@
   {
    "id": "Chapter07/30/01_3_001:011E",
    "jp": "これは未来の乗り物に違いない。",
-   "en": "",
+   "en": "This must be a vehicle from the future.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/30/01_3_001:0141",
    "jp": "さっそく乗ってみるか。",
-   "en": "",
+   "en": "Let's take it for a spin right away.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/30/01_3_001:015F",
    "jp": "時速１００キロで爆走！",
-   "en": "",
+   "en": "Tear along at 100 km/h!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter07/30/01_3_001:0176",
    "jp": "華麗にスピン！",
-   "en": "",
+   "en": "Do a stylish spin!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter07/30/01_3_001:0185",
    "jp": "峠を攻める！",
-   "en": "",
+   "en": "Take on the mountain pass!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter07/30/01_3_001:0196",
    "jp": "オレは今、風になる！",
-   "en": "",
+   "en": "Right now, I become the wind!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/30/01_3_001:01AF",
@@ -170,38 +170,38 @@
   {
    "id": "Chapter07/30/01_3_001:01E1",
    "jp": "ガス欠か？",
-   "en": "",
+   "en": "Out of gas?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/30/01_3_001:01F4",
    "jp": "うぷっ！？",
-   "en": "",
+   "en": "Urp?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/30/01_3_001:0203",
    "jp": "回る前から酔ってしまったようだ。",
-   "en": "",
+   "en": "Looks like I got carsick before I even started{br}spinning.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/30/01_3_001:0228",
    "jp": "今回は諦めてやるぜ…おえぷ…。",
-   "en": "",
+   "en": "I'll let it go this time... Hurk...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/30/01_3_001:024F",
@@ -215,65 +215,65 @@
   {
    "id": "Chapter07/30/01_3_001:0268",
    "jp": "あぁ、お花畑が見える……。",
-   "en": "",
+   "en": "Ahh, I can see a field of flowers......",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/30/01_3_001:0291",
    "jp": "…どうやら{br}違う峠を攻めてしまったようだ。",
-   "en": "",
+   "en": "...Apparently I was headed for a different kind{br}of \"passing.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/30/01_3_001:02C0",
    "jp": "峠を越えれてよかったぜ…。",
-   "en": "",
+   "en": "Glad I made it through that pass alive...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/30/01_3_001:02E3",
    "jp": "こんなところに{br}ゆで卵をスライスする器具がある。",
-   "en": "",
+   "en": "There's a boiled-egg slicer in a place like this.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/30/01_3_001:031E",
    "jp": "この大きさだと何のタマゴ用なんだ？",
-   "en": "",
+   "en": "At this size, what kind of egg is it even for?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/30/01_3_001:0349",
    "jp": "しまった！　生卵しかないぜ。",
-   "en": "",
+   "en": "Dang it! I've only got raw eggs.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/30/01_3_001:036E",
    "jp": "…よく見たらピアノだった。",
-   "en": "",
+   "en": "...Looking closer, it was a piano.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

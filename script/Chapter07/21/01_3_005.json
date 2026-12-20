@@ -5,11 +5,11 @@
   {
    "id": "Chapter07/21/01_3_005:0045",
    "jp": "校舎ですよー。",
-   "en": "",
+   "en": "It's the school building~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/21/01_3_005:005C",
@@ -23,29 +23,29 @@
   {
    "id": "Chapter07/21/01_3_005:0070",
    "jp": "パッと見誰もいないみたいだな。",
-   "en": "",
+   "en": "At a glance, nobody seems to be around.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/21/01_3_005:0097",
    "jp": "グラウンドから見える教室には{br}人影は見当たらない。",
-   "en": "",
+   "en": "I can't spot a single figure in the classrooms{br}visible from the field.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/21/01_3_005:00D2",
    "jp": "閉じ込められてるのはオレたち…{br}魔女関係のやつだけ…か…。",
-   "en": "",
+   "en": "So the only ones trapped are us... the people{br}tied up with witches...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/21/01_3_005:0115",
@@ -68,66 +68,66 @@
   {
    "id": "Chapter07/21/01_3_005:013B",
    "jp": "知られていないことだけれど{br}{color2}学園巨神ガクエンダー{color1}に{br}変形することができる。",
-   "en": "",
+   "en": "It's not widely known, but it can transform into{br}{color2}Academy Titan Gakuender{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/21/01_3_005:0194",
    "jp": "オレも初めて知ったしな！",
-   "en": "",
+   "en": "It's news to me, too!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/21/01_3_005:01B5",
    "jp": "変形したら中の人が大変なことに…。",
-   "en": "",
+   "en": "If it transformed, the people inside would be in{br}serious trouble...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/21/01_3_005:01DC",
    "jp": "まあ、変形なんてしないけれど。",
-   "en": "",
+   "en": "Well, it's not like it transforms or anything.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/21/01_3_005:0203",
    "jp": "屋上に異様な力を感じる…。",
-   "en": "",
+   "en": "I sense a strange power on the roof...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/21/01_3_005:0224",
    "jp": "あいつか！",
-   "en": "",
+   "en": "Is it her?!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter07/21/01_3_005:022F",
    "jp": "気のせいだな",
-   "en": "",
+   "en": "Must be my imagination",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
@@ -142,29 +142,29 @@
   {
    "id": "Chapter07/21/01_3_005:0257",
    "jp": "屋上では逆パンダが{br}こちらを見下ろしている。",
-   "en": "",
+   "en": "A Reverse Panda is looking down at us from{br}the roof.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/21/01_3_005:0288",
    "jp": "…そんなはずないか。",
-   "en": "",
+   "en": "...Nah, couldn't be.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/21/01_3_005:02A3",
    "jp": "オレにそんな能力ないし、{br}たぶん気のせいだな。",
-   "en": "",
+   "en": "I don't have that kind of power anyway, so it's{br}probably just my imagination.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }
