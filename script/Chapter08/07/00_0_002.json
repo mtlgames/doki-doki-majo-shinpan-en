@@ -5,11 +5,11 @@
   {
    "id": "Chapter08/07/00_0_002:0005",
    "jp": "この声はまほだ！",
-   "en": "",
+   "en": "That voice is Maho's!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_002:0050",
@@ -32,11 +32,11 @@
   {
    "id": "Chapter08/07/00_0_002:0084",
    "jp": "アクジさん、{br}お誕生日、おめでとうございます！",
-   "en": "",
+   "en": "Akuji-san, happy birthday!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_002:00B7",
@@ -59,29 +59,29 @@
   {
    "id": "Chapter08/07/00_0_002:00E7",
    "jp": "あぁ！！",
-   "en": "",
+   "en": "Ah!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_002:00FE",
    "jp": "ひゃ！？",
-   "en": "",
+   "en": "Hyaa?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_002:010B",
    "jp": "そうだ、すっかり忘れてた！{br}今日はオレの誕生日じぇねぇか！{br}まほ、ありがとな！",
-   "en": "",
+   "en": "Right, I totally forgot! Today's my birthday!{br}Thanks, Maho!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_002:0164",
@@ -95,11 +95,11 @@
   {
    "id": "Chapter08/07/00_0_002:0173",
    "jp": "それで、プレゼントを…。",
-   "en": "",
+   "en": "So, Maho has a present...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_002:0194",
@@ -113,38 +113,38 @@
   {
    "id": "Chapter08/07/00_0_002:01A5",
    "jp": "はい、アクジさん！",
-   "en": "",
+   "en": "Here, Akuji-san!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_002:01BC",
    "jp": "まほ…。{br}ありがとう。",
-   "en": "",
+   "en": "Maho... Thank you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_002:01E1",
    "jp": "気に入ってもらえると{br}うれしいんですけど…。",
-   "en": "",
+   "en": "Maho hopes you'll like it...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_002:0212",
    "jp": "まほのだったらなんだってうれしいよ。",
-   "en": "",
+   "en": "Anything from you would make me happy, Maho.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_002:023B",
@@ -167,65 +167,65 @@
   {
    "id": "Chapter08/07/00_0_002:0262",
    "jp": "ゴソゴソゴソ…。",
-   "en": "",
+   "en": "*Rustle rustle rustle*...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_002:0277",
    "jp": "こ、これはっ！？",
-   "en": "",
+   "en": "Th-This is?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_002:0292",
    "jp": "アクジさんならきっとこれが{br}いいかなぁって思って！",
-   "en": "",
+   "en": "Maho thought this would be just right for you,{br}Akuji-san!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_002:02C9",
    "jp": "まほ、ありがとう！",
-   "en": "",
+   "en": "Maho, thank you!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_002:02E0",
    "jp": "でも、まほ…。{br}よくこんなの買えたな？",
-   "en": "",
+   "en": "But, Maho... how'd you manage to buy something{br}like this?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_002:0311",
    "jp": "あ、それはまほの手作りなんです。",
-   "en": "",
+   "en": "Oh, Maho made it by hand.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_002:0336",
    "jp": "て、手作りっ！？",
-   "en": "",
+   "en": "Y-You made it yourself!?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_002:0355",
@@ -239,29 +239,29 @@
   {
    "id": "Chapter08/07/00_0_002:0362",
    "jp": "（そういえばここ最近{br}　なんかコソコソしてたなぁ…）",
-   "en": "",
+   "en": "(Come to think of it, she's been kinda sneaking{br}around lately...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_002:039B",
    "jp": "まほ…。{br}大切に使わせてもらうぜ。",
-   "en": "",
+   "en": "Maho... I'll take good care of it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_002:03CC",
    "jp": "はいっ！　まほもアクジさんに{br}よろこんでもらえてうれしいです！",
-   "en": "",
+   "en": "Okay! Maho's so happy you like it, Akuji-san!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_002:040F",
@@ -275,11 +275,11 @@
   {
    "id": "Chapter08/07/00_0_002:0422",
    "jp": "それと、もう１つ…。",
-   "en": "",
+   "en": "And there's one more thing...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_002:043F",
@@ -293,11 +293,11 @@
   {
    "id": "Chapter08/07/00_0_002:0450",
    "jp": "アクジさんの応援ですっ！",
-   "en": "",
+   "en": "A cheer for Akuji-san!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_002:046D",
@@ -311,65 +311,65 @@
   {
    "id": "Chapter08/07/00_0_002:0480",
    "jp": "み、見てもらえますか…？",
-   "en": "",
+   "en": "W-Will you watch...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_002:049D",
    "jp": "ああ、ぜひ見させてくれ！",
-   "en": "",
+   "en": "Yeah, I'd love to see it!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_002:04C0",
    "jp": "じゃ、じゃあ、{br}グラウンドに来てくださいっ！",
-   "en": "",
+   "en": "Th-Then please come out to the field!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_002:04F1",
    "jp": "ああ、行こう！",
-   "en": "",
+   "en": "Sure, let's go!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_002:0533",
    "jp": "じゃあ…いきますねっ！",
-   "en": "",
+   "en": "Okay... here goes!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_002:057D",
    "jp": "はぁ…はぁ…。{br}ど、どうでしたか？",
-   "en": "",
+   "en": "*Pant*... *pant*... H-How was it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_002:05A4",
    "jp": "まほ…ありがとな！！{br}今までで一番うれしい誕生日だ。",
-   "en": "",
+   "en": "Maho... thank you!! This is the happiest birthday{br}I've ever had.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_002:05E3",
@@ -383,11 +383,11 @@
   {
    "id": "Chapter08/07/00_0_002:05F6",
    "jp": "そうだ、まほ。{br}帰りにパフェ食べにいかないか？",
-   "en": "",
+   "en": "Oh yeah, Maho. Wanna go get a parfait on the{br}way home?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_002:0633",
@@ -401,29 +401,29 @@
   {
    "id": "Chapter08/07/00_0_002:063E",
    "jp": "まほがオレの誕生日を祝ってくれたろ？{br}そのお礼さ。",
-   "en": "",
+   "en": "You celebrated my birthday for me, right? It's{br}my way of saying thanks.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_002:067F",
    "jp": "で、でもっ！？",
-   "en": "",
+   "en": "B-But...!?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_002:0692",
    "jp": "な？",
-   "en": "",
+   "en": "C'mon, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_002:06A5",
@@ -437,20 +437,20 @@
   {
    "id": "Chapter08/07/00_0_002:06BC",
    "jp": "まほ…うれしいですっ！",
-   "en": "",
+   "en": "Maho's... so happy!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_002:06D7",
    "jp": "（まほ…本当に、ありがとな）",
-   "en": "",
+   "en": "(Maho... seriously, thanks.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

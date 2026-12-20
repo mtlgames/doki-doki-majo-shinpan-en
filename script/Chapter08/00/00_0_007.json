@@ -5,83 +5,83 @@
   {
    "id": "Chapter08/00/00_0_007:000A",
    "jp": "ん？{br}あれは…？",
-   "en": "",
+   "en": "Hm? Is that...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:0030",
    "jp": "うみゅー。",
-   "en": "",
+   "en": "Umyuu.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:0043",
    "jp": "れんげ、何して{icon1}{icon0}{icon0}{br}って、体育祭なのにゲームかよ！",
-   "en": "",
+   "en": "Renge, what are you{icon1}{icon0}{icon0} Wait, you're playing{br}games at the sports festival?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:008D",
    "jp": "みゅ？{br}れんげどんはちゃんと{br}参加してるのですよ？",
-   "en": "",
+   "en": "Myu? Renge-don is participating properly, yes{br}indeed.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:00C4",
    "jp": "どこが？",
-   "en": "",
+   "en": "Where?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:00D7",
    "jp": "ふふ…あーたんの目は節穴なのです！{br}これを見よ！！",
-   "en": "",
+   "en": "Fufu... Your eyes are useless, Ah-tan! Behold!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:010E",
    "jp": "オレはこの時れんげのことを{br}正真正銘のバカだと思った。{br}すまん、れんげ…。",
-   "en": "",
+   "en": "At that moment, I thought Renge was a bona{br}fide idiot. Sorry, Renge...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:015D",
    "jp": "れんげ…。{br}スポーツゲームで{br}勝ったって仕方ないんだぞ？",
-   "en": "",
+   "en": "Renge... Winning at a sports video game doesn't{br}count, you know?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:01A4",
    "jp": "み゛ー…。{br}れんげどんは、{br}こっちのほうがいいのですよ。",
-   "en": "",
+   "en": "Myaa... Renge-don likes this better, y'see.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:01E1",
@@ -95,263 +95,263 @@
   {
    "id": "Chapter08/00/00_0_007:01F8",
    "jp": "あーたんも一緒にやるのです！",
-   "en": "",
+   "en": "Ah-tan, you're playing too, yes indeed!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:0219",
    "jp": "…ま、いっか。",
-   "en": "",
+   "en": "...Eh, why not.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:022C",
    "jp": "…こういうところが{br}れんげのいいところか。",
-   "en": "",
+   "en": "...I guess that's what's great about Renge.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:025F",
    "jp": "おい、れんげいくぞ！！",
-   "en": "",
+   "en": "Hey, Renge, here I come!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:0284",
    "jp": "あーたん、負けないのですよ！！",
-   "en": "",
+   "en": "Ah-tan, Renge-don won't lose!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:02A7",
    "jp": "必殺…{color2}レーザービーム{color1}！！",
-   "en": "",
+   "en": "Special move... {color2}Laser Beam{color1}!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:02CC",
    "jp": "うみゅ！？　なんのっ！！{br}{color2}ドライブオメガ{color1}なのです！",
-   "en": "",
+   "en": "Umyu?! Not so fast!! {color2}Drive Omega{color1}, yes indeed!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:030B",
    "jp": "くそっ！　やるなっ！！",
-   "en": "",
+   "en": "Damn! Not bad!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:032C",
    "jp": "うみゅみゅみゅみゅ！{br}そんな技じゃ、れんげどんを{br}倒せないのですよー。",
-   "en": "",
+   "en": "Umyumyumyumyu! A move like that won't beat{br}Renge-don, you know.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:037B",
    "jp": "くそっ！！{br}ならこれでどうだ、{br}{color2}タンホイザーサーブ{color1}！！",
-   "en": "",
+   "en": "Damn!! Then how about this, {color2}Tannhauser Serve{color1}!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:03BE",
    "jp": "うにに！{br}{color2}ヘカトンケイルの傍の人{color1}なのです！",
-   "en": "",
+   "en": "Uninini! {color2}The Guy Next to Hecatoncheires{color1}, yes{br}indeed!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:03F1",
    "jp": "こうなったら…。",
-   "en": "",
+   "en": "If it's come to this...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:0410",
    "jp": "みゅ！？　そ、それはっ！！",
-   "en": "",
+   "en": "Myu?! Th-that's...!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:042F",
    "jp": "どうだ！！{br}これが{color2}ちょい悪ゾーン{color1}だ！！",
-   "en": "",
+   "en": "How's that!! This is the {color2}Mild Delinquent Zone{color1}!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:0468",
    "jp": "うにー。{br}れんげどんも負けないのです！！{br}えーいっ！",
-   "en": "",
+   "en": "Uni~. Renge-don won't lose either!! Hyaah!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:04A1",
    "jp": "な、なんだと！？{br}キャラクターが場外に吹っ飛んだ！？",
-   "en": "",
+   "en": "Wh-what?! The character got blasted out of{br}the court?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:04E4",
    "jp": "ちっちっちっ、{br}伝説のコマンドなのですよー！{br}れんげどんの勝ちなのですよー。",
-   "en": "",
+   "en": "Tsk, tsk, tsk. That's a legendary command input!{br}Renge-don wins, yes indeed.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:0535",
    "jp": "なんのっ！{br}これで終わりにしてやるぜ！！",
-   "en": "",
+   "en": "Not so fast! I'm gonna finish this with this one!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:0568",
    "jp": "み゛ー！！{br}れんげどんのキャラの{br}手首が折れたのですー…。",
-   "en": "",
+   "en": "Myaa!! Renge-don's character broke her wrist...",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:05A7",
    "jp": "もう続けるのは無理だろ？{br}降参したらどうだ？",
-   "en": "",
+   "en": "You can't keep going now, right? Why not{br}give up?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:05DE",
    "jp": "むー…、使いたくはなかったのですが{br}このキャラを出すですよ！",
-   "en": "",
+   "en": "Muu... I didn't want to use her, but I'm bringing{br}out this character!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:0623",
    "jp": "ん！？　赤い色のウェア！？{br}隠しキャラか！？",
-   "en": "",
+   "en": "Hm?! Red sportswear?! A hidden character?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:0658",
    "jp": "うにに。{br}これは一部にしか伝わっていない{br}幻のキャラクターなのですっ！",
-   "en": "",
+   "en": "Uninini. This is a phantom character known only{br}to a select few, yes indeed!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:06A3",
    "jp": "な、なんだこのプレッシャーは！？{br}こ、これがれんげの力かっ！{br}くそ…オレの負けだ…。",
-   "en": "",
+   "en": "Wh-what is this pressure?! S-so this is Renge's{br}power! Damn... I lose...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:0706",
    "jp": "うみゅ！{br}れんげどんの勝ちなのですー！",
-   "en": "",
+   "en": "Umyu! Renge-don wins, yes indeed!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:0731",
    "jp": "ふー…。{br}よく遊んだな。",
-   "en": "",
+   "en": "Phew... That was a good game.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:0758",
    "jp": "みゅ！　れんげどんも、{br}あーたんと遊べて楽しかったのです！",
-   "en": "",
+   "en": "Myu! Renge-don had fun playing with you too,{br}Ah-tan!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:0797",
    "jp": "そうか。{br}れんげ、また遊ぼうな！",
-   "en": "",
+   "en": "Yeah. Let's play again sometime, Renge!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_007:07BC",
    "jp": "はいなのですよー！！",
-   "en": "",
+   "en": "Yes indeed, you bet!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

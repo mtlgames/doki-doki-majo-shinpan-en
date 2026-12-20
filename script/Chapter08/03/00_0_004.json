@@ -5,11 +5,11 @@
   {
    "id": "Chapter08/03/00_0_004:0005",
    "jp": "そうだ！　あやめがなんか{br}話があるって言ってたな。",
-   "en": "",
+   "en": "Right! Ayame said she had something to talk to{br}me about.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:0041",
@@ -23,20 +23,20 @@
   {
    "id": "Chapter08/03/00_0_004:0068",
    "jp": "キミか。",
-   "en": "",
+   "en": "It is you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:0079",
    "jp": "おう。{br}お前オレに話があるって言ってたよな。",
-   "en": "",
+   "en": "Yo. You said you had something to talk to me{br}about, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:00AA",
@@ -59,29 +59,29 @@
   {
    "id": "Chapter08/03/00_0_004:00CC",
    "jp": "…き。",
-   "en": "",
+   "en": "...Y.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:00D7",
    "jp": "き？",
-   "en": "",
+   "en": "\"Y\"?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:00E0",
    "jp": "キミはもう…。",
-   "en": "",
+   "en": "You already...",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:00F7",
@@ -95,29 +95,29 @@
   {
    "id": "Chapter08/03/00_0_004:0102",
    "jp": "もう夏休みの予定は立てているのか？",
-   "en": "",
+   "en": "Have you already made plans for summer{br}vacation?",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:012D",
    "jp": "まだだけれど…。",
-   "en": "",
+   "en": "Not yet, but...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:014C",
    "jp": "そうか。",
-   "en": "",
+   "en": "I see.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:0159",
@@ -131,11 +131,11 @@
   {
    "id": "Chapter08/03/00_0_004:016C",
    "jp": "いや、キミには色々と{br}手伝ってもらいたいことがあってな。",
-   "en": "",
+   "en": "Well, there are various things I would like you to{br}help me with.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:01AD",
@@ -149,68 +149,68 @@
   {
    "id": "Chapter08/03/00_0_004:01BA",
    "jp": "この紙に書いてある。",
-   "en": "",
+   "en": "They are written on this paper.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:01D3",
    "jp": "って、ずいぶん多いな…どれどれ…？",
-   "en": "",
+   "en": "Whoa, that's a lot... Let's see...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:01FF",
    "jp": "最初の方を見る",
-   "en": "",
+   "en": "Look at the beginning",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter08/03/00_0_004:020E",
    "jp": "中間くらいを見る",
-   "en": "",
+   "en": "Look around the middle",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter08/03/00_0_004:021F",
    "jp": "最後の方を見る",
-   "en": "",
+   "en": "Look near the end",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter08/03/00_0_004:0232",
    "jp": "境内の掃除…？",
-   "en": "",
+   "en": "Cleaning the shrine grounds...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:024B",
    "jp": "そうだ。ちょうどお盆の時期だしな。{br}普段より人が多くなるから、それでだ。",
-   "en": "",
+   "en": "Correct. It is the Obon season, after all. More{br}people come than usual, so that is why.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:0298",
@@ -224,101 +224,101 @@
   {
    "id": "Chapter08/03/00_0_004:02A9",
    "jp": "夏祭りについて…か。",
-   "en": "",
+   "en": "About the summer festival... huh.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:02C6",
    "jp": "どうした？",
-   "en": "",
+   "en": "What is it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:02D9",
    "jp": "いや、懐かしいなぁと思って。",
-   "en": "",
+   "en": "Nah, it just brings back memories.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:0304",
    "jp": "そうか。",
-   "en": "",
+   "en": "I see.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:0311",
    "jp": "でも、今じゃちょい悪のオレが{br}行くようなところじゃないけれどな。",
-   "en": "",
+   "en": "Not that it's the kind of place a mild delinquent{br}like me goes these days, though.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:035A",
    "jp": "花火大会会場として、会場設営{icon1}{icon0}{icon0}",
-   "en": "",
+   "en": "Setting up the venue for the fireworks{br}show{icon1}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:0387",
    "jp": "ああ、うちの神社からだと{br}ほら、あの海で打ち上げる{br}花火大会の花火が見えるんだ。",
-   "en": "",
+   "en": "Yes. From our shrine, you see, you can watch the{br}fireworks they launch over the sea for the{br}festival.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:03DC",
    "jp": "ああ、だから会場設営なのか。",
-   "en": "",
+   "en": "Oh, so that's why there's venue setup.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:03FD",
    "jp": "そうだ。",
-   "en": "",
+   "en": "Correct.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:040A",
    "jp": "結構、大変そうだな…。",
-   "en": "",
+   "en": "Sounds like a lot of work...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:042F",
    "jp": "なんだ、興味がないのか？",
-   "en": "",
+   "en": "What, are you not interested?",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:0450",
@@ -332,137 +332,137 @@
   {
    "id": "Chapter08/03/00_0_004:0465",
    "jp": "ふむ…。",
-   "en": "",
+   "en": "Hmm...",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:0472",
    "jp": "けど、全然ってわけじゃないぜ？",
-   "en": "",
+   "en": "But it's not like I'm not interested at all,{br}y'know?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:049F",
    "jp": "…何を企んでいる？",
-   "en": "",
+   "en": "...What are you scheming?",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:04B6",
    "jp": "…バレたか。",
-   "en": "",
+   "en": "...Busted, huh.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:04CD",
    "jp": "キミの考えてることなら容易いさ。",
-   "en": "",
+   "en": "Your thoughts are easy enough to read.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:04F2",
    "jp": "じゃあ、言ってみろよ。",
-   "en": "",
+   "en": "Then go ahead and say it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:0513",
    "jp": "な…それは…。",
-   "en": "",
+   "en": "Wh... That is...",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:0526",
    "jp": "それは…？",
-   "en": "",
+   "en": "That is...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:053B",
    "jp": "き、キミの口から言え！",
-   "en": "",
+   "en": "Y-You say it yourself!",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:0556",
    "jp": "ふーん…。{br}じゃあ、遠慮なく{icon1}{icon0}{icon0}",
-   "en": "",
+   "en": "Hmm... Then I won't hold back{icon1}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:057D",
    "jp": "お前の浴衣姿が{icon1}{icon0}{icon0}",
-   "en": "",
+   "en": "You in a yukata{icon1}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:059D",
    "jp": "痛ってぇ！",
-   "en": "",
+   "en": "Owww!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:05AC",
    "jp": "変なことを言うからだ！",
-   "en": "",
+   "en": "That is for saying strange things!",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:05CB",
    "jp": "言えといったのはお前だぞ…？",
-   "en": "",
+   "en": "You're the one who told me to say it...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:05EC",
    "jp": "知らん！",
-   "en": "",
+   "en": "I do not care!",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:05F9",
@@ -494,185 +494,185 @@
   {
    "id": "Chapter08/03/00_0_004:0654",
    "jp": "ゆ、浴衣くらいなら…別に構わん。{br}だから手伝え！",
-   "en": "",
+   "en": "I-If it is only a yukata... I suppose I do not mind.{br}So help me!",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:0689",
    "jp": "わかったぜ！",
-   "en": "",
+   "en": "You got it!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:06A0",
    "jp": "…あ、ありがとう。",
-   "en": "",
+   "en": "...Th-Thank you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:06BD",
    "jp": "と、ところで{br}キミの夏休みの予定は大丈夫なのか？",
-   "en": "",
+   "en": "B-By the way, are your own summer vacation{br}plans all right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:06F2",
    "jp": "おいおい…。{br}今さら聞くのかよ…。",
-   "en": "",
+   "en": "Come on... You're asking that now...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:0719",
    "jp": "い、一応言ってみろ。",
-   "en": "",
+   "en": "J-Just tell me, for the record.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:0732",
    "jp": "そうだな{icon1}{icon0}{icon0}",
-   "en": "",
+   "en": "Let's see{icon1}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:074A",
    "jp": "実は両親が…",
-   "en": "",
+   "en": "Actually, my parents...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter08/03/00_0_004:0757",
    "jp": "海外に…",
-   "en": "",
+   "en": "Overseas...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter08/03/00_0_004:0760",
    "jp": "ロマンを探しに…",
-   "en": "",
+   "en": "In search of romance...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter08/03/00_0_004:0775",
    "jp": "実は両親が寝込んじまって{br}オレがバイトして{icon1}{icon0}",
-   "en": "",
+   "en": "Actually, my parents are laid up sick, so I've{br}gotta work a part-time job and{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:07AE",
    "jp": "見え透いた嘘はよせ。{br}キミの両親は海外だろう？{br}しかも縁起が悪い。",
-   "en": "",
+   "en": "Spare me the transparent lies. Your parents are{br}overseas, are they not? Besides, that is bad{br}luck to say.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:07F5",
    "jp": "やっぱりバレるか…。",
-   "en": "",
+   "en": "Figured you'd see through it...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:0812",
    "jp": "これでも海外に行く予定だったんだぜ？",
-   "en": "",
+   "en": "Believe it or not, I was planning to go overseas,{br}y'know?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:0841",
    "jp": "またそんなことを…。",
-   "en": "",
+   "en": "There you go again...",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:085A",
    "jp": "って言っても怖くて{br}飛行機に乗れねぇんだけれどな…。",
-   "en": "",
+   "en": "Thing is, I'm too scared to get on a plane...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:0893",
    "jp": "そ、そうなのか…。",
-   "en": "",
+   "en": "I-Is that so...",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:08AE",
    "jp": "ロマンを探しにぶらり一人旅！{br}なんてのもいいかなって{br}思ってたんだぜ！",
-   "en": "",
+   "en": "A carefree solo trip in search of romance! I was{br}thinking something like that might be nice!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:08F9",
    "jp": "ロマンって…？",
-   "en": "",
+   "en": "Romance...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:090C",
    "jp": "そりゃあ、金髪美女との{icon1}{icon0}{icon0}",
-   "en": "",
+   "en": "Well, obviously, me and a blonde{br}bombshell{icon1}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:0934",
@@ -686,56 +686,56 @@
   {
    "id": "Chapter08/03/00_0_004:0945",
    "jp": "なにがロマンだ！",
-   "en": "",
+   "en": "Romance, my foot!",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:0964",
    "jp": "まったく…ロクな計画じゃないな。",
-   "en": "",
+   "en": "Honestly... What a worthless plan.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:0989",
    "jp": "別にいいだろ？",
-   "en": "",
+   "en": "So what? It's fine, isn't it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:09A2",
    "jp": "それは構わん。",
-   "en": "",
+   "en": "I do not mind.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:09B5",
    "jp": "だろ。まぁ、なんにせよ、手伝うって{br}言っちまったからにはやらないとな。",
-   "en": "",
+   "en": "Right? Anyway, I already said I'd help, so I've{br}gotta follow through.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:0A06",
    "jp": "ああ、よろしく頼むぞ？",
-   "en": "",
+   "en": "Yes. I am counting on you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:0A21",
@@ -749,74 +749,74 @@
   {
    "id": "Chapter08/03/00_0_004:0A36",
    "jp": "それで{icon1}{icon0}{icon0}",
-   "en": "",
+   "en": "So{icon1}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:0A4D",
    "jp": "ん…？",
-   "en": "",
+   "en": "Hm...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:0A58",
    "jp": "浴衣姿を{icon1}{icon0}{icon0}",
-   "en": "",
+   "en": "About the yukata{icon1}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:0A72",
    "jp": "痛ってぇ…。",
-   "en": "",
+   "en": "Owww...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:0A89",
    "jp": "き、キミを誘うんじゃなかった！",
-   "en": "",
+   "en": "I-I never should have asked you!",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:0AAC",
    "jp": "ははは、ちゃんと{br}見せてくれるまでは手伝わないぞ？",
-   "en": "",
+   "en": "Hahaha, I'm not helping until you actually show{br}me, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:0AE9",
    "jp": "キミという男は…わかった…{br}近いうちに見せてやる。{br}それでいいだろう？",
-   "en": "",
+   "en": "You are such a... Fine... I will show you soon{br}enough. Is that good enough?",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_004:0B38",
    "jp": "ああ！！{br}（あやめと過ごす夏休みは{br}　波乱万丈な夏休みになりそうだ…）",
-   "en": "",
+   "en": "Yeah!! (Summer vacation with Ayame is shaping{br}up to be a wild ride...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

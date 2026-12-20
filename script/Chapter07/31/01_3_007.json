@@ -23,29 +23,29 @@
   {
    "id": "Chapter07/31/01_3_007:006E",
    "jp": "窓の外は明るい。",
-   "en": "",
+   "en": "It's bright outside the window.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/31/01_3_007:0087",
    "jp": "窓におかしなところはなさそうだ。",
-   "en": "",
+   "en": "Doesn't look like there's anything strange about{br}the window.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/31/01_3_007:00B0",
    "jp": "夜なのに明るいって{br}一体どんな天気だよ。",
-   "en": "",
+   "en": "Bright out even though it's night... What kind of{br}weather is that?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/31/01_3_007:00E1",
@@ -59,65 +59,65 @@
   {
    "id": "Chapter07/31/01_3_007:00F4",
    "jp": "これは非常口、{br}いざという時の脱出口。",
-   "en": "",
+   "en": "This is the emergency exit, the escape hatch{br}for when push comes to shove.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/31/01_3_007:011F",
    "jp": "オレは絶対、飛び降りないけれどな。",
-   "en": "",
+   "en": "No way I'm ever jumping out of it, though.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/31/01_3_007:014A",
    "jp": "窓の外にはグラウンドが見える。",
-   "en": "",
+   "en": "I can see the athletic field outside the window.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/31/01_3_007:0173",
    "jp": "そこでは逆パンダが踊り狂っている。",
-   "en": "",
+   "en": "Reverse Pandas are dancing like crazy out{br}there.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/31/01_3_007:019A",
    "jp": "…なんか楽しそうだな。",
-   "en": "",
+   "en": "...Looks kinda fun.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/31/01_3_007:01B9",
    "jp": "そこには普通のパンダがいる。",
-   "en": "",
+   "en": "There's an ordinary panda out there.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/31/01_3_007:01DA",
    "jp": "逆パンダじゃなくて本物のパンダ？",
-   "en": "",
+   "en": "Not a Reverse Panda, but a real panda?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

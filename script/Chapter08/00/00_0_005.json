@@ -5,11 +5,11 @@
   {
    "id": "Chapter08/00/00_0_005:0006",
    "jp": "生徒席にでも行ってみるか。",
-   "en": "",
+   "en": "Guess I'll check out the student seats.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_005:003F",
@@ -23,38 +23,38 @@
   {
    "id": "Chapter08/00/00_0_005:0050",
    "jp": "よう、ゆーま、お前もサボりか？",
-   "en": "",
+   "en": "Hey, Yuma, you skipping out too?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_005:007D",
    "jp": "に、西村さんっ！{br}ボクはサボりじゃないですよ。{br}見学です。",
-   "en": "",
+   "en": "N-Nishimura-san! I'm not skipping out. I'm sitting{br}this one out.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_005:00BC",
    "jp": "そうか。{br}そうだよな、そのケガだし…すまん。",
-   "en": "",
+   "en": "Right. Yeah, of course, with that injury... Sorry.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_005:00F3",
    "jp": "良いんですよ。{br}ボクはこうして西村さんと{br}ここで話せただけでうれしいです。",
-   "en": "",
+   "en": "It's all right. Just getting to sit here and talk{br}with you like this makes me happy,{br}Nishimura-san.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_005:0142",
@@ -68,11 +68,11 @@
   {
    "id": "Chapter08/00/00_0_005:0155",
    "jp": "ぐふふふふ…。{br}めくるめく、禁断の{icon1}{icon0}{icon0}",
-   "en": "",
+   "en": "Guhuhuhuhu... A dazzling, forbidden{icon1}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_005:0186",
@@ -86,56 +86,56 @@
   {
    "id": "Chapter08/00/00_0_005:019B",
    "jp": "に、西村さん！？",
-   "en": "",
+   "en": "N-Nishimura-san?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_005:01B0",
    "jp": "す、すまん。{br}今、ルルの声が{br}聞こえたような気がしてな…。",
-   "en": "",
+   "en": "S-sorry. I just thought I heard Lulu's voice...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_005:01F5",
    "jp": "そ、そうですか。{br}ボクも…競技に出たかったなぁ…。",
-   "en": "",
+   "en": "I-I see. I wish... I could have entered an event{br}too...",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_005:022C",
    "jp": "…ゆーま。{br}よし、ゆーま！{br}競技に出るぞ！！",
-   "en": "",
+   "en": "...Yuma. All right, Yuma! We're entering an event!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_005:0267",
    "jp": "え！？",
-   "en": "",
+   "en": "Huh?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_005:0272",
    "jp": "ほら、行くぞ！！",
-   "en": "",
+   "en": "Come on, let's go!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_005:0291",
@@ -149,29 +149,29 @@
   {
    "id": "Chapter08/00/00_0_005:02AE",
    "jp": "ゆーま、何に出てみたいんだ？",
-   "en": "",
+   "en": "Yuma, what do you wanna enter?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_005:02E0",
    "jp": "そ、そうですね。{br}ボクは…二人三脚に出てみたいです。",
-   "en": "",
+   "en": "L-let's see. I... I'd like to try the{br}three-legged race.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_005:0319",
    "jp": "そうか。{br}それじゃあ、行くぞ。",
-   "en": "",
+   "en": "Okay. Let's go, then.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_005:0346",
@@ -185,128 +185,128 @@
   {
    "id": "Chapter08/00/00_0_005:0364",
    "jp": "いち{icon1}{icon0}",
-   "en": "",
+   "en": "One{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_005:0382",
    "jp": "に{icon1}{icon0}",
-   "en": "",
+   "en": "Two{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_005:0391",
    "jp": "いち{icon1}{icon0}",
-   "en": "",
+   "en": "One{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_005:03A2",
    "jp": "に{icon1}{icon0}",
-   "en": "",
+   "en": "Two{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_005:03B5",
    "jp": "ゆーま、大丈夫か？",
-   "en": "",
+   "en": "Yuma, you okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_005:03D6",
    "jp": "は、はいっ！{br}西村さんと一緒なら大丈夫です！",
-   "en": "",
+   "en": "Y-yes! As long as I'm with you, Nishimura-san,{br}I'm fine!",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_005:0407",
    "jp": "ゆーま…。{br}よし、あと少しだ！",
-   "en": "",
+   "en": "Yuma... All right, almost there!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_005:042A",
    "jp": "頑張りましょう！！",
-   "en": "",
+   "en": "Let's do our best!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_005:0441",
    "jp": "いち{icon1}{icon0}",
-   "en": "",
+   "en": "One{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_005:0458",
    "jp": "に{icon1}{icon0}",
-   "en": "",
+   "en": "Two{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_005:0467",
    "jp": "いち{icon1}{icon0}",
-   "en": "",
+   "en": "One{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_005:0478",
    "jp": "に{icon1}{icon0}",
-   "en": "",
+   "en": "Two{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_005:0487",
    "jp": "ゴールだ！！",
-   "en": "",
+   "en": "We made it!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_005:04A2",
    "jp": "西村さんっ！{br}体育祭って楽しいんですね！",
-   "en": "",
+   "en": "Nishimura-san! Sports festivals sure are fun!",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_005:04D3",
@@ -320,11 +320,11 @@
   {
    "id": "Chapter08/00/00_0_005:04E4",
    "jp": "西村さんのおかげで楽しかったです！{br}ありがとうございます！",
-   "en": "",
+   "en": "It was fun thanks to you, Nishimura-san! Thank{br}you so much!",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

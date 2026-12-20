@@ -5,11 +5,11 @@
   {
    "id": "Chapter08/07/00_0_005:0005",
    "jp": "この声は…メリーか…。{br}なんだかイヤな予感がする…。",
-   "en": "",
+   "en": "That voice... Is that Merry...? I've got a bad{br}feeling about this...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_005:0074",
@@ -23,119 +23,119 @@
   {
    "id": "Chapter08/07/00_0_005:008D",
    "jp": "お、おう、メリーどうした？",
-   "en": "",
+   "en": "O-Oh, hey, Merry, what's up?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_005:00B6",
    "jp": "アクジさまぁ！{br}メリィたんとデートするですぅ！！",
-   "en": "",
+   "en": "Akuji-samaaa! You're going on a date with{br}Merry-tan~!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_005:00EB",
    "jp": "え？　メ、メリー？{br}お、おい！　こら、引っ張るな！！",
-   "en": "",
+   "en": "Huh? M-Merry? H-Hey! Cut it out, quit pulling!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_005:012A",
    "jp": "アクジさまったらぁ、{br}照れなくてもいいですぅ！！",
-   "en": "",
+   "en": "Oh, Akuji-samaaa, you don't have to be shy~!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_005:0163",
    "jp": "お、おい…！",
-   "en": "",
+   "en": "H-Hey...!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_005:01A3",
    "jp": "で、メリー…。",
-   "en": "",
+   "en": "So, Merry...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_005:01B6",
    "jp": "どうしたんですぅ？　アクジさまぁ？",
-   "en": "",
+   "en": "What is it~? Akuji-samaaa?",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_005:01DD",
    "jp": "どこに行きたいんだ？",
-   "en": "",
+   "en": "Where do you wanna go?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_005:01FC",
    "jp": "メリィはぁ、アクジさまとだったらぁ{br}どこでもいいですぅ！！",
-   "en": "",
+   "en": "As long as Merry's with Akuji-sama, anywhere is{br}fine~!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_005:023B",
    "jp": "そ、そうか…。せめて行き先を{br}決めてからにしてほしかったな…。",
-   "en": "",
+   "en": "I-I see... I kinda wish you'd picked a place before{br}dragging me off...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_005:0284",
    "jp": "ごめんなさいですぅ…。",
-   "en": "",
+   "en": "Merry's sorryyy~...",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_005:02A5",
    "jp": "そうだぁ！{br}メリィ、アクジさまのためにぃ{br}こんなのぉ作っちゃったんですぅ！！",
-   "en": "",
+   "en": "Oh, I know! Merry made this for you,{br}Akuji-samaaa~!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_005:02FC",
    "jp": "受け取ってくださぃですぅ！！",
-   "en": "",
+   "en": "Please take it~!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_005:0321",
@@ -149,29 +149,29 @@
   {
    "id": "Chapter08/07/00_0_005:032F",
    "jp": "ゴソゴソゴソ…。",
-   "en": "",
+   "en": "*Rustle rustle rustle*...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_005:0344",
    "jp": "こ、これは……。",
-   "en": "",
+   "en": "Th-This is......",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_005:035F",
    "jp": "３日間も不眠不休でアクジさまのことを{br}想いながら作ったんですぅ！！",
-   "en": "",
+   "en": "Merry made it in three whole days without sleep{br}or rest, thinking of Akuji-sama the whole time~!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_005:03A6",
@@ -185,137 +185,137 @@
   {
    "id": "Chapter08/07/00_0_005:03B9",
    "jp": "オレが目にしたものは…。{br}それは…なんとメリーとおそろいの{br}きぐるみだった…！",
-   "en": "",
+   "en": "What I saw was... a kigurumi matching Merry's...!",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_005:040C",
    "jp": "しかしメリー…。",
-   "en": "",
+   "en": "But, Merry...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_005:0427",
    "jp": "なんですぅ？",
-   "en": "",
+   "en": "What is it~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_005:0438",
    "jp": "さすがにオレにはこれは着れないぞ…。",
-   "en": "",
+   "en": "There's no way I can wear this...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_005:046B",
    "jp": "えぇ！？{br}メリィたん、一生懸命作ったのにぃ…。{br}うう…えぐえぐぅ！",
-   "en": "",
+   "en": "Whaaat!? But Merry-tan worked so hard on it...{br}Uuu... *sniffle, sniffle*!",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_005:04B2",
    "jp": "あ、メ、メリー！？{br}な、泣くなっ！{br}き、着てやるから泣くなっ！",
-   "en": "",
+   "en": "Ah, M-Merry!? D-Don't cry! I-I'll wear it, so{br}don't cry!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_005:04FB",
    "jp": "えぇ！？　本当ですかぁ？{br}ありがとうございますぅ！！",
-   "en": "",
+   "en": "Whaaat!? Really~? Thank you sooo much~!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_005:0534",
    "jp": "あ、ああ…。{br}（なんてこと{br}　言っちまったんだオレ…）",
-   "en": "",
+   "en": "Y-Yeah... (What the hell did I just say...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_005:0575",
    "jp": "そうだぁ、アクジさまぁ、{br}誕生日おめでとうございますですぅ！！",
-   "en": "",
+   "en": "Oh, I know, Akuji-samaaa, happy birthday~!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_005:05B8",
    "jp": "誕生日…？",
-   "en": "",
+   "en": "Birthday...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_005:05C7",
    "jp": "そうですぅ！！",
-   "en": "",
+   "en": "That's right~!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_005:05DA",
    "jp": "そうだ！　今日はオレの誕生日か！{br}いやー…すっかり忘れてたぜ。",
-   "en": "",
+   "en": "Oh, right! Today's my birthday! Man... I totally{br}forgot.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_005:0623",
    "jp": "アクジさまぁ、{br}はやく着てくださいですぅ！！",
-   "en": "",
+   "en": "Akuji-samaaa, hurry up and put it on~!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "綿引メリー",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_005:0658",
    "jp": "…そ、そうだな。{br}（本当に着るのか…いや、待てよ？{br}　これなら{icon1}{icon2}）",
-   "en": "",
+   "en": "...Y-Yeah, right. (Am I really wearing this... No,{br}wait a sec. With this, I can{icon1}{icon2})",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_005:06A1",
    "jp": "メリー、これなんだけれど…{br}オレじゃサイズがあわないみたいだ。",
-   "en": "",
+   "en": "Merry, about this... Looks like it's not my size.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/07/00_0_005:06EA",

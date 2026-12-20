@@ -5,47 +5,47 @@
   {
    "id": "Chapter08/00/00_0_001:0023",
    "jp": "ん？　キミも障害物競走に出るのか？",
-   "en": "",
+   "en": "Hm? You are entering the obstacle race too?",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_001:004E",
    "jp": "ああ、おもしろそうだからな。",
-   "en": "",
+   "en": "Yeah, it looks like fun.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_001:0079",
    "jp": "そうか。なら、お互いに頑張ろう。{br}では、あたしは先に行くぞ。",
-   "en": "",
+   "en": "I see. Then let us both do our best. I shall go on{br}ahead.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_001:00BE",
    "jp": "ああ、そうだな。{br}ケガするなよー！",
-   "en": "",
+   "en": "Yeah, sure. Don't get hurt!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_001:00FC",
    "jp": "位置に着いてよーい…。",
-   "en": "",
+   "en": "On your marks, get set...",
    "max": 127,
    "box": "dialogue",
    "speaker": "紫仔ゆかり",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_001:0117",
@@ -59,29 +59,29 @@
   {
    "id": "Chapter08/00/00_0_001:0124",
    "jp": "どん！！",
-   "en": "",
+   "en": "Go!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "紫仔ゆかり",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_001:0148",
    "jp": "はぁ…はぁ…。",
-   "en": "",
+   "en": "*pant*... *pant*...",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_001:015B",
    "jp": "へぇ、あやめのやつ{br}結構、足速い{icon1}{icon0}",
-   "en": "",
+   "en": "Huh, Ayame's pretty fast{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_001:018E",
@@ -95,56 +95,56 @@
   {
    "id": "Chapter08/00/00_0_001:01AA",
    "jp": "あやめ！！",
-   "en": "",
+   "en": "Ayame!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_001:01CA",
    "jp": "き、キミ！？",
-   "en": "",
+   "en": "Y-you?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_001:01DF",
    "jp": "おい！　大丈夫か！！{br}救護係を呼んでくる！",
-   "en": "",
+   "en": "Hey! You okay?! I'll go get the first-aid crew!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_001:0214",
    "jp": "だ、大丈夫だ。{br}そ、それよりも…。",
-   "en": "",
+   "en": "I-I am fine. M-more importantly...",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_001:023B",
    "jp": "（う…まわりの視線が…）",
-   "en": "",
+   "en": "(Ugh... Everyone's staring...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_001:0258",
    "jp": "痛っ…。",
-   "en": "",
+   "en": "Ow...",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_001:026F",
@@ -158,11 +158,11 @@
   {
    "id": "Chapter08/00/00_0_001:027E",
    "jp": "手を…貸してくれないか？",
-   "en": "",
+   "en": "Would you... lend me a hand?",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_001:029B",
@@ -176,137 +176,137 @@
   {
    "id": "Chapter08/00/00_0_001:02AA",
    "jp": "…一人ではゴール出来ん。",
-   "en": "",
+   "en": "...I cannot reach the finish alone.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_001:02C7",
    "jp": "あ、ああ。ほら、手貸せよ。",
-   "en": "",
+   "en": "Y-yeah. Here, take my hand.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_001:02E6",
    "jp": "ありが…とう。",
-   "en": "",
+   "en": "Thank... you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_001:02F9",
    "jp": "気にするなって。",
-   "en": "",
+   "en": "Don't mention it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_001:0327",
    "jp": "…ゴールだ。",
-   "en": "",
+   "en": "...The finish line.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_001:0338",
    "jp": "ああ。{br}最後だけどな。",
-   "en": "",
+   "en": "Yeah. Dead last, though.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_001:0359",
    "jp": "まぁ、悪くないゴールだ。{br}ありがとう。",
-   "en": "",
+   "en": "Well, it was not a bad finish. Thank you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_001:0384",
    "jp": "オレは何もしてないぜ？",
-   "en": "",
+   "en": "I didn't do anything.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_001:03A5",
    "jp": "キミがいなかったら{br}ゴールできなかった。{br}…感謝する。",
-   "en": "",
+   "en": "Without you, I could not have finished. ...I am{br}grateful.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_001:03E0",
    "jp": "はは。{br}それよりも、手当てにいくぞ？",
-   "en": "",
+   "en": "Haha. More importantly, let's get you{br}patched up.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_001:040F",
    "jp": "そ、そうだな。",
-   "en": "",
+   "en": "R-right.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_001:0422",
    "jp": "ほら…。{br}今度は手だけじゃなくて…乗れよ？",
-   "en": "",
+   "en": "Here... This time, not just my hand... Hop on.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_001:0457",
    "jp": "お、おぶされと…？",
-   "en": "",
+   "en": "Y-you want me on your back...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_001:046E",
    "jp": "ああ。その足で歩かせる{br}ワケにはいかないだろ？",
-   "en": "",
+   "en": "Yeah. I can't let you walk on that leg, can I?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_001:04A7",
    "jp": "…わかった。頼むぞ。",
-   "en": "",
+   "en": "...Very well. I am in your hands.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_001:04C0",

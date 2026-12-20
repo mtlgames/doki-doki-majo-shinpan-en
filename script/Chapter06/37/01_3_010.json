@@ -5,7 +5,7 @@
   {
    "id": "Chapter06/37/01_3_010:000D",
    "jp": "どうせなら商品見たらイイネ。",
-   "en": "While you here, better you look at merchandise.",
+   "en": "`While you're here, why not take a look at the{br}merchandise?`",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
@@ -32,7 +32,7 @@
   {
    "id": "Chapter06/37/01_3_010:0096",
    "jp": "それは別店舗のチラシアルよ。",
-   "en": "That is flyer for other store, aru yo.",
+   "en": "`That's a flyer for another shop.`",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",

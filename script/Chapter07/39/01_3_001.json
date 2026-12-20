@@ -5,11 +5,11 @@
   {
    "id": "Chapter07/39/01_3_001:0046",
    "jp": "ステージですよー。",
-   "en": "",
+   "en": "It's the stage, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/39/01_3_001:0061",
@@ -23,47 +23,47 @@
   {
    "id": "Chapter07/39/01_3_001:0075",
    "jp": "怪人はいないようだ。",
-   "en": "",
+   "en": "Doesn't look like there's a phantom here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/39/01_3_001:008E",
    "jp": "まあ、オペラと縁もないしな。",
-   "en": "",
+   "en": "Well, I've got nothing to do with the opera{br}anyway.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/39/01_3_001:00B3",
    "jp": "ステージに変わった様子はない。",
-   "en": "",
+   "en": "The stage doesn't look any different.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/39/01_3_001:00D6",
    "jp": "智の迷宮の影響はないようだな。",
-   "en": "",
+   "en": "Looks like the Labyrinth of Wisdom hasn't{br}affected it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/39/01_3_001:00FD",
    "jp": "ステージで踊ってるヤツはいない。",
-   "en": "",
+   "en": "Nobody's dancing on the stage.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/39/01_3_001:0126",
@@ -77,103 +77,103 @@
   {
    "id": "Chapter07/39/01_3_001:0139",
    "jp": "そう、ここはステージ！{br}一年に一度、{br}演劇部が劇を披露する場所だ。",
-   "en": "",
+   "en": "Yes, this is the stage! The place where the{br}drama club puts on its play once a year.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/39/01_3_001:0180",
    "jp": "なんと今年は生徒にして{br}女優の{color2}雨奏カナ{color1}が出演する。",
-   "en": "",
+   "en": "And this year, a student who's also an actress,{br}{color2}Kana Uso{color1}, will be in it!",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/39/01_3_001:01BB",
    "jp": "もともと演劇部だった彼女は{br}オーディションに合格し、{br}念願の女優デビューを果たした。",
-   "en": "",
+   "en": "Originally in the drama club, she passed an{br}audition and made her long-awaited debut as an{br}actress.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/39/01_3_001:0214",
    "jp": "…オレはなんで{br}こんなこと知ってるんだ？",
-   "en": "",
+   "en": "...Why do I even know this?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/39/01_3_001:0245",
    "jp": "ステージで踊ってるヤツはいない。",
-   "en": "",
+   "en": "Nobody's dancing on the stage.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/39/01_3_001:026C",
    "jp": "踊る",
-   "en": "",
+   "en": "Dance",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter07/39/01_3_001:0271",
    "jp": "踊らない",
-   "en": "",
+   "en": "Don't dance",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter07/39/01_3_001:027E",
    "jp": "ダンス、ダンス、{br}ダンス、ダンス、{br}ダンス、ダンス…",
-   "en": "",
+   "en": "Dance, dance, dance, dance, dance, dance...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/39/01_3_001:02B8",
    "jp": "ダンシングッ！！",
-   "en": "",
+   "en": "Dancing!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/39/01_3_001:02CD",
    "jp": "…オレには才能がないようだ。",
-   "en": "",
+   "en": "...Looks like I've got no talent for it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/39/01_3_001:02F2",
    "jp": "誰もいないとはいえ{br}さすがにここで踊るのはちょっと…。",
-   "en": "",
+   "en": "Even with nobody around, dancing here is kinda...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

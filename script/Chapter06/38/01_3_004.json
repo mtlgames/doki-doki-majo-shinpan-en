@@ -23,7 +23,7 @@
   {
    "id": "Chapter06/38/01_3_004:007B",
    "jp": "絵馬には{color2}世界制服{color1}と書かれている。",
-   "en": "The wooden prayer plaque reads {color2}Uniform the{br}World{color1}.",
+   "en": "`The wooden prayer plaque reads {color2}World{br}Uniformity{color1}.`",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
@@ -32,7 +32,7 @@
   {
    "id": "Chapter06/38/01_3_004:00A4",
    "jp": "また危ないことを書くヤツが…ん？{br}{color2}世界制服{color1}？",
-   "en": "Another nutcase writing dangerous stuff... Huh?{br}{color2}Uniform the World{color1}?",
+   "en": "`Another nutcase out to conquer the world...{br}Huh? {color2}World Uniformity{color1}? As in school uniforms?`",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",

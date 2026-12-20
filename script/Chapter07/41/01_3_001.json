@@ -50,20 +50,20 @@
   {
    "id": "Chapter07/41/01_3_001:00E3",
    "jp": "窓の外には校門が見下ろせるが{br}その先は白で塗りつぶされている。",
-   "en": "",
+   "en": "I can look down on the school gate from the{br}window, but everything past it is painted over in{br}white.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/41/01_3_001:0126",
    "jp": "なんで白なんだ？{br}ビリジアンじゃ…やっぱダメか。",
-   "en": "",
+   "en": "Why white? Viridian would be... Nah, that's no{br}good either.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/41/01_3_001:015F",
@@ -77,38 +77,38 @@
   {
    "id": "Chapter07/41/01_3_001:0188",
    "jp": "３階の窓の外には{br}巨人の頭が見える。",
-   "en": "",
+   "en": "Outside the third-floor window, I can see a{br}giant's head.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/41/01_3_001:01B1",
    "jp": "そう！　あれこそは{br}この学園に隠された学園防衛兵器{br}『学園ロボ　３号改』だ！",
-   "en": "",
+   "en": "That's right! That is the defense weapon hidden{br}in this very school: \"Academy Robo No. 3{br}Custom\"!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/41/01_3_001:0209",
    "jp": "実は３号と言いつつも{br}１号２号は存在しない。",
-   "en": "",
+   "en": "Actually, even though it's called No. 3, there's{br}no No. 1 or No. 2.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/41/01_3_001:023A",
    "jp": "そもそも３号もないけれどな。",
-   "en": "",
+   "en": "Not that there's a No. 3 in the first place.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/41/01_3_001:025F",
@@ -122,11 +122,11 @@
   {
    "id": "Chapter07/41/01_3_001:0280",
    "jp": "動力はハムスター２００匹だ。",
-   "en": "",
+   "en": "It's powered by two hundred hamsters.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/41/01_3_001:02A1",
@@ -158,11 +158,11 @@
   {
    "id": "Chapter07/41/01_3_001:030E",
    "jp": "窓に映った自分の姿だった…。",
-   "en": "",
+   "en": "It was my own reflection in the window...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

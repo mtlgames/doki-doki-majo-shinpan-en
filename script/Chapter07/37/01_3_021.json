@@ -5,143 +5,143 @@
   {
    "id": "Chapter07/37/01_3_021:0005",
    "jp": "逆パンダは身を守っている。",
-   "en": "",
+   "en": "The Reverse Panda is guarding itself.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/37/01_3_021:0060",
    "jp": "攻撃する",
-   "en": "",
+   "en": "Attack",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter07/37/01_3_021:0069",
    "jp": "フェイントをかける",
-   "en": "",
+   "en": "Feint",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter07/37/01_3_021:0080",
    "jp": "お面のひとつやふたつ{icon1}{icon0}",
-   "en": "",
+   "en": "A mask or two{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/37/01_3_021:00A0",
    "jp": "あっちを見てるとみせかけて{icon1}{icon0}",
-   "en": "",
+   "en": "Pretend I'm looking over there, then{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/37/01_3_021:00CA",
    "jp": "フェイントをかける",
-   "en": "",
+   "en": "Feint",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter07/37/01_3_021:00DD",
    "jp": "こっちも防御",
-   "en": "",
+   "en": "Defend too",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter07/37/01_3_021:00EE",
    "jp": "あっちを見てるとみせかけて{icon1}{icon0}",
-   "en": "",
+   "en": "Pretend I'm looking over there, then{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/37/01_3_021:0114",
    "jp": "そっちがその気なら！",
-   "en": "",
+   "en": "If that's how you wanna play it!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/37/01_3_021:012E",
    "jp": "{icon1}{icon2}って、{br}これじゃ意味ないな。",
-   "en": "",
+   "en": "{icon1}{icon2}Wait, this is totally pointless.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/37/01_3_021:015B",
    "jp": "攻撃する",
-   "en": "",
+   "en": "Attack",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter07/37/01_3_021:0164",
    "jp": "こっちも防御",
-   "en": "",
+   "en": "Defend too",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter07/37/01_3_021:0175",
    "jp": "お面のひとつやふたつ{icon1}{icon0}",
-   "en": "",
+   "en": "A mask or two{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/37/01_3_021:0195",
    "jp": "そっちがその気なら！",
-   "en": "",
+   "en": "If that's how you wanna play it!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/37/01_3_021:01AF",
    "jp": "{icon1}{icon2}って、{br}これじゃ意味ないな。",
-   "en": "",
+   "en": "{icon1}{icon2}Wait, this is totally pointless.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/37/01_3_021:01FA",

@@ -5,11 +5,11 @@
   {
    "id": "Chapter08/04/00_0_007:0005",
    "jp": "そうだ、ゆーまと約束してたんだ。",
-   "en": "",
+   "en": "Oh right, I promised Yuma I'd meet him.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_007:0053",
@@ -23,47 +23,47 @@
   {
    "id": "Chapter08/04/00_0_007:0071",
    "jp": "あ、西村さん！",
-   "en": "",
+   "en": "Ah, Nishimura-san!",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_007:0088",
    "jp": "待たせたな。",
-   "en": "",
+   "en": "Sorry to keep you waiting.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_007:009F",
    "jp": "いえ、ボクもさっき来たところです。",
-   "en": "",
+   "en": "Not at all, I only just got here myself.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_007:00C6",
    "jp": "そうか。",
-   "en": "",
+   "en": "I see.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_007:00D9",
    "jp": "それじゃあ、飾りつけ始めましょう！",
-   "en": "",
+   "en": "Well then, shall we start decorating?",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_007:0100",
@@ -77,11 +77,11 @@
   {
    "id": "Chapter08/04/00_0_007:0119",
    "jp": "ボク、すごく楽しみだったんです。",
-   "en": "",
+   "en": "I was really looking forward to this.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_007:0142",
@@ -95,11 +95,11 @@
   {
    "id": "Chapter08/04/00_0_007:0151",
    "jp": "西村さんと一緒になにか出来るなんて{br}ボク…嬉しくて…。",
-   "en": "",
+   "en": "Getting to do something together with you,{br}Nishimura-san... I'm just... so happy...",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_007:018C",
@@ -113,29 +113,29 @@
   {
    "id": "Chapter08/04/00_0_007:019B",
    "jp": "（オレにはその気はないけれど…{br}　今、一瞬ドキっとしたのは{br}　どうしてだろう…）",
-   "en": "",
+   "en": "(I'm not into that sort of thing, but... why did my{br}heart skip a beat just now...?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_007:01FA",
    "jp": "これでいいでしょうか？",
-   "en": "",
+   "en": "Does this look all right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_007:0215",
    "jp": "そうだな。{br}あとは短冊を書くだけだ。",
-   "en": "",
+   "en": "Yeah. All that's left is writing the wish strips.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_007:0244",
@@ -149,20 +149,20 @@
   {
    "id": "Chapter08/04/00_0_007:0255",
    "jp": "ゆーまはなんて書くんだ？",
-   "en": "",
+   "en": "What're you gonna write, Yuma?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_007:027C",
    "jp": "ボクですか？　ボクは{br}『みんなが幸せになれますように』{br}です。",
-   "en": "",
+   "en": "Me? Mine is \"May everyone find happiness.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_007:02BF",
@@ -176,11 +176,11 @@
   {
    "id": "Chapter08/04/00_0_007:02D2",
    "jp": "じゃあ、オレは{br}『ゆーまが幸せになれますように』{br}って書こうかな。",
-   "en": "",
+   "en": "Then I think I'll write \"May Yuma find{br}happiness.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_007:031F",
@@ -194,38 +194,38 @@
   {
    "id": "Chapter08/04/00_0_007:0330",
    "jp": "ゆーまの幸せを願うヤツが{br}一人くらいいてもいいだろ？",
-   "en": "",
+   "en": "Can't hurt to have at least one guy wishing for{br}your happiness, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_007:036F",
    "jp": "…ありがとうございます！",
-   "en": "",
+   "en": "...Thank you so much!",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_007:0392",
    "jp": "今の一言でボクは{br}とても幸せな気分ですっ！",
-   "en": "",
+   "en": "Just hearing you say that makes me feel really{br}happy!",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_007:03C1",
    "jp": "そうか。",
-   "en": "",
+   "en": "I see.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_007:03D4",
@@ -239,29 +239,29 @@
   {
    "id": "Chapter08/04/00_0_007:03E1",
    "jp": "また来年も一緒にやるか？",
-   "en": "",
+   "en": "Wanna do this together again next year?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_007:0402",
    "jp": "はい！　ぜひ！！",
-   "en": "",
+   "en": "Yes! I'd love to!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_007:0417",
    "jp": "また来年もお願いしますね！",
-   "en": "",
+   "en": "I'm counting on you next year too!",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_007:043A",

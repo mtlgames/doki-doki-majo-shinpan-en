@@ -52,11 +52,11 @@
   {
    "id": "Chapter08/08/00_0_000:00A6",
    "jp": "違うな…",
-   "en": "",
+   "en": "Not them...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
@@ -82,11 +82,11 @@
   {
    "id": "Chapter08/08/00_0_000:00CE",
    "jp": "違うな…",
-   "en": "",
+   "en": "Not them...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
@@ -112,11 +112,11 @@
   {
    "id": "Chapter08/08/00_0_000:00F8",
    "jp": "違うな…",
-   "en": "",
+   "en": "Not them...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
@@ -142,31 +142,31 @@
   {
    "id": "Chapter08/08/00_0_000:0120",
    "jp": "違うな…",
-   "en": "",
+   "en": "Not them...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter08/08/00_0_000:0139",
    "jp": "司書さん",
-   "en": "",
+   "en": "Ms. Librarian",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter08/08/00_0_000:0142",
    "jp": "違うな…",
-   "en": "",
+   "en": "Not them...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   }
  ]

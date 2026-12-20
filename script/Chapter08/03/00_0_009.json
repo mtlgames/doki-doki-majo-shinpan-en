@@ -5,131 +5,131 @@
   {
    "id": "Chapter08/03/00_0_009:0005",
    "jp": "そうだ、司書さんに{br}呼ばれてたんだっけ。",
-   "en": "",
+   "en": "Right, the Librarian wanted to see me.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_009:0068",
    "jp": "くすっ。来たわね。",
-   "en": "",
+   "en": "*Chuckle.* So you came.",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜ノエル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_009:0083",
    "jp": "おう。来てやったぜ。",
-   "en": "",
+   "en": "Yeah. I'm here, aren't I?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_009:00A2",
    "jp": "さっそくだけど、{br}夏休みの予定はもう立てたの？",
-   "en": "",
+   "en": "Straight to the point: have you made your{br}summer vacation plans yet?",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜ノエル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_009:00D5",
    "jp": "そうだな{icon1}{icon0}",
-   "en": "",
+   "en": "Let's see{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_009:00EB",
    "jp": "海に行くぜ！",
-   "en": "",
+   "en": "I'm hitting the beach!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter08/03/00_0_009:00F8",
    "jp": "川に行くぜ！",
-   "en": "",
+   "en": "I'm hitting the river!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter08/03/00_0_009:0105",
    "jp": "家に引きこもる",
-   "en": "",
+   "en": "Hole up at home",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter08/03/00_0_009:0118",
    "jp": "海に行って水着を堪能してくるぜ！",
-   "en": "",
+   "en": "I'm hitting the beach to feast my eyes on{br}swimsuits!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_009:0143",
    "jp": "下品ね…。",
-   "en": "",
+   "en": "How vulgar...",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜ノエル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_009:0156",
    "jp": "川に行って魚を釣ろうと思ってる。",
-   "en": "",
+   "en": "I'm thinking of going to the river to fish.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_009:0181",
    "jp": "へぇ。{br}顔に似合わないことをするのね。",
-   "en": "",
+   "en": "Oh? That doesn't suit your face at all.",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜ノエル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_009:01B0",
    "jp": "家に引きこもるぜ！{br}外に出るのもだりぃしな。",
-   "en": "",
+   "en": "I'm holing up at home! Going outside's too much{br}of a drag.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_009:01E7",
    "jp": "クズのような生活ね。",
-   "en": "",
+   "en": "What a scummy way to live.",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜ノエル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_009:0208",
@@ -143,140 +143,140 @@
   {
    "id": "Chapter08/03/00_0_009:0219",
    "jp": "冗談よ。",
-   "en": "",
+   "en": "Just kidding.",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜ノエル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_009:0226",
    "jp": "それで、オレに何の用なんだ？",
-   "en": "",
+   "en": "So, what do you want with me?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_009:024D",
    "jp": "これを見なさい。",
-   "en": "",
+   "en": "Look at this.",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜ノエル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_009:0266",
    "jp": "なんだ、この分厚いのは…。",
-   "en": "",
+   "en": "What's this thick thing...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_009:0285",
    "jp": "夏休み中の図書室の利用についてよ。",
-   "en": "",
+   "en": "It's about using the library during summer{br}vacation.",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜ノエル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_009:02AC",
    "jp": "へぇ…どれどれ…。",
-   "en": "",
+   "en": "Huh... Let's have a look...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_009:02C8",
    "jp": "最初の方を見る",
-   "en": "",
+   "en": "Look at the beginning",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter08/03/00_0_009:02D7",
    "jp": "中間くらいを見る",
-   "en": "",
+   "en": "Look around the middle",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter08/03/00_0_009:02E8",
    "jp": "最後の方を見る",
-   "en": "",
+   "en": "Look near the end",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter08/03/00_0_009:02FB",
    "jp": "　{br}『図書室を利用するにあたって{icon1}{icon0}{icon2}』",
-   "en": "",
+   "en": " {br}\"Regarding use of the library{icon1}{icon0}{icon2}\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_009:0328",
    "jp": "　　　　　　『飲食禁止』{br}　　　　　　『私語厳禁』{br}　『いかがわしい本の持込を禁ず』",
-   "en": "",
+   "en": "        \"No eating or drinking\"{br}        \"Silence at all times\"{br}   \"No indecent books allowed\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_009:0381",
    "jp": "（私語厳禁って…夏休みなのに…）",
-   "en": "",
+   "en": "(Silence at all times... during summer{br}vacation...?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_009:03AA",
    "jp": "貸し出しについて…？{br}えーと、返却期限は守りましょう…。{br}まぁ、そうだよな。",
-   "en": "",
+   "en": "About borrowing books...? Uh, \"Please observe{br}return dates\"... Well, yeah, makes sense.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_009:03FF",
    "jp": "本の取り扱いについてか…。{br}そりゃあ、破ったりしたら{br}マズイもんな。",
-   "en": "",
+   "en": "About handling the books, huh... Well, yeah,{br}tearing them up would be bad.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_009:0452",
    "jp": "どれもすぐに破られそうな{br}予感がするわ。",
-   "en": "",
+   "en": "I have a feeling every one of those rules will be{br}broken in no time.",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜ノエル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_009:0483",
@@ -290,110 +290,110 @@
   {
    "id": "Chapter08/03/00_0_009:0498",
    "jp": "くすっ。",
-   "en": "",
+   "en": "*Chuckle.*",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜ノエル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_009:04A5",
    "jp": "で、オレはなんでここに呼ばれたんだ？",
-   "en": "",
+   "en": "So why'd you call me here?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_009:04D4",
    "jp": "最後のページ、見てみて。",
-   "en": "",
+   "en": "Take a look at the last page.",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜ノエル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_009:04F5",
    "jp": "最後…？",
-   "en": "",
+   "en": "The last...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_009:0502",
    "jp": "　『夏休み期間中の生徒担当{icon1}{icon2}』",
-   "en": "",
+   "en": " \"Student on duty during summer vacation{icon1}{icon2}\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_009:052B",
    "jp": "西村アクジ！？　オレかよ！？",
-   "en": "",
+   "en": "Akuji Nishimura?! It's me?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_009:054C",
    "jp": "そうよ。",
-   "en": "",
+   "en": "That's right.",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜ノエル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_009:0559",
    "jp": "なんで！？",
-   "en": "",
+   "en": "Why?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_009:056E",
    "jp": "知らないわよ。{br}あなたがその当番決める時{br}いなかったからじゃないの？",
-   "en": "",
+   "en": "How should I know? Maybe because you weren't{br}there when they decided the duty roster?",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜ノエル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_009:05B7",
    "jp": "思いあたるフシが…。",
-   "en": "",
+   "en": "That does ring a bell...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_009:05D6",
    "jp": "じゃあ、そういうことだから{br}夏休み期間中はよろしくね。",
-   "en": "",
+   "en": "Well then, that settles it. I'm counting on you{br}over summer vacation.",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜ノエル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_009:0615",
    "jp": "はいはい…。{br}（仕方ねぇけどやるか。司書さんと{br}　一緒ならなんとかなるだろ）",
-   "en": "",
+   "en": "Yeah, yeah... (Can't be helped, so I'll do it. With{br}the Librarian around, it'll work out somehow.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

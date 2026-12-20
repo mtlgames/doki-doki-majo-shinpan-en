@@ -14,47 +14,47 @@
   {
    "id": "Chapter08/01/00_0_003:002F",
    "jp": "なに？{br}私は忙しいのよ。",
-   "en": "",
+   "en": "What? I'm busy.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/01/00_0_003:0050",
    "jp": "ん？　忙しいってどうかしたのか？",
-   "en": "",
+   "en": "Hm? Busy with what?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/01/00_0_003:007B",
    "jp": "どうって…、文化祭よ？",
-   "en": "",
+   "en": "With what...? It's the school festival, hello?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/01/00_0_003:009A",
    "jp": "ああ、文化祭だな。",
-   "en": "",
+   "en": "Yeah, it's the school festival.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/01/00_0_003:00B7",
    "jp": "マイペース過ぎよ！",
-   "en": "",
+   "en": "You are way too laid-back!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/01/00_0_003:00CE",
@@ -68,47 +68,47 @@
   {
    "id": "Chapter08/01/00_0_003:00E1",
    "jp": "そうよ。{br}っと、急がないと…。",
-   "en": "",
+   "en": "Exactly. Oh, I've got to hurry...",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/01/00_0_003:0104",
    "jp": "おお、そうだ。{br}マリア何かあるのか？",
-   "en": "",
+   "en": "Oh, right. Maria, you got something going on?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/01/00_0_003:0137",
    "jp": "ふふ！{br}今年のオカ研の出し物は凄いわよ！",
-   "en": "",
+   "en": "Fufu! The Occult Club's exhibit this year is going{br}to be amazing!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/01/00_0_003:0164",
    "jp": "ああ、オカ研な。{br}だから忙しいのか。",
-   "en": "",
+   "en": "Ah, the Occult Club. So that's why you're busy.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/01/00_0_003:0193",
    "jp": "そうよ！　さて…急がなくっちゃ！{br}あとで顔出しなさいよ！",
-   "en": "",
+   "en": "That's right! Now then... I've got to hurry! Make{br}sure you stop by later!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/01/00_0_003:01D2",
@@ -122,92 +122,92 @@
   {
    "id": "Chapter08/01/00_0_003:01EB",
    "jp": "（マリアのヤツ、活き活きとしてんな）",
-   "en": "",
+   "en": "(Maria's really in her element, huh.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/01/00_0_003:0214",
    "jp": "（折角だしオカ研でものぞきに行くか）",
-   "en": "",
+   "en": "(Since I'm here, might as well peek in on the{br}Occult Club.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/01/00_0_003:0257",
    "jp": "へぇ。{br}普通に教室使わせてもらえてるのか。",
-   "en": "",
+   "en": "Huh. So they actually let you use a regular{br}classroom.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/01/00_0_003:028C",
    "jp": "あたりまえじゃない。{br}この日のために{br}私がどんだけの苦労を{icon1}{icon0}",
-   "en": "",
+   "en": "Well, obviously. Do you know how hard I worked{br}for this day{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/01/00_0_003:02D8",
    "jp": "うお！？{br}は、背後に立つなよ…。",
-   "en": "",
+   "en": "Whoa?! D-Don't sneak up behind me...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/01/00_0_003:0303",
    "jp": "えらい驚きようね。",
-   "en": "",
+   "en": "My, you're awfully jumpy.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/01/00_0_003:031A",
    "jp": "いきなりだったからな。{br}ところで…。{br}オカ研では何を出してるんだ？",
-   "en": "",
+   "en": "You came out of nowhere. Anyway... What's the{br}Occult Club showing?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/01/00_0_003:036B",
    "jp": "ふふふふふ…。{br}それはね…。",
-   "en": "",
+   "en": "Fufufufufu... Why, it's...",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/01/00_0_003:0392",
    "jp": "{color2}魔女の生態について{color1}よ！",
-   "en": "",
+   "en": "{color2}The Ecology of Witches{color1}!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/01/00_0_003:03B1",
    "jp": "{speed9}……………{speed3}おい。",
-   "en": "",
+   "en": "{speed9}.........{speed3}Hey.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/01/00_0_003:03D4",
@@ -221,20 +221,20 @@
   {
    "id": "Chapter08/01/00_0_003:03E1",
    "jp": "大丈夫なのか？{br}そんなもんだして…。{br}まほとかれんげとかさ…。",
-   "en": "",
+   "en": "Is that okay? Putting out stuff like that... I{br}mean, with Maho and Renge and all...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/01/00_0_003:042A",
    "jp": "そこは大丈夫よ。",
-   "en": "",
+   "en": "Oh, that part's fine.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/01/00_0_003:043F",
@@ -248,83 +248,83 @@
   {
    "id": "Chapter08/01/00_0_003:0456",
    "jp": "ほら、このチラシ、見えない？",
-   "en": "",
+   "en": "Look, see this flyer?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/01/00_0_003:0481",
    "jp": "んー…？",
-   "en": "",
+   "en": "Hmm...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/01/00_0_003:048E",
    "jp": "そのチラシに書かれていたのは{icon1}{icon0}",
-   "en": "",
+   "en": "What was written on that flyer{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/01/00_0_003:04B3",
    "jp": "{color2}魔女の生態について{color1}{br}もし、魔女が近くに潜んでいたら…。{br}あなたはどうする！？",
-   "en": "",
+   "en": "{color2}The Ecology of Witches{color1}{br}If a witch were lurking right near you...{br}What would YOU do?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/01/00_0_003:0508",
    "jp": "（ま、まぁ…。{br}　これだけ胡散臭ければ大丈夫か）",
-   "en": "",
+   "en": "(W-Well... If it's this fishy, it's probably fine.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/01/00_0_003:054A",
    "jp": "これだけやれば、{br}誰も信じないでしょ？",
-   "en": "",
+   "en": "If I go this far, nobody will believe it, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/01/00_0_003:0575",
    "jp": "おいおい…。{br}信じないって…いいのか？",
-   "en": "",
+   "en": "Whoa, whoa... Nobody believes it? Is that okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/01/00_0_003:05A6",
    "jp": "今回の目的は{br}魔女はこの人！　じゃなくて、{br}魔女が存在している！！",
-   "en": "",
+   "en": "The goal this time isn't \"This person is a witch!\"{br}It's \"Witches exist!!\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/01/00_0_003:05F3",
    "jp": "ってことを認識させるためなのよ。{br}だから問題ないわ！",
-   "en": "",
+   "en": "I just want people to be aware of that. So it's{br}no problem!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/01/00_0_003:062C",
@@ -338,20 +338,20 @@
   {
    "id": "Chapter08/01/00_0_003:0641",
    "jp": "それじゃあ、{br}ゆっくり見ていってね？",
-   "en": "",
+   "en": "Well then, take your time and enjoy, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/01/00_0_003:067B",
    "jp": "マリアが気合いれてたもんな…。{br}しっかり見てやらなくちゃ。",
-   "en": "",
+   "en": "Maria really put her heart into this... I'd better{br}give it a proper look.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

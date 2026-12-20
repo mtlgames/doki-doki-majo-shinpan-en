@@ -5,20 +5,20 @@
   {
    "id": "Chapter08/06/00_0_000:0018",
    "jp": "ん…？{br}もしかして今日…クリスマスか？",
-   "en": "",
+   "en": "Hm...? Wait, is today... Christmas?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/06/00_0_000:0043",
    "jp": "そうだ、約束してたんだっけ…？{br}えーと、誰だったかな…。",
-   "en": "",
+   "en": "Right, I made a promise, didn't I...? Um, who was{br}it with again...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/06/00_0_000:0085",
@@ -43,11 +43,11 @@
   {
    "id": "Chapter08/06/00_0_000:008F",
    "jp": "違うな…",
-   "en": "",
+   "en": "Not them...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
@@ -73,11 +73,11 @@
   {
    "id": "Chapter08/06/00_0_000:00B7",
    "jp": "違うな…",
-   "en": "",
+   "en": "Not them...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
@@ -103,11 +103,11 @@
   {
    "id": "Chapter08/06/00_0_000:00E1",
    "jp": "違うな…",
-   "en": "",
+   "en": "Not them...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
@@ -133,31 +133,31 @@
   {
    "id": "Chapter08/06/00_0_000:0109",
    "jp": "違うな…",
-   "en": "",
+   "en": "Not them...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter08/06/00_0_000:0122",
    "jp": "司書さん",
-   "en": "",
+   "en": "Ms. Librarian",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter08/06/00_0_000:012B",
    "jp": "違うな…",
-   "en": "",
+   "en": "Not them...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   }
  ]

@@ -23,47 +23,47 @@
   {
    "id": "Chapter07/40/01_3_009:0070",
    "jp": "理科準備室には{br}すごいものが眠っているらしい。",
-   "en": "",
+   "en": "Apparently something amazing lies dormant in{br}the science prep room.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/40/01_3_009:00A7",
    "jp": "理科準備室のドアだ。",
-   "en": "",
+   "en": "It's the door to the science prep room.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/40/01_3_009:00C0",
    "jp": "奥には劇薬が片付けられている。",
-   "en": "",
+   "en": "The hazardous chemicals are stored in the back.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/40/01_3_009:00E7",
    "jp": "理科準備室のドアだ。",
-   "en": "",
+   "en": "It's the door to the science prep room.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/40/01_3_009:0100",
    "jp": "オレには関係ないな。",
-   "en": "",
+   "en": "Nothing to do with me.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/40/01_3_009:011D",
@@ -77,47 +77,47 @@
   {
    "id": "Chapter07/40/01_3_009:0130",
    "jp": "この扉の奥は異世界だ。",
-   "en": "",
+   "en": "Beyond this door lies another world.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/40/01_3_009:014B",
    "jp": "入ればもう二度と{br}出ることはできない。",
-   "en": "",
+   "en": "Once you go in, you can never come out again.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/40/01_3_009:0176",
    "jp": "ウソだろうけれど{br}そう言いきれないところに{br}恐怖を感じる。",
-   "en": "",
+   "en": "It's probably a lie, but the fact that I can't say{br}so for sure is what scares me.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/40/01_3_009:01B9",
    "jp": "この扉の奥では{br}ときどき○○○が行われている。",
-   "en": "",
+   "en": "Beyond this door, XXX sometimes takes place.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/40/01_3_009:01EC",
    "jp": "さすがに{color2}Ｃ{color1}では言えないぜ。",
-   "en": "",
+   "en": "Even I can't say that in a {color2}C{color1}-rated game.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

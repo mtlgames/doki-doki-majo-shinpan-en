@@ -5,11 +5,11 @@
   {
    "id": "Chapter07/32/01_3_004:0045",
    "jp": "跳び箱ですよー。",
-   "en": "",
+   "en": "It's a vaulting box, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/32/01_3_004:005E",
@@ -41,20 +41,20 @@
   {
    "id": "Chapter07/32/01_3_004:00A2",
    "jp": "なにも変わったところはない。",
-   "en": "",
+   "en": "There's nothing unusual about it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/32/01_3_004:00C7",
    "jp": "跳び箱がふたかたまりある。",
-   "en": "",
+   "en": "There are two stacks of vaulting boxes.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/32/01_3_004:00EA",
@@ -68,29 +68,29 @@
   {
    "id": "Chapter07/32/01_3_004:00FD",
    "jp": "こ、これは…{br}伝説の『トビー・バッコ』の鎧か？",
-   "en": "",
+   "en": "Th-This is... the armor of the legendary \"Vaulter{br}von Boxx\"?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/32/01_3_004:0130",
    "jp": "トビー・バッコといえば{br}数々の鎧を世に残した鎧作りのプロ！{br}まさかその作品に出会えるとは…。",
-   "en": "",
+   "en": "Vaulter von Boxx, master armorsmith who gave{br}the world countless suits of armor! To think I'd{br}find one of his works...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/32/01_3_004:0191",
    "jp": "って、そんなやついねぇ！！",
-   "en": "",
+   "en": "Wait, no such guy exists!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/32/01_3_004:01B4",
@@ -104,31 +104,31 @@
   {
    "id": "Chapter07/32/01_3_004:01C9",
    "jp": "当然、中へ！",
-   "en": "",
+   "en": "Inside, obviously!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter07/32/01_3_004:01D6",
    "jp": "なでてみる",
-   "en": "",
+   "en": "Pet it",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter07/32/01_3_004:01E5",
    "jp": "そりゃあ、中に入るしかないな！",
-   "en": "",
+   "en": "Well, guess I've got no choice but to climb in!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/32/01_3_004:0212",
@@ -169,11 +169,11 @@
   {
    "id": "Chapter07/32/01_3_004:024B",
    "jp": "あぶねぇ！　寝るとこだった！！",
-   "en": "",
+   "en": "Whoa, close one! I almost fell asleep!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/32/01_3_004:0272",
@@ -187,11 +187,11 @@
   {
    "id": "Chapter07/32/01_3_004:0281",
    "jp": "何がしたいんだ、オレ？",
-   "en": "",
+   "en": "What am I even trying to do here?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

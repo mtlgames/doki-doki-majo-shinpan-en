@@ -5,38 +5,38 @@
   {
    "id": "Chapter08/03/00_0_006:0005",
    "jp": "イブ先生だ。{br}呼び出されてたんだっけ…。",
-   "en": "",
+   "en": "It's Eve-sensei. She asked me to come see her...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:0068",
    "jp": "ふふ…ちゃんと来てくれたのね。",
-   "en": "",
+   "en": "Fufu... So you came after all.",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:008B",
    "jp": "そりゃあ、な…。",
-   "en": "",
+   "en": "Well, yeah...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:00A6",
    "jp": "それでね、西村クン…。",
-   "en": "",
+   "en": "So, Nishimura-kun...",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:00C5",
@@ -50,158 +50,158 @@
   {
    "id": "Chapter08/03/00_0_006:00D6",
    "jp": "先生、どうしようか困ってるのよ。",
-   "en": "",
+   "en": "Sensei is in a bit of a bind, you see.",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:00FB",
    "jp": "は、はぁ…な、何をだ？",
-   "en": "",
+   "en": "Uh, um... Wh-What about?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:011C",
    "jp": "先生やりたいことが多くてね。{br}それでノートに{br}書き出してみたんだけど{icon1}{icon0}{icon0}{icon0}",
-   "en": "",
+   "en": "Sensei has so many things she wants to do. So I{br}tried writing them all down in a notebook,{br}but{icon1}{icon0}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:016D",
    "jp": "多すぎて決められないってか？",
-   "en": "",
+   "en": "Too many to decide, huh?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:0194",
    "jp": "そうなのよ。だから、{br}いいアドバイスをちょうだい…ね？",
-   "en": "",
+   "en": "Exactly. So give me some good advice... okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:01CF",
    "jp": "はいはい…。{br}えーと…。",
-   "en": "",
+   "en": "Yeah, yeah... Let's see...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:01F1",
    "jp": "最初の方を見る",
-   "en": "",
+   "en": "Look at the beginning",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter08/03/00_0_006:0200",
    "jp": "中間くらいを見る",
-   "en": "",
+   "en": "Look around the middle",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter08/03/00_0_006:0211",
    "jp": "最後の方を見る",
-   "en": "",
+   "en": "Look near the end",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter08/03/00_0_006:0224",
    "jp": "シェ、シェイプアップ！？",
-   "en": "",
+   "en": "G-Get in shape?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:0241",
    "jp": "（それくらいの体をもっておきながら…{br}　先生ならそんなこと必要ないのに…）",
-   "en": "",
+   "en": "(With a body like that... Sensei doesn't need{br}anything like this...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:0294",
    "jp": "愛情いっぱいお料理をマスター！？",
-   "en": "",
+   "en": "Master cooking with lots of love?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:02B9",
    "jp": "（こ…これは…先生のワナか！？）",
-   "en": "",
+   "en": "(Is... Is this some kind of trap she's setting?!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:02E6",
    "jp": "下着を全て{icon1}{icon0}{icon0}",
-   "en": "",
+   "en": "All of my underwear{icon1}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:02FB",
    "jp": "って、うわっ！？",
-   "en": "",
+   "en": "Wait, whoa?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:0310",
    "jp": "ふー…。{br}（あ、あと少しで危ないページを{br}　見てしまうところだった…）",
-   "en": "",
+   "en": "Phew... (Th-That was close. I almost saw a{br}dangerous page...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:0369",
    "jp": "あら？{br}先生の顔に何かついてるかしら？",
-   "en": "",
+   "en": "My? Is there something on Sensei's face?",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:0398",
@@ -215,29 +215,29 @@
   {
    "id": "Chapter08/03/00_0_006:03AF",
    "jp": "先生、やりたいこと多すぎるでしょう？",
-   "en": "",
+   "en": "Sensei has too many things she wants to do,{br}doesn't she?",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:03D8",
    "jp": "そ、そうだな…。",
-   "en": "",
+   "en": "Y-Yeah, I guess...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:03F7",
    "jp": "西村クンはこの夏、{br}なにかするのかしら？",
-   "en": "",
+   "en": "And you, Nishimura-kun? Are you doing anything{br}this summer?",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:0424",
@@ -251,68 +251,68 @@
   {
    "id": "Chapter08/03/00_0_006:043A",
    "jp": "泳ぎに…",
-   "en": "",
+   "en": "Going swimming...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter08/03/00_0_006:0443",
    "jp": "山を登りに…",
-   "en": "",
+   "en": "Climbing a mountain...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter08/03/00_0_006:0450",
    "jp": "家にひきこもって…",
-   "en": "",
+   "en": "Holing up at home...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter08/03/00_0_006:0467",
    "jp": "泳ぎに行こうかと思ってるぞ。",
-   "en": "",
+   "en": "I'm thinking of going swimming.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:048E",
    "jp": "ふふ…いいわね。{br}西村クンの…見てみたいわ。",
-   "en": "",
+   "en": "Fufu... How nice. I'd love to see your... you know,{br}Nishimura-kun.",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:04C3",
    "jp": "山登りをしに行こうかと思ってる。",
-   "en": "",
+   "en": "I'm thinking of going mountain climbing.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:04EE",
    "jp": "ふふ…あの大きくて力強いお山ね。",
-   "en": "",
+   "en": "Fufu... A big, sturdy mountain, hm?",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:0513",
@@ -326,83 +326,83 @@
   {
    "id": "Chapter08/03/00_0_006:0522",
    "jp": "ふふ…。{br}先生も西村クンと一緒に{br}昇ってみたいわ。",
-   "en": "",
+   "en": "Fufu... Sensei would love to climb it with you too,{br}Nishimura-kun.",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:055D",
    "jp": "家にひきこもってようかと…。",
-   "en": "",
+   "en": "I'm thinking of holing up at home...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:0588",
    "jp": "それじゃあ体に悪いわ。{br}先生がご飯を作りに{br}行ってあげようかしら？",
-   "en": "",
+   "en": "That's bad for your health. Maybe Sensei should{br}come over and make you dinner?",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:05CF",
    "jp": "え！？",
-   "en": "",
+   "en": "Huh?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:05DA",
    "jp": "もちろん、運動もしないと{icon1}{icon0}{icon0}",
-   "en": "",
+   "en": "And of course, we'd have to get some exercise{br}too{icon1}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:0601",
    "jp": "せ、先生！！",
-   "en": "",
+   "en": "S-Sensei!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:061C",
    "jp": "ふふ…冗談よ。",
-   "en": "",
+   "en": "Fufu... Just kidding.",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:062F",
    "jp": "せ、先生は結局、{br}夏休みはどうするんだ？",
-   "en": "",
+   "en": "S-So in the end, what are you doing for summer{br}vacation, Sensei?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:065C",
    "jp": "そうねぇ。全部かしら。",
-   "en": "",
+   "en": "Let me see. All of it, I suppose.",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:0677",
@@ -416,20 +416,20 @@
   {
    "id": "Chapter08/03/00_0_006:0680",
    "jp": "出来るところまで{br}やってみようと思ってるわ。",
-   "en": "",
+   "en": "I'm going to try to do as much as I can.",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:06B5",
    "jp": "もちろん、西村クンも{br}付き合ってくれるわよね？",
-   "en": "",
+   "en": "And of course, you'll keep me company, won't{br}you, Nishimura-kun?",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:06EC",
@@ -443,38 +443,38 @@
   {
    "id": "Chapter08/03/00_0_006:06FB",
    "jp": "ね？",
-   "en": "",
+   "en": "Hm?",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:0704",
    "jp": "は、はい。",
-   "en": "",
+   "en": "Y-Yes, ma'am.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:0713",
    "jp": "それじゃあ、明日からよろしくね？",
-   "en": "",
+   "en": "Well then, I'm counting on you starting{br}tomorrow, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_006:073C",
    "jp": "あ、ああ！{br}（強引なんだから…先生は…{br}　けれど、そこがいいんだよな）",
-   "en": "",
+   "en": "Y-Yeah! (She's so pushy... Sensei... But that's{br}what's great about her.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

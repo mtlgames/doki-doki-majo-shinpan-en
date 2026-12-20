@@ -23,47 +23,47 @@
   {
    "id": "Chapter07/32/01_3_002:006E",
    "jp": "智の迷宮のせいか{br}窓は固く閉ざされている。",
-   "en": "",
+   "en": "Maybe it's the Labyrinth of Wisdom, but the{br}window is shut tight.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/32/01_3_002:009D",
    "jp": "って、ここは{br}はめ込み窓だから開かないんだよっ！",
-   "en": "",
+   "en": "Wait, this is a fixed window, so it doesn't open{br}anyway!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/32/01_3_002:00D6",
    "jp": "…開かないな。",
-   "en": "",
+   "en": "...It won't open.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/32/01_3_002:00ED",
    "jp": "…開かない。",
-   "en": "",
+   "en": "...It won't open.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/32/01_3_002:00FE",
    "jp": "はめ込み窓だからな。",
-   "en": "",
+   "en": "'Cause it's a fixed window.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/32/01_3_002:011B",
@@ -77,38 +77,38 @@
   {
    "id": "Chapter07/32/01_3_002:012E",
    "jp": "窓の外には時計塔が見える。",
-   "en": "",
+   "en": "I can see the clock tower outside the window.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/32/01_3_002:014D",
    "jp": "まぁ、それしか{br}見えないんだけれどな…。",
-   "en": "",
+   "en": "Well, that's all I can see, though...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/32/01_3_002:017E",
    "jp": "窓の外にはレーザー砲が見える。",
-   "en": "",
+   "en": "I can see a laser cannon outside the window.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/32/01_3_002:01A1",
    "jp": "いつから時計塔は{br}レーザー砲になったんだ？",
-   "en": "",
+   "en": "Since when did the clock tower turn into a laser{br}cannon?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

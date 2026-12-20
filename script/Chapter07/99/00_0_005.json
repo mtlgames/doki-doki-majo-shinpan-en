@@ -5,101 +5,101 @@
   {
    "id": "Chapter07/99/00_0_005:0016",
    "jp": "ゆーま！　無事か？",
-   "en": "",
+   "en": "Yuma! You okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/99/00_0_005:003E",
    "jp": "…西村さん。",
-   "en": "",
+   "en": "...Nishimura-san.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/99/00_0_005:004F",
    "jp": "よかった…。{br}いつものことだけれど、酷い傷だな？{br}本当に大丈夫なのか？",
-   "en": "",
+   "en": "Thank goodness... Same as always, but that's a{br}nasty wound. Are you really okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/99/00_0_005:00A4",
    "jp": "ええ。{br}少し休んでいれば回復しますから。",
-   "en": "",
+   "en": "Yes. If I rest a little, I'll recover.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/99/00_0_005:00DB",
    "jp": "痛っ…。{br}あ…すいません…。",
-   "en": "",
+   "en": "Ow... Ah... I'm sorry...",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/99/00_0_005:00FC",
    "jp": "気にするなって。{br}ほら、しばらく寄りかかってろよ？",
-   "en": "",
+   "en": "Don't worry about it. Here, lean on me for a{br}while.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/99/00_0_005:0139",
    "jp": "で、でも、血がついちゃいます…。",
-   "en": "",
+   "en": "B-but I'll get blood on you...",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/99/00_0_005:015E",
    "jp": "気・に・す・る・な！",
-   "en": "",
+   "en": "Don't. Wor-ry. A-bout. It!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/99/00_0_005:017D",
    "jp": "…はい。",
-   "en": "",
+   "en": "...Okay.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/99/00_0_005:01A3",
    "jp": "街を守るため…か。{br}お前は、こうしてずっと一人で{br}戦ってたんだよな？　今も昔も…。",
-   "en": "",
+   "en": "To protect the town... huh. You've been fighting{br}alone like this all along, haven't you? Back then{br}and now...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/99/00_0_005:01FE",
    "jp": "でも…今は違います。{br}…今は一人じゃありませんから。",
-   "en": "",
+   "en": "But... it's different now. ...Because now I'm not{br}alone.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/99/00_0_005:0237",
@@ -122,20 +122,20 @@
   {
    "id": "Chapter07/99/00_0_005:0255",
    "jp": "どうした、ゆーま？{br}痛むのか？",
-   "en": "",
+   "en": "What's wrong, Yuma? Does it hurt?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/99/00_0_005:0278",
    "jp": "大丈夫です。{br}ただ、もう少しだけ…{br}このままでいさせてください。",
-   "en": "",
+   "en": "I'm fine. It's just... please let me stay like this a{br}little longer.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/99/00_0_005:02BD",
@@ -149,65 +149,65 @@
   {
    "id": "Chapter07/99/00_0_005:02E2",
    "jp": "あれからオレは、{br}ゆーまと一緒に今も戦い続けている。",
-   "en": "",
+   "en": "Since then, I've kept on fighting alongside Yuma.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/99/00_0_005:031B",
    "jp": "最初は力も持たないオレに{br}なにが出来るのか疑問だったけれど、{br}なんとか上手くやっていけている。",
-   "en": "",
+   "en": "At first I doubted what a guy with no powers{br}like me could do, but somehow I've been managing{br}all right.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/99/00_0_005:037E",
    "jp": "と言ったところで、{br}オレの役目は補助的なものだ。",
-   "en": "",
+   "en": "That said, my role is only a supporting one.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/99/00_0_005:03B3",
    "jp": "ゆーまを一人で{br}戦わせていることが心苦しい。",
-   "en": "",
+   "en": "It weighs on me that Yuma has to do the{br}fighting alone.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/99/00_0_005:03E4",
    "jp": "こいつを…ゆーまを守ってやりたい。{br}そう思う気持ちが{br}ますます強くなってきている。",
-   "en": "",
+   "en": "I want to protect this guy... protect Yuma. That{br}feeling keeps getting stronger and stronger.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/99/00_0_005:043B",
    "jp": "力のないオレが{br}こんなことを思うのは{br}おかしいのかもしれない。",
-   "en": "",
+   "en": "Maybe it's weird for a guy with no powers like me{br}to think that way.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/99/00_0_005:047E",
    "jp": "ただ、それでもきっと…{br}ゆーまだけは『オレらしい』と{br}笑ってくれるだろう{icon1}{icon0}{icon0}{icon0}",
-   "en": "",
+   "en": "But even so, I bet Yuma at least would smile{br}and say it's \"just like me\"{icon1}{icon0}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

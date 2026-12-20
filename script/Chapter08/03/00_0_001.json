@@ -5,221 +5,221 @@
   {
    "id": "Chapter08/03/00_0_001:0005",
    "jp": "そうだ、ルルだ…。{br}今日出かけ際になんか言ってたな…。",
-   "en": "",
+   "en": "Right, it was Lulu... She said something as I was{br}heading out today...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:0040",
    "jp": "待たせるのも悪いし、さっさと帰るか。",
-   "en": "",
+   "en": "Wouldn't be nice to keep her waiting. Guess I'll{br}head home.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:009F",
    "jp": "シモベよ！",
-   "en": "",
+   "en": "Minion!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:00AE",
    "jp": "お、おう。どうした？",
-   "en": "",
+   "en": "Y-Yeah. What's up?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:00C7",
    "jp": "これを見るのです！",
-   "en": "",
+   "en": "Feast your eyes on this!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:00E2",
    "jp": "なんだ…？",
-   "en": "",
+   "en": "What is it...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:00F7",
    "jp": "ルル様の壮大な夏休み計画です！",
-   "en": "",
+   "en": "Lulu-sama's grand summer vacation plan!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:011A",
    "jp": "へぇ、よくこんなもん作ったな。",
-   "en": "",
+   "en": "Huh, you actually made something like this.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:0143",
    "jp": "こんなもんとは失礼なのですよ！{br}これはルル様が崇高な天使として{icon1}{icon0}",
-   "en": "",
+   "en": "\"Something like this\" is rude, you know! This is{br}Lulu-sama's plan as a noble angel to{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:018A",
    "jp": "えーと、中身は…どれどれ…。",
-   "en": "",
+   "en": "Let's see, what's in here... Let me take a look...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:01BA",
    "jp": "最初の方を見る",
-   "en": "",
+   "en": "Look at the beginning",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter08/03/00_0_001:01C9",
    "jp": "中間くらいを見る",
-   "en": "",
+   "en": "Look around the middle",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter08/03/00_0_001:01DA",
    "jp": "最後の方を見る",
-   "en": "",
+   "en": "Look near the end",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter08/03/00_0_001:01ED",
    "jp": "　{br}　　　『生活基準１・２・３！』",
-   "en": "",
+   "en": " {br}      \"Lifestyle Rules 1, 2, 3!\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:0214",
    "jp": "１、休日最高、貪れ惰眠！{br}２、夜はまだまだ遊びの時間！{br}３、昼の再放送を見逃すな！",
-   "en": "",
+   "en": "1. Days off are the best: wallow in sleep!{br}2. Night is still playtime!{br}3. Never miss the daytime reruns!",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:026B",
    "jp": "……………………。{br}（こういうの…なんて言うんだっけ…）",
-   "en": "",
+   "en": "........................ (What's the word for people like this{br}again...?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:02AC",
    "jp": "　{br}『水着のお姉様に癒されようツアー』",
-   "en": "",
+   "en": " {br}\"The Healed-by-Swimsuit-Babes Tour\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:02D7",
    "jp": "場所、海かプール。",
-   "en": "",
+   "en": "Location: the beach or the pool.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:02EE",
    "jp": "………………………。{br}（なんだこのテキトーな内容は…）",
-   "en": "",
+   "en": ".......................... (What kind of half-baked plan is{br}this...?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:032D",
    "jp": "『夏休み終わり頃には{br}　ルル様はまた１歩オトナに近づき…",
-   "en": "",
+   "en": "\"By the end of summer vacation, Lulu-sama will{br}be one step closer to womanhood...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:036A",
    "jp": "　世の男共をさらに魅了すること{br}　間違いなしなのです！』",
-   "en": "",
+   "en": " ...and will captivate the men of the world all the{br}more, without a doubt!\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:03A7",
    "jp": "…………………。{br}（ムリだろ…）",
-   "en": "",
+   "en": "...................... (Not a chance...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:03DA",
    "jp": "勝手に見るななのです！",
-   "en": "",
+   "en": "Don't go reading it without permission!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:03F5",
    "jp": "これが崇高な天使さまのすることか…？",
-   "en": "",
+   "en": "This is what a noble angel does...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:0428",
@@ -233,38 +233,38 @@
   {
    "id": "Chapter08/03/00_0_001:043B",
    "jp": "どうみてもダメ人間のすること{br}ばかりだと思うのはオレの気のせいか？",
-   "en": "",
+   "en": "Is it just me, or is every single thing on here{br}what a total waste of space would do?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:0488",
    "jp": "間違いなく気のせいなのです！",
-   "en": "",
+   "en": "It's definitely just you!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:04A9",
    "jp": "…………。{br}（言い切りやがった…）",
-   "en": "",
+   "en": "............. (She flat-out declared it...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:04D6",
    "jp": "シモベはなにか計画はないのですか？",
-   "en": "",
+   "en": "Don't you have any plans, minion?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:04FD",
@@ -278,50 +278,50 @@
   {
    "id": "Chapter08/03/00_0_001:0513",
    "jp": "海に行く",
-   "en": "",
+   "en": "Go to the beach",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter08/03/00_0_001:051C",
    "jp": "山に行く",
-   "en": "",
+   "en": "Go to the mountains",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter08/03/00_0_001:0525",
    "jp": "どこへも行かない",
-   "en": "",
+   "en": "Not go anywhere",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter08/03/00_0_001:053A",
    "jp": "せっかくだし、{br}海には行こうかと思ってるぞ。",
-   "en": "",
+   "en": "Since it's summer and all, I'm thinking of hitting{br}the beach.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:0575",
    "jp": "げへへへ、シモベも好きモノですねぇ。",
-   "en": "",
+   "en": "Gehehehe, you're quite the lech yourself,{br}minion~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:059E",
@@ -335,11 +335,11 @@
   {
    "id": "Chapter08/03/00_0_001:05B9",
    "jp": "浜辺に咲く花を見に行くんですよねぇ？{br}あの光景は夏にしか{br}見られませんからねぇ…ぐへへ。",
-   "en": "",
+   "en": "You're going to see the flowers that bloom on{br}the beach, right~? That sight only comes once a{br}summer, after all... Guhehe.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:061A",
@@ -353,65 +353,65 @@
   {
    "id": "Chapter08/03/00_0_001:0629",
    "jp": "鈍いですねー。{br}青い海、白い砂浜とくれば水着の美女！",
-   "en": "",
+   "en": "So dense~. Blue sea, white sand... that means{br}babes in swimsuits!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:0662",
    "jp": "シモベは当然、{br}それを見に行くんですよねぇ？",
-   "en": "",
+   "en": "Naturally, that's what you're going to see,{br}right, minion~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:0697",
    "jp": "おい！{br}遊びに行くんだ。見にはいかん。",
-   "en": "",
+   "en": "Hey! I'm going there to have fun. Not to ogle.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:06C8",
    "jp": "へぇ、ほぉ、へぇ…。",
-   "en": "",
+   "en": "Oh, really? Hmm, is that so...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:06E5",
    "jp": "くそ…。{br}（こいつ完全に疑ってやがる！）",
-   "en": "",
+   "en": "Damn... (She totally doesn't believe me!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:0716",
    "jp": "山に行こうかと思う。",
-   "en": "",
+   "en": "I'm thinking of going to the mountains.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:0735",
    "jp": "山…ですか？",
-   "en": "",
+   "en": "The mountains...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:074A",
@@ -425,101 +425,101 @@
   {
    "id": "Chapter08/03/00_0_001:075F",
    "jp": "あんな虫だらけのところに行って{br}何が楽しいんですか！{br}しかも暑いだけなのですよ！！",
-   "en": "",
+   "en": "What's fun about going somewhere crawling with{br}bugs?! And it's just plain hot, you know!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:07B6",
    "jp": "少年の心に戻って{br}野山を駆けまわりたいんだよ！",
-   "en": "",
+   "en": "I want to be a kid at heart again and run wild{br}through the hills!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:07EF",
    "jp": "まったく…そんなことをして{br}なにが楽しいんですかねぇ…{br}ルル様には理解不能です。",
-   "en": "",
+   "en": "Honestly... What's fun about doing that, I{br}wonder... It's beyond Lulu-sama's comprehension.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:0848",
    "jp": "そうだな…。{br}面倒だし、どこへも行かないと思うぞ。",
-   "en": "",
+   "en": "Let's see... Too much hassle. I'll probably just{br}not go anywhere.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:0885",
    "jp": "なに堂々と{br}引きこもり宣言してるんですか。",
-   "en": "",
+   "en": "What are you doing, proudly announcing you're a{br}shut-in?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:08B4",
    "jp": "悪いか？",
-   "en": "",
+   "en": "Got a problem with that?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:08C7",
    "jp": "悪いのです！　せっかくオナゴが{br}無防備になる季節なのに{br}外に出ないでどうするんですか！",
-   "en": "",
+   "en": "That's bad, you know! It's the one season when{br}dames let their guard down, so why would you{br}stay indoors?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:0926",
    "jp": "…ったく、お前みたいな{br}オヤジ天使とは違うんだよ。",
-   "en": "",
+   "en": "...Sheesh, I'm not some dirty-old-man angel{br}like you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:0961",
    "jp": "まぁ、オレがどうするかは{br}どうだっていいだろ？",
-   "en": "",
+   "en": "Anyway, what I do doesn't really matter, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:099A",
    "jp": "それもそうなのですー。",
-   "en": "",
+   "en": "Fair enough~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_001:09B5",
    "jp": "（なんだか嫌な予感がする夏休みだ…）",
-   "en": "",
+   "en": "(I've got a bad feeling about this summer{br}vacation...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

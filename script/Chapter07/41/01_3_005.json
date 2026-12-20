@@ -68,74 +68,74 @@
   {
    "id": "Chapter07/41/01_3_005:0139",
    "jp": "壁{icon1}{icon0}",
-   "en": "",
+   "en": "Wall{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/41/01_3_005:0145",
    "jp": "壁！？",
-   "en": "",
+   "en": "Wall?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/41/01_3_005:0150",
    "jp": "か、壁だとぉー！！",
-   "en": "",
+   "en": "A-A WALL?!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/41/01_3_005:0167",
    "jp": "…意味もなく盛り上がってみた。",
-   "en": "",
+   "en": "...I got all hyped up for no reason.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/41/01_3_005:018E",
    "jp": "何か書いてある…。",
-   "en": "",
+   "en": "Something's written here...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/41/01_3_005:01A5",
    "jp": "『奴に気をつけろ。{br}　奴の名はメアリー…{br}　メアリーは障子に{icon1}{icon2}』",
-   "en": "",
+   "en": "\"Beware of that one.{br} That one's name is Dora...{br} Dora is in the doors{icon1}{icon2}\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/41/01_3_005:01ED",
    "jp": "ここまでしか書かれていない。",
-   "en": "",
+   "en": "That's all that's written.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/41/01_3_005:0214",
    "jp": "し、障子になんなんだ？",
-   "en": "",
+   "en": "Wh-What about the doors?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

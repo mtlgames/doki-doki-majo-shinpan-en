@@ -50,11 +50,11 @@
   {
    "id": "Chapter07/40/01_3_006:0111",
    "jp": "照明はつけっぱなしか…。",
-   "en": "",
+   "en": "The lights are still left on, huh...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/40/01_3_006:0132",
@@ -68,20 +68,20 @@
   {
    "id": "Chapter07/40/01_3_006:0145",
    "jp": "天井には２年前に{br}ついたこげ跡がある。",
-   "en": "",
+   "en": "There's a scorch mark on the ceiling from two{br}years ago.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/40/01_3_006:0170",
    "jp": "たしか{icon1}{icon0}",
-   "en": "",
+   "en": "If I remember right{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/40/01_3_006:0181",
@@ -96,102 +96,102 @@
   {
    "id": "Chapter07/40/01_3_006:018A",
    "jp": "マリアが…",
-   "en": "",
+   "en": "Maria...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter07/40/01_3_006:0199",
    "jp": "そうそう。あの時、{br}マリアと同じ班で実験してて…",
-   "en": "",
+   "en": "Right, right. Back then, I was in the same lab{br}group as Maria...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/40/01_3_006:01CE",
    "jp": "オレが大道芸人の真似して{br}火を噴いて{icon1}{icon0}",
-   "en": "",
+   "en": "I was copying a street performer and breathing{br}fire{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/40/01_3_006:01FB",
    "jp": "…違ったかな？",
-   "en": "",
+   "en": "...Or was it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/40/01_3_006:0212",
    "jp": "そうそう。あの時、{br}マリアと同じ班で実験してて…",
-   "en": "",
+   "en": "Right, right. Back then, I was in the same lab{br}group as Maria...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/40/01_3_006:0247",
    "jp": "アルコールランプの{br}火の勢いが弱かったから{br}マリアがガソリンを入れてそれで{icon1}{icon0}",
-   "en": "",
+   "en": "The alcohol lamp's flame was too weak, so Maria{br}poured in gasoline, and then{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/40/01_3_006:029A",
    "jp": "…違ったかな？",
-   "en": "",
+   "en": "...Or was it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/40/01_3_006:02B1",
    "jp": "天井には数々の傷がある。",
-   "en": "",
+   "en": "There are all sorts of scars on the ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/40/01_3_006:02CE",
    "jp": "その一つ一つが{br}壮絶な戦いを物語っている。",
-   "en": "",
+   "en": "Each and every one tells of a fierce battle.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/40/01_3_006:02FD",
    "jp": "しかし天井にできるのは{br}耐えることのみ…。",
-   "en": "",
+   "en": "But all a ceiling can do is endure...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/40/01_3_006:032C",
    "jp": "いい加減修理すればいいのに…。",
-   "en": "",
+   "en": "They should just fix it already...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

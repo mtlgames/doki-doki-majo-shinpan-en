@@ -5,20 +5,20 @@
   {
    "id": "Chapter08/04/00_0_000:0018",
    "jp": "ん…？{br}そういえば今日は七夕だったな。",
-   "en": "",
+   "en": "Hm...? Come to think of it, today's Tanabata.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_000:0043",
    "jp": "誰だっけ…一緒に笹飾りを{br}つけようとか言ってたのは…。{br}えーと…？",
-   "en": "",
+   "en": "Who was it... who said we should hang{br}decorations on the bamboo together...? Uh...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_000:008F",
@@ -43,11 +43,11 @@
   {
    "id": "Chapter08/04/00_0_000:0099",
    "jp": "違うな…",
-   "en": "",
+   "en": "Not them...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
@@ -73,11 +73,11 @@
   {
    "id": "Chapter08/04/00_0_000:00C1",
    "jp": "違うな…",
-   "en": "",
+   "en": "Not them...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
@@ -103,11 +103,11 @@
   {
    "id": "Chapter08/04/00_0_000:00EB",
    "jp": "違うな…",
-   "en": "",
+   "en": "Not them...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
@@ -133,31 +133,31 @@
   {
    "id": "Chapter08/04/00_0_000:0113",
    "jp": "違うな…",
-   "en": "",
+   "en": "Not them...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter08/04/00_0_000:012C",
    "jp": "司書さん",
-   "en": "",
+   "en": "Ms. Librarian",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter08/04/00_0_000:0135",
    "jp": "違うな…",
-   "en": "",
+   "en": "Not them...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   }
  ]

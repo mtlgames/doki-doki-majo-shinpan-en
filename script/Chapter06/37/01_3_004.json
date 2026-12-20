@@ -14,7 +14,7 @@
   {
    "id": "Chapter06/37/01_3_004:0035",
    "jp": "今は、お祭り会場で販売していない{br}モノばかり揃えてるアルよ。",
-   "en": "Right now, I stock only things not sold at{br}festival grounds, aru yo.",
+   "en": "`Right now, I only stock masks you won't find at{br}festival stalls.`",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
@@ -50,7 +50,7 @@
   {
    "id": "Chapter06/37/01_3_004:0102",
    "jp": "ソレ、触れちゃだめアル！",
-   "en": "That one, no touching, aru!",
+   "en": "`Hands off that one!`",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
@@ -68,7 +68,7 @@
   {
    "id": "Chapter06/37/01_3_004:0140",
    "jp": "その面、{br}カラースプレーふったとこアル。",
-   "en": "That mask, I just spray-paint it, aru.",
+   "en": "`I just spray-painted that mask.`",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
@@ -95,7 +95,7 @@
   {
    "id": "Chapter06/37/01_3_004:01E2",
    "jp": "人生リセットしたいアルか？",
-   "en": "You want to reset your life, aru ka?",
+   "en": "`Want to hit the reset button on your life?`",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
@@ -113,7 +113,7 @@
   {
    "id": "Chapter06/37/01_3_004:0230",
    "jp": "{speed8}………{speed2}そうアルか。{br}なら、{br}その面には触らない方がいいアル。",
-   "en": "{speed8}.........{speed2}Is that so. Then, better you not touch that{br}mask, aru.",
+   "en": "`{speed8}.........{speed2}I see. Then you'd better keep your hands{br}off that mask.`",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
@@ -131,7 +131,7 @@
   {
    "id": "Chapter06/37/01_3_004:029C",
    "jp": "わからないアルが、{br}取説にはそう書いてあるネ。",
-   "en": "I not know, but manual says so.",
+   "en": "`Beats me. That's what the manual says.`",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
@@ -149,7 +149,7 @@
   {
    "id": "Chapter06/37/01_3_004:0306",
    "jp": "{speed8}………{speed2}それは聞かないほうがイイネ。",
-   "en": "{speed8}.........{speed2}Better you not ask that.",
+   "en": "`{speed8}.........{speed2}You're better off not asking.`",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",

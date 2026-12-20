@@ -5,11 +5,11 @@
   {
    "id": "Chapter08/03/00_0_008:0005",
    "jp": "そうだ、れんげだ！",
-   "en": "",
+   "en": "Right, it was Renge!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_008:0045",
@@ -23,131 +23,131 @@
   {
    "id": "Chapter08/03/00_0_008:0063",
    "jp": "こ、この声は…あーたん！",
-   "en": "",
+   "en": "Th-That voice... It's Ah-tan!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_008:0084",
    "jp": "おう。話ってなんだ？",
-   "en": "",
+   "en": "Yo. What did you want to talk about?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_008:00A7",
    "jp": "に！　あーたんは夏休み{br}おひまなのですかに？",
-   "en": "",
+   "en": "Ni! Ah-tan, are you free over summer{br}vacation, hmm?",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_008:00DC",
    "jp": "オレ？　オレは{icon1}{icon0}{icon0}{icon0}",
-   "en": "",
+   "en": "Me? I'm{icon1}{icon0}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_008:00FC",
    "jp": "忙しいぞ",
-   "en": "",
+   "en": "Busy",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter08/03/00_0_008:0105",
    "jp": "ヒマだ",
-   "en": "",
+   "en": "Free",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter08/03/00_0_008:010C",
    "jp": "何の用だ？",
-   "en": "",
+   "en": "What do you want?",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter08/03/00_0_008:011B",
    "jp": "ああ、忙しいぞ。",
-   "en": "",
+   "en": "Yeah, I'm busy.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_008:013A",
    "jp": "ちっちっち！{br}ウソをついてもダメなのですよー？",
-   "en": "",
+   "en": "Tsk, tsk, tsk! Lying won't work, you know~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_008:0171",
    "jp": "ヒマだぞ。",
-   "en": "",
+   "en": "I'm free.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_008:018A",
    "jp": "うに！{br}あーたんはヒマ人なのですー。",
-   "en": "",
+   "en": "Uni! Ah-tan has way too much free time~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_008:01B7",
    "jp": "何の用だ？",
-   "en": "",
+   "en": "What do you want?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_008:01D0",
    "jp": "にゅ！{br}聞いておどろくななのですー！",
-   "en": "",
+   "en": "Nyu! Don't be shocked when you hear it, yes{br}indeed~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_008:01F9",
    "jp": "いいから言ってみろよ…？",
-   "en": "",
+   "en": "Just spit it out already...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_008:021A",
@@ -170,86 +170,86 @@
   {
    "id": "Chapter08/03/00_0_008:0240",
    "jp": "あーたん！{br}これを見て欲しいのです！",
-   "en": "",
+   "en": "Ah-tan! Renge-don wants you to look at this!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_008:026D",
    "jp": "（なんだこの分厚い紙は…？{br}　ん？　世界…ゲーム…？{br}　どれどれ…）",
-   "en": "",
+   "en": "(What's this thick stack of paper...? Hm? World...{br}Game...? Let's see...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_008:02BB",
    "jp": "最初の方を見る",
-   "en": "",
+   "en": "Look at the beginning",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter08/03/00_0_008:02CA",
    "jp": "中間くらいを見る",
-   "en": "",
+   "en": "Look around the middle",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter08/03/00_0_008:02DB",
    "jp": "最後の方を見る",
-   "en": "",
+   "en": "Look near the end",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter08/03/00_0_008:02EE",
    "jp": "世界ゲーム選手権要項…？",
-   "en": "",
+   "en": "\"World Game Championship Guidelines\"...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_008:030F",
    "jp": "『３０泊４０日！{br}　君は世界の頂点を狙えるか！？』",
-   "en": "",
+   "en": "\"30 nights, 40 days! Can YOU reach the top of{br}the world?!\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_008:0346",
    "jp": "３０泊４０日ってなんだ…！？",
-   "en": "",
+   "en": "How the heck does \"30 nights, 40 days\" work...?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_008:036B",
    "jp": "世界１位は旅費がタダに…？",
-   "en": "",
+   "en": "The world champion's travel expenses are{br}free...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_008:038E",
@@ -263,29 +263,29 @@
   {
    "id": "Chapter08/03/00_0_008:03B7",
    "jp": "みゅ。れんげどんは夏休み中に{br}ゲームで世界制覇したいのですよー。",
-   "en": "",
+   "en": "Myu. Renge-don wants to conquer the world with{br}games over summer vacation, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_008:0402",
    "jp": "だからあーたんも一緒に行くのです！",
-   "en": "",
+   "en": "So you're coming too, Ah-tan, yes indeed!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_008:042D",
    "jp": "オレの都合は無視かよ！",
-   "en": "",
+   "en": "What about my plans?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_008:044E",
@@ -299,38 +299,38 @@
   {
    "id": "Chapter08/03/00_0_008:045D",
    "jp": "仕方ねぇな…。{br}行ってやるよ。",
-   "en": "",
+   "en": "Fine, whatever... I'll go with you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_008:0486",
    "jp": "ほ、ホントですかに！？",
-   "en": "",
+   "en": "R-Really, hmm?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_008:04A5",
    "jp": "でも、出るからには１位を目指すぞ！！{br}れんげ、特訓だ！",
-   "en": "",
+   "en": "But if we're entering, we're aiming for first{br}place!! Renge, it's training time!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_008:04EA",
    "jp": "にゅ！　あーたんにれんげどんの技を{br}叩き込んでやるのですー！",
-   "en": "",
+   "en": "Nyu! Renge-don will drill her techniques right{br}into you, Ah-tan~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

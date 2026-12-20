@@ -5,7 +5,7 @@
   {
    "id": "Chapter06/37/01_3_005:0016",
    "jp": "叩いてもイイアルが、{br}叩いたら買い取ってもらうネ。",
-   "en": "You can hit them, aru, but if you hit, you buy.",
+   "en": "`Go ahead and give it a whack. You hit it, you{br}buy it!`",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
@@ -68,7 +68,7 @@
   {
    "id": "Chapter06/37/01_3_005:0158",
    "jp": "この太鼓は隣の太鼓の２倍の値段で、{br}その隣の太鼓は、{br}この太鼓の６倍の値段アルよ。",
-   "en": "This drum is two times price of drum next to it,{br}and drum next to that is six times price of this{br}drum, aru yo.",
+   "en": "`This drum costs twice as much as the one{br}beside it, and the next one over costs six times{br}as much as this one.`",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",

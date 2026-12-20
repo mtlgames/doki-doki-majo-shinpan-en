@@ -5,74 +5,74 @@
   {
    "id": "Chapter08/00/00_0_006:000A",
    "jp": "ん？　あそこに見えるのは…。",
-   "en": "",
+   "en": "Hm? Is that...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_006:0049",
    "jp": "くすっ。{br}意外と根性ないのね。",
-   "en": "",
+   "en": "*Chuckle.* Not much grit in you, is there?",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜ノエル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_006:0070",
    "jp": "ああ、司書さんか。{br}何か用か？",
-   "en": "",
+   "en": "Oh, it's you, Librarian. Need something?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_006:0099",
    "jp": "用事なんてないわ。{br}今日は図書室には{br}誰もこないし見学にきたのよ。",
-   "en": "",
+   "en": "I need nothing. No one is coming to the library{br}today, so I came to watch.",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜ノエル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_006:00E0",
    "jp": "随分とヒマなんだな。",
-   "en": "",
+   "en": "You sure have a lot of free time.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_006:00FF",
    "jp": "失礼ね。{br}私だってやることはあるわよ？",
-   "en": "",
+   "en": "How rude. I have things to do too, you know.",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜ノエル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_006:012A",
    "jp": "へぇ。{br}要するにサボりってやつか？",
-   "en": "",
+   "en": "Huh. So basically you're skipping out?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_006:0155",
    "jp": "違うわ。",
-   "en": "",
+   "en": "I am not.",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜ノエル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_006:0162",
@@ -86,155 +86,155 @@
   {
    "id": "Chapter08/00/00_0_006:0175",
    "jp": "ま、でも、{br}たまにはこういうのも悪くないわね。{br}競技にはでないの？",
-   "en": "",
+   "en": "Well, still, this sort of thing isn't bad once in a{br}while. Aren't you entering any events?",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜ノエル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_006:01C0",
    "jp": "ああ、オレは{br}司書さんと同じでサボりだ。",
-   "en": "",
+   "en": "Nah, I'm skipping out, same as you, Librarian.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_006:01F3",
    "jp": "私はサボりじゃないわよ？",
-   "en": "",
+   "en": "I told you I'm not skipping out.",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜ノエル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_006:0210",
    "jp": "そういうことにしておいてやるよ。",
-   "en": "",
+   "en": "Sure, I'll let you have that one.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_006:023B",
    "jp": "もう！！",
-   "en": "",
+   "en": "Honestly!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜ノエル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_006:0248",
    "jp": "そういう司書さんは{br}競技には出ないのか？",
-   "en": "",
+   "en": "What about you, Librarian? Aren't you entering{br}anything?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_006:027B",
    "jp": "生徒じゃないもの、出れないわ。",
-   "en": "",
+   "en": "I'm not a student, so I can't.",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜ノエル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_006:029E",
    "jp": "父兄参加のやつがあるぞ？",
-   "en": "",
+   "en": "There's one for parents and guardians,{br}you know.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_006:02C1",
    "jp": "あら、気を使ってくれてるの？",
-   "en": "",
+   "en": "My, are you being considerate of me?",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜ノエル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_006:02E2",
    "jp": "そうかもな。{br}まっ、司書さんが走ってる姿を{br}見たいってのもあるかな。",
-   "en": "",
+   "en": "Maybe. Well, I guess I also kinda wanna see you{br}run, Librarian.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_006:0335",
    "jp": "くすっ…仕方ないわね。{br}出てくるわ。",
-   "en": "",
+   "en": "*Chuckle.*... Very well. I'll enter.",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜ノエル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_006:035E",
    "jp": "お、頑張れよ！",
-   "en": "",
+   "en": "All right, go get 'em!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_006:037B",
    "jp": "ただし、西村アクジ、あなたもよ。",
-   "en": "",
+   "en": "However, Akuji Nishimura, you're coming too.",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜ノエル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_006:03A4",
    "jp": "お、オレも！？",
-   "en": "",
+   "en": "M-me too?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_006:03B7",
    "jp": "当然よ。巻き込んだんだから。",
-   "en": "",
+   "en": "Naturally. You dragged me into this.",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜ノエル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_006:03DC",
    "jp": "仕方ねぇな。{br}ほら、行くぞ！",
-   "en": "",
+   "en": "Fine, whatever. Come on, let's go!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_006:0407",
    "jp": "そうこなくっちゃ。",
-   "en": "",
+   "en": "That's more like it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜ノエル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -50,11 +50,11 @@
   {
    "id": "Chapter07/39/01_3_006:00E3",
    "jp": "よく見るとボールとかも{br}挟まったままだし、いつも通りだな。",
-   "en": "",
+   "en": "Looking closer, the balls and stuff are still{br}stuck up there, so it's same as always.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/39/01_3_006:0126",
@@ -68,49 +68,49 @@
   {
    "id": "Chapter07/39/01_3_006:0139",
    "jp": "天井にはいくつものボールが{br}挟まっている。",
-   "en": "",
+   "en": "A bunch of balls are stuck in the ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/39/01_3_006:0168",
    "jp": "ボールは今にも落ちてきそうだ。",
-   "en": "",
+   "en": "The balls look like they could fall any second.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/39/01_3_006:018D",
    "jp": "来るなら来い！",
-   "en": "",
+   "en": "Bring it on!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter07/39/01_3_006:019C",
    "jp": "逃げるか…",
-   "en": "",
+   "en": "Run for it...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter07/39/01_3_006:01AB",
    "jp": "よし！　来るなら来い！",
-   "en": "",
+   "en": "All right! Bring it on!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/39/01_3_006:01C6",
@@ -124,237 +124,237 @@
   {
    "id": "Chapter07/39/01_3_006:01D5",
    "jp": "って、来ないのかよ！！",
-   "en": "",
+   "en": "Wait, you're not coming?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/39/01_3_006:01F4",
    "jp": "逃げるか…。",
-   "en": "",
+   "en": "Guess I'll run for it...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/39/01_3_006:0205",
    "jp": "ひゅーーーーぅ……",
-   "en": "",
+   "en": "Fweeeeeeew......",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/39/01_3_006:0221",
    "jp": "右へ！",
-   "en": "",
+   "en": "To the right!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter07/39/01_3_006:0228",
    "jp": "左へ！",
-   "en": "",
+   "en": "To the left!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter07/39/01_3_006:0235",
    "jp": "右へ！",
-   "en": "",
+   "en": "To the right!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter07/39/01_3_006:023C",
    "jp": "左へ！",
-   "en": "",
+   "en": "To the left!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter07/39/01_3_006:0249",
    "jp": "右へ！",
-   "en": "",
+   "en": "To the right!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter07/39/01_3_006:0250",
    "jp": "左へ！",
-   "en": "",
+   "en": "To the left!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter07/39/01_3_006:025D",
    "jp": "右へ！",
-   "en": "",
+   "en": "To the right!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter07/39/01_3_006:0264",
    "jp": "左へ！",
-   "en": "",
+   "en": "To the left!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter07/39/01_3_006:028E",
    "jp": "あまい！",
-   "en": "",
+   "en": "Too slow!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/39/01_3_006:029B",
    "jp": "ひゅーーーーぅ……",
-   "en": "",
+   "en": "Fweeeeeeew......",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/39/01_3_006:02DB",
    "jp": "この程度の弾幕なら…やれる！",
-   "en": "",
+   "en": "A bullet curtain this thin... I can do this!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/39/01_3_006:02FC",
    "jp": "ひゅーーーーぅ……",
-   "en": "",
+   "en": "Fweeeeeeew......",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/39/01_3_006:033C",
    "jp": "まだだ！　まだ終わら{icon1}{icon0}",
-   "en": "",
+   "en": "Not yet! It's not over ye{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/39/01_3_006:037D",
    "jp": "まだだ！　たかがメ{icon1}{icon0}",
-   "en": "",
+   "en": "Not yet! It's only the main ca{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/39/01_3_006:03BC",
    "jp": "ふぅ…、{br}なんとか避けきったぜ！",
-   "en": "",
+   "en": "Phew... Somehow I dodged every last one!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/39/01_3_006:0404",
    "jp": "アクジは生き絶えた。",
-   "en": "",
+   "en": "Akuji has perished.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/39/01_3_006:041F",
    "jp": "こんてにゅ～",
-   "en": "",
+   "en": "Contin-yoo~",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter07/39/01_3_006:042C",
    "jp": "物語を終わる",
-   "en": "",
+   "en": "End the story",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter07/39/01_3_006:043D",
    "jp": "いてててて…。{br}ん？　１００円減ってる！？",
-   "en": "",
+   "en": "Owowowow... Huh? I'm down 100 yen?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/39/01_3_006:0470",
    "jp": "って、勝手に殺すなっ！！",
-   "en": "",
+   "en": "Hey, don't go killing me off!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/39/01_3_006:0491",
    "jp": "天井にはいくつものボールが{br}挟まっている。",
-   "en": "",
+   "en": "A bunch of balls are stuck in the ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/39/01_3_006:04C0",
    "jp": "ボールは今にも落ちてきそうだ。",
-   "en": "",
+   "en": "The balls look like they could fall any second.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,11 +5,11 @@
   {
    "id": "Chapter07/36/01_3_005:0045",
    "jp": "フェンスですよー。",
-   "en": "",
+   "en": "It's a fence, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/36/01_3_005:0060",
@@ -23,47 +23,47 @@
   {
    "id": "Chapter07/36/01_3_005:0074",
    "jp": "フェンスに異常はないようだ。",
-   "en": "",
+   "en": "Nothing seems wrong with the fence.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/36/01_3_005:0099",
    "jp": "フェンスに異常はないようだ。",
-   "en": "",
+   "en": "Nothing seems wrong with the fence.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/36/01_3_005:00BA",
    "jp": "落ちたらやばいからな。",
-   "en": "",
+   "en": "'Cause falling would be bad news.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/36/01_3_005:00D9",
    "jp": "ただのフェンスのようだ。",
-   "en": "",
+   "en": "Looks like just a fence.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/36/01_3_005:00F6",
    "jp": "コントみたいに外れたりはしない。",
-   "en": "",
+   "en": "It won't pop off like in a comedy sketch.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/36/01_3_005:011F",
@@ -77,20 +77,20 @@
   {
    "id": "Chapter07/36/01_3_005:0132",
    "jp": "フェンスに引っかかっていた物…{br}それは{icon1}{icon0}",
-   "en": "",
+   "en": "The thing caught on the fence... was{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/36/01_3_005:0163",
    "jp": "忍者のアレ",
-   "en": "",
+   "en": "That ninja thing",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
@@ -106,56 +106,56 @@
   {
    "id": "Chapter07/36/01_3_005:017B",
    "jp": "こ、これは鉤縄！？",
-   "en": "",
+   "en": "Th-This is a grappling hook?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/36/01_3_005:0192",
    "jp": "一体だれが…。",
-   "en": "",
+   "en": "Who the heck left this...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/36/01_3_005:01A9",
    "jp": "こ、これはおみくじ？",
-   "en": "",
+   "en": "Th-This is a fortune slip?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/36/01_3_005:01C2",
    "jp": "なんでこんなとこに結んだんだ？",
-   "en": "",
+   "en": "Why'd anybody tie it up here?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/36/01_3_005:01E9",
    "jp": "……はっ！",
-   "en": "",
+   "en": "......Whoa!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/36/01_3_005:01F8",
    "jp": "世を儚んでしまうところだった！",
-   "en": "",
+   "en": "I almost lost all hope in this world!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

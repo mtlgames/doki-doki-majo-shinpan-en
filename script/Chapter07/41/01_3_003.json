@@ -23,29 +23,29 @@
   {
    "id": "Chapter07/41/01_3_003:0070",
    "jp": "黒板には長い線が書かれている。{br}もともとは何か書いてあったようだ。",
-   "en": "",
+   "en": "There's a long line drawn on the blackboard.{br}Looks like something was written there{br}originally.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/41/01_3_003:00BB",
    "jp": "黒板には長い線が書かれている。",
-   "en": "",
+   "en": "There's a long line drawn on the blackboard.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/41/01_3_003:00DE",
    "jp": "まさかサインの練習か？",
-   "en": "",
+   "en": "Don't tell me it's autograph practice?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/41/01_3_003:00FD",
@@ -59,11 +59,11 @@
   {
    "id": "Chapter07/41/01_3_003:011C",
    "jp": "…少し色が薄くなってるような…。",
-   "en": "",
+   "en": "...It looks like it's faded a little...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/41/01_3_003:0145",
@@ -104,11 +104,11 @@
   {
    "id": "Chapter07/41/01_3_003:01A1",
    "jp": "チョークを折るのは{br}やっぱりたまらないぜ…。",
-   "en": "",
+   "en": "Snapping chalk really is irresistible...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/41/01_3_003:01D6",
@@ -131,11 +131,11 @@
   {
    "id": "Chapter07/41/01_3_003:0217",
    "jp": "ち、千歳あめだとぉ！？",
-   "en": "",
+   "en": "A th-thousand-year candy stick?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/41/01_3_003:0236",
@@ -178,20 +178,20 @@
   {
    "id": "Chapter07/41/01_3_003:0270",
    "jp": "なんでひとつしかないんだよ？",
-   "en": "",
+   "en": "Why's there only one?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/41/01_3_003:0295",
    "jp": "そっとしておいてやろう。",
-   "en": "",
+   "en": "I'll leave it be.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

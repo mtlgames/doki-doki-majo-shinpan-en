@@ -5,11 +5,11 @@
   {
    "id": "Chapter08/03/00_0_007:0005",
    "jp": "そうだ、ゆーまだ。",
-   "en": "",
+   "en": "Right, it was Yuma.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_007:0045",
@@ -23,74 +23,74 @@
   {
    "id": "Chapter08/03/00_0_007:0065",
    "jp": "あ、西村さん。",
-   "en": "",
+   "en": "Oh, Nishimura-san.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_007:007C",
    "jp": "話ってなんだ？",
-   "en": "",
+   "en": "So what did you want to talk about?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_007:0099",
    "jp": "これを…。",
-   "en": "",
+   "en": "This...",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_007:00AC",
    "jp": "スケジュール帳…？",
-   "en": "",
+   "en": "A planner...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_007:00C9",
    "jp": "クラスの子から{br}もらったんですけど{br}ボク、特に予定もなくて…。",
-   "en": "",
+   "en": "Someone in my class gave it to me, but I don't{br}really have any plans...",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_007:010C",
    "jp": "でも、これから夏休みだぜ？{br}予定のひとつやふたつあるだろ？",
-   "en": "",
+   "en": "But summer vacation's starting, y'know? You've{br}gotta have a plan or two, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_007:0151",
    "jp": "それが…ないんです。",
-   "en": "",
+   "en": "Well... I don't.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_007:016A",
    "jp": "ボクはこの町を護らなきゃならないから{br}あまりここを離れたくないんです。",
-   "en": "",
+   "en": "I have to protect this town, so I don't really{br}want to leave it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_007:01B5",
@@ -104,11 +104,11 @@
   {
    "id": "Chapter08/03/00_0_007:01C4",
    "jp": "でも、遊ぶ権利くらいはあるよな！{br}だから、ゆーま、{br}どこか行きたいとこはないか？",
-   "en": "",
+   "en": "Still, you've got the right to have some fun! So,{br}Yuma, isn't there anywhere you wanna go?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_007:0223",
@@ -131,104 +131,104 @@
   {
    "id": "Chapter08/03/00_0_007:024D",
    "jp": "ぼ、ボクより西村さんは？",
-   "en": "",
+   "en": "Wh-What about you, Nishimura-san?",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_007:026E",
    "jp": "オレか？　オレは{icon1}{icon0}{icon0}",
-   "en": "",
+   "en": "Me? I was gonna{icon1}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_007:028E",
    "jp": "海！",
-   "en": "",
+   "en": "The beach!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter08/03/00_0_007:0293",
    "jp": "山！",
-   "en": "",
+   "en": "The mountains!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter08/03/00_0_007:0298",
    "jp": "特にない！",
-   "en": "",
+   "en": "Nowhere in particular!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter08/03/00_0_007:02A7",
    "jp": "夏の定番、海だな！{br}１度くらいは行かないと！！",
-   "en": "",
+   "en": "The summer classic: the beach! Gotta go at{br}least once!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_007:02DE",
    "jp": "男のロマン、山だな！{br}そこに山があるから登るんだぜ？",
-   "en": "",
+   "en": "A man's romance: the mountains! You climb 'em{br}because they're there, y'know?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_007:031B",
    "jp": "特にない！　でも、普段は{br}できないことをするつもりだ。",
-   "en": "",
+   "en": "Nowhere in particular! But I'm planning to do{br}stuff I can't normally do.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_007:035A",
    "jp": "ゆーま、一緒に楽しもうぜ？",
-   "en": "",
+   "en": "Yuma, let's have some fun together, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_007:037D",
    "jp": "でも…。",
-   "en": "",
+   "en": "But...",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_007:038A",
    "jp": "最高の夏休みにしてやるから{br}オレについてこいよ、な？",
-   "en": "",
+   "en": "I'll make it the best summer vacation ever, so{br}just follow my lead, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_007:03C9",
@@ -242,11 +242,11 @@
   {
    "id": "Chapter08/03/00_0_007:03DA",
    "jp": "そのスケジュール帳いっぱいに、{br}書き込めないくらいに{br}予定を立てようぜ！",
-   "en": "",
+   "en": "Let's make so many plans you won't be able to{br}fit them all in that planner!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_007:0431",
@@ -260,20 +260,20 @@
   {
    "id": "Chapter08/03/00_0_007:043E",
    "jp": "西村さん、ありがとうございます！",
-   "en": "",
+   "en": "Nishimura-san, thank you so much!",
    "max": 127,
    "box": "dialogue",
    "speaker": "望月ゆーま",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_007:0467",
    "jp": "おう！　じゃあ、{br}さっそく計画を立てよう！",
-   "en": "",
+   "en": "Sure thing! Then let's start planning right away!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_007:049C",
@@ -287,11 +287,11 @@
   {
    "id": "Chapter08/03/00_0_007:04A9",
    "jp": "（ゆーまとの夏休みは休むヒマも{br}　ないくらいのものになりそうだ）",
-   "en": "",
+   "en": "(Summer vacation with Yuma's looking like it{br}won't leave me a second to rest.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

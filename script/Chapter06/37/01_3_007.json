@@ -5,7 +5,7 @@
   {
    "id": "Chapter06/37/01_3_007:000E",
    "jp": "お客さんは人を傷つける武器が、{br}嫌いじゃなかったアルか？",
-   "en": "Customer, I think you not dislike weapons that{br}hurt people, aru ka?",
+   "en": "`I thought you hated weapons that hurt people,{br}young man?`",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
@@ -23,7 +23,7 @@
   {
    "id": "Chapter06/37/01_3_007:0066",
    "jp": "{speed8}………………{speed2}{br}そうアルか。",
-   "en": "{speed8}..................{speed2}Is that so, aru.",
+   "en": "`{speed8}..................{speed2}Is that so?`",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
@@ -41,7 +41,7 @@
   {
    "id": "Chapter06/37/01_3_007:00C6",
    "jp": "素人があまり手を触れちゃいけないね。{br}カブれるね。",
-   "en": "Amateurs should not touch too much, ne. You{br}get rash, ne.",
+   "en": "`Amateurs had better keep their hands off.{br}You'll get a rash.`",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
@@ -59,7 +59,7 @@
   {
    "id": "Chapter06/37/01_3_007:011C",
    "jp": "チキンね。",
-   "en": "Chicken, ne.",
+   "en": "`Chicken.`",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
@@ -77,7 +77,7 @@
   {
    "id": "Chapter06/37/01_3_007:014E",
    "jp": "伝説系統はここには置いてないネ。",
-   "en": "Legendary-type items, I not keep here.",
+   "en": "`I don't keep legendary gear here.`",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",

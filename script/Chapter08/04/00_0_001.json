@@ -5,101 +5,101 @@
   {
    "id": "Chapter08/04/00_0_001:0005",
    "jp": "そうだ！　ルルだ。{br}いつの間にか七夕のこと{br}知ったんだよなぁ…。",
-   "en": "",
+   "en": "Right! It was Lulu. When did she even find out{br}about Tanabata...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:004A",
    "jp": "待たせるとうるさいからな。{br}さっさと帰るか…。",
-   "en": "",
+   "en": "She'll throw a fit if I keep her waiting. Better{br}head home...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0096",
    "jp": "ただい{icon1}{icon0}{icon0}{icon0}{icon0}",
-   "en": "",
+   "en": "I'm ho{icon1}{icon0}{icon0}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:00B6",
    "jp": "ぐぇっ…。",
-   "en": "",
+   "en": "Gwagh...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:00DD",
    "jp": "遅いのですっ！",
-   "en": "",
+   "en": "You're late!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:00F8",
    "jp": "痛ってぇな！",
-   "en": "",
+   "en": "That hurt, dammit!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0113",
    "jp": "シモベが遅いからなのです。{br}ルル様を待たせるなんて{br}最低の愚民なのです。",
-   "en": "",
+   "en": "It's because you were late, minion. Keeping{br}Lulu-sama waiting makes you the lowest of{br}peons.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0160",
    "jp": "じゃあ今日はマサルん家{br}泊まってくるわ。{br}…じゃあな。",
-   "en": "",
+   "en": "Then I'll go crash at Masaru's place tonight.{br}...See ya.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:01A5",
    "jp": "うぅ…！{br}ルル様が悪かったのですー、シモベー！",
-   "en": "",
+   "en": "Uuu...! Lulu-sama was wrong, minion~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:01DC",
    "jp": "ったく…。ほら、{br}笹買ってきてやったぞ。",
-   "en": "",
+   "en": "Sheesh... Here, I bought you some bamboo.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0213",
    "jp": "おぉ！{br}これこそ逆じゃないパンダの好物！！",
-   "en": "",
+   "en": "Ooh! The favorite food of the non-Reverse{br}Panda!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0242",
@@ -113,20 +113,20 @@
   {
    "id": "Chapter08/04/00_0_001:025D",
    "jp": "では、飾りつけをするのですよー！",
-   "en": "",
+   "en": "Now then, let's decorate, you know~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0282",
    "jp": "はいよ。",
-   "en": "",
+   "en": "Sure thing.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0295",
@@ -167,11 +167,11 @@
   {
    "id": "Chapter08/04/00_0_001:0313",
    "jp": "あ、アクジよ…。",
-   "en": "",
+   "en": "Ah, Akuji...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:032C",
@@ -185,128 +185,128 @@
   {
    "id": "Chapter08/04/00_0_001:033F",
    "jp": "どうやって飾りを作るのです？",
-   "en": "",
+   "en": "How do you make the decorations?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0364",
    "jp": "知らねぇのかよ！",
-   "en": "",
+   "en": "You don't even know?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0383",
    "jp": "ルル様に教えるという大役を{br}シモベは担ってるんですよ？{br}さっさと教えるがいいです！！",
-   "en": "",
+   "en": "You have been entrusted with the great honor{br}of teaching Lulu-sama, minion! Hurry up and{br}teach me!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:03E0",
    "jp": "ムチャクチャだな…。",
-   "en": "",
+   "en": "That's ridiculous...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0403",
    "jp": "つべこべ言わず、教えやがれです！",
-   "en": "",
+   "en": "Quit your yapping and teach me already, dammit!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0428",
    "jp": "オレも昔ちょっとやっただけだから{br}これであってるかわかんねぇけれど…。",
-   "en": "",
+   "en": "I only did this a bit way back when, so I dunno if{br}this is right, but...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0473",
    "jp": "えーと、ここがこうなって…。",
-   "en": "",
+   "en": "Uh, this goes like this...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:049A",
    "jp": "ふむふむ。",
-   "en": "",
+   "en": "Uh-huh, uh-huh.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:04A9",
    "jp": "これがこうだろ？",
-   "en": "",
+   "en": "And this goes like this, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:04C4",
    "jp": "なるほどー。",
-   "en": "",
+   "en": "I seeee~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:04D5",
    "jp": "ほら、できたぞ。",
-   "en": "",
+   "en": "There, done.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:04F4",
    "jp": "おぉ！　愚民ながら{br}なかなかの出来映え！！",
-   "en": "",
+   "en": "Ooh! Not bad work at all, for a peon!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0527",
    "jp": "愚民は余計だろっ！",
-   "en": "",
+   "en": "You didn't need the \"peon\" part!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0548",
    "jp": "さっそく作るのですよー！",
-   "en": "",
+   "en": "Let's get making them right away, you know~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0565",
@@ -320,11 +320,11 @@
   {
    "id": "Chapter08/04/00_0_001:057E",
    "jp": "ところでシモベよ…。",
-   "en": "",
+   "en": "By the way, minion...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:059B",
@@ -338,101 +338,101 @@
   {
    "id": "Chapter08/04/00_0_001:05AE",
    "jp": "最初はどうやるのですか？",
-   "en": "",
+   "en": "How do you start again?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:05D3",
    "jp": "覚えてねぇのかよ！",
-   "en": "",
+   "en": "You don't remember?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:05F0",
    "jp": "そんな一度見ただけで{br}覚えられるわけないじゃないですかー。",
-   "en": "",
+   "en": "There's no way anyone could remember after{br}seeing it just once, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:062F",
    "jp": "おいおい…。{br}ったく、…じゃあ{br}短冊に願いごとでも書いとくか？",
-   "en": "",
+   "en": "Come on... Sheesh... Then how about writing a{br}wish on a tanzaku strip?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0678",
    "jp": "短冊？",
-   "en": "",
+   "en": "Tanzaku?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0683",
    "jp": "お前…{br}テレビで七夕の何を見たんだよ…。",
-   "en": "",
+   "en": "You... What did you even see about Tanabata on{br}TV...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:06BA",
    "jp": "年に１回さえない男が絶世の美女と{br}逢える日だと聞いたのですよー！",
-   "en": "",
+   "en": "Lulu-sama heard it's the one day a year a loser{br}guy gets to meet a peerless beauty, you know~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:06FF",
    "jp": "おいおい…。{br}（遠からず、近からず…{br}　まぁ間違ってはないのか…？）",
-   "en": "",
+   "en": "Come on... (Not exactly right, not exactly{br}wrong... I guess she's not totally off...?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0748",
    "jp": "まぁいいや。{br}ルル、この紙に願いごとを書くんだ。",
-   "en": "",
+   "en": "Whatever. Lulu, you write your wish on this{br}paper.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0783",
    "jp": "こんな小さな紙に書くんですか？{br}それよりも書いてどうなるんですか？",
-   "en": "",
+   "en": "On such a tiny piece of paper? More{br}importantly, what happens once you write it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:07CA",
    "jp": "願いが叶うんだってさ。{br}まぁ、よくあるだろ？　そういうの。",
-   "en": "",
+   "en": "Supposedly your wish comes true. You know, one{br}of those things.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:080F",
@@ -446,20 +446,20 @@
   {
    "id": "Chapter08/04/00_0_001:0830",
    "jp": "アクジ…。",
-   "en": "",
+   "en": "Akuji...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:083F",
    "jp": "ああ、１枚だけだぞ！",
-   "en": "",
+   "en": "Yeah, just one strip, got it?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:085E",
@@ -473,110 +473,110 @@
   {
    "id": "Chapter08/04/00_0_001:086B",
    "jp": "お前の考えなんてお見通しだっての！",
-   "en": "",
+   "en": "I can see right through what you're thinking!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0896",
    "jp": "ふんっ、下民にルル様の{br}崇高な思考が読めるはずもないです。",
-   "en": "",
+   "en": "Hmph, a lowly commoner could never read{br}Lulu-sama's noble thoughts.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:08D5",
    "jp": "ルル様はなんて{br}考えていたというんですかねぇ？",
-   "en": "",
+   "en": "So what exactly do you think Lulu-sama was{br}thinking, hmm~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0908",
    "jp": "どうせ…。",
-   "en": "",
+   "en": "Bet it's...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0917",
    "jp": "イブローニュとフェ{icon2}ブ豆１年分とか、{br}金髪美女のメイドさんとか、{br}オレを格好良くしろとかだろ？",
-   "en": "",
+   "en": "A year's supply of Ivrogne and feve beans{icon2}or{br}a blonde bombshell maid, or \"make me cool,\"{br}right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0980",
    "jp": "なにを言ってるんですかー。",
-   "en": "",
+   "en": "What are you talking about~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:09A3",
    "jp": "違うのか？",
-   "en": "",
+   "en": "I'm wrong?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:09B8",
    "jp": "まったく、違いますよ！",
-   "en": "",
+   "en": "Totally wrong, you know!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:09D3",
    "jp": "どこがだよ？",
-   "en": "",
+   "en": "Wrong how?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:09EA",
    "jp": "確かに最初の２つは{br}あってるとしましょう。{br}しかし、最後は違うのです！",
-   "en": "",
+   "en": "Very well, let's say the first two are correct.{br}But the last one is wrong!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0A39",
    "jp": "オレかっ！",
-   "en": "",
+   "en": "That one's me!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0A4E",
    "jp": "そうなのです！{br}ルル様ならシモベを絶世の美女に{br}変えてくれと願いますよぉ。",
-   "en": "",
+   "en": "Exactly! Lulu-sama would wish for you to be{br}turned into a peerless beauty, minion~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0A9D",
@@ -590,155 +590,155 @@
   {
    "id": "Chapter08/04/00_0_001:0AB8",
    "jp": "そうなのです！{br}でも、シモベじゃ、元が元なので{br}美女になるのは無理なのですー。",
-   "en": "",
+   "en": "Exactly! But considering what you've got to{br}work with, minion, there's no way you'd become a{br}beauty~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0B0F",
    "jp": "く…。{br}（言いたい放題いいやがって…）",
-   "en": "",
+   "en": "Ngh... (She's saying whatever she likes...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0B40",
    "jp": "ところで、{br}シモベはなんと書くのですか？",
-   "en": "",
+   "en": "By the way, what are you going to write, minion?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0B71",
    "jp": "ああ、オレか…。{br}そうだな…。",
-   "en": "",
+   "en": "Oh, me...? Let's see...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0B9E",
    "jp": "毎日美女をはべらして、{br}仕事もせずにダラダラと至福のときを{br}過ごしたいとかですかー？",
-   "en": "",
+   "en": "Something like wanting to be surrounded by{br}babes every day and laze around in bliss without{br}working~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0BF7",
    "jp": "なんともダメ人間ですねー。{br}そんなんじゃまほさんが怒りますよぉ。",
-   "en": "",
+   "en": "What a total waste of space~. Maho-san will{br}get mad at you for that, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0C40",
    "jp": "おい！{br}まだ何も言ってねぇだろっ！！",
-   "en": "",
+   "en": "Hey! I haven't said anything yet!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0C6D",
    "jp": "オレはな『ちょい悪道を極める』だ！{br}どうだ？　オレらしいだろ？",
-   "en": "",
+   "en": "Mine is \"Master the way of the mild delinquent\"!{br}How's that? Very me, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0CB6",
    "jp": "普通ですねー。",
-   "en": "",
+   "en": "How ordinary~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0CCD",
    "jp": "ったく、そういうお前はどうするんだ？",
-   "en": "",
+   "en": "Sheesh, so what about you, then?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0CFC",
    "jp": "そうですねー。{br}ここはいっちょ世界征服とでも{icon1}{icon0}",
-   "en": "",
+   "en": "Let's see~. Maybe I'll go big and wish for world{br}domination{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0D31",
    "jp": "…おいおい。",
-   "en": "",
+   "en": "...Come on.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0D4C",
    "jp": "うけけけ。冗談ですよー。",
-   "en": "",
+   "en": "Ukekeke. Just kidding~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0D69",
    "jp": "（こいつが言うと{br}　本気に聞こえるのだけれど…）",
-   "en": "",
+   "en": "(Coming from her, it sounds dead serious,{br}though...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0DA4",
    "jp": "そうですねぇ…{br}ルル様はイブローニュ１年分で{br}折り合いをつけるとしましょう。",
-   "en": "",
+   "en": "Let's see... Lulu-sama shall settle for a year's{br}supply of Ivrogne.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0DF5",
    "jp": "へぇ、案外、普通だな。{br}じゃあ飾るぞ？",
-   "en": "",
+   "en": "Huh, that's surprisingly normal. Okay, let's hang{br}'em up.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0E2A",
    "jp": "一番上はルル様が頂くですよー！",
-   "en": "",
+   "en": "The very top spot belongs to Lulu-sama, you{br}know~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0E4D",
@@ -752,65 +752,65 @@
   {
    "id": "Chapter08/04/00_0_001:0E74",
    "jp": "　　　　　　～１時間後～　　　　　　",
-   "en": "",
+   "en": "             ~One Hour Later~             ",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0EB2",
    "jp": "やっと、終わったな。",
-   "en": "",
+   "en": "Finally done.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0ECF",
    "jp": "ルル様は疲れたのですよー。",
-   "en": "",
+   "en": "Lulu-sama is all tired out, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0EEE",
    "jp": "ピンポーン！",
-   "en": "",
+   "en": "*Ding-dong!*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0F03",
    "jp": "ん？　なんだ…？",
-   "en": "",
+   "en": "Hm? What's that...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0F1E",
    "jp": "ふー…。{br}こういう一仕事したあとは{br}イブローニュが飲みたくなりますねぇ。",
-   "en": "",
+   "en": "Phew... After a good day's work like that,{br}Lulu-sama really feels like some Ivrogne~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0F6F",
    "jp": "おい、ルルー！",
-   "en": "",
+   "en": "Hey, Lulu!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0F86",
@@ -824,65 +824,65 @@
   {
    "id": "Chapter08/04/00_0_001:0F97",
    "jp": "お前の願いごと…叶ったぞ？",
-   "en": "",
+   "en": "Your wish... just came true.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0FB6",
    "jp": "な、なんですとっ！？",
-   "en": "",
+   "en": "Wh-What did you say?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:0FCF",
    "jp": "この前、懸賞に送ったヤツが{br}当たったみたいだ。",
-   "en": "",
+   "en": "Looks like that sweepstakes I sent in the other{br}day was a winner.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:100C",
    "jp": "おぉ！{br}それはまさしくイブローニュ！！",
-   "en": "",
+   "en": "Ooh! That is Ivrogne, without a doubt!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:1037",
    "jp": "一年分じゃねぇけど、よかったな。",
-   "en": "",
+   "en": "It's not a year's supply, but good for you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:1060",
    "jp": "ぐふふふふ…イブローニュですよぉ！{br}これさえあれば{br}ルル様は幸せですよ～！！",
-   "en": "",
+   "en": "Gufufufufu... It's Ivrogne~! As long as{br}Lulu-sama has this, Lulu-sama is happy~!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/04/00_0_001:10B5",
    "jp": "ったく…、聞いちゃいねぇか。",
-   "en": "",
+   "en": "Sheesh... She's not even listening, huh.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }
