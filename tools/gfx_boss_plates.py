@@ -28,7 +28,7 @@ HINTS = [
     ("Since she's far away,\nMaho's Magic Missiles\nare effective, aren't they?", "Quickly smash that pesky barricade\nwith the Angel Sword!"),
     ("It looks like Maho's\nMagic Missiles will get\nabsorbed, won't they?", "Attack with the minion's Angel Sword\nor Maria's flask!"),
     ("Let's slice up that nasty\ntalisman before its effect\nactivates!", "Block the flames the shikigami\nspit out with the game\notaku's barrier!"),
-    ("She moves so fast, she's\nquite a handful, isn't she?", "Minion, you can knock back the\nshockwaves she fires from afar\nwith the Angel Sword!"),
+    ("He moves so fast, he's\nquite a handful, isn't he?", "Minion, you can knock back the\nshockwaves he fires from afar\nwith the Angel Sword!"),
     ("It seems that clone doesn't\nexplode if you hit it with\nconsecutive attacks.", "Let's crush the falling meteors\nbefore they land!"),
     ("Merry's clone looks like it\ncould be used as a\nlightning rod.", "You can knock the orbs of light\nback, but... it might be better\nto leave it to the game otaku."),
     ("She uses moves similar to\nEve-sama's, you know.", "Let's fight by combining\neveryone's strength!"),

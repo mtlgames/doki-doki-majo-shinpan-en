@@ -351,6 +351,10 @@ def problems(entry, en, terms):
             out.append(f"{side} blank differs from the JP")
     if re.search(r"\\u[0-9a-fA-F]{4}", en) or "\t" in en:
         out.append("escape sequence or tab in the English")
+    if en.strip().startswith("`") and en.strip().endswith("`"):
+        out.append("enclosing backticks in English (review markup)")
+    elif "`" in plain:
+        out.append("stray backtick in English")
     # beet: descs padded with spaces to a measured wrap of 36 split words in a box that wraps at 38
     if re.search(r" {3,}", plain.strip(BLANK)) and not re.search(f"[{BLANK}]{{2,}}", jp):
         out.append("run of spaces inside the English (padding to force a wrap? use the line-break code)")

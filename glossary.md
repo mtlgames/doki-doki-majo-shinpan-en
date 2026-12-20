@@ -265,6 +265,12 @@ English, and no Avoid spelling may.
 | 七不思議 | Seven Mysteries / Seven School Mysteries | | short form after の or alone | Seven Wonders |
 | バスゲット | Bass-ketball | | the misspelt hoop in the Ch.04 gym, same pun as バスゲット部 | |
 | 八不思議 | Eight Mysteries | | Maria's Ch.05 callback (seven become eight) | Eight Wonders |
+| 金魚すくい部 | Goldfish Scooping Club | | recurring school club (Ch.03-05) | |
+| すのこ | duckboard | | wooden slatted boards at the entrance/pool (Ch.00, 06-07) | slatted shoe mat |
+| 逆パンダの生態 | The Ecology of the Reverse Panda / Habits of the Reverse Panda | | Ch.02 book title ("The Ecology of the Reverse Panda", parallel to Rock Tuna) vs Ch.07 trivia captions ("~Habits of the Reverse Panda~") — intentional distinction | |
+| あゆむを探せ | Where's Ayumu? | | recurring picture book parody (Ch.00, Ch.06) | |
+| 学園ロボ３号 | Academy Robo No. 3 | | recurring Ch.07 defense robot gag | |
+| 学園巨神ガクエンダー | Academy Titan Gakuender | | Ch.07 giant robot form | |
 
 ## Voice decisions from batches
 - Mudman's ～ザマス sentence ending -> a posh "darling" tag ("Is that so, darling?"); echo gag ザマスザマスマス ->

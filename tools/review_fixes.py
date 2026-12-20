@@ -29,11 +29,14 @@ def items(text):
             rest = SPAN.findall(m.group(2))
             yield section, m.group(1).strip(), (rest[-1] if rest else None), line.strip()
             continue
-        # unquoted form: "- id - JP - problem - suggestion" (codex)
+        # unquoted form: "- id - JP - problem - suggestion" (codex; suggestion may still be in backticks)
         m = PLAIN.match(line)
         if m:
             parts = m.group(2).split(" - ")
-            yield section, m.group(1), (parts[-1].strip() if len(parts) >= 3 else None), line.strip()
+            fix = parts[-1].strip() if len(parts) >= 3 else None
+            if fix and len(fix) >= 2 and fix.startswith("`") and fix.endswith("`") and "`" not in fix[1:-1]:
+                fix = fix[1:-1]
+            yield section, m.group(1), fix, line.strip()
 
 
 def main(argv):

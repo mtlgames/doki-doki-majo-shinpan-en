@@ -231,9 +231,9 @@ with their suggested English already in the script when this list was collected 
 - [ ] `Chapter06/00/04_1_000:01DA` - Maho realizes Akuji is still kind despite forgetting her - The trailing "Maho thinks" makes her heartfelt observation sound unnecessarily tentative - `Even if you've forgotten Maho, Akuji-san... you're still as kind as ever.`
 - [ ] `Chapter06/00/07_2_001:03CB` - Akuji agrees to go back with Lulu - "I'm fine" answers Ayame's question before she asks it - `Y-Yeah.`
 - [x] `Chapter06/00/07_2_001:0560` - Akuji acknowledges Ayame's return - "I'm fine" is an odd response to "Sorry to keep you waiting" in this branch - `Y-Yeah.` (already live)
-- [x] `Chapter06/37/01_3_001:000E` - The clerk explains the desk belongs to the shop - Stray enclosing backticks appear in 76 English entries across directories 29, 30, 33, 37, 38 and 40, including 65 clerk lines. Remove these throughout - `That desk comes with the shop.` (already live)
+- [x] `Chapter06/37/01_3_001:000E` - The clerk explains the desk belongs to the shop - Stray enclosing backticks appear in 76 English entries across directories 29, 30, 33, 37, 38 and 40, including 65 clerk lines. Remove these throughout - `That desk comes with the shop.` (fixed 2026-12-21: all 76 Chapter 06 entries verified clean)
 - [ ] `Chapter05/00/03_1_070:125A` - Yuma agrees to enjoy their time off - "It really is!" doesn't quite answer Ayame's invitation - `Yes, let's!`
-- [ ] `Chapter05/00/05_0_000:046B` - Akuji insists the suited figure is Merry herself - "It's Merry's mascot suit!" weakens the joke that he still thinks she's inside - `What are you talking about?! Sure it's a mascot suit, but that's Merry in there!`
+- [x] `Chapter05/00/05_0_000:046B` - Akuji insists the suited figure is Merry herself - "It's Merry's mascot suit!" weakens the joke that he still thinks she's inside - `What are you talking about?! Mascot suit or not, that's Merry!` (fixed 2026-12-21)
 - [ ] `Chapter05/00/07_2_003:0592` - Maho recites the periodic-table mnemonic - "Likes Beer" feels slightly out of character for Maho's innocent delivery - `Happy Henry Likes Berries But Can Not Obtain Food. Nellie's Naughty Magpie Always Sings Pretty Songs. Clever Arthur Keeps Cats.`
 - [ ] `Chapter05/14/01_1_002:031A` - Renge asks where else she can play - The untranslated sentence-ending "ni?" stands out against her established English speech quirks - `Uni~... Then where's Renge-don supposed to play games, I wonder?`
 - [ ] `Chapter07/01/01_0_000:0527` - Yuma agrees to wait with Akuji - "Yes?" sounds like he's waiting for a question instead of agreeing - `Okay.`
@@ -531,17 +531,16 @@ with their suggested English already in the script when this list was collected 
 - [ ] `Chapter07/21/01_3_005:0240` - Akuji thinks he senses the enemy on the roof - Switching from "Is it her?!" to "It's that thing!" weakens the misdirection before the Reverse Panda reveal - `This feeling... It's her!`
 - [ ] `Logue/Chapter07/10_0_100:15EC` - Maho hesitantly turns her cheer back on herself - "Try to fighto" reads awkwardly and loses the familiar spelling of her battle cheer - `Okay... Maho will give it a try. Fight-o!`
 - [ ] `Chapter05/00/03_1_070:125A` - Yuma agrees to enjoy the outing - "It really is!" doesn't answer Ayame's invitation - `Yes, let's!`
-- [ ] `Chapter05/00/05_0_000:046B` - Akuji insists the mascot is Merry - The possessive weakens his mistaken belief that she's inside, just before Maria corrects him - `What are you talking about?! Sure she's in a mascot suit, but that's Merry!`
 - [ ] `Chapter05/00/13_3_001:06F3` - Lulu reports the clones' locations - This branch makes the classrooms sound like the targets themselves - `Ummm~. The targets are in 2{icon2}A, 2{icon2}B, and up the stairs on the 3rd floor~.`
 - [ ] `Chapter05/05/03_1_000:0056` - Akuji sleepily agrees about the weather - "Let's see..." sounds like he's considering a question - `Yeah, it is...`
 - [ ] `Chapter05/11/01_0_000:0204` - Near-death humans can see angels - "Halfway on their way" blunts Lulu's deadpan explanation - `Seems humans halfway to Heaven can see angels, you know~.`
-- [ ] `Chapter05/13/02_0_000:02F1` - Omina warns both upperclassmen - Stray literal backticks around her dialogue - `Be careful, Senpai! Both of you!`
-- [ ] `Chapter05/13/02_2_000:02F1` - Same warning in the alternate branch - Same stray backticks - `Be careful, Senpai! Both of you!`
-- [ ] `Chapter05/22/01_3_002:00BF` - Akuji lists rooftop activities - Stray backticks around the interrupted setup - `Guys coming to eat their lunch, guys coming to brood, guys trying to jump off{icon1}{icon0}{icon0}`
-- [ ] `Chapter05/29/01_3_004:000D` - Someone blissfully wrapped in the blackout curtain - Stray backticks around the curtain callback - `Someone was all wrapped up in the blackout curtain, looking absolutely blissful.`
-- [ ] `Chapter05/29/01_3_004:004C` - Akuji almost recognizes the person - Stray backticks around his reaction - `Have I seen that face somewhere before...?`
-- [ ] `Chapter05/29/01_3_005:0109` - Someone blissfully wrapped in the stage curtain - Stray backticks around the recurring gag - `On closer inspection, someone was all wrapped up in the stage curtain, looking absolutely blissful.`
-- [ ] `Chapter05/30/01_3_100:001A` - Lulu spots her coveted steamed pork bun - Stray backticks around her exclamation - `Ooh!! C-Could this be the steamed pork bun Lulu-sama's been longing for?!`
+- [x] `Chapter05/13/02_0_000:02F1` - Omina warns both upperclassmen - Stray literal backticks around her dialogue - `Be careful, Senpai! Both of you!` (fixed 2026-12-21)
+- [x] `Chapter05/13/02_2_000:02F1` - Same warning in the alternate branch - Same stray backticks - `Be careful, Senpai! Both of you!` (fixed 2026-12-21)
+- [x] `Chapter05/22/01_3_002:00BF` - Akuji lists rooftop activities - Stray backticks around the interrupted setup - `Guys coming to eat their lunch, guys coming to brood, guys trying to jump off{icon1}{icon0}{icon0}` (fixed 2026-12-21)
+- [x] `Chapter05/29/01_3_004:000D` - Someone blissfully wrapped in the blackout curtain - Stray backticks around the curtain callback - `Someone was all wrapped up in the blackout curtain, looking absolutely blissful.` (fixed 2026-12-21)
+- [x] `Chapter05/29/01_3_004:004C` - Akuji almost recognizes the person - Stray backticks around his reaction - `Have I seen that face somewhere before...?` (fixed 2026-12-21)
+- [x] `Chapter05/29/01_3_005:0109` - Someone blissfully wrapped in the stage curtain - Stray backticks around the recurring gag - `On closer inspection, someone was all wrapped up in the stage curtain, looking absolutely blissful.` (fixed 2026-12-21)
+- [x] `Chapter05/30/01_3_100:001A` - Lulu spots her coveted steamed pork bun - Stray backticks around her exclamation - `Ooh!! C-Could this be the steamed pork bun Lulu-sama's been longing for?!` (fixed 2026-12-21)
 - [ ] `Chapter04/03/01_1_004:005E` - Ayame runs toward the exit - The original itself conflicts with Akuji's observation at `03/01_1_006:00A6` that she apparently stayed inside - `Ayame ran down this hallway toward the exit.`
 - [ ] `Chapter04/15/01_0_000:0E48` - Maho offers to play games with Renge after their run - “Let's play games together with Maho” makes Maho sound like a third participant - `Renge-san, when we're done running, will you play games with Maho?`
 - [ ] `Chapter04/22/01_3_002:0275` - Akuji spins until his brain stops turning - “Stopped working” loses the final twist on the repeated spinning gag - `......................... (I'm so beat, even the gears in my head stopped turning.)`
@@ -567,3 +566,30 @@ with their suggested English already in the script when this list was collected 
 - [ ] `Chapter04/24/01_2_003:00F5` - Akuji associates the red locker with Maho's surname - The Akai/red wordplay is opaque in English - `(A red locker... Red's "akai," so it's Maho Akai's? Nah, too easy...)`
 - [ ] `Chapter04/24/01_2_004:00F5` - Same red locker pun in the alternate branch - Same missing surname connection - `(A red locker... Red's "akai," so it's Maho Akai's? Nah, too easy...)`
 - [ ] `Chapter04/24/01_2_005:00F5` - Same red locker pun in the alternate branch - Same missing surname connection - `(A red locker... Red's "akai," so it's Maho Akai's? Nah, too easy...)`
+- [ ] `Chapter07/00/08_0_006:0076` - Ceiling mistaken for food - "Veal-ing" is strained and misses the opportunity to repeat the cafeteria's stronger ceiling-flan pun - `Nothing unusual about the ceiling flan.`
+- [ ] `Chapter07/03/01_0_009:0051` - Akuji agrees to search elsewhere - "Yeah, it does" answers the observation awkwardly instead of agreeing to move on - `Yeah, let's do that.`
+- [ ] `Chapter07/20/01_3_004:0197` - Stare at the ceiling stain - "Stare at her" introduces a female referent before the joke about Akuji blushing at a stain - `Stare at it`
+- [ ] `Chapter07/21/01_3_005:0240` - Akuji senses a familiar presence - Switching from "her" in the choice to "that thing" weakens the Reverse Panda misdirection - `This feeling... It's gotta be her!`
+- [ ] `Chapter07/39/01_3_006:00E3` - The balls are still stuck in the ceiling - Missing article in "it's same as always" - `Look closely and the balls are still stuck up there. Same as always.`
+- [ ] `Logue/Chapter07/10_0_100:15EC` - Maho nervously echoes her trademark cheer - Match the "Fight-o" spelling used during the final confrontation and in her friendship ending - `Okay... Maho will try to fight-o.`
+- [ ] `Chapter06/00/06_1_000:0C45` - Akuji recalls why he wanted to catch Renge - The unfinished possessive "Renge's" doesn't connect grammatically to any of the three choices beginning with "To." - `If I remember right, I wanted to catch Renge{icon1}{icon0}`
+- [ ] `Chapter06/00/08_2_000:04CC` - Yuma confirms he will help - "Yes?" sounds puzzled despite his preceding declaration that it's his turn to help. - `Yes, of course.`
+- [ ] `Chapter06/04/03_1_000:03CE` - Ayame announces the return to class - "Shall we?" makes her intention explicit before Akuji misunderstands and she clarifies that he's coming too. - `Well then, back to class.`
+- [ ] `Chapter06/29/01_3_000:020B` - Lulu dismisses the library as a place for studious kids - "Grinds" sounds dated and obscures the setup for Akuji's comeback. - `This place is for bookworms! Now, let us depart!`
+- [ ] `Chapter06/29/01_3_000:0248` - Akuji disputes Lulu's characterization of library visitors - Match the preceding nickname. - `You don't have to be a bookworm to come here...`
+- [ ] `Chapter06/38/01_3_005:00AD` - The absence of a fall becomes a joke about the absence of a punchline - The English states both meanings separately, losing some of the wordplay. - `No punchline to fall back on, either.`
+- [ ] `Chapter05/00/03_1_070:125A` - Yuma agrees to enjoy the break - "It really is!" doesn't answer Ayame's invitation - `Yes, let's!`
+- [ ] `Chapter05/05/03_1_000:0056` - Akuji sleepily agrees about the weather - "Let's see..." misses his absentminded agreement before Lulu's world-conquest joke - `Yeah, sure is...`
+- [ ] `Chapter05/11/01_0_000:0204` - Near-death humans can see angels - "Halfway on their way" trips up Lulu's deadpan explanation - `Looks like humans can see angels when they've got one foot in Heaven, you know~.`
+- [ ] `Chapter05/12/01_0_000:07DD` - Yuma acknowledges Akuji's cue to transform - "Yes?" sounds like a request for clarification - `Okay.`
+- [ ] `Chapter05/12/01_0_000:0B13` - Yuma agrees to change back - The questioning "Yes?" jars with his relieved sigh immediately afterward - `Okay.`
+- [ ] `Chapter05/12/01_1_000:07E5` - Yuma acknowledges Akuji's cue to transform - Same questioning reply in the alternate branch - `Okay.`
+- [ ] `Chapter05/12/01_1_000:0B06` - Yuma agrees to change back - Same questioning reply before his relieved sigh - `Okay.`
+- [ ] `Chapter05/33/01_2_015:004F` - Maho treasured this bowl for years - "Been using" loses the affection behind Akuji's sadness at seeing the chipped bowl - `Looks like this was Maho's favorite bowl for a long time.`
+- [ ] `Chapter06/00/04_1_000:01DA` - Maho reflects that Akuji is still kind - The trailing "Maho thinks" makes her tender observation sound awkwardly detached - `Maho was just thinking... You're still so kind, Akuji-san, even if you don't remember Maho.`
+- [ ] `Chapter06/00/06_1_000:0C45` - Akuji recalls why he wanted to catch Renge - The dangling possessive "Renge's" doesn't lead naturally into any of the three choices - `If I remember right, I wanted to catch Renge{icon1}{icon0}`
+- [ ] `Chapter06/00/08_2_000:04CC` - Yuma confirms he'll help - "Yes?" sounds uncertain after his earnest declaration - `Yes.`
+- [ ] `Chapter06/06/03_1_000:02ED` - Renge doesn't know where she lost her handheld - "Renge-don dunno" sounds more like broken grammar than her usual quirky register - `Umyu. Renge-don has no idea, y'see... Will you help her look for it?`
+- [ ] `Chapter06/29/01_3_000:020B` - Lulu dismisses the library as a place for studious kids - "Grinds" is an unusually obscure insult for this exchange - `This place is for bookworms! Now, let us depart!`
+- [ ] `Chapter06/29/01_3_000:0248` - Akuji counters Lulu's dismissal - Mirror the preceding wording for a natural comeback - `You don't have to be a bookworm to come here...`
+- [ ] `Logue/Chapter06/10_0_000:0FFA` - Akuji recognizes Renge's familiar antics and orders everyone to flee - "This pattern again" and "all-out escape" sound stiff during the emergency - `Here we go again... Anyway, everybody make a run for it!!`

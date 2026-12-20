@@ -221,7 +221,8 @@ class Pic:
     def save(self, path):
         img = Image.fromarray(self.idx, "P")
         img.putpalette(self.pal)
-        img.save(path)
+        img.info["transparency"] = 0
+        img.save(path, transparency=0)
 
 
 def main():
