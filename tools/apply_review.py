@@ -18,7 +18,14 @@ def run(*args):
 
 def main(names):
     for name in names:
-        report, fix = REVIEW / f"{name}.report.md", REVIEW / f"{name}.fix.tsv"
+        since = []
+        if name.endswith(".report.md"):  # a story-pass report: no pairs file to compare against
+            report = Path(name)
+            fix = report.with_name(report.name.replace(".report.md", ".fix.tsv"))
+            name = report.name.replace(".report.md", "")
+        else:
+            report, fix = REVIEW / f"{name}.report.md", REVIEW / f"{name}.fix.tsv"
+            since = ["--since", str(REVIEW / f"{name}.txt")]
         if not report.exists() or not report.read_text(encoding="utf-8").strip():
             print(f"{name}: no report")
             continue
@@ -32,7 +39,7 @@ def main(names):
             rows = [l for l in fix.read_text(encoding="utf-8").splitlines() if l.split("\t")[0] not in bad]
             fix.write_text("".join(r + "\n" for r in rows), encoding="utf-8", newline="\n")
             print(f"{name}: dropped {len(bad)} rows failing check: {' '.join(sorted(bad))}")
-        out = run("tools/batches.py", "fix", str(fix), "--since", str(REVIEW / f"{name}.txt"))
+        out = run("tools/batches.py", "fix", str(fix), *since)
         print(f"{name}: " + " | ".join(l for l in out.stdout.splitlines() if l.startswith("merged") or "skipped" in l))
 
 

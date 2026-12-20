@@ -23,7 +23,7 @@
   {
    "id": "Chapter02/04/01_3_001:0053",
    "jp": "そうネ。{br}お嬢さん商品買うアルか？",
-   "en": "Yes, yes. Missy is buying something?",
+   "en": "That's right, missy! What'll you be buying today?",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
@@ -41,7 +41,7 @@
   {
    "id": "Chapter02/04/01_3_001:00B1",
    "jp": "商品買わないのに{br}店の中をいじられ回されるのは{br}ワタシも困るアルよ。",
-   "en": "Not buying, but poking all around my shop? This{br}is very bad for me, you know.",
+   "en": "Poking around my shop without buying a thing?{br}That's bad for business, missy.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
@@ -59,7 +59,7 @@
   {
    "id": "Chapter02/04/01_3_001:013F",
    "jp": "フフフ、お兄さん。{br}ちょうど今この武器の{br}試し斬りをしたかったネ。",
-   "en": "Fufufu, young man. Just now I am wanting to{br}test-cut with this weapon.",
+   "en": "Fufufu, young man. I've been itching to try out{br}the edge on this weapon.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
@@ -68,7 +68,7 @@
   {
    "id": "Chapter02/04/01_3_001:0186",
    "jp": "お兄さんがテスト体{br}として斬られてくれたら{br}自由に調べていいアルよ？",
-   "en": "If you let me cut you as test subject, young{br}man, you look around all you like, okay?",
+   "en": "Volunteer as my test subject, young man, and{br}you can browse all you like. Deal?",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
@@ -95,7 +95,7 @@
   {
    "id": "Chapter02/04/01_3_001:0237",
    "jp": "でも、お嬢さんは可愛いアルから{br}特別に５回だけ好きな{br}商品を調べていいネ。",
-   "en": "But missy is so cute, so special for you: you may{br}look at five items you like, only five.",
+   "en": "But you're a cutie, missy! Special offer for you.{br}Pick any five items to inspect. Just five!",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
@@ -113,7 +113,7 @@
   {
    "id": "Chapter02/04/01_3_001:02A7",
    "jp": "接客サービスも商売には{br}大切なことアル。",
-   "en": "Good customer service also very important in{br}business.",
+   "en": "Good customer service is the key to good{br}business!",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
@@ -158,7 +158,7 @@
   {
    "id": "Chapter02/04/01_3_001:037F",
    "jp": "ちなみにお兄さんが{br}商品を触ると、問答無用で{br}試し斬り開始アルねー。",
-   "en": "By the way, young man touches merchandise,{br}test-cutting begins, no questions asked~.",
+   "en": "And young man, touch the merchandise and I{br}start slicing. No questions asked~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",

@@ -746,7 +746,7 @@
   {
    "id": "Chapter06/19/01_3_006:0CD3",
    "jp": "よ{icon1}",
-   "en": "7{icon1}",
+   "en": "3{icon1}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
@@ -755,7 +755,7 @@
   {
    "id": "Chapter06/19/01_3_006:0CE0",
    "jp": "う{icon1}",
-   "en": "4{icon1}",
+   "en": "7{icon1}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
@@ -782,7 +782,7 @@
   {
    "id": "Chapter06/19/01_3_006:0D07",
    "jp": "す{icon1}",
-   "en": "3{icon1}",
+   "en": "1{icon1}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
@@ -791,7 +791,7 @@
   {
    "id": "Chapter06/19/01_3_006:0D14",
    "jp": "え{icon1}",
-   "en": "4{icon1}",
+   "en": "0{icon1}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
@@ -818,7 +818,7 @@
   {
    "id": "Chapter06/19/01_3_006:0D3B",
    "jp": "あ{icon1}",
-   "en": "3{icon1}",
+   "en": "2{icon1}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
@@ -827,7 +827,7 @@
   {
    "id": "Chapter06/19/01_3_006:0D48",
    "jp": "ん{icon1}{icon0}{icon0}",
-   "en": "#{icon1}{icon0}{icon0}",
+   "en": "3{icon1}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
