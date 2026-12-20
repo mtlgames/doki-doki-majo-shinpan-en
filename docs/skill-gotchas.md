@@ -4,3 +4,4 @@
 - `references/platform-nds.md`: Add a 4-byte `0x00000000` guard between ARM hook instructions and a relocated string pool in an autoload block so `jp_left.py --slots` does not inspect the trailing instruction bytes right before the first string.
 - `references/emulator-qa.md`: `emu.py` launches DeSmuME with cwd set to `--out`, so helper Lua scripts that call `dofile(...)` must use absolute paths.
 - `references/emulator-qa.md`: `emu.py` route files parse every line as `<frames> <keys>` (`int(n)`), not bare `shot` commands; use `--shot-every N` for timed captures.
+- `SKILL.md` (guard): the Claude Code guard blocks a whole Bash call containing a quoted heredoc that writes a .sh file, so any `cp` in the same call never runs either; write scripts with the Write tool and keep other commands in a separate call.

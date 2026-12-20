@@ -1,72 +1,51 @@
-"""Turn review reports into fix rows and polish notes.
+"""Draft a fix TSV from a reviewer report's Critical and Important items (docs/reviewer-brief.md format).
 
-    python -X utf8 tools/review_fixes.py work/review/rNNN.report.md [..] --out work/review/rNNN.fix.tsv
+    python -X utf8 tools/review_fixes.py work/review/rNNN.report.md [--out work/review/rNNN.fix.tsv]
 
-Critical and Important issues (one line each: `id - JP gist - problem - suggested EN`) become id<TAB>English rows in
---out, for the controller to read and then apply with `batches.py fix FILE --since work/review/rNNN.txt`. Minor issues
-are appended to docs/polish.md under the report's name (once per report). Prints the rows so they can be checked.
+Each item line looks like "- `id` - JP (context) - problem - `suggested English`": the first backticked span is the
+id, the last one the suggestion. Items with no suggestion are listed on stderr for a hand fix. Read the draft before
+applying it with `batches.py fix FILE --since work/review/rNNN.txt`.
 """
-import argparse
 import re
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
-ITEM = re.compile(r"^- `?([A-Za-z0-9_/]+:[0-9A-Fa-f]{4})`?\s*(?:[-,/].*)?$")
+ITEM = re.compile(r"^\s*[-*]\s+`([^`]+)`(.*)$")
+SPAN = re.compile(r"`([^`]*)`")
 
 
-def issues(text):
-    level, out = None, []
+def items(text):
+    section = None
     for line in text.splitlines():
-        m = re.match(r"^#{2,5}\s*(Critical|Important|Minor)", line)
-        if m:
-            level = m.group(1)
+        head = line.strip().lower()
+        if head.startswith("#"):
+            section = "critical" if "critical" in head else "important" if "important" in head else None
             continue
-        if line.startswith("### "):
-            level = None
-        if level and line.startswith("- "):
-            m = ITEM.match(line)
-            if m:
-                out.append((level, m.group(1), line))
-    return out
-
-
-def suggestion(line):
-    """The last ' - ' segment, without backticks or quotes around it."""
-    s = line.rsplit(" - ", 1)[-1].strip()
-    if s.startswith("`") and s.endswith("`"):
-        s = s[1:-1]
-    elif len(s) > 1 and s[0] == s[-1] == '"':
-        s = s[1:-1]
-    return s
-
-
-def main(argv=None):
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("reports", nargs="+")
-    ap.add_argument("--out", required=True)
-    a = ap.parse_args(argv)
-    rows, polish = [], []
-    for rep in a.reports:
-        p = Path(rep)
-        found = issues(p.read_text(encoding="utf-8"))
-        for level, ident, line in found:
-            if level == "Minor":
-                polish.append((p.stem, line))
-            else:
-                rows.append((ident, suggestion(line)))
-    Path(a.out).write_text("".join(f"{i}\t{e}\n" for i, e in rows), encoding="utf-8", newline="\n")
-    pol = ROOT / "docs/polish.md"
-    old = pol.read_text(encoding="utf-8") if pol.exists() else "# Polish notes (Minor review issues, one pass later)\n"
-    for stem in dict.fromkeys(s for s, _ in polish):
-        if f"## {stem}\n" in old:
+        if section is None:
             continue
-        old += f"\n## {stem}\n" + "".join(line + "\n" for s, line in polish if s == stem)
-    pol.write_text(old, encoding="utf-8", newline="\n")
-    for i, e in rows:
-        print(f"{i}\t{e}")
-    print(f"{len(rows)} fix rows, {len(polish)} minor", file=sys.stderr)
+        m = ITEM.match(line)
+        if not m:
+            continue
+        rest = SPAN.findall(m.group(2))
+        yield section, m.group(1).strip(), (rest[-1] if rest else None), line.strip()
+
+
+def main(argv):
+    report = Path(argv[0])
+    out = Path(argv[argv.index("--out") + 1]) if "--out" in argv else None
+    rows = []
+    for section, key, fix, line in items(report.read_text(encoding="utf-8")):
+        if fix and "\t" not in fix and ":" in key:
+            rows.append(f"{key}\t{fix}")
+        else:
+            print(f"NO FIX [{section}] {line[:200]}", file=sys.stderr)
+    text = "".join(r + "\n" for r in rows)
+    if out:
+        out.write_text(text, encoding="utf-8", newline="\n")
+        print(f"{out}: {len(rows)} rows")
+    else:
+        sys.stdout.write(text)
 
 
 if __name__ == "__main__":
-    main()
+    main(sys.argv[1:])
