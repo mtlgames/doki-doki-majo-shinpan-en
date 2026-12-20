@@ -12,6 +12,7 @@ from pathlib import Path
 
 ITEM = re.compile(r"^\s*[-*]\s+`([^`]+)`(.*)$")
 SPAN = re.compile(r"`([^`]*)`")
+PLAIN = re.compile(r"^\s*(?:[-*]\s+)?((?:Logue/)?[A-Za-z0-9_]+/[^\s:]+:[0-9A-Fa-f]+)\s+-\s+(.*)$")
 
 
 def items(text):
@@ -24,10 +25,15 @@ def items(text):
         if section is None:
             continue
         m = ITEM.match(line)
-        if not m:
+        if m:
+            rest = SPAN.findall(m.group(2))
+            yield section, m.group(1).strip(), (rest[-1] if rest else None), line.strip()
             continue
-        rest = SPAN.findall(m.group(2))
-        yield section, m.group(1).strip(), (rest[-1] if rest else None), line.strip()
+        # unquoted form: "- id - JP - problem - suggestion" (codex)
+        m = PLAIN.match(line)
+        if m:
+            parts = m.group(2).split(" - ")
+            yield section, m.group(1), (parts[-1].strip() if len(parts) >= 3 else None), line.strip()
 
 
 def main(argv):
