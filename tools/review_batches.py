@@ -19,7 +19,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("batches", nargs="+")
     ap.add_argument("--name")
-    ap.add_argument("--agent", default="codex:gpt-5.5:high",
+    ap.add_argument("--agent", default="codex",
                     help="review_agent.py spec (D8); antigravity:* goes through tools/review.py")
     a = ap.parse_args(argv)
     name = a.name or a.batches[0]
