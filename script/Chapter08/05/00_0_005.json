@@ -23,7 +23,7 @@
   {
    "id": "Chapter08/05/00_0_005:0056",
    "jp": "ああ、司書さんか。{br}サボりじゃないぞ！{br}ちゃんとした観戦だ。",
-   "en": "Oh, it's you, Librarian. I'm not slacking! I'm{br}spectating, properly.",
+   "en": "Oh, it's you, Ms. Librarian. I'm not slacking! I'm{br}here to watch the races, fair and square.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
@@ -59,7 +59,7 @@
   {
    "id": "Chapter08/05/00_0_005:0104",
    "jp": "そういう司書さんは{br}なにしてるんだよ？{br}サボりか？",
-   "en": "And what are you doing here, Librarian?{br}Slacking off?",
+   "en": "And what are you doing here, Ms. Librarian?{br}Slacking off?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
@@ -113,7 +113,7 @@
   {
    "id": "Chapter08/05/00_0_005:01CE",
    "jp": "ところで司書さんは泳げるのか？",
-   "en": "By the way, can you even swim, Librarian?",
+   "en": "By the way, can you even swim, Ms. Librarian?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
@@ -257,7 +257,7 @@
   {
    "id": "Chapter08/05/00_0_005:0412",
    "jp": "どの口からそんな言葉が出るのよ。",
-   "en": "Which mouth do those words come out of?",
+   "en": "You've got quite a mouth on you, haven't you?",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜ノエル",

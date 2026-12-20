@@ -5,7 +5,7 @@
   {
    "id": "Chapter08/04/00_0_009:0005",
    "jp": "そうだ司書さんだ。",
-   "en": "Oh right, the Librarian.",
+   "en": "Oh right, Ms. Librarian.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
@@ -23,7 +23,7 @@
   {
    "id": "Chapter08/04/00_0_009:006E",
    "jp": "司書さーん。",
-   "en": "Librariaaan.",
+   "en": "Ms. Librariaaan!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
@@ -68,7 +68,7 @@
   {
    "id": "Chapter08/04/00_0_009:0146",
    "jp": "ああ、司書さんか。{br}オレは忙しいんだ。{br}じゃあ{icon1}{icon0}{icon0}",
-   "en": "Oh, it's you, Librarian. I'm busy. So,{br}see y{icon1}{icon0}{icon0}",
+   "en": "Oh, it's you, Ms. Librarian. I'm busy.{br}See ya{icon1}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
@@ -167,7 +167,7 @@
   {
    "id": "Chapter08/04/00_0_009:0323",
    "jp": "へぇ、司書さんも意外とマメなんだな。",
-   "en": "Huh, so you're surprisingly into this stuff too,{br}Librarian.",
+   "en": "Huh, you're surprisingly thorough about this{br}stuff, Ms. Librarian.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
@@ -284,7 +284,7 @@
   {
    "id": "Chapter08/04/00_0_009:0542",
    "jp": "だな。{br}司書さんはなんて書くんだ？",
-   "en": "Yup. What're you gonna write, Librarian?",
+   "en": "Yup. What're you gonna write, Ms. Librarian?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
@@ -401,7 +401,7 @@
   {
    "id": "Chapter08/04/00_0_009:06D9",
    "jp": "ま、秘密ってのも悪くはないな。{br}その方がちょい悪っぽいしな！",
-   "en": "Eh, keeping secrets isn't so bad. It's more{br}mild-delinquent that way!",
+   "en": "Eh, keeping secrets isn't so bad. That's more like{br}a mild delinquent!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",

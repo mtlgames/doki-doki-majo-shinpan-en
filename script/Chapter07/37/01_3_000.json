@@ -14,7 +14,7 @@
   {
    "id": "Chapter07/37/01_3_000:008B",
    "jp": "お兄さんよく来たネ。{br}さっ、ナニか買ってくヨロシ！",
-   "en": "Young man, welcome, welcome! Now, buy{br}something, yes!",
+   "en": "Welcome, young man! Step right up and buy{br}something!",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
@@ -32,7 +32,7 @@
   {
    "id": "Chapter07/37/01_3_000:00EF",
    "jp": "ワタシの店に{br}ワタシがいておかしいアルか？",
-   "en": "My shop, I'm in it. What's so strange, hm?",
+   "en": "It's my shop! What's so strange about me{br}being here?",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
@@ -50,7 +50,7 @@
   {
    "id": "Chapter07/37/01_3_000:015F",
    "jp": "智の迷宮とかいうやつアルか？",
-   "en": "You mean that Labyrinth of Wisdom thing, yes?",
+   "en": "You mean that Labyrinth of Wisdom business?",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
@@ -95,7 +95,7 @@
   {
    "id": "Chapter07/37/01_3_000:0262",
    "jp": "フフフ、それは{br}褒め言葉として受け取っておくネ♪",
-   "en": "Fufufu, I take that as a compliment, yes♪",
+   "en": "Fufufu, I'll take that as a compliment♪",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
@@ -122,7 +122,7 @@
   {
    "id": "Chapter07/37/01_3_000:0301",
    "jp": "お兄さんよく来たネ。{br}さっ、ナニか買ってくヨロシ！",
-   "en": "Young man, welcome, welcome! Now, buy{br}something, yes!",
+   "en": "Welcome, young man! Step right up and buy{br}something!",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
@@ -131,7 +131,7 @@
   {
    "id": "Chapter07/37/01_3_000:033C",
    "jp": "いらっしゃい、いらっしゃい。{br}天使と戦う前に最強装備を{br}買ってくがいいネ！",
-   "en": "Welcome, welcome! Before you fight the angel,{br}buy the strongest gear, yes!",
+   "en": "Step right up! Get the strongest gear money{br}can buy before you take on that angel!",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
