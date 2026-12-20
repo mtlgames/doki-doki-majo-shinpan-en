@@ -248,6 +248,20 @@ English, and no Avoid spelling may.
 | 新魔法用語辞書 | New Dictionary of Magic Terms | | book | |
 | 子供魔女の写真 | Photo of the Child Witch | | item | |
 
+## Terms from translator reports (wave 2, b093-b190)
+| JP | EN | max | notes | Avoid |
+|---|---|---|---|---|
+| 短冊 | wish strip | | Tanabata paper strip (Ch.08) | tanzaku |
+| 岩マグロの生態 | The Ecology of the Rock Tuna | | graffiti puzzle book (Ch.06) | |
+| 学園防衛隊 | Academy Defense Force | | Ch.07 | |
+| ブラックメリー | Black Merry | | Ch.07 | |
+| 雨奏カナ | Kana Uso | | Ch.07 name tag | |
+| 世界の不思議大全集 | Complete Encyclopedia of World Mysteries | | book (Ch.08) | |
+| 世界の天使名鑑 | Directory of the World's Angels | | book (Ch.08) | |
+| 冥土ラーメン | Maid-to-Die Ramen | | maid cafe menu (Ch.05) | |
+| 疾風突き | Gale Thrust | | Akuji's "secret technique" (Ch.05) | |
+| フライング・ヒューマノイド | Flying Humanoid | | UMA (Ch.06) | |
+
 ## Voice decisions from batches
 - Mudman's ～ザマス sentence ending -> a posh "darling" tag ("Is that so, darling?"); echo gag ザマスザマスマス ->
   "darling-darling-ling". Set in Chapter03/33 (b061-b064); every later Mudman line follows it.
