@@ -240,3 +240,21 @@
 - [ ] `Chapter06/00/07_2_001:0560` - Akuji acknowledges Ayame's return - "I'm fine" is an odd response to "Sorry to keep you waiting" in this branch - `Y-Yeah.`
 - [ ] `Chapter06/00/08_2_000:04CC` - Yuma confirms he'll help - "Yes?" sounds like a request for clarification instead of earnest agreement - `Yes, of course.`
 - [ ] `Chapter06/37/01_3_001:000E` - The clerk explains the desk belongs to the shop - Stray enclosing backticks appear in 76 English entries across directories 29, 30, 33, 37, 38 and 40, including 65 clerk lines. Remove these throughout - `That desk comes with the shop.`
+- [ ] `Chapter04/15/01_0_000:0684` - Akuji agrees that running while gaming is dangerous - "Let's see..." sounds like deliberation where he's acknowledging Maho's concern. - `Yeah, you're right...`
+- [ ] `Chapter04/28/01_3_006:000E` - Bass-ketball hoop - The unusual spelling echoes the established Bass-ketball Club pun, which disappears into ordinary "basketball." - `A Bass-ketball hoop.`
+- [ ] `Chapter05/00/03_1_070:125A` - Yuma agrees to enjoy their time off - "It really is!" doesn't quite answer Ayame's invitation - `Yes, let's!`
+- [ ] `Chapter05/00/05_0_000:046B` - Akuji insists the suited figure is Merry herself - "It's Merry's mascot suit!" weakens the joke that he still thinks she's inside - `What are you talking about?! Sure it's a mascot suit, but that's Merry in there!`
+- [ ] `Chapter05/00/07_2_003:0592` - Maho recites the periodic-table mnemonic - "Likes Beer" feels slightly out of character for Maho's innocent delivery - `Happy Henry Likes Berries But Can Not Obtain Food. Nellie's Naughty Magpie Always Sings Pretty Songs. Clever Arthur Keeps Cats.`
+- [ ] `Chapter05/05/03_1_000:0056` - Akuji sleepily agrees that the weather is nice - "Let's see..." sounds like he's deliberating - `Yeah, it is...`
+- [ ] `Chapter05/14/01_1_002:031A` - Renge asks where else she can play - The untranslated sentence-ending "ni?" stands out against her established English speech quirks - `Uni~... Then where's Renge-don supposed to play games, I wonder?`
+- [ ] `Chapter07/01/01_0_000:0527` - Yuma agrees to wait with Akuji - "Yes?" sounds like he's waiting for a question instead of agreeing - `Okay.`
+- [ ] `Chapter07/03/01_0_009:0051` - Akuji agrees to search elsewhere - "Yeah, it does." awkwardly answers Maria's observation instead of her invitation - `Yeah, let's.`
+- [ ] `Chapter07/20/01_3_004:0197` - Stare at the face-shaped ceiling stain - "Stare at her" introduces a female referent before the blushing gag - `Stare at it`
+- [ ] `Chapter07/00/08_0_006:0076` - Ceiling becomes a food pun - "Veal-ing" is less immediately recognizable than the chapter's other adaptation of the same joke - `Nothing unusual about the ceiling flan.`
+- [ ] `Trial/8_0:34:0014` - Renge-don is tired and going home - The sudden first-person "I'm" breaks her otherwise consistent third-person voice in the shortened trial's closing line - `Uniii, Renge-don's all tuckered out... Time for Renge-don to go home, y'see~.`
+- [ ] `ItemData/item_data00:0102` - Photo of the child witch - The inventory title uses "a" where the glossary and Chapter 00 acquisition message use "the" - `{color2}Photo of the Child Witch{color1}{nl}A photo of a kid Lulu insists is a witch.{nl}No telling whether she really is one.`
+- [ ] `ItemData/item_data02:00BD` - The combined Magic Shards - "Magic Shard Cluster" differs from the glossary and all three Chapter 02 acquisition branches, which call it "Magic Shard Aggregate" - `{color2}Magic Shard Aggregate{color1}{nl}The magic hidden in the school, made solid.{nl}I can feel strong magic from it.`
+- [ ] `Chapter08/00/00_0_000:0058` - Akuji asks what Lulu means - "Well, what?" is awkward as a response to her alarm - `What're you talking about?`
+- [ ] `Chapter08/03/00_0_001:059E` - Akuji questions Lulu calling him a lech - "Well, what?" weakens his defensive comeback - `What's that supposed to mean?`
+- [ ] `Chapter08/04/00_0_007:0244` - Yuma agrees that only the wish strips remain - "It really is!" sounds misplaced here - `That's right!`
+- [ ] `Chapter08/08/00_0_002:038B` - Maho gently insists Akuji accept some candy - "No, you're not" sounds unnecessarily sharp for Maho - `Oh, but you have to!`
