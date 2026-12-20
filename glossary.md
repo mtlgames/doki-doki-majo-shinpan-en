@@ -197,7 +197,7 @@ English, and no Avoid spelling may.
 | 月刊ヌゥー | Monthly Nuu | | Parody of occult magazine Monthly Mu (Ch.01, 03-05) | Monthly Mu, Monthly Nu |
 | 週刊ヌゥー | Weekly Nuu | | Weekly edition of occult magazine (Ch.05) | Weekly Mu, Weekly Nu |
 | 増刊ＮＵＵ | Special Issue NUU | | Special edition of occult magazine (Ch.05) | Special Issue MU, Extra NUU |
-| サクラ姫と８つの桃 | Princess Sakura and the Eight Peaches | | Cute picture book Ayame secretly reads (Ch.03, 06) | Sakura-hime and the Eight Peaches |
+| サクラ姫と８つの桃 | Princess Sakura and the 8 Peaches | | Cute picture book Ayame secretly reads (Ch.03, 06); digit as in the JP, so it fits the 168 px choice box | Sakura-hime and the Eight Peaches, Princess Sakura and the Eight Peaches |
 | ＭＭＦＩＬＥ | M.M. File | | Maria's Seven School Mysteries notebook (Ch.03) | MM File |
 | マリアミステリーファイル | Maria Mystery File | | Full name of Maria's mystery notebook (Ch.03) | Maria's Mystery File |
 | おかえりなさいまセット | Welcome-Home-Master Set | | Maid-cafe pun combo meal (Ch.05-06) | Welcome-Home-Ma-Set |
