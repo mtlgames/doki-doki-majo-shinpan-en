@@ -5,11 +5,11 @@
   {
    "id": "Logue/Chapter02/00_0_000:00A8",
    "jp": "ふむふむ、なるほどなるほどー。",
-   "en": "",
+   "en": "Hmm, hmm, I see, I see~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:00CF",
@@ -23,20 +23,20 @@
   {
    "id": "Logue/Chapter02/00_0_000:00EE",
    "jp": "次のターゲットの情報が{br}天使界から届きました。{br}この娘です。",
-   "en": "",
+   "en": "Info on our next target has arrived from the{br}Angel Realm. It's this girl.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:0154",
    "jp": "『ディスカウントストア・テンカイ』{br}天使の輪３０％ＯＦＦ！{br}{color2}タマシイ１ダース７００エンゼ{color1}",
-   "en": "",
+   "en": "\"Discount Store Tenkai\" Halos 30% OFF! {color2}Souls:{br}700 Enze a dozen{color1}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:01B9",
@@ -50,65 +50,65 @@
   {
    "id": "Logue/Chapter02/00_0_000:01CC",
    "jp": "あ！　それはルル様たち天使界{br}シェアＮｏ１のお店のチラシですよー。{br}裏にして読むがいいです。",
-   "en": "",
+   "en": "Ah! That's a flyer from the No. 1 store by{br}market share in Lulu-sama's Angel Realm~. Read{br}the back of it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:0231",
    "jp": "ケチケチしないで新品の紙を使えよ！{br}天使のくせに！",
-   "en": "",
+   "en": "Quit being so cheap and use a fresh sheet of{br}paper! You're an angel, for crying out loud!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:0284",
    "jp": "えーとなになに…？",
-   "en": "",
+   "en": "Let's see, what's it say...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:029B",
    "jp": "小田れんげ　女　能力不明{br}無類の○○ム好き。{br}魔女確率９９．８９％",
-   "en": "",
+   "en": "Renge Oda  Female  Abilities unknown{br}Crazy about **mes beyond compare.{br}Witch probability: 99.89%",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:02E2",
    "jp": "名前以外ほとんどわかってねぇのに{br}ほぼ１００％って…どんな自信だよ…？",
-   "en": "",
+   "en": "They know next to nothing but her name, and{br}it's almost 100%...? Where's that confidence{br}coming from...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:034C",
    "jp": "ルル様に文句を言わないでくださいよー{br}データを送ってきたのは{br}天使界なんですからー。",
-   "en": "",
+   "en": "Don't complain to Lulu-sama~. The Angel Realm's{br}the one who sent the data, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:03A5",
    "jp": "天使界の情報ですと、{br}たしかまほさんと{br}一緒のクラスのはずですよー？",
-   "en": "",
+   "en": "According to the Angel Realm's info, she's{br}supposed to be in the same class as{br}Maho-san~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:0405",
@@ -122,164 +122,164 @@
   {
    "id": "Logue/Chapter02/00_0_000:042B",
    "jp": "まほちゃん、どうしたの？",
-   "en": "",
+   "en": "Maho-chan, what's wrong?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:0463",
    "jp": "あの…まほは…、{br}ぜんぜん記憶にないです…。",
-   "en": "",
+   "en": "Um... Maho... doesn't remember her at all...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:049A",
    "jp": "ホントに同じクラスなんでしょうか？{br}見たことあるような気もしますけど…。",
-   "en": "",
+   "en": "Are we really in the same class? Maho feels like{br}she might have seen her before...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:04EB",
    "jp": "天使界の情報もアテにならねーなぁ。",
-   "en": "",
+   "en": "Angel Realm info isn't too reliable either, huh.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:0512",
    "jp": "それに、この{color2}○○ム好き{color1}って{br}なに好きなんだ？{br}かすれて読めねーよ。",
-   "en": "",
+   "en": "And this \"{color2}crazy about **mes{color1}\"... crazy about{br}what? It's too faded to read.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:0578",
    "jp": "そうですよ！　天使界の情報部にも{br}丁寧な仕事をしてもらいたいものです！",
-   "en": "",
+   "en": "Exactly! Lulu-sama wishes the Angel Realm's{br}intelligence department would do a more{br}careful job!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:05C7",
    "jp": "ルル！　おまえがケチって{br}スーパーのチラシなんて{br}使うからじゃねーか！",
-   "en": "",
+   "en": "Lulu! That's 'cause you were too cheap and used{br}a supermarket flyer!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:061C",
    "jp": "なんですとー！　この悪童が！！{br}未来の天使長であるルル様に{br}なんて言い草ですか！！",
-   "en": "",
+   "en": "Wha-a-at?! You brat!! How dare you talk that{br}way to Lulu-sama, the future Head Angel!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:0679",
    "jp": "えぇい！{br}カルマレーザーをくらいなさい！",
-   "en": "",
+   "en": "Grr! Taste the Karma Laser!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:06C7",
    "jp": "……あぁ、だんだんいい気持ちに…{br}なんかわかんねぇけれど{br}募金がしたくなってきた…。",
-   "en": "",
+   "en": "......Ahh, I'm starting to feel good... I don't know{br}why, but I kinda want to donate to charity...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:072A",
    "jp": "いひひ…だんだんいい人に{br}なってきましたですよー。",
-   "en": "",
+   "en": "Heh-heh-heh... You're turning into a nice person,{br}you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:076B",
    "jp": "{icon1}{icon2}おやぁ？　ルル様も…{br}募金がしたくなってきたのですよぉ？",
-   "en": "",
+   "en": "{icon1}{icon2}Oh-ho? Lulu-sama also... feels like{br}donating to charity~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:07B7",
    "jp": "れんげちゃん、もう困るよー！{br}お客が寄り付かなくなっちゃうよ！",
-   "en": "",
+   "en": "Renge-chan, come on, this is a problem! You're{br}scaring off my customers!",
    "max": 127,
    "box": "dialogue",
    "speaker": "おっちゃん",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:080C",
    "jp": "…れんげ？",
-   "en": "",
+   "en": "...Renge?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:0825",
    "jp": "アクジさん！{br}そこのゲームショップから{color2}れんげ{color1}って{br}聞こえましたよ！",
-   "en": "",
+   "en": "Akuji-san! Maho heard someone say {color2}Renge{color1} in{br}that game shop over there!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:0887",
    "jp": "募金…募金…募金…。",
-   "en": "",
+   "en": "Donate... donate... donate...",
    "max": 127,
    "box": "dialogue",
    "speaker": "ｱｸｼﾞ&ﾙﾙ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:08BB",
    "jp": "ちょっと！{br}２人ともしっかりしなさい！！",
-   "en": "",
+   "en": "Hey! Pull yourselves together, both of you!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:0903",
    "jp": "…はっ！",
-   "en": "",
+   "en": "...Huh!",
    "max": 127,
    "box": "dialogue",
    "speaker": "ｱｸｼﾞ&ﾙﾙ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:093C",
@@ -302,220 +302,220 @@
   {
    "id": "Logue/Chapter02/00_0_000:09FE",
    "jp": "…い、いじきたねえ…。{br}本当にこいつが{color2}れんげ{color1}…魔女なのかよ？",
-   "en": "",
+   "en": "...Wh-What a greedy little gremlin... Is she really{br}{color2}Renge{color1}... the witch?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:0A43",
    "jp": "どっからどう見てもただの、{br}なんつーの、ああいうの？",
-   "en": "",
+   "en": "Any way you look at it, she's just a... what do{br}you call those?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:0A89",
    "jp": "お、{color2}オタク{color1}…でしょうか？",
-   "en": "",
+   "en": "A-An {color2}otaku{color1}... maybe?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:0AC1",
    "jp": "でもこういう場合は{br}{color2}ゲームオタク{color1}っていうんじゃない？",
-   "en": "",
+   "en": "But in this case, wouldn't you call her a {color2}game{br}otaku{color1}?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:0B19",
    "jp": "おお、これがオタク！",
-   "en": "",
+   "en": "Ooh, so this is an otaku!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:0B32",
    "jp": "ニンゲンの中でも{br}かなり特殊な人種と聞きました。{br}ルル様はじめて見たですよー！",
-   "en": "",
+   "en": "Lulu-sama heard they're a very special breed,{br}even among humans. It's Lulu-sama's first time{br}seeing one~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:0B85",
    "jp": "感心するほどのもんじゃねえよ！",
-   "en": "",
+   "en": "It's nothing to be impressed by!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:0BAE",
    "jp": "まーとりあえず天使界からの情報に{br}ミスはありえません！",
-   "en": "",
+   "en": "Well, anyway, there can be no mistakes in info{br}from the Angel Realm!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:0BE9",
    "jp": "ああやって人並み外れた{br}行動をしていること自体が{br}魔女である証拠と言えます！",
-   "en": "",
+   "en": "The very fact that she acts so far beyond{br}normal people is proof she's a witch!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:0C3A",
    "jp": "ま…まあ、ある意味、{br}魔界に片足{br}突っ込んでるようなヤツだけれど…。",
-   "en": "",
+   "en": "W-Well, in a way, she's got one foot in the{br}demon world, but...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:0C9A",
    "jp": "片足どころか{br}頭から突っ込んでるわよ…。",
-   "en": "",
+   "en": "One foot? She's dived in headfirst...",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:0CE2",
    "jp": "アクジさん、みてください！",
-   "en": "",
+   "en": "Akuji-san, look!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:0D0F",
    "jp": "あれ？{br}さっきまでいたのに、いねえ！？",
-   "en": "",
+   "en": "Huh? She was here a second ago--she's gone?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:0D7A",
    "jp": "ひゃあ！　逃げられちゃいましたぁ…。",
-   "en": "",
+   "en": "Hyaa! She got away...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:0DBA",
    "jp": "はぁはぁ…もうダメ…。{br}アクジ、あとは任せたわよ…！",
-   "en": "",
+   "en": "Huff, huff... I can't go on... Akuji, I'm leaving the{br}rest to you...!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:0E01",
    "jp": "ゲームオタクがなんで{br}こんな速ぇんだよ…{br}くそ、逃がすかッ！",
-   "en": "",
+   "en": "How the hell is a game otaku this fast... Damn it,{br}you're not getting away!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:0E65",
    "jp": "{color2}そこのインド人を右に！{color1}　ですよ～！",
-   "en": "",
+   "en": "{color2}Turn the Indian to the right!{color1} you know~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:0E9A",
    "jp": "こっちか！？",
-   "en": "",
+   "en": "This way?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:0EC7",
    "jp": "どっちだルル！",
-   "en": "",
+   "en": "Which way, Lulu?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:0EDE",
    "jp": "っていねぇ！　どこいった！",
-   "en": "",
+   "en": "And she's gone! Where'd she go?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:0EFD",
    "jp": "…くそ！　右か？　左か？",
-   "en": "",
+   "en": "...Damn! Right? Left?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:0F1C",
    "jp": "右だ！",
-   "en": "",
+   "en": "Right!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Logue/Chapter02/00_0_000:0F23",
    "jp": "左だ！",
-   "en": "",
+   "en": "Left!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Logue/Chapter02/00_0_000:0F4A",
    "jp": "あら、なにか用？",
-   "en": "",
+   "en": "Oh, can I help you?",
    "max": 127,
    "box": "dialogue",
    "speaker": "おばちゃん",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:0F5F",
@@ -529,11 +529,11 @@
   {
    "id": "Logue/Chapter02/00_0_000:0F8E",
    "jp": "なにか用かね？",
-   "en": "",
+   "en": "Something I can do for you?",
    "max": 127,
    "box": "dialogue",
    "speaker": "おっちゃん",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Logue/Chapter02/00_0_000:0FA1",
