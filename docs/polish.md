@@ -187,3 +187,6 @@
 - [ ] `Chapter03/28/01_3_009:0032` - The fluorescent lights are off - Singular pronoun contradicts the preceding plural description - `But they're off right now.`
 - [ ] `Chapter03/30/01_3_080:0052` - Akuji encounters the familiar strange doll again - "Another weird doll" suggests a different doll from the one Maria investigated - `There's that weird doll again... Seriously, who buys this stuff?`
 - [ ] `Logue/Chapter03/10_0_000:0EFF` - Ayame refuses witch-hunting duties on her workdays - The awkward phrasing makes which job she intends to skip unnecessarily ambiguous - `...That is your punishment. On days I have work, you can hunt witches without me!`
+- [ ] `Logue/Chapter06/00_0_000:05BF` - Maria repeats Akuji's outright denial that witches exist - "might not exist" misquotes his immediately preceding statement and softens her shock - `H-Hold on a second! What do you mean "witches don't exist"?!`
+- [ ] `Chapter06/00/08_2_000:04CC` - Yuma confirms he will help - "Yes?" makes his willing agreement sound like uncertainty - `Yes, of course.`
+- [ ] `Chapter06/00/11_2_100:1632` - Eve quietly recalls that trust needs no reason - "So true..." loses the reflective recognition in her response - `Ufufufu. That's right... I'd almost forgotten.`
