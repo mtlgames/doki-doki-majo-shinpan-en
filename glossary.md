@@ -263,6 +263,7 @@ English, and no Avoid spelling may.
 | フライング・ヒューマノイド | Flying Humanoid | | UMA (Ch.06) | |
 | 学園七不思議 | Seven School Mysteries | | Maria's legends (Ch.03, Ch.05, Ch.08); supersedes the "Seven Wonders" proposal in work/tl/reports.md | Seven Wonders |
 | 七不思議 | Seven Mysteries / Seven School Mysteries | | short form after の or alone | Seven Wonders |
+| バスゲット | Bass-ketball | | the misspelt hoop in the Ch.04 gym, same pun as バスゲット部 | |
 | 八不思議 | Eight Mysteries | | Maria's Ch.05 callback (seven become eight) | Eight Wonders |
 
 ## Voice decisions from batches
