@@ -12,7 +12,7 @@ from pathlib import Path
 
 ITEM = re.compile(r"^\s*[-*]\s+`([^`]+)`(.*)$")
 SPAN = re.compile(r"`([^`]*)`")
-PLAIN = re.compile(r"^\s*(?:[-*]\s+)?((?:Logue/)?[A-Za-z0-9_]+/[^\s:]+:[0-9A-Fa-f]+)\s+-\s+(.*)$")
+PLAIN = re.compile(r"^\s*(?:[-*]\s+)?((?:Logue/)?[A-Za-z0-9_]+/[^\s:]+(?::[0-9A-Fa-f]+)+)\s+-\s+(.*)$")
 
 
 def items(text):
