@@ -13,7 +13,7 @@ def test_identity_rebuild(tmp_path):
     orig_path = ROOT / "rom" / "majo.nds"
     if not orig_path.is_file():
         pytest.fail("rom/majo.nds missing: copy the dump before running the identity test")
-    out = builder.build(tmp_path / "majo_en.nds")
+    out = builder.build(tmp_path / "majo_en.nds", identity=True)
     orig = orig_path.read_bytes()
     new = out.read_bytes()
     assert len(new) == len(orig), f"sizes differ: {len(new):#x} vs {len(orig):#x}"

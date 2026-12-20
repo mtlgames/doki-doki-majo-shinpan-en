@@ -1,0 +1,6 @@
+# Skill gotchas
+
+- `references/platform-nds.md`: In NITRO-SDK crt0, static BSS (`bss_start..bss_end`) is zeroed *after* `do_autoload` runs; keep `module_params.bss_end` at the original end when placing a 3rd autoload block there and raise only `OS_InitArena`'s main arena-lo literal, or crt0 will wipe the copied autoload block.
+- `references/platform-nds.md`: Add a 4-byte `0x00000000` guard between ARM hook instructions and a relocated string pool in an autoload block so `jp_left.py --slots` does not inspect the trailing instruction bytes right before the first string.
+- `references/emulator-qa.md`: `emu.py` launches DeSmuME with cwd set to `--out`, so helper Lua scripts that call `dofile(...)` must use absolute paths.
+- `references/emulator-qa.md`: `emu.py` route files parse every line as `<frames> <keys>` (`int(n)`), not bare `shot` commands; use `--shot-every N` for timed captures.

@@ -29,8 +29,15 @@ Verified by disassembling `0x0202638C..0x020264FC`, `0x02047B90..0x02047C40`, an
 - **Drop shadow:** Dialogue drawing (`0x02047B90`) renders the string twice when shadow is enabled (`[obj+0x194] != 0`): first at `(x+1, y+1)` in palette color `3` (shadow), then at `(x, y)` in palette color `1` (foreground).
 - **Line pitch:** `0x1B 0x01` advances `y += 14` (`0x0E`) px in both Dialogue (`0x02047CFC`) and Backlog (`0x02092204`).
 
-## Plan for Phase 5 engine spike (preview)
+## Phase 5 engine spike implementation (verified in-game)
 
-1. Test rendering crisp proportional 1bpp English glyphs (e.g. 5–8 px wide, fitting cleanly in the 12×11 cell with 1 px drop-shadow clearance) in `_Data/font/font.NFTR` with updated `CWDH` metrics.
-2. Patch the ARM9 typewriter `+2`-byte step at `0x02047A50` to step `+1` for single-byte ASCII (`< 0x80`) and `+2` for 2-byte Shift-JIS (`>= 0x80`) so `0x1B` tags are never split and typing is smooth.
-3. Measure exact pixel widths and line counts in-game for every text box group (dialogue, choices, character nameplate, item title/description, extra episode list, save/load slots, confirmation/unlock banners, backlog) and record them in `docs/boxes.tsv`.
+1. **Proportional VWF font (`fonts/vwf_en.txt`, `fonts/vwf_widths.tsv`, `tools/font.py`):**
+   - Custom MIT 12×11 1bpp proportional glyph set for all 95 printable ASCII characters (`0x20..0x7E`, baseline row 8, 9 px caps, 6 px x-height, 2 px descenders; 5 px caps / 4 px lowercase + 1 px inter-glyph advance).
+   - Verified `hSpace = 0` across all 10 `NNS_G2dTextCanvas` setup callers (`0x0202620C`) and zero auto-wrap in `NNS_G2dTextCanvasDrawText` / `DrawTaggedText`.
+   - Verified in-game with the 95-char + double-space glyph torture shot (`docs/screenshots/boxes/torture.png`).
+2. **ARM9 patches & 3rd resident autoload block (`tools/arm9_patch.py`):**
+   - **Typewriter `+1`/`+2` step (`0x02047A50`):** 4 instructions in-place (`add r0, r1, #1; add r0, r0, r2, lsr #31; str r0, [r4, #0x188]; b 0x02047A70`) so single-byte ASCII advances `+1` and Shift-JIS `>= 0x80` advances `+2` without splitting `0x1B xx` tags.
+   - **3rd resident autoload block (`0x021E4A60`):** appended to `arm9.bin` before the relocated 3-entry autoload list (`module_params.bss_end` stays at `0x021E4A60` so post-autoload BSS zeroing stops strictly before the block; `OS_InitArena` main arena-lo literal at `0x0200610C` is raised past the block). Holds the 96-byte `CWDH` width table, `calc_px_width`, UI centering hooks, and all relocated ARM9 strings (all 44 verified 1-to-1 literal pointer xrefs).
+   - **Pixel-accurate UI centering & layout fixes:** dialogue nameplate (`0x0204B7B4`, center `0x35`), unlock notice banner (`0x0209A938`), Save/Load confirm & complete (`0x0207B614`, `0x0207B6FC`, `0x0208FD18`, `0x0208FE00`, `0x020AA134`), Yes/No 48 px pill buttons (hooked at `0x0208A740` / `0x0208A764` after `lr` is consumed), Saving/Loading/BackupInit centered progress text + dynamic 4 px animated dots (`0x0207B678`/`C4`, `0x0208FD7C`/`C8`, `0x0209CCBC`/`F0`/`34`), and save-slot Time/Star column spacing (`0x0208D0E8` `0x77->0x64`, `0x0208D11C` `0x9C->0xA4`).
+3. **Width gate (`docs/boxes.tsv`, `tools/check_boxes.py`, `docs/screenshots/boxes/`):**
+   - All 41,681 entries classified into 21 exact screen-layout groups, each measured in-game with pixel rulers and committed proof shots (`boxes: 0 problems`).

@@ -1,0 +1,27 @@
+# Measured text box limits for Doki Doki Majo Shinpan! (NDS, A3BJ) — Phase 5 width gate.
+# Format: group<TAB>wrap<TAB>line_max<TAB>shot<TAB>note
+# All in-game text renders via NNS_G2dTextCanvas with hSpace=0 and zero auto-wrap (verified in ARM9).
+# Proportional VWF font (fonts/vwf_en.txt, fonts/vwf_widths.tsv) owns pixel widths for 'px' groups;
+# tools/check_boxes.py runs both $SKILL/scripts/boxes.py and exact per-group pixel/line/byte checks.
+# Glyph torture proof (all 95 ASCII 0x20..0x7E + double space): docs/screenshots/boxes/torture.png
+dialogue	px	212	docs/screenshots/boxes/dialogue.png	ADV & Logue 3-line dialogue (x=20, clears bottom-right arrow at x=236) and Backlog (x=26, docs/screenshots/boxes/backlog.png); max 3 lines, 127 B
+dialogue_trial	px	232	docs/screenshots/boxes/dialogue_trial.png	Trial top-screen 2-line strip (x=11, y=0x96, h=0x2A; 232px/224px rulers clear); max 2 lines, 127 B
+choice	px	168	docs/screenshots/boxes/choice.png	Dialogue choice pill bar (164px clear, 176px touches border, 188px overflows); 1 line; combined sum+4n-2 <= 127 B
+name	px	66	docs/screenshots/boxes/dialogue.png	Dialogue nameplate pill centered at x=53 by ARM9 hook (66px Kiichiro Yamada fits cleanly with 2px margins); also Backlog speaker; 1 line, max 31 B
+extra_title	px	136	docs/screenshots/boxes/extra_title.png	Extra Mode episode pill bar (x=76; 140px near border, 132px clear); 1 line
+item_desc	px	232	docs/screenshots/boxes/item_desc.png	Item description box (x=11; 232/228/224px rulers all clear); max 3 lines (1 title {color2} + 2 body {color1})
+arm9_backlog_label	px	220	docs/screenshots/boxes/backlog.png	Backlog speaker header for choices (x=14); 1 line, max 31 B
+arm9_confirm	px	240	docs/screenshots/boxes/arm9_confirm.png	Save/Load confirm and complete prompt centered on 256px strip by ARM9 hook; 1 line
+arm9_progress	px	220	docs/screenshots/boxes/arm9_progress.png	Saving/Loading progress text centered with +12px for 3 animated dots (4px step) by ARM9 hook; 1 line
+arm9_dot	none	2	docs/screenshots/boxes/arm9_progress.png	Animated progress dot drawn 1-3x at 4px step after progress text (JP fullwidth 2 cells; EN '.' 1 cell)
+arm9_yesno	px	40	docs/screenshots/boxes/arm9_confirm.png	Yes/No 48px pill button centered by ARM9 hook; 1 line
+arm9_slot_digit	none	2	docs/screenshots/boxes/arm9_slot.png	Save slot digit 0..9 formatted into Ch.%s and Day %s%s (JP fullwidth 2 cells; EN ASCII 1 cell)
+arm9_slot_col_ch	px	44	docs/screenshots/boxes/arm9_slot.png	Save slot col 1 Chapter (x=r6+11..r6+59=48px; Ch.%s expanded with widest digit, Final); 1 line, max 31 B
+arm9_slot_col_day	px	38	docs/screenshots/boxes/arm9_slot.png	Save slot col 2 Day (x=r6+59..r6+100=41px; Day %s%s expanded with widest digits, End); 1 line, max 31 B
+arm9_slot_col_time	px	60	docs/screenshots/boxes/arm9_slot.png	Save slot col 3 Time of day (x=r6+100..r6+164=64px before clear star; After School 57px clear); 1 line
+arm9_slot_wide	px	140	docs/screenshots/boxes/arm9_slot.png	Save slot wide banner (Clear Data / Corrupted save, spans cols 1-2); 1 line
+arm9_slot_star	none	2	docs/screenshots/boxes/arm9_slot.png	Save slot clear star marker at x=r6+164 (JP ★ 2 cells; EN * or ★ 1-2 cells)
+arm9_unlock	px	196	docs/screenshots/boxes/arm9_unlock.png	Unlock notice pill banner centered by ARM9 hook (smallest pill ~200px); 1 line, max 63 B
+arm9_error	px	248	docs/screenshots/boxes/arm9_error.png	Save read/write error screen (x=0, y=0x52; 240/248px rulers clear); max 2 lines
+arm9_backup_init	px	214	docs/screenshots/boxes/arm9_backup_init.png	Backup memory init pill bar (228px interior minus 14px for 3 animated dots, centered by ARM9 hook); 1 line
+banner	stored	28	docs/screenshots/boxes/banner.png	NDS firmware icon banner (UTF-16LE, max 3 lines, 0x100 byte slot)
