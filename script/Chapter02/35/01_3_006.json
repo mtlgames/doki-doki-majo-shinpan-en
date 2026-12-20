@@ -547,7 +547,7 @@
   {
    "id": "Chapter02/35/01_3_006:0AC4",
    "jp": "泣くようぐいすエイリアン",
-   "en": "ET-FROM-1066AD",
+   "en": "ET-PHONE-HOME#",
    "max": 127,
    "box": "choice",
    "speaker": "",
@@ -989,7 +989,7 @@
   {
    "id": "Chapter02/35/01_3_006:0E9E",
    "jp": "{speed8}………{speed2}間違えるとこだった。",
-   "en": "{speed8}.........{speed2}Almost messed that up.",
+   "en": "{speed8}.........{speed2}Almost dialed THREE instead of TREE.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
