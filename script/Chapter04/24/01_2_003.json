@@ -1,0 +1,333 @@
+{
+ "source": "_Data/Script/Chapter04/24/01_2_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/24/01_2_003:0011",
+   "jp": "（…開かない）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_003:0026",
+   "jp": "別のロッカーを調べる",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter04/24/01_2_003:003B",
+   "jp": "調べるのをやめる",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter04/24/01_2_003:0050",
+   "jp": "（…開かない。{br}　なんだろう、{br}　中から花の香りがする…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_003:008F",
+   "jp": "このニオイは……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_003:00A6",
+   "jp": "栗の花の匂いのするロッカーだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_003:00CB",
+   "jp": "別のロッカーを調べる",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter04/24/01_2_003:00E0",
+   "jp": "調べるのをやめる",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter04/24/01_2_003:00F5",
+   "jp": "（赤いロッカーだ。{br}　まほのロッカーだと考えるのは、{br}　さすがに安直過ぎるか…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_003:014A",
+   "jp": "赤いロッカーだ。{br}錆びているのかもしれない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_003:017B",
+   "jp": "（…開かないとこをみると、{br}　使われていないロッカーなのかもな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_003:01C2",
+   "jp": "別のロッカーを調べる",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter04/24/01_2_003:01D7",
+   "jp": "調べるのをやめる",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter04/24/01_2_003:01EC",
+   "jp": "ん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_003:01F5",
+   "jp": "ロッカーを開けると、{br}金魚すくいで使う{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_003:0224",
+   "jp": "（ポイが大量に置いてある、{br}　一体何につかうんだろう？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_003:0263",
+   "jp": "別のロッカーを調べる",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter04/24/01_2_003:0278",
+   "jp": "調べるのをやめる",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter04/24/01_2_003:028D",
+   "jp": "ん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_003:0296",
+   "jp": "ロッカーを開けると、{br}金魚すくいで使う{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_003:02C5",
+   "jp": "（ウエハースが大量に置いてある、{br}　一体何につかうんだろう？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_003:030A",
+   "jp": "別のロッカーを調べる",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter04/24/01_2_003:031F",
+   "jp": "調べるのをやめる",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter04/24/01_2_003:0334",
+   "jp": "（このロッカーを開けよう…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_003:0359",
+   "jp": "うわっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_003:0366",
+   "jp": "静電気が走った…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_003:037D",
+   "jp": "（久しぶりに、{br}　静電気なんて体験し{icon1}{icon0}{icon0}{icon0}{icon0}{icon0}{icon2}）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_003:03BB",
+   "jp": "うわっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_003:03C8",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_003:03D7",
+   "jp": "……………………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_003:03EE",
+   "jp": "このロッカー、{br}電気が流れている…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_003:0417",
+   "jp": "（別に悪さなんてしねえよ！{br}　…ちょい悪でもなければな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_003:0456",
+   "jp": "別のロッカーを調べる",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter04/24/01_2_003:046B",
+   "jp": "調べるのをやめる",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter04/24/01_2_003:0480",
+   "jp": "（他の所を調べよう…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

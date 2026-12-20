@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter04/28/01_3_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/28/01_3_005:0005",
+   "jp": "ステージが見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_005:001C",
+   "jp": "よく度胸だめしの場として、{br}広く知られている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_005:0058",
+   "jp": "（そして、{br}　目立ちたがり屋のお気に入りだ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_005:008D",
+   "jp": "確かに、{br}あそこから飛ぶのは怖いよな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_005:00BE",
+   "jp": "（なんかあそこに立つと、{br}　ビビっちまうんだよな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

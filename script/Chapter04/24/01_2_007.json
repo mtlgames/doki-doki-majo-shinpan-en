@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter04/24/01_2_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/24/01_2_007:000E",
+   "jp": "あいあいがさが書いてある。{br}どうやら名前入りのようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_007:0049",
+   "jp": "どれどれ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_007:005A",
+   "jp": "『のぞき見に注意{br}　見つけたら射撃セヨ』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_007:0087",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_007:0096",
+   "jp": "よく見ると、{br}窓を指している矢印だった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_007:00C3",
+   "jp": "（のぞく方も命がけだ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_007:00E2",
+   "jp": "天井には、{br}これといって情報はない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_007:010F",
+   "jp": "（シミを探してても仕方がない、{br}　他を見て回ろう）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

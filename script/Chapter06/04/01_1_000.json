@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter06/04/01_1_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/04/01_1_000:0019",
+   "jp": "（ん？　あれはルル…？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/04/01_1_000:0043",
+   "jp": "一体あのシモベは何をして{br}ああなったんでしょうか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/04/01_1_000:0082",
+   "jp": "このままだと魔女探しが…。{br}うぅぅ、ルル様が責任を取ることに…{br}いや、善人にしてしまえば{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/04/01_1_000:00EB",
+   "jp": "というか、記憶のない{br}アクジなんて気持ち悪いのですよ！{br}さっさと戻させてやるのですー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/04/01_1_000:0150",
+   "jp": "…気持ち悪いって…おいおい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

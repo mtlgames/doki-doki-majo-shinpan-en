@@ -1,0 +1,420 @@
+{
+ "source": "_Data/Script/Logue/Chapter05/10_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Logue/Chapter05/10_0_000:001E",
+   "jp": "間違いない、魔女の印だ。{br}これではっきりしたな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:0060",
+   "jp": "ルル様的にもスッキリしましたねぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:009E",
+   "jp": "ふぇ？　それだけなんですかぁ？{br}ほんとうにトドメは{br}ささないんですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:0102",
+   "jp": "安心してください。{br}アクジさんは絶対に{br}そんなことない人ですよ。ね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:014B",
+   "jp": "ま、なんだ…そうなのかもな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:0187",
+   "jp": "そうですよ。{br}西村さんは、やっぱりいい人なんです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:01BE",
+   "jp": "う、うるせーな…{br}それはいいから、ルル。{br}とにかく契約を頼むわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:021A",
+   "jp": "では、その力{br}存分にいただくとしよう{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:0247",
+   "jp": "誤解をまねくような{br}言い方をするな！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:029D",
+   "jp": "契約は完了したですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:02D1",
+   "jp": "今、メリィになにをしたですぅ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:02F6",
+   "jp": "オレと契約したってことだな。{br}主従関係らしいんだが…無茶言う{br}つもりはないから、心配するな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:036E",
+   "jp": "メリーさん。{br}アクジさんなら信用しても{br}大丈夫ですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:03C4",
+   "jp": "それはぁ、メリィが{br}アクジさまと婚約してしまったと{br}いうことですかぁ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:0411",
+   "jp": "契約だ！　け・い・や・く！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:044B",
+   "jp": "ひっ…ひうっ……えぐえぐっ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:046E",
+   "jp": "待て待て！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:047D",
+   "jp": "そんなことより、お前にもわざわざ{br}こっちの世界に来た理由があるんだろ？{br}それ、聞かせてくれよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:04E6",
+   "jp": "…な、なら…お話するですぅ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:0509",
+   "jp": "ふぅ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:051C",
+   "jp": "メリィはとても裕福な家庭で{br}幸せに育ったんですぅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:0559",
+   "jp": "でもぉ…ある日　突然、{br}黒服の男たちがメリィのパパとママを{br}連れて行ってしまったんですぅ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:05D1",
+   "jp": "それを、一人で探しに{br}来たというわけですね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:0619",
+   "jp": "…なるほど。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:0641",
+   "jp": "そっか…{br}あんたも色々苦労してたのね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:069C",
+   "jp": "…寝言は寝て言えっての…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:06D6",
+   "jp": "え…な、なに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:06E9",
+   "jp": "…部外者はすっこんでろっ{br}つってんだよこの根暗が…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:073D",
+   "jp": "な！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:0783",
+   "jp": "…マリアさん？{br}固まっちゃってますね…{br}どうしたんでしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:07E1",
+   "jp": "うに…？{br}返事がないのは屍なのですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:082B",
+   "jp": "返事がないのは{br}元気な証拠とも言いますね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:0871",
+   "jp": "この際、元気なマリアさんは{br}放っておくがいいです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:08B8",
+   "jp": "まぁ、元気だせよ？{br}オレたちで力になれることなら{br}協力してやるからさ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:0909",
+   "jp": "ふぇ？　メリィなら平気ですぅ！{br}メリィたん、手伝って{br}もらうようなことはないですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:0979",
+   "jp": "まほも応援します。{br}だって、メリーさんとまほたちは{br}もう仲間なんですから。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:09DF",
+   "jp": "そうだ…水臭いぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:0A0D",
+   "jp": "ボクたちに出来ることなら{br}協力しますよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:0A55",
+   "jp": "…いらねえっつってんだろ…？{br}まとめて潰すぞ…カスが。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:0A90",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "みんな",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:0AE3",
+   "jp": "アクジさまぁ！！{br}おはようございますぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:0B10",
+   "jp": "よっ！　メリー。{br}今日も元気だな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:0B41",
+   "jp": "…一般生徒の分際でアクジさまのとなり{br}歩いてんじゃねぇよ…。{br}クズは隅で大人しくしてろっての…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:0BD4",
+   "jp": "…あれのどこが繊細なのよ…。{br}司書さんのウソつき！{br}あんなの地に決まってるわ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:0C27",
+   "jp": "まぁまぁ、メリーさんは{br}仲間なんですから。{br}マリアさんも落ち着いてください。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/10_0_000:0C93",
+   "jp": "これからあんなのまで一緒なのかと{br}思うと、先が思いやられるわ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  }
+ ]
+}

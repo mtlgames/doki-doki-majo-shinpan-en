@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter05/00/11_2_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/11_2_001:000E",
+   "jp": "どこでも見かける建物だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_001:002B",
+   "jp": "気になることは特にない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_001:004C",
+   "jp": "何の店だか分からない{br}建物が見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_001:0075",
+   "jp": "この建物中には{br}一度も入ったことがない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_001:00A6",
+   "jp": "中から音楽が聴こえてくる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_001:00C5",
+   "jp": "ミュージックショップ{br}なのだろうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

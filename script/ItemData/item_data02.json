@@ -1,0 +1,66 @@
+{
+ "source": "_Data/ItemData/item_data02.dat",
+ "kind": "items",
+ "entries": [
+  {
+   "id": "ItemData/item_data02:000C",
+   "jp": "{color2}魔力の欠片{color1}{nl}学園に潜在する魔力が具現化した一部。",
+   "en": "",
+   "max": 0,
+   "box": "item_desc",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "icon type 4"
+  },
+  {
+   "id": "ItemData/item_data02:0047",
+   "jp": "{color2}魔力の欠片{color1}{nl}学園に潜在する魔力が具現化した一部。",
+   "en": "",
+   "max": 0,
+   "box": "item_desc",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "icon type 6"
+  },
+  {
+   "id": "ItemData/item_data02:0082",
+   "jp": "{color2}魔力の欠片{color1}{nl}学園に潜在する魔力が具現化した一部。",
+   "en": "",
+   "max": 0,
+   "box": "item_desc",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "icon type 5"
+  },
+  {
+   "id": "ItemData/item_data02:00BD",
+   "jp": "{color2}魔力の欠片集合体{color1}{nl}学園に潜在する魔力が具現化したもの。{nl}強い魔力を感じる。",
+   "en": "",
+   "max": 0,
+   "box": "item_desc",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "icon type 7"
+  },
+  {
+   "id": "ItemData/item_data02:0111",
+   "jp": "{color2}ＦＣ版『サイコソルジャー』{color1}{nl}歌うビデオゲーム。",
+   "en": "",
+   "max": 0,
+   "box": "item_desc",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "icon type 0"
+  },
+  {
+   "id": "ItemData/item_data02:014A",
+   "jp": "{color2}『ボク、ねおぽけくんだニョ』{color1}{nl}…謎の生物のぬいぐるみだ。{nl}妙に生暖かい。",
+   "en": "",
+   "max": 0,
+   "box": "item_desc",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "icon type 0"
+  }
+ ]
+}

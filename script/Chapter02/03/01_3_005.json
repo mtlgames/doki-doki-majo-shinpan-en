@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/Chapter02/03/01_3_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/03/01_3_005:0034",
+   "jp": "ふ～む。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/03/01_3_005:004E",
+   "jp": "おお？　シモベよ！{br}何かわかったのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/03/01_3_005:007D",
+   "jp": "って、オレが分かるわけねぇだろが！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/03/01_3_005:00B2",
+   "jp": "（ここはまほに任せるか…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/03/01_3_005:00E2",
+   "jp": "アクジ！{br}さっさと次の場所へ行きますよっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/03/01_3_005:0111",
+   "jp": "お、おう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/03/01_3_005:0176",
+   "jp": "おっ、ここにもあったか。{br}まほ、頼む。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/03/01_3_005:01B2",
+   "jp": "はいっ！{br}任せてくださいっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/03/01_3_005:01E5",
+   "jp": "これは…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/03/01_3_005:0201",
+   "jp": "魔力の結晶です。{br}といっても魔力の断片の結晶なので{br}{color2}魔力の欠片{color1}と言うべきですね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/03/01_3_005:025A",
+   "jp": "なるほど…。{br}こいつを集めていけば{br}いいわけだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/03/01_3_005:029B",
+   "jp": "はい、{br}そうです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/03/01_3_005:02CD",
+   "jp": "なにしてるですかー！{br}さっさと回収するですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

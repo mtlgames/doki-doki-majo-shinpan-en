@@ -1,0 +1,204 @@
+{
+ "source": "_Data/Script/Chapter05/00/11_2_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/11_2_002:0052",
+   "jp": "（本屋の前の店、{br}　一度も入ったことがないから{br}　何の店か分からないな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_002:00A3",
+   "jp": "（ここからだと中のようすが{br}　見えないな……。{br}　いったい何をやってる店なんだ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_002:00FE",
+   "jp": "中をのぞいてみると看板があった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_002:0123",
+   "jp": "『営業は真夜中から』と書かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_002:014C",
+   "jp": "謎は深まる一方だな……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_002:016D",
+   "jp": "これ以上、見ていてもしかたがない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_002:01C2",
+   "jp": "シモベよ。{br}一つ聞いても良いですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_002:01EF",
+   "jp": "ん？　なんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_002:0208",
+   "jp": "この中が真っ暗な建物は{br}いったいなんなのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_002:023D",
+   "jp": "さぁ、オレも入ったことないから{br}なんの店なのかさっぱりだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_002:0282",
+   "jp": "なんの店なのか気になりますねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_002:02B1",
+   "jp": "もしや、いかがわしい店なのでは！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_002:02DC",
+   "jp": "なんでそういう発想に{br}なるんだお前は！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_002:030F",
+   "jp": "ではでは、ルル様が{br}じきじきに見てきてやるです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_002:0344",
+   "jp": "お、おい！　ルル！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_002:037C",
+   "jp": "ぬおわあぁぁーーー！！！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_002:03A0",
+   "jp": "な、なんだ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_002:0421",
+   "jp": "お、おい！{br}大丈夫かよルル！{br}中で何があったんだ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_002:045A",
+   "jp": "あのような場所が{br}人間界に存在していたとは…。{br}ルル様油断していたのですよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_002:04AD",
+   "jp": "（あの店はいったい何なんだ！？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_002:055B",
+   "jp": "あの店は危険なのです！{br}近づいてはダメなのですよー！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_002:0596",
+   "jp": "中に何があるんだよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter03/01/01_1_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/01/01_1_006:000F",
+   "jp": "キレイな床だ。{br}よく掃除してある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/01_1_006:003A",
+   "jp": "床運動でも始めようぜ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/01_1_006:0055",
+   "jp": "（ってオレ、なに独り言{br}　言ってるんだろう…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/01_1_006:008C",
+   "jp": "（こう床がキレイだと{br}　ちょい悪な感じに{br}　傷つけたくなるよな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/01_1_006:00D7",
+   "jp": "（カマキリがいる…。{br}　どっから入ったんだ…？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,602 @@
+{
+ "source": "_Data/Script/Chapter01/00/13_3_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/13_3_000:0019",
+   "jp": "さてと…夜までヒマだな…。{br}まほは部活だし、{br}ルルはぐっすり眠ってやがる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:006A",
+   "jp": "夜まで待つ",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:0075",
+   "jp": "他のところへ行く",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:008A",
+   "jp": "今のうちにちょっとぶらつくか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:00BA",
+   "jp": "仕方ねぇ、今夜の計画でも立てとくか。{br}あんまりそういうのは{br}得意じゃねぇんだけれどな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:013E",
+   "jp": "今度こそ絶対に認めさせて見せるわ！{br}…そうね、今日は{br}この大魔法陣を描いてやろうかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "？？？",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:019B",
+   "jp": "そうだよな…{br}人にばれずに何かやろうと思ったら{br}夜中しかねぇよな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:01F4",
+   "jp": "！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:0203",
+   "jp": "…マリア。{br}魔女ごっこも程々にしておかないと、{br}また大怪我するぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:0261",
+   "jp": "なるほどー。{br}こうやって人知れずに{br}魔法陣を仕掛けることで",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:02A0",
+   "jp": "ルル様たちを落としいれようと{br}していたわけですかー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:02F0",
+   "jp": "て、天使！？{br}ほ、本当にいたんだ……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:0336",
+   "jp": "天使の存在におどろくとはー、{br}やはりあなたは{br}邪悪な存在だったようですね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:0389",
+   "jp": "ルル。話をややこしくするな！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:03C1",
+   "jp": "バレてしまっては仕方ないわね。{br}でも、そこの天使に{br}この私が止められるかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:0418",
+   "jp": "マリアもやめろって！{br}大体お前はルルのこと{br}見えてもいなかっただろ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:0469",
+   "jp": "う・る・さ・い・わ・ね・っ！{br}いいトコなんだから、西村は黙ってて！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:04B6",
+   "jp": "ええと…天使に魔女、それに契約者…{br}面白い組み合わせだわ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:050C",
+   "jp": "むむむむー。{br}やはり知られていましたですかー、{br}この女、ただ者ではありませんよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:0567",
+   "jp": "お前らは人の話を聞けよっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:05A1",
+   "jp": "二人とも、{br}なんだかすごく盛り上がってますね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:05ED",
+   "jp": "（うん…クライマックスは{br}　やっぱり屋上よね…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:0628",
+   "jp": "場所を変えるわよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:063F",
+   "jp": "私の正体を知りたいなら、{br}屋上までついて来なさい！{br}いいわね？　屋上だからね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:06AD",
+   "jp": "見くびってもらってはこまりますねー。{br}その程度でおじけづく{br}ルル様ではないですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:070E",
+   "jp": "さぁシモベたちよ、{br}屋上に向かうがいいです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:0743",
+   "jp": "待てよルル！{br}まさかお前、本気で{br}信じてるワケじゃないよな？　な？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:0794",
+   "jp": "シモベこそ、いつまでも{br}ちょい悪とか言ってないで{br}もっと現実を直視するがいいですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:07ED",
+   "jp": "この状況が全てを物語っているのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:0816",
+   "jp": "落ち着けよ。いいか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:082F",
+   "jp": "あいつは重度のオカルトマニアで、{br}ただ魔女探しに関わりたくて{br}さわいでるだけだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:0884",
+   "jp": "あの魔法陣も本からのウケウリ。{br}効果なんかないんだよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:08C5",
+   "jp": "では、ルル様たちの{br}正体を知っていることは{br}どう説明するですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:090A",
+   "jp": "それも思い出したんだ。{br}あいつはお前の日記を見てるんだよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:0949",
+   "jp": "前に魔術書を持って行かれたことが{br}あっただろ？　あのマリアだぞ？{br}読まないわけないだろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:09B0",
+   "jp": "それはドアホの推論も{br}いいところですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:09DF",
+   "jp": "あの本はちょっと読んだくらいで{br}理解できるものではないですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:0A22",
+   "jp": "なにせこのルル様でもいまだに{br}よくわからないくらいですからねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:0A67",
+   "jp": "（お前だからわからねぇんだろ…）{br}こいつには言うだけムダだな…{br}仕方ない、マリアの方を説得しよう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:0AE9",
+   "jp": "アクジさんふぁいとです！{br}まほもお手伝いしますから、{br}一緒にがんばりましょうっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:0B5D",
+   "jp": "校内に仕掛けた魔法を完成させるため{br}最後の仕上げにかかっている{br}安倍マリア。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:0BAE",
+   "jp": "今までに見てきたものと{br}同様の文字が{br}コンクリートに描かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:0C06",
+   "jp": "おじけづかずによく来たわね、{br}西村アクジ。{br}褒めてあげるわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:0C4B",
+   "jp": "もう、やめとけって…今なら青少年の{br}主張とかってことでラクガキ犯{br}くらいで済むかもしれないぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:0CC9",
+   "jp": "…マリアさん？{br}あまりラクガキすると{br}先生に怒られちゃいますよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:0D29",
+   "jp": "ああもうっ！{br}ラクガキラクガキってうるさいわね！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:0D60",
+   "jp": "そんなもんじゃないわよっ！{br}そもそも犯人じゃなくて、{br}私は魔女なの。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:0DAF",
+   "jp": "{color2}孤高の大魔女{color1}マリアさまよ！{br}間違えないでよね。もうっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:0DF2",
+   "jp": "なにが魔女だよ。{br}お前はただの委員長で{br}オカルトオタクだろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:0E39",
+   "jp": "なによ、本人が魔女だって{br}言ってるんだから信じなさいよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:0E76",
+   "jp": "ほら、早くしないと{br}魔法陣が完成しちゃうわよ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:0EAB",
+   "jp": "へぇ？　だったらその自慢の{br}魔法陣が完成すると{br}なにが起こるって言うんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:0F00",
+   "jp": "本には、決して一人では試さないで{br}くださいって書いてあったわ。{br}きっと恐ろしいことが起こるのよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:0F80",
+   "jp": "アクジさん、恐ろしいことって{br}一体何なんでしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:0FB9",
+   "jp": "オレはあいつの神経が恐ろしいよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:0FF7",
+   "jp": "魔女とシモベを{br}ここまで恐れさせるとは、{br}なんとも恐ろしい敵ですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:1042",
+   "jp": "さてはあなた、{br}裏切り者のまほさんを始末するために{br}つかわされた魔女ではないですかー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:10B4",
+   "jp": "へ？　あ…うん。そう、その通りよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:10F2",
+   "jp": "やっぱりルル様の読みは{br}間違っていなかったですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:1129",
+   "jp": "まほ…こういう場合つっこみは{br}どっちに入れればいいと思う？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:1183",
+   "jp": "あの…まほにもよくわかりません。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:11BF",
+   "jp": "そうそう、忘れるところだったわ！{br}初めに魔女と{br}戦わなきゃいけないんでしょ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:1216",
+   "jp": "こうなったら、{br}力ずくでも認めさせてみせるわ！{br}さあ…勝負よ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:1270",
+   "jp": "そうですそうです。さぁシモベよ、{br}さっさとこの魔女を倒して{br}じっくりと調べ上げるのですっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:12F8",
+   "jp": "アクジさん！{br}ファイト…なのでしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/13_3_000:1325",
+   "jp": "…わかった、やるよ。{br}やればいいんだろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

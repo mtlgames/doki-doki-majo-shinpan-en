@@ -1,0 +1,188 @@
+{
+ "source": "_Data/Script/Chapter07/05/01_0_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/05/01_0_001:0007",
+   "jp": "入る",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter07/05/01_0_001:000C",
+   "jp": "入らない",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter07/05/01_0_001:0054",
+   "jp": "きゃはっ！　アクジさまぁ、{br}こんなところにぃ、メリィたんを{br}連れ込んでぇなにするんですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/05/01_0_001:00B5",
+   "jp": "別に連れ込んだわけじゃないだろ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/05/01_0_001:00E6",
+   "jp": "じゃあ、{br}ここには何もないみたいだし、{br}ほかを探しに行くぞ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/05/01_0_001:0136",
+   "jp": "ん？　扉が開かない？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/05/01_0_001:0160",
+   "jp": "あわわっ！　きっとぉ{br}トラップですぅ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/05/01_0_001:018D",
+   "jp": "っていうか、{br}殴ったような跡があるんだけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/05/01_0_001:01C8",
+   "jp": "でもこれでぇ、{br}アクジさまとぉふたりっきりですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/05/01_0_001:01FF",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/05/01_0_001:021D",
+   "jp": "誰か助けてくれー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/05/01_0_001:023E",
+   "jp": "アクジさまぁ、{br}メリィたんとイチャイチャするですぅ♪",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/05/01_0_001:0281",
+   "jp": "ピポッドハンマー！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/05/01_0_001:02D0",
+   "jp": "アクジよ、無事でしたか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/05/01_0_001:02ED",
+   "jp": "ルル！　助かった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/05/01_0_001:031F",
+   "jp": "…ちぃ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/05/01_0_001:0343",
+   "jp": "まったく…トラップには{br}気をつけてくださいよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/05/01_0_001:0378",
+   "jp": "お、おう！{br}それよりさっさと出ようぜ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/05/01_0_001:03A9",
+   "jp": "一体どうしたのですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/05/01_0_001:03D2",
+   "jp": "別に入らなくていいか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "source": "_Data/Script/Chapter07/00/05_0_012.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/00/05_0_012:0034",
+   "jp": "ねぇ、西村クンはどう思う？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/05_0_012:0053",
+   "jp": "心配すんなって！{br}いざって時は殴ってでも{br}オレがルルを止めるからさ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/05_0_012:00A6",
+   "jp": "うふふ、頼もしいのね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/05_0_012:00D8",
+   "jp": "そうですよー。{br}シモベが悪事を働こうとしたら{br}ルル様が天罰を下してやるのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/05_0_012:012F",
+   "jp": "逆だろうが！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/05_0_012:0152",
+   "jp": "ったく…。{br}天使ってのはみんなこうなのかよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/05_0_012:018B",
+   "jp": "いえいえ。他の天使ときたら{br}みんな真面目で没個性なので、{br}正直、相手してると疲れるのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/05_0_012:01EE",
+   "jp": "いや…{br}天使のお前がそれを言うか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/05_0_012:021F",
+   "jp": "ルル様は特別ですからねー。{br}なんたって{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/05_0_012:025B",
+   "jp": "おおっと、危ない危ない。{br}口がすべるところでした。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/05_0_012:0298",
+   "jp": "ほれほれ、シモベ…{br}ゆーまさんを探しに行きますよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/05_0_012:02DB",
+   "jp": "おい！　ちょっと待て。{br}何を言いかけたんだ？{br}ルル！　聞いてんのか{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/05_0_012:0339",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/05_0_012:0346",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/05_0_012:0353",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/05_0_012:0360",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

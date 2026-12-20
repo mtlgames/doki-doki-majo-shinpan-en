@@ -1,0 +1,1464 @@
+{
+ "source": "_Data/Script/Trial/2_0.dat",
+ "kind": "trial",
+ "entries": [
+  {
+   "id": "Trial/2_0:0:0013",
+   "jp": "うみゅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:0:0022",
+   "jp": "む？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:0:002D",
+   "jp": "みー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:0:003A",
+   "jp": "みゅ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:1:000F",
+   "jp": "そこは十字ボタンじゃないのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:1:003A",
+   "jp": "むむ、どうしたのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:1:0059",
+   "jp": "どうしたのですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:2:0010",
+   "jp": "れんげどんは魔女なのですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:3:0010",
+   "jp": "おもわず{br}ヒロインがエンカウントなのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:3:0041",
+   "jp": "れ、れんげどんになにするですかー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:3:006A",
+   "jp": "れんげどんはほんとうに{br}魔女なのですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:3:009B",
+   "jp": "れんげどんの攻略法が{br}みつかったのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:4:0010",
+   "jp": "ゲージが溜まってきたのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:4:0037",
+   "jp": "れんげどん、へんなかんじなのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:4:0062",
+   "jp": "だめー！　だめなのですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:4:0085",
+   "jp": "うー反則なのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:5:0012",
+   "jp": "なにかあるのですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:5:002F",
+   "jp": "う、うにー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:5:0042",
+   "jp": "にー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:6:0012",
+   "jp": "にー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:6:001F",
+   "jp": "うにに。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:6:002E",
+   "jp": "にに。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:7:0012",
+   "jp": "み゛ー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:7:0021",
+   "jp": "むにゃむにゃ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:7:0036",
+   "jp": "うみゅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:8:000F",
+   "jp": "れんげどんは{br}ゲーセンにいきたいのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:8:003E",
+   "jp": "まだおわらんとですか？　れんげどんは{br}ゲームをせねばならんのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:8:0089",
+   "jp": "れんげどんはゲームするのに{br}忙しいのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:9:0010",
+   "jp": "そんなのじゃあ{br}隠しキャラは出現せんのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:9:0045",
+   "jp": "れんげどんだって{br}怒るときはあるのですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:9:0078",
+   "jp": "れんげどんもとうとう{br}ほんとに怒るのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:9:00AB",
+   "jp": "あきたーあきたのですー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:10:000F",
+   "jp": "な、なにかあるのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:10:002E",
+   "jp": "なにかあるのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:10:0049",
+   "jp": "うにー。さわられてるのですよ～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:11:000F",
+   "jp": "伝説の剣を手に入れた気分です～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:11:0036",
+   "jp": "ど、どうしてさわってるのですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:11:005F",
+   "jp": "さわって意味があるのですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:12:0010",
+   "jp": "絶妙な操作なのです～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:12:002D",
+   "jp": "そ、そんな技があったとは！？{br}れんげどん知らんかったとです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:12:0070",
+   "jp": "さわれば魔女ってわかるのですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:12:0099",
+   "jp": "むー、もういいのですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:13:0010",
+   "jp": "変な感じなのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:14:0012",
+   "jp": "だめなのですー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:14:0029",
+   "jp": "どこさわってるですかー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:14:0048",
+   "jp": "さわらないでほしいのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:15:000F",
+   "jp": "それじゃあ{br}姫をすくうことはできんのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:15:0042",
+   "jp": "うみゅ！？{br}もうやめてくださいなのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:15:0075",
+   "jp": "うにー！{br}もう怒ったのですよー！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:16:0012",
+   "jp": "うみゅう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:16:0023",
+   "jp": "みゅみゅ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:16:0034",
+   "jp": "みゅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:17:000E",
+   "jp": "そ、そんなとこに{br}攻略法はないのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:17:003D",
+   "jp": "れんげどんは、そんなことには{br}負けないのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:18:0012",
+   "jp": "むー、もういいのですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:18:0033",
+   "jp": "れんげどん、へんなかんじなのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:18:005E",
+   "jp": "ぅ～ちかれたのですよ・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:19:000F",
+   "jp": "うみゅ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:19:001E",
+   "jp": "みゅ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:19:002B",
+   "jp": "みぃ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:20:0010",
+   "jp": "エンディングはとおいのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:20:0037",
+   "jp": "やめてくれないのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:20:0056",
+   "jp": "そろそろ、おしまいに{br}してほしいのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:20:0089",
+   "jp": "いいかげん、あきたのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:21:0010",
+   "jp": "バグだらけなのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:21:002D",
+   "jp": "れんげどんは{br}そろそろ帰りたいのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:21:005A",
+   "jp": "れんげどん、ほんとに{br}帰りたいのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:21:008B",
+   "jp": "あきたーあきたのですー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:22:0012",
+   "jp": "うに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:22:001F",
+   "jp": "みゅ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:22:002C",
+   "jp": "にぃー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:23:000F",
+   "jp": "どこを見とるとですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:23:002C",
+   "jp": "そこになにかあるのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:23:004D",
+   "jp": "どこみてるのですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:24:000F",
+   "jp": "そんなに見ても{br}れんげどんのゲームはあげんとです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:24:0048",
+   "jp": "れんげどんは{br}魔法使いに転職できるのですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:24:007D",
+   "jp": "れんげどん、ちかれたのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:25:0012",
+   "jp": "うにー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:25:0021",
+   "jp": "ほぇ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:25:002E",
+   "jp": "みゅ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:26:000F",
+   "jp": "見たってレアアイテムは{br}ドロップせんとです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:26:0042",
+   "jp": "なにも見つかるわけはないのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:26:006B",
+   "jp": "そこにはなにもないような{br}気がするのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:27:000F",
+   "jp": "見るだけなんて{br}最低のゲーマーなのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:27:003E",
+   "jp": "見ているだけで{br}おもしろいのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:27:0069",
+   "jp": "・・・。{br}それは、おもしろいのですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:28:000F",
+   "jp": "そこに魔女の証があるのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:28:0034",
+   "jp": "なにか見つけたのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:28:0053",
+   "jp": "もういいのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:29:000F",
+   "jp": "れんげどんは{br}ほんとに魔女なのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:29:003C",
+   "jp": "ほんとに、れんげどんは{br}なにも知らないのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:29:0075",
+   "jp": "なにも知らないのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:30:000F",
+   "jp": "魔法とか使えそうな{br}気がしてきたとです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:30:003E",
+   "jp": "れんげどんは{br}魔法が使えるようになるのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:30:0073",
+   "jp": "うみゅ！！　びっくりしたのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:31:000F",
+   "jp": "そんなとこに{br}宿屋なんてないのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:31:003E",
+   "jp": "うみゅ？　どうかしたのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:31:0063",
+   "jp": "どうしたのですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:32:000F",
+   "jp": "むー。それではラスボスには{br}とうてい、かなわんとです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:32:004C",
+   "jp": "むー。ザコ敵以下なのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:32:006F",
+   "jp": "み゛ー。やめてくれなのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:33:000F",
+   "jp": "ゲームオーバーまでの{br}カウントダウン開始なのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:33:0048",
+   "jp": "れんげどんはちかれたのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:33:006F",
+   "jp": "れんげどんはもう限界なのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:34:0012",
+   "jp": "風がきたとですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:34:002B",
+   "jp": "みゅ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:34:003A",
+   "jp": "うに！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:35:000F",
+   "jp": "れんげどんは{br}そこが弱いのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:35:003A",
+   "jp": "びっくりしたのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:35:0059",
+   "jp": "そこはやめてほしいのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:36:000F",
+   "jp": "くすぐったいのですが{br}れんげどんには心地いいのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:36:004C",
+   "jp": "なんかくすぐったいのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:36:0071",
+   "jp": "くすぐったいのですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:37:0012",
+   "jp": "みゅ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:37:0021",
+   "jp": "みぃ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:37:002E",
+   "jp": "みゅー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:38:000F",
+   "jp": "ブレス攻撃はやめてくれなのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:38:0038",
+   "jp": "息があらいのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:38:0053",
+   "jp": "息はやめてくれなのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:39:000F",
+   "jp": "れんげどんは{br}ブレス攻撃の耐性がないのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:39:0044",
+   "jp": "もうやめてくれなのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:39:0067",
+   "jp": "ブレスの耐性がないのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:40:000F",
+   "jp": "勇者のマネなのですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:40:002E",
+   "jp": "どうかしたのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:40:0049",
+   "jp": "むー。なんですかにー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:41:0012",
+   "jp": "うみゅ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:41:0021",
+   "jp": "うにー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:41:0030",
+   "jp": "うにに。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:42:0012",
+   "jp": "うみゅー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:42:0023",
+   "jp": "うににー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:42:0034",
+   "jp": "みゅ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:43:000F",
+   "jp": "どうしてにやにやしてるのですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:43:0038",
+   "jp": "どうしたのですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:43:0053",
+   "jp": "にやにやしてるのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:44:000F",
+   "jp": "ラスボスのマネなのですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:44:0032",
+   "jp": "なにかのマネですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:44:004F",
+   "jp": "なんか怖いのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:45:000F",
+   "jp": "れんげどんの顔に{br}なにかついとるのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:45:0040",
+   "jp": "れんげどんの顔に{br}なにか問題あるのですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:45:0073",
+   "jp": "れんげどんの顔に{br}なにか秘密があるのですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:46:000F",
+   "jp": "見つめないでほしいのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:46:0034",
+   "jp": "どうして見つめるんですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:46:0057",
+   "jp": "すごく見られてるのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:47:000F",
+   "jp": "れんげどんの服に{br}コマンド表はないのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:47:0042",
+   "jp": "れんげどんの服は{br}そんなにめずらしいのですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:47:0079",
+   "jp": "これはお気に入りの服なのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:48:000F",
+   "jp": "残機数ゼロなのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:48:002C",
+   "jp": "ゲームオーバーなのですよ・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:48:0053",
+   "jp": "むーーーー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:49:000F",
+   "jp": "エンディングも近いのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:49:0034",
+   "jp": "ゲームクリアーなのですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:49:0057",
+   "jp": "ゲージが溜まってきたのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:50:0014",
+   "jp": "うみゅーー！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:50:0029",
+   "jp": "うみゅーー！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:51:0014",
+   "jp": "うみゅ！{br}ど、どこをさわっているのですかー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:51:0047",
+   "jp": "うみゅーー！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:52:0014",
+   "jp": "な、なにをしてるかに！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:52:0033",
+   "jp": "やめてくれなのですー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:53:0014",
+   "jp": "あきたのですー。{br}れんげどんはもう帰るのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:54:0014",
+   "jp": "みゅ！？　こ、この印は…！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:55:000B",
+   "jp": "（これが魔女の印・・か？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/2_0:56:000B",
+   "jp": "（息を吹きかけてる場合じゃないぞ。{br}　さっさとタッチしようぜ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

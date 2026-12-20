@@ -1,0 +1,141 @@
+{
+ "source": "_Data/Script/Chapter01/01/01_3_009.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/01/01_3_009:0034",
+   "jp": "でかい面だ。{br}かなり異彩を放っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_009:0063",
+   "jp": "でかい面だ。{br}口に注意しよう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_009:008A",
+   "jp": "シモベよ、{br}ルル様が大変なことに{br}なってしまったですよ～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_009:00C9",
+   "jp": "どうした…{br}ってお前何やってんだよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_009:00FF",
+   "jp": "ルル様はこの面に食べられて{br}しまったのですよ～。{br}シモベ、早く助けるのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_009:0154",
+   "jp": "……一人でやっててくれ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_009:0177",
+   "jp": "なっ？{br}それでは、困るのですよ！{br}せっかくのルル様のシナリオが…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_009:01BE",
+   "jp": "なんだよシナリオって…。{br}お前何しようとしてたんだよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_009:01FD",
+   "jp": "ふんっ！愚民ごときに{br}ルル様の崇高な……",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_009:024F",
+   "jp": "{speed6}…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_009:02D2",
+   "jp": "抜けなくなったですよ～！{br}びええええ～！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_009:02FF",
+   "jp": "アホかお前は！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_009:0350",
+   "jp": "{speed6}………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_009:0367",
+   "jp": "！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_009:0392",
+   "jp": "この面には二度と{br}近づかんのですよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter04/00/02_3_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/02_3_004:0018",
+   "jp": "本棚にＵＭＡの情報が{br}あるかもしれない。{br}調べてみよう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_004:009B",
+   "jp": "カーペットのような素材で{br}出来ている床だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_004:00D2",
+   "jp": "教室の床と違って{br}少し高級感が漂っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_004:0101",
+   "jp": "（でも、掃除とか大変そうだよな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_004:012E",
+   "jp": "掃除に手間が掛かる床だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_004:0153",
+   "jp": "この床に寝転んでみたいぜ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_004:01CC",
+   "jp": "床にはおかしなところは{br}ないですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_004:0216",
+   "jp": "なんでここの床は{br}カーペットが敷いてあるですかねー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_004:026E",
+   "jp": "ルル様は地に足を{br}つけたことがないのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_004:02C0",
+   "jp": "あんまりキレイな床じゃないですねぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

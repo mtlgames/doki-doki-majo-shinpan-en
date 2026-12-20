@@ -1,0 +1,179 @@
+{
+ "source": "_Data/Script/Chapter04/17/01_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/17/01_2_000:0014",
+   "jp": "さて…ルルのヤツに{br}枝豆でも買ってってやるかな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/17/01_2_000:0051",
+   "jp": "まほの声！？",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter04/17/01_2_000:005E",
+   "jp": "気のせいか？",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter04/17/01_2_000:007A",
+   "jp": "い、今のはまほの声！？{br}まほっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/17/01_2_000:00BB",
+   "jp": "まほ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/17/01_2_000:00D5",
+   "jp": "あ、アクジさんっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/17/01_2_000:00F0",
+   "jp": "まほ、どうした！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/17/01_2_000:0107",
+   "jp": "い、いま変な人が…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/17/01_2_000:0120",
+   "jp": "変質者か！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/17/01_2_000:0137",
+   "jp": "だ、だと思います…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/17/01_2_000:0150",
+   "jp": "大丈夫か、まほ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/17/01_2_000:016F",
+   "jp": "はいっ！{br}まほは大丈夫なのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/17/01_2_000:0194",
+   "jp": "よかった…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/17/01_2_000:01A5",
+   "jp": "アクジさん…かけつけてくれて、{br}ありがとうございます！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/17/01_2_000:01E0",
+   "jp": "いや…オレはただ心配になってだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/17/01_2_000:020F",
+   "jp": "なんだか王子様みたいでした！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/17/01_2_000:0230",
+   "jp": "そ、そうか。{br}じゃあ、まほ、帰ろうぜ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/17/01_2_000:0265",
+   "jp": "はいっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/17/01_2_000:0279",
+   "jp": "気のせいか？{br}早く買って帰らないと{br}ルルがうるせぇからな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

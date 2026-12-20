@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter01/03/02_1_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/03/02_1_000:001E",
+   "jp": "お、イブ先生だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/03/02_1_000:0044",
+   "jp": "おぉ！？{br}パツキン美女です！！{br}アクジ！　行くのです！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/03/02_1_000:008B",
+   "jp": "え！　おい！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/03/02_1_000:00AF",
+   "jp": "あら、西村クン。{br}先生に何か用かしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/03/02_1_000:00DA",
+   "jp": "あ、いや。{br}イブ先生がこんなところにいるなんて{br}珍しいなーって思ってさ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/03/02_1_000:012D",
+   "jp": "ふふ。そうね。{br}こうして歩き回っていると{br}仕事してないと思われちゃうわね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/03/02_1_000:017C",
+   "jp": "そ、そんなつもりで言ったんじゃ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/03/02_1_000:01A9",
+   "jp": "ふふ…大丈夫よ？{br}先生にはわかってるわ。{br}じゃあね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/03/02_1_000:01F0",
+   "jp": "ど、どういうことだ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/03/02_1_000:0218",
+   "jp": "いやー秘密の香りがしますねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

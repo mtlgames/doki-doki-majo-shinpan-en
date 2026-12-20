@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter04/00/14_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/14_2_000:0024",
+   "jp": "ゆーまのやつが気になって、{br}見に来たのはいいんだけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_000:0070",
+   "jp": "例のキュッ！　ボンッ！{br}の金髪美女はおりませんなぁー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_000:00AF",
+   "jp": "オヤジ天使め…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_000:00CE",
+   "jp": "う、う…ん{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_000:00E1",
+   "jp": "まったく！　患者を放ったらかしなんて{br}いい加減な先生だな。{br}…やっぱりヤブじゃねーのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_000:014B",
+   "jp": "それにしてもヒドイ汗ですねぇ…{br}パジャマがくっついて{br}スケスケですよぉ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_000:019A",
+   "jp": "…………。先生も戻って来そうにねーし{br}とにかく汗だけでも拭いてやらねーと{br}マズイか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_000:023F",
+   "jp": "結構汗かいてんな…。{br}早く拭いてやんねぇと。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

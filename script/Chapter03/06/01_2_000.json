@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter03/06/01_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/06/01_2_000:0019",
+   "jp": "ここは調べなくてもいいだろ。{br}どうせ誰かのいたずらだって。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_000:0065",
+   "jp": "なに言ってんのよ！{br}見たことないような字だけど、{br}ちゃんと文章っぽくなってたのよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_000:00C2",
+   "jp": "これはきっと宇宙からの{br}メッセージに違いないわね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_000:00FD",
+   "jp": "ああ、そうだな。{br}じゃあそういうことで、次に行くぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_000:0140",
+   "jp": "ちょっと待ってよ！{br}さっきからおかしくない？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_000:0177",
+   "jp": "消極的っていうか、{br}テキトーっていうか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_000:01AA",
+   "jp": "ん？　なんか変か？{br}いつも通りだぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_000:01D9",
+   "jp": "そ、そう？{br}まぁいいわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_000:01F6",
+   "jp": "（まさかこれに心当たりが{br}　あるとは言えない…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

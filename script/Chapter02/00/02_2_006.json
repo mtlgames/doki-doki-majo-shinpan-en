@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter02/00/02_2_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/00/02_2_006:000D",
+   "jp": "はめ込み式の窓がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/02_2_006:002C",
+   "jp": "窓にはくもの巣がかかっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

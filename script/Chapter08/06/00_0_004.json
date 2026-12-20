@@ -1,0 +1,654 @@
+{
+ "source": "_Data/Script/Chapter08/06/00_0_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter08/06/00_0_004:0005",
+   "jp": "そうだ、あやめだ。{br}オレが強引に誘ったんだっけ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:005F",
+   "jp": "クリスマスだと？　うちは神社だぞ。{br}そんなものに縁はない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:009E",
+   "jp": "いいじゃねぇか。{br}年に１回なんだし、楽しまなきゃな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:00E1",
+   "jp": "そ、そうか…。{br}でも、その日はバイトがあるんだ…。{br}それまでなら…構わない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0132",
+   "jp": "わかった。{br}じゃあ、時間まで遊ぼうぜ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0180",
+   "jp": "あやめ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:01A7",
+   "jp": "キミか。{br}今日はどこに行くんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:01CC",
+   "jp": "そうだな…。{br}喫茶店でもいくか。{br}ちゃんとついてこいよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0209",
+   "jp": "わかった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:024B",
+   "jp": "あやめ、好きなもの頼んでいいぞ？{br}今日はオレのおごりだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:028C",
+   "jp": "おごられる理由はないぞ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:02A9",
+   "jp": "今日はクリスマス。{br}それが理由だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:02D6",
+   "jp": "理解不能だな。だが…{br}その言葉に甘えさせてもらおう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:030F",
+   "jp": "あやめは何を頼むんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0330",
+   "jp": "そうだな…。{br}このクリスマスティーセットにする。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0365",
+   "jp": "すいませーん！{br}このセット２つお願いします！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:03A0",
+   "jp": "ふむ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:03C5",
+   "jp": "どうだ？　うまいか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:03E4",
+   "jp": "ああ、悪くない。{br}うちの店といい勝負だな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0413",
+   "jp": "そうか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0426",
+   "jp": "ところでクリスマスとは{br}何をする祭りなんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0457",
+   "jp": "そうだな…。ツリーを飾ったり{br}おいしいものを食べたり、{br}プレゼントを交換しあったりとかかな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:04B8",
+   "jp": "…なるほど。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:04C9",
+   "jp": "お前って、本当にクリスマスのこと{br}知らないんだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0506",
+   "jp": "悪いか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0513",
+   "jp": "悪くねぇよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:052A",
+   "jp": "さて…あたしはもう行くぞ。{br}これからバイトだからな。{br}なかなか楽しかった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:057D",
+   "jp": "ああ、ありがとな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:059E",
+   "jp": "…しまった！{br}あやめにプレゼント渡してねぇ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:05CF",
+   "jp": "どうすっかな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:05E4",
+   "jp": "………………………………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0603",
+   "jp": "追いかけるか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:063D",
+   "jp": "おかえりなさいませ{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:065E",
+   "jp": "おう、ただいま！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0679",
+   "jp": "な！？　なんでキミがここに！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:06A0",
+   "jp": "ん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:06B3",
+   "jp": "…おかえりなさいませ、ご主人さま。{br}お席へご案内いたします。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:06F8",
+   "jp": "おう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0709",
+   "jp": "どうしてキミがここにいる？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:072C",
+   "jp": "ああ、お前にこれを渡そうと思ってな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0755",
+   "jp": "もらう理由などないぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0770",
+   "jp": "クリスマスプレゼントだっての。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0793",
+   "jp": "そうか…。{br}ただ今は仕事中だ。{br}終わってからにしろ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:07D0",
+   "jp": "おう、待ってるぜ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0816",
+   "jp": "待たせたな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0827",
+   "jp": "大丈夫だ。ほら、プレゼント。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:084E",
+   "jp": "あ、ありがとう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0863",
+   "jp": "開けてみろよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0876",
+   "jp": "あ、ああ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0888",
+   "jp": "ゴソゴソ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0899",
+   "jp": "これは…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:08A8",
+   "jp": "あやめにピッタリだと思ってな。{br}どうだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:08D5",
+   "jp": "よ、よく…{br}あたしが欲しいものがわかったな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:090A",
+   "jp": "ん？　ああ、前にそれをあやめが{br}ジーっとみてる姿を見てな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0951",
+   "jp": "キ、キミはストーカーかっ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0976",
+   "jp": "違うっての！{br}どうだ？　可愛いだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:09A9",
+   "jp": "あ、ああ…可愛い…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:09C2",
+   "jp": "気に入ってもらえたみたいでよかった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:09F1",
+   "jp": "そうだ、あたしもプレゼントを{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0A18",
+   "jp": "いや、オレはクリスマスに{br}お前のメイド姿を見られただけで{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0A62",
+   "jp": "痛ってぇ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0A77",
+   "jp": "キミが変なことを言うからだ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0A98",
+   "jp": "じ、事実だろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0AAB",
+   "jp": "それ以上言うと…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0AC2",
+   "jp": "わ、わかったって。{br}オレはお前と今日１日{br}過ごせたからそれで満足だぜ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0B13",
+   "jp": "だが…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0B20",
+   "jp": "いいんだよ。{br}ホントに、今日はいい１日だったしな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0B5D",
+   "jp": "わ、わかった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0B70",
+   "jp": "ら、来年は…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0B83",
+   "jp": "来年？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0B94",
+   "jp": "来年は…準備しておく。{br}だから、首を洗って待っていろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/06/00_0_004:0BD3",
+   "jp": "お、おう！　期待してるぜ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

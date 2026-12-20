@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter05/29/01_3_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/29/01_3_004:000D",
+   "jp": "暗幕カーテンに包まって{br}幸せそうな顔をしているヤツがいた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/29/01_3_004:004C",
+   "jp": "あいつ、どこかで見覚えが{br}あるようなないような…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/29/01_3_004:0087",
+   "jp": "暗幕カーテンは光を通さない{br}ように黒い厚地で出来ている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/29/01_3_004:00C4",
+   "jp": "真夏になったらあのカーテンは{br}炎のマントと化すだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

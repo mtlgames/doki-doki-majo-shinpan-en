@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter05/00/06_1_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/06_1_004:0016",
+   "jp": "ここには食べかけが置いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_004:004A",
+   "jp": "おお！{br}そ、それは枝豆ことフェーブ豆！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_004:0075",
+   "jp": "アクジ！　シモベ！{br}これは食しても良いのですか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_004:00B6",
+   "jp": "人様の食べ残しをいただくのは{br}あまり良くな{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_004:00F8",
+   "jp": "モグモグ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_004:010A",
+   "jp": "聞けよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_004:0134",
+   "jp": "モグモグ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_004:0143",
+   "jp": "（まだ食ってる……）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

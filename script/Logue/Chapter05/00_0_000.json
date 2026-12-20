@@ -1,0 +1,402 @@
+{
+ "source": "_Data/Script/Logue/Chapter05/00_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Logue/Chapter05/00_0_000:0031",
+   "jp": "はいはい、{br}どうやら皆さん集まったようですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:007D",
+   "jp": "集まるのはいいけど、{br}どうして理科室なのよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:00AE",
+   "jp": "ここはオカ研の部室だって、{br}言いたいわけか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:00DF",
+   "jp": "やってることは似たようなもんだし、{br}別にいいだろ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:012D",
+   "jp": "それに、アクジさんたちの教室だと{br}目立ちすぎて…{br}他に集まる場所もないんです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:019B",
+   "jp": "…確かにこの面子では仕方なかろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:01D9",
+   "jp": "それで西村さん。{br}ボクたちに一体なんの用なんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:0229",
+   "jp": "今回集まってもらったのは{br}アイディア集めのためなのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:0281",
+   "jp": "アイディア…{br}魔女探しのアイディアですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:02B0",
+   "jp": "まあ、そんなとこだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:02E4",
+   "jp": "ここしばらく、{br}魔女の情報がありませんですからねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:0334",
+   "jp": "なるほど、情報ね？{br}魔女じゃなければ色々あるわよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:036B",
+   "jp": "魔女だって言ってるだろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:039F",
+   "jp": "うむむ…仕方ないです。{br}ダメもとで聞いてみますか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:03EF",
+   "jp": "れんげさん！{br}魔女の情報を知りませんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:0437",
+   "jp": "うに？{br}魔女は妖怪ではないので{br}ゲームに出ないのですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:0474",
+   "jp": "それよりれんげどんは、{br}わにゅうどうの{br}写真を撮りたいのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:04B9",
+   "jp": "れんげ。お前、いたのか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:04EF",
+   "jp": "まぁ、これはある意味ゲーオタらしい、{br}期待通りの答えですね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:0547",
+   "jp": "そういえば…{br}例の指令書とやらはないのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:058D",
+   "jp": "あるにはあるですが…ごにょごにょ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:05B4",
+   "jp": "あるならよこせよ！{br}なになに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:05F4",
+   "jp": "ちょっと悪ぶっているあなた、{br}南西の方角に注意。{br}ラッキーカラーは黄色{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:0643",
+   "jp": "あの…それはもう、{br}情報ですらないです…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:0672",
+   "jp": "なにをどうすれば{br}指令書が占いの紙に{br}変わるんだよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:06CA",
+   "jp": "結局、手がかりは何もないってことね！{br}…あれ？{br}ゆーまちん、どうしたの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:0732",
+   "jp": "関係あるかわかりませんが、{br}ちょっと気になる人がいるんです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:078E",
+   "jp": "おお！？{br}ゆーまさんも、{br}ついに色気づきましたですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:07E0",
+   "jp": "違いますっ！{br}隣のクラスの娘なんですが…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:0826",
+   "jp": "綿引メリー。{br}ボクは彼女があやしいと思うんです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:0872",
+   "jp": "それには同感ですが、{br}あそこまで目立つ魔女というのも{br}いないと思うですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:08D8",
+   "jp": "まぁ、いいところ{br}ただの変態でしょう。{br}間違いないです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:092C",
+   "jp": "そうね。あのきぐるみが{br}ヘンタイだっていうのは同感ね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:0982",
+   "jp": "…そ、そうなのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:09B4",
+   "jp": "ゆーまさんがそう思ったのは、{br}やっぱり、その…{br}見た目があやしいからですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:0A20",
+   "jp": "そうですね。{br}あんな格好で学校に来るなんて、{br}やっぱり変だと思います。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:0A6B",
+   "jp": "ははは！{br}ゆーま、お前は面白いヤツだな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:0AAF",
+   "jp": "…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:0ACF",
+   "jp": "役に立たない情報ばかりで{br}結局することがなにも{br}なくなってしまいましたね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:0B20",
+   "jp": "天使界の情報が{br}一番アレなんだけれどな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:0B4F",
+   "jp": "別にそれでいいだろ？{br}新しい情報が来るまでなにもしない！{br}決まりだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:0BB1",
+   "jp": "一理あるかもしれませんねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:0BED",
+   "jp": "焦りすぎて、{br}また偽魔女をつかまされるのは、{br}もうこりごりなのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter05/00_0_000:0C38",
+   "jp": "なら決まりだ。{br}魔女探しは、ちょっと早い{br}夏休みってわけだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

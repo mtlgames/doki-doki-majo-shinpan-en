@@ -1,0 +1,168 @@
+{
+ "source": "_Data/Script/Chapter00/09/03_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/09/03_0_000:002A",
+   "jp": "西村！　この前の野球部の件だけど{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/03_0_000:0053",
+   "jp": "ん？　ああ、どうした？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/03_0_000:0074",
+   "jp": "不思議なことが起こったのよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/03_0_000:0095",
+   "jp": "…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/03_0_000:00A4",
+   "jp": "なんと！{br}１日でラクガキがキレイさっぱり{br}消えちゃったのよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/03_0_000:00E7",
+   "jp": "へぇ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/03_0_000:00FE",
+   "jp": "これはきっと、宇宙人からの{br}交信だったに違いないわ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/03_0_000:0139",
+   "jp": "…違うと思うけれどな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/03_0_000:015C",
+   "jp": "早速調べなくっちゃ！{br}じゃあ、私は忙しいから行くわよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/03_0_000:01A7",
+   "jp": "ルル、お前ちゃんと消してきたんだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/03_0_000:01DD",
+   "jp": "ふふん。ルル様の手にかかれば{br}こんなもの朝飯前なのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/03_0_000:021A",
+   "jp": "へぇ。{br}やるときには意外とやるもんだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/03_0_000:0251",
+   "jp": "もっと褒め称えるがいい、愚民よ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/03_0_000:0276",
+   "jp": "はいはい。あーすごいすごい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/03_0_000:029D",
+   "jp": "気持ちがこもってないのです。{br}もう１度言うがいいです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/03_0_000:02D8",
+   "jp": "あー凄い凄い。{br}ルルさんは凄いですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/03_0_000:030F",
+   "jp": "それでこそ我がシモベなのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/03_0_000:0332",
+   "jp": "（こいつを調子に乗らせちゃダメだな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

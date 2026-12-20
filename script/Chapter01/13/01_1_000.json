@@ -1,0 +1,314 @@
+{
+ "source": "_Data/Script/Chapter01/13/01_1_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/13/01_1_000:001F",
+   "jp": "ん？　何だこれ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/13/01_1_000:0043",
+   "jp": "貸してみるのです！{br}ふむふむ…これは…！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/13/01_1_000:0072",
+   "jp": "なんだ？　何かわかったのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/13/01_1_000:0099",
+   "jp": "決闘ですね！！{br}熱い男の魂がこもった拳をぶつけ合い、{br}真の友情を語る！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/13/01_1_000:00EA",
+   "jp": "なんとも素晴らしい。{br}間違いありません！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/13/01_1_000:011B",
+   "jp": "おい！　明らかに違うだろ。{br}大体、この文字…女子じゃねぇのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/13/01_1_000:018F",
+   "jp": "あ、アクジさん！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/13/01_1_000:01A4",
+   "jp": "あ、これってまほが書いたのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/13/01_1_000:01D1",
+   "jp": "はいっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/13/01_1_000:01DE",
+   "jp": "名前くらい書こうぜ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/13/01_1_000:01FD",
+   "jp": "えっ！？{br}書いてませんでした？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/13/01_1_000:0220",
+   "jp": "ああ、なかったぜ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/13/01_1_000:0241",
+   "jp": "えへへ、やっちゃいました。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/13/01_1_000:0260",
+   "jp": "まぁ、誰でも間違うことはあるしな。{br}ところで、こんなところに呼び出して、{br}何をするんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/13/01_1_000:02C3",
+   "jp": "チアの新しい技を覚えたんです！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/13/01_1_000:02E8",
+   "jp": "へぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/13/01_1_000:02F3",
+   "jp": "それで、一番最初にアクジさんに{br}見てもらいたいなって…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/13/01_1_000:0332",
+   "jp": "ああ、ぜひ見たいな！",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter01/13/01_1_000:0347",
+   "jp": "手短に頼むぜ？",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter01/13/01_1_000:035A",
+   "jp": "ああ、ぜひ見たいな！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/13/01_1_000:0379",
+   "jp": "行きますね！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/13/01_1_000:03A7",
+   "jp": "ほう…。{br}これはなかなか…良いパンチラで…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/13/01_1_000:03DC",
+   "jp": "おい！{br}見るところが違うだろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/13/01_1_000:041A",
+   "jp": "アクジさん！{br}どうでしたか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/13/01_1_000:043D",
+   "jp": "へぇ、さすがだな。{br}こんだけすごけりゃ{br}ファンが付くのも納得するわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/13/01_1_000:0486",
+   "jp": "また新しいのができたら見せてくれよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/13/01_1_000:04B3",
+   "jp": "はいっ！{br}ありがとうございますっ！{br}じゃあ、部活に戻りますね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/13/01_1_000:04F6",
+   "jp": "おう、頑張れよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/13/01_1_000:051C",
+   "jp": "手短に頼むぜ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/13/01_1_000:0535",
+   "jp": "…わかりました。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/13/01_1_000:0554",
+   "jp": "あ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/13/01_1_000:055F",
+   "jp": "………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/13/01_1_000:0576",
+   "jp": "失敗しちゃいました…。{br}もっと練習してからにします…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/13/01_1_000:05BB",
+   "jp": "プレッシャーかけちゃったかな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

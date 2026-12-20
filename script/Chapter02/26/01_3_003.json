@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter02/26/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/26/01_3_003:000E",
+   "jp": "キレイにされた窓がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/26/01_3_003:002F",
+   "jp": "そういえば、{br}ここって２階だったんだよな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/26/01_3_003:0071",
+   "jp": "ああ、窓がひんやりして{br}気持ちがいいのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/26/01_3_003:00A2",
+   "jp": "汚いから顔をつけるな……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter04/00/09_2_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/09_2_003:0034",
+   "jp": "駐車場の壁がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_003:004B",
+   "jp": "高さは３メートルぐらいだろうか。{br}登れそうにはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_003:008C",
+   "jp": "壁の向こうにはビル群がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_003:00B3",
+   "jp": "壁にはボールのあとが残っている。{br}誰かがここで遊んでいたのだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_003:0100",
+   "jp": "（さすがに{br}　この壁を越えるのはムリだな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

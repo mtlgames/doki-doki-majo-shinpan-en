@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter04/28/01_3_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/28/01_3_006:000E",
+   "jp": "バスゲットゴールだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_006:0027",
+   "jp": "（今は閉まってるみたいだな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_006:004C",
+   "jp": "すごいダンクシュートを、{br}響かせるバスケットゴールだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_006:0087",
+   "jp": "（もっともそれは{br}　デキるヤツの話だけれど）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_006:00BC",
+   "jp": "ぶら下がり健康器だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_006:00D5",
+   "jp": "違う、{br}バスケットゴールの皮を被った、{br}ぶら下がり健康器だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

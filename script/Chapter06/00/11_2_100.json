@@ -1,0 +1,816 @@
+{
+ "source": "_Data/Script/Chapter06/00/11_2_100.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/00/11_2_100:0021",
+   "jp": "どうしたの？{br}みんな揃って保健室になにか用かしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:0058",
+   "jp": "いや。どう考えても…ここが{br}保健室ってのは無理があるだろ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:00A3",
+   "jp": "あら？　それじゃ…{br}不思議な地下室になにか用かしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:00F3",
+   "jp": "そうなのです。あーたん！{br}れんげどんたちはいったい{br}なんのようなのですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:0144",
+   "jp": "お前は、目的も知らないで{br}来てるのかよっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:018C",
+   "jp": "落ち着いてください。{br}れんげさんには{br}まほが説明しておきますから！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:01EA",
+   "jp": "用があるのは保健室でも{br}地下室でもありません…。{br}聖夜先生あなたです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:0250",
+   "jp": "うふふふ。{br}望月クンは怪我をしてるのに、{br}保健室よりも先生に興味があるのね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:02B8",
+   "jp": "あ…いえ、{br}そういう話じゃ…なくて…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:02FA",
+   "jp": "ふん…。では、単刀直入に聞こう。{br}西村の記憶を封印したのは{br}聖夜先生なのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:0362",
+   "jp": "同時に、そんなことが出来るってことは{br}先生は魔女なのかどうか？{br}っていう質問でもあるわ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:03D6",
+   "jp": "知りませんって言ったら、{br}どうなるのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:041E",
+   "jp": "ダメですぅ。アクジさまをぉ{br}最後に呼び出したのはぁ先生だからぁ…",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:0469",
+   "jp": "なにかぁ関係があるのは{br}間違いないんですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:04B1",
+   "jp": "そうかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:04DD",
+   "jp": "…この年増がッ！{br}…グダグダ言ってねぇで{br}ホントのこと吐けや…コラ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:053F",
+   "jp": "あらあら。怖いうさぎさんね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:0566",
+   "jp": "でも西村クンに何かがあったのは、{br}先生と会った後かも知れないでしょう？{br}それじゃあ、証拠にはならないわね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:05EC",
+   "jp": "あうぁぅ…えぐえぐっ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:061E",
+   "jp": "私にそんな言い訳は通じないわ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:064B",
+   "jp": "こんなステ{icon1}{icon2}ううん、怪しげな{br}地下室を持っている時点で、{br}魔女に違いないもの！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:06B7",
+   "jp": "あら、それじゃ理事長さんが{br}魔女になってしまうわね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:0707",
+   "jp": "えっ、え！？　あ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:0737",
+   "jp": "この学園は先生の持ち物じゃないわ。{br}それにこの地下室は、{br}先生の赴任前からあったものよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:07AF",
+   "jp": "…手ごわいな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:07D9",
+   "jp": "先生を魔女とか犯人扱いするには、{br}証拠が足りないみたいね。{br}さっ、どうするの西村クン？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:0834",
+   "jp": "先生が色々話してくれたおかげかな…{br}思い出して来たよ。証拠ってヤツもね。{br}そう、証拠ならある！　オレの記憶だ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:08B1",
+   "jp": "{color2}アクジの記憶{color1}を手に入れた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:08E5",
+   "jp": "西村クン。あの日のコト、{br}全部思い出しちゃったのね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:0924",
+   "jp": "…先生、恥ずかしいわ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:0958",
+   "jp": "…キ、キミは何をしていたんだ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:097D",
+   "jp": "何もしてねえよ！{br}先生も誤解を招くような言い方は{br}やめてくれ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:09D7",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:09E6",
+   "jp": "わかった。説明するよ！{br}恥ずかしい話だけど、魔女の情報とかを{br}エサに誘い込まれたってわけだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:0A5E",
+   "jp": "ぶっちゃけ{br}色香に迷ったということですね！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:0A8F",
+   "jp": "どうして、そうなるんだよっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:0ACB",
+   "jp": "うふふふ。西村クンったら。{br}お世辞でも嬉しいわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:0B00",
+   "jp": "と、とにかく…だ。証拠がある以上、{br}魔女の印も大人しく{br}調べさせてもらうぜ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:0B6C",
+   "jp": "じゅるじゅる…その魅惑のボデーを{br}大調査するですよー！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:0BC0",
+   "jp": "それは、ダ・メ・よ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:0BF0",
+   "jp": "往生際の悪い女ですねー。{br}証拠が揃った今、{br}断われるなんて思っているのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:0C5A",
+   "jp": "だって証拠と言っても、{br}西村クンの記憶でしょう？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:0C95",
+   "jp": "それだけで決め付けてしまって{br}いいのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:0CDD",
+   "jp": "この場合、被害者はアクジよ！{br}当然の権利だわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:0D27",
+   "jp": "そうですぅ！！{br}えっらそうにぃ、{br}年増はだまってろですぅ！！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:0D81",
+   "jp": "それじゃあなたたちは、{br}西村クンが言うことは{br}全部正しいっていうのね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:0DE3",
+   "jp": "そ、そこまでは、言いませんけど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:0E21",
+   "jp": "…う…む…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:0E49",
+   "jp": "それに状況だけで決め付けてしまって、{br}いいのかしら？{br}それじゃあ魔女裁判よ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:0EB5",
+   "jp": "うう…えぐえぐっ。{br}なにも言い返せないですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:0EFF",
+   "jp": "まずいですよー。{br}アクジは信用ゼロだったのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:0F36",
+   "jp": "…くそっ！{br}このままじゃ言い負かされちまう！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:0F71",
+   "jp": "だからいつも言ってるじゃないですか、{br}日頃の行いが大切だと！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:0FB8",
+   "jp": "１日３度の礼拝は{br}きちんとするべきなんですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:0FED",
+   "jp": "その話はいいんだよっ！！{br}それより、なにか証明する{br}いい方法はないのか…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:1053",
+   "jp": "ほら、西村クンも考え直しなさい？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:1093",
+   "jp": "アクジさん！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:10A4",
+   "jp": "まほ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:10B9",
+   "jp": "アクジさん。ふぁいとです！{br}まほは、なにがあっても、{br}アクジさんを信じてます！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:1125",
+   "jp": "あら？{br}でも、根拠がなければ意味がないのよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:116D",
+   "jp": "アクジさんは、人を傷つけるような{br}ウソは言わない人です。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:11AA",
+   "jp": "それは、ずっと一緒にいたまほが{br}一番よくわかってるんです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:1200",
+   "jp": "…ル、ルル様にはわかりませんでした。{br}がくっ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:1233",
+   "jp": "別にお前に期待はしてねえよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:126D",
+   "jp": "うに？{br}れんげどんも知ってるのですよ？{br}あーたんは、あーたんなのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:12CF",
+   "jp": "でも、そうよね。{br}長い付き合いだもの、{br}私だって知ってる…",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:1318",
+   "jp": "こいつはバカだけど{br}悪いウソはつかないわ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:1347",
+   "jp": "お前は一言多いんだよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:137B",
+   "jp": "…しかし、{br}キミのことがわかってるからこそ、{br}言える言葉なのだろう？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:13DB",
+   "jp": "そうですね。{br}そういう西村さんだって、{br}怒ってないじゃないですか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:1422",
+   "jp": "まぁ、短い付き合いじゃないし、{br}こっちもわかってるからな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:1478",
+   "jp": "…にしても一言多いっつうの。{br}…部外者風情がッ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:14B5",
+   "jp": "メリィもぉ、アクジさまのことぉ{br}心から信じてましたよぉ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:1509",
+   "jp": "あらあら、形勢逆転ね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:1524",
+   "jp": "（そういうわりに、余裕があるよな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:1551",
+   "jp": "ひとつだけ…{br}聞かせてもらっていいかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:1580",
+   "jp": "まほちゃんはどうして、{br}そこまで西村クンのコト信じられるの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:15D8",
+   "jp": "…イブ先生。{br}信じることに理由なんて、{br}必要ありませんよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:1632",
+   "jp": "うふふふ。そうだったわね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:166A",
+   "jp": "それに先生にやましいことがないなら、{br}証明してしまえばいいんです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:16B7",
+   "jp": "誰が正しいとか、間違ってるとかじゃ{br}なくて、それが一番いい方法だって…{br}先生ならわかりますよね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:1737",
+   "jp": "うふふ、先生の負けね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:1758",
+   "jp": "でも、まほちゃん…{br}正しいだけじゃ、全ての人を{br}納得させることはできないのよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:17B1",
+   "jp": "時には強引さも必要だって{br}教えてあげるわね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:17F9",
+   "jp": "そんな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:1808",
+   "jp": "いいよ。{br}まほの言いたいことはわかってる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:1837",
+   "jp": "それにこの感じ、{br}何か思い出しそうな気がする…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:1883",
+   "jp": "気楽なもんね…。{br}相手がどんな能力を持っているかも{br}わからないっていうのに。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:18EF",
+   "jp": "それは戦ってみてのお楽しみ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_100:192B",
+   "jp": "…けっ…いきがってんじゃねぇよ？{br}…どーせ大したことないくせによぉ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  }
+ ]
+}

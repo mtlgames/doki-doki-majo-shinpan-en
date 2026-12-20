@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter05/00/04_2_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/04_2_001:0016",
+   "jp": "学園窓口。{br}別名、事務所。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/04_2_001:0035",
+   "jp": "特に世話になったことがないので{br}中がどういう構造になっているか{br}分からない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/04_2_001:008A",
+   "jp": "あの窓の向こうは{br}未知の世界だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/04_2_001:00DB",
+   "jp": "……？{br}そういえばさっきから{br}ルルの姿を見ないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

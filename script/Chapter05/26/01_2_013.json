@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter05/26/01_2_013.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/26/01_2_013:000D",
+   "jp": "商店街の道はゴミ一つない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/26/01_2_013:002C",
+   "jp": "確か町内で週に１回、ここの{br}人たちがみんなでゴミ拾いを{br}しているという話だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/26/01_2_013:0081",
+   "jp": "アスファルト製の道路だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/26/01_2_013:009E",
+   "jp": "真夏になるとここは{br}熱帯区域と化す。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/26/01_2_013:00C7",
+   "jp": "水撒きは必須事項だろう…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter07/37/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/37/01_3_003:003D",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/37/01_3_003:0051",
+   "jp": "盾がわりにでも買わないアルか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/37/01_3_003:0078",
+   "jp": "一点ものだから早い者勝ちネ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/37/01_3_003:009D",
+   "jp": "魔寄せのお面だから{br}魔力が回復すると思うアルよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/37/01_3_003:00D6",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

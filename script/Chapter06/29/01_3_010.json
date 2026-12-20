@@ -1,0 +1,747 @@
+{
+ "source": "_Data/Script/Chapter06/29/01_3_010.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/29/01_3_010:0008",
+   "jp": "初めの方を読む",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0017",
+   "jp": "真ん中の方を読む",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0028",
+   "jp": "終わりの方を読む",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:003D",
+   "jp": "はっきりとしない視界。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0058",
+   "jp": "湖の上に二つの月が浮かんでいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:007D",
+   "jp": "近付こうとした途端、世界が揺らぎ、{br}見慣れない荒野にいた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:00BC",
+   "jp": "自分の意志とは無関係に{br}周囲の人々を虐殺していく。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:00F3",
+   "jp": "それは彼が度々見るという悪夢だった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:011C",
+   "jp": "「{icon1}{icon2}ここは？」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0131",
+   "jp": "どうやら森の途中で{br}倒れてしまったらしい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0160",
+   "jp": "今は見慣れない場所に横になっていた。{br}傍には、二人の可愛らしい{br}エルフの少女が立っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:01BF",
+   "jp": "「我々ライトエルフの集落です。{br}　この子があなたのケガを{br}　治療してくれたのよ」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0214",
+   "jp": "「！！　…そうか、オレは{br}　深手を負って……ありがとう」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0251",
+   "jp": "「礼なんかいらないわ」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:026C",
+   "jp": "「姉さんがどうしてもって言うから{br}　やったげただけ。{br}　じゃあ私、行くから」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:02BD",
+   "jp": "「素直じゃないんです、あの子」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:02E0",
+   "jp": "「でも凄いな…。{br}　オレは死にかけてたっていうのに」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0319",
+   "jp": "「大地には癒しの力があるのですよ」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0340",
+   "jp": "「それにあの子はエルフの中でも{br}　飛び抜けて強い力を持っているから」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0389",
+   "jp": "「その子{icon1}{icon2}」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:039C",
+   "jp": "エルフの少女は彼の肩辺りを{br}飛び回っている、タツノオトシゴの{br}ような生物に視線を配る。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:03F7",
+   "jp": "「仲が良いのね」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:040C",
+   "jp": "「ああ、なんかわかんないけど、{br}　ずっとオレについてくるから{br}　自然に友達になったって感じかな」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0471",
+   "jp": "「もしかしたら、その子、{br}　大地の力の加護を{br}　受けれるかも知れない」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:04BC",
+   "jp": "「クピ？」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:04CB",
+   "jp": "「そうなれば旅も楽になるでしょう？{br}　迷いの森にある大樹にお願いすれば{br}　きっと力を貸してくれるわ」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0534",
+   "jp": "「本当か？　こいつ、ただいるだけで{br}　何も出来ないからな…。{br}　それなら心強くなる」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:058D",
+   "jp": "「これをお貸しします」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:05A8",
+   "jp": "そういって少女は彼に{br}小さな種子の入った包みを渡す。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:05E1",
+   "jp": "「それがあれば、{br}　大地の加護を受けられるはずです」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:061A",
+   "jp": "タイトル通りエルフが出てきたな。{br}でもドラゴンは…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0657",
+   "jp": "「通しなさい。{br}　私はヴュルデ様直属のレインです」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:068E",
+   "jp": "「レイン？{br}　…聞かない名前だな」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:06B5",
+   "jp": "「無理もないでしょう。{br}　普段は海底神殿におりここに姿を{br}　現すのは数十年ぶりです」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:070E",
+   "jp": "戸惑う衛兵。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:071F",
+   "jp": "「信用出来ないのならば{br}　これをご覧なさい」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0750",
+   "jp": "そう言ってレインと名乗った女は{br}族長、副族長しか{br}持っていない印章を見せる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:07A1",
+   "jp": "「し、失礼しました！{br}　お通り下さい！」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:07CE",
+   "jp": "女は宝物庫へ入ると{br}目的のものを探し始めた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:07FF",
+   "jp": "あった、これだ！{br}女はナイフのような短剣を見つけると{br}懐にしまい、宝物庫を出る。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0854",
+   "jp": "そして、そのナイフを手に{br}海底神殿へと向かう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0887",
+   "jp": "目的の物は手に入れた。{br}後は最後の始末をつけるだけだ。{br}しかし、どうするか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:08DA",
+   "jp": "海底神殿内は警備が厳しく、{br}族長直属の兵には{br}さっきのような手段も使えない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:092B",
+   "jp": "「！！　それはブリューナク！？{br}　なぜ貴様がそれを！？」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0968",
+   "jp": "考えても何も浮かばない。{br}こうなったら強硬手段しかない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:09A5",
+   "jp": "少し派手に要所の{br}マーメイドたちを倒し、{br}族長がいる最深部へ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:09E8",
+   "jp": "そこへ辿り着いたときには{br}既に傷だらけだったが、",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0A1D",
+   "jp": "最後の力を振り絞り背後から{br}族長をブリューナクで一突きにした。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0A60",
+   "jp": "「…！！」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0A6F",
+   "jp": "「そなた…自分が何をしているのか{br}　わかっておるのであろうな…？」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0AB6",
+   "jp": "「こう、するしか…{br}　こうするしかなかったのよ！！{br}　あたしには！」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0AFF",
+   "jp": "マーメイドの族長、{br}ヴュルデは息絶えた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0B2C",
+   "jp": "この瞬間ドラゴンを強く思う{br}レインの心がドラゴンに届いた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0B6B",
+   "jp": "こうして…彼女は竜の守護者となった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0B94",
+   "jp": "「やった…、これであたしは{br}　彼とずっと…」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0BC5",
+   "jp": "マーメイド…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0BD8",
+   "jp": "でもタイトルにある{br}ドラゴンってのが出てきたな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0C0D",
+   "jp": "{color2}その{color1}ってのが意味不明だけれど。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0C38",
+   "jp": "「リゴーブやアンティデウスとの共存？{br}　笑わせるなッ！」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0C75",
+   "jp": "「この世界は我々のものだ。{br}　危険因子は排除し{br}　利用できるものは最大限利用する」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0CCC",
+   "jp": "「それこそが理想的な世界だ。{br}　そうだろう？」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0CFF",
+   "jp": "「虐げられる者のことは{br}　考えないのか！？」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0D30",
+   "jp": "「綺麗事を…。{br}　誰しもお前や父のような{br}　考えを持っている訳ではない」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0D7D",
+   "jp": "「事実、国は豊かになり{br}　民は喜んでいるだろう！」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0DB4",
+   "jp": "「それで幸せか？{br}　笑顔の影でいくつもの涙が{br}　流される世界{icon1}{icon2}」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0DFB",
+   "jp": "「そんな仮初めの幸せなら{br}　オレはいらないッ！」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0E30",
+   "jp": "そう叫び、剣を構える男。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0E4D",
+   "jp": "「お前の力は利用できると{br}　思ったのだが…仕方ない、{br}　消えてもらうぞ！！」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0E9E",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0EAD",
+   "jp": "激しい戦いの末に…{br}若い、澄んだ目をした男が勝利した。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0EE8",
+   "jp": "「馬鹿な…私が負ける…だと……」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0F0D",
+   "jp": "二人の戦いを物陰から{br}監視していた男がゆっくりと姿を現す。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0F4C",
+   "jp": "その男は敗北した男の方へ{br}歩きながらこう呟いた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0F81",
+   "jp": "「せっかくお前に力を与えたのに、{br}　無様だな…もう少し使えると{br}　思っていたのに、がっかりだ」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:0FE4",
+   "jp": "そして、隠していたナイフを{br}男に突き立てる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:1015",
+   "jp": "「…！？　な、なんの…{br}　つもりだ…貴様ッ…！？」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:104C",
+   "jp": "「使えない奴は{br}　この世界にいらないんだろう？」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:1081",
+   "jp": "「お前の役目はもう終わりだ。{br}　あとは僕が{br}　最後の仕上げをしてやるよ」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:10CE",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:10DD",
+   "jp": "これ以上続きのページがない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:10FE",
+   "jp": "最後の一歩手前みたいなとこで{br}終わってるな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_010:1131",
+   "jp": "きっと何か、止むを得ない事情が{br}あったのだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

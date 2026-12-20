@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter05/00/07_2_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/07_2_002:0014",
+   "jp": "試験管やフラスコの中身はもうない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_002:003B",
+   "jp": "ひどい目にあった……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_002:0076",
+   "jp": "マリア、このフラスコとか{br}試験管はお前のか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_002:00BE",
+   "jp": "ええ。今ちょっとした{br}実験をしている最中なの。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_002:00F1",
+   "jp": "何の実験なんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_002:011D",
+   "jp": "それは関係者以外には{br}教えられません。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_002:0148",
+   "jp": "（関係者って……）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_002:016D",
+   "jp": "机の上には試験管が６本と{br}フラスコと空のビーカーが置いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_002:01B0",
+   "jp": "マリアが使っているものだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

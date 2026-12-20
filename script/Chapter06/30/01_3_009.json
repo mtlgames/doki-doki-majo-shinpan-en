@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter06/30/01_3_009.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/30/01_3_009:0025",
+   "jp": "隣の部屋へのドアだ。{br}向こうの部屋には、{br}様々な武器がしまってある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/30/01_3_009:006E",
+   "jp": "（…最初に浮かんだのはシンバルだ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/30/01_3_009:0099",
+   "jp": "ドアにはカギがかかっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/30/01_3_009:00BA",
+   "jp": "（…オレたちに{br}　武器を持たせないつもりか！{br}　上層部は何を考えている！？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/30/01_3_009:010B",
+   "jp": "……………………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/30/01_3_009:0122",
+   "jp": "オレは…マトモな{br}ちょい悪に戻れるのか…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/30/01_3_009:0155",
+   "jp": "ドアにはカギがかかっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/30/01_3_009:0176",
+   "jp": "（おとなしく他の場所をあたろう…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

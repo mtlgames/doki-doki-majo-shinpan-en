@@ -1,0 +1,177 @@
+{
+ "source": "_Data/Script/Chapter05/00/08_2_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/08_2_001:0038",
+   "jp": "（しかしまぁ、{br}　『おかえりなさいまセット』って、{br}　すごいネーミングだな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_001:0089",
+   "jp": "（他にはどんなメニューがあるんだ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_001:00B2",
+   "jp": "時間限定特別メニュー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_001:00CD",
+   "jp": "朝ごはんには{br}『いってらっしゃいまセット』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_001:00FC",
+   "jp": "夕ご飯には{br}『おかえりなさいまセット』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_001:0127",
+   "jp": "（なるほど、『おかえり』があれば{br}　『いってらっしゃい』もあるわけだ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_001:017A",
+   "jp": "ランチ以外はなにがあるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_001:019B",
+   "jp": "ん？{br}これはパフェのメニューか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_001:01C0",
+   "jp": "刺激がほしいあなたには{br}『エレクトリックフレイムパフェ』{br}がオススメ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_001:020B",
+   "jp": "夢の世界に旅立つあなたには{br}『トロピカルドリームパフェ』{br}がオススメ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_001:0256",
+   "jp": "強いイチゴがお好みのあなたには{br}『ストロングベリーパフェ』{br}がオススメ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_001:02A3",
+   "jp": "優雅で可憐さを求めるあなたには{br}『プリティエレガントパフェ』{br}がオススメ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_001:02F2",
+   "jp": "これは食い物……だよな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_001:0317",
+   "jp": "まともなものはないのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_001:0334",
+   "jp": "○ランチ{br}・口の中はコスモチャーハン{br}・瑠璃色カルボナーラ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_001:0373",
+   "jp": "○ドリンク{br}・スィートアンドハッピー{br}・あなたの血のジュース",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_001:03B4",
+   "jp": "○その他{br}・聖なる杯",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_001:03CD",
+   "jp": "本当に大丈夫なのだろうか{br}この店は。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_001:03FA",
+   "jp": "これ以上気になるメニューはないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

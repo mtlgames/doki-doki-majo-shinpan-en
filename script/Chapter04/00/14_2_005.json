@@ -1,0 +1,105 @@
+{
+ "source": "_Data/Script/Chapter04/00/14_2_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/14_2_005:002F",
+   "jp": "今は寝ているみたいだから、{br}そっとしておきましょう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_005:0068",
+   "jp": "そうだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_005:007D",
+   "jp": "それとも一緒に寝てあげる？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_005:009C",
+   "jp": "寝ねぇよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_005:00BB",
+   "jp": "隣のベッドが１つ空いてるわね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_005:00E0",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_005:00F5",
+   "jp": "ねぇ、西村クン？{br}先生と一緒に寝る？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_005:011E",
+   "jp": "だから、寝ないって！！{br}ってかあんた教職者なんだから{br}もっと言葉と行動を選んでくれ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_005:017F",
+   "jp": "残念ねぇ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_005:0196",
+   "jp": "ベッドにはゆーまが眠っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_005:01B9",
+   "jp": "今はそっとしておこう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

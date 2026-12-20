@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter02/31/01_3_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/31/01_3_005:0007",
+   "jp": "この本棚には、{br}外国の本がしまってあるようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/31/01_3_005:0041",
+   "jp": "よ、読めない…。{br}見たことない字だぞ、これ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/31/01_3_005:0076",
+   "jp": "お、これは英語の本か？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/31/01_3_005:0091",
+   "jp": "………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/31/01_3_005:009E",
+   "jp": "読めない……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/31/01_3_005:00B5",
+   "jp": "さすが外国の本……{br}全然読めねぇな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/31/01_3_005:00E0",
+   "jp": "ん？　最後のページは{br}日本語で書かれてるな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/31/01_3_005:0111",
+   "jp": "この本の文字は架空の文字であり、{br}実在いたしません。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/31/01_3_005:014E",
+   "jp": "それじゃ読めねぇだろ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

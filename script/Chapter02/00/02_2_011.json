@@ -1,0 +1,132 @@
+{
+ "source": "_Data/Script/Chapter02/00/02_2_011.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/00/02_2_011:0016",
+   "jp": "ダンボールがある。{br}中には、ストップウォッチや{br}握力計などが入っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/02_2_011:0067",
+   "jp": "ダンボールがある。{br}中には、ストップウォッチや{br}握力計などが入っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/02_2_011:00BE",
+   "jp": "おや？{br}アクジよ、それはなんなのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/02_2_011:00EF",
+   "jp": "ああ、これは握力計だ。{br}やってみるか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/02_2_011:0120",
+   "jp": "おお！{br}やってみたいのです！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/02_2_011:015E",
+   "jp": "あの…、アクジさん…。{br}ルルさんが握力計を持つのは{br}ムリだと思うんですけど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/02_2_011:01CA",
+   "jp": "サイズが合ってないじゃない。{br}そのくらい気づきなさいよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/02_2_011:0207",
+   "jp": "………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/02_2_011:0214",
+   "jp": "おっ！{br}もうこんな時間か…。{br}そろそろ出るか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/02_2_011:0266",
+   "jp": "あ、アクジさん。{br}待ってください。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/02_2_011:02B3",
+   "jp": "ちょっと待ちなさいよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/02_2_011:02D9",
+   "jp": "………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/02_2_011:02F3",
+   "jp": "………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/02_2_011:0300",
+   "jp": "結局、これはどうやって{br}使えばいいのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

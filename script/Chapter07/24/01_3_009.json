@@ -1,0 +1,188 @@
+{
+ "source": "_Data/Script/Chapter07/24/01_3_009.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/24/01_3_009:0045",
+   "jp": "机ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_009:005A",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_009:006E",
+   "jp": "先生の机は{br}なにも変わっていないようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_009:009F",
+   "jp": "机の上の書類とかは{br}読めなくなってるな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_009:00D2",
+   "jp": "…カギはかかっているようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_009:00F7",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_009:010A",
+   "jp": "机の引き出しにはカギがかかっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_009:0133",
+   "jp": "こんなカギ、{br}オレの手にかかれば{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_009:0168",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_009:017D",
+   "jp": "……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_009:018E",
+   "jp": "………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_009:019B",
+   "jp": "勝手に開けるのはよくないぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_009:01DE",
+   "jp": "つ…！？　はじかれた！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_009:01FF",
+   "jp": "先生の机だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_009:0212",
+   "jp": "開けるしかない！",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter07/24/01_3_009:0223",
+   "jp": "やめておこう",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter07/24/01_3_009:0234",
+   "jp": "これは開けるしかないだろ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_009:0272",
+   "jp": "いってぇええ……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_009:0289",
+   "jp": "びっくり箱のように{br}開けたらパンチが飛んできた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_009:02C2",
+   "jp": "嫌な予感がする…{br}やめておこう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

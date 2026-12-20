@@ -1,0 +1,294 @@
+{
+ "source": "_Data/Script/Chapter00/00/02_2_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/00/02_2_006:0034",
+   "jp": "体育館だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_006:004F",
+   "jp": "体育館の入り口には張り紙がしてあり、{br}『{color2}演劇部使用中立ち入り禁止！{color1}』{br}と書かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_006:00AE",
+   "jp": "今は演劇部が使っているようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_006:00D9",
+   "jp": "ん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_006:00E2",
+   "jp": "体育館から声が聞こえる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_006:00FF",
+   "jp": "{icon1}{icon2}久しぶりだな魔女。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_006:011A",
+   "jp": "！！！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_006:0127",
+   "jp": "ええ、本当。お久しぶりね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_006:0146",
+   "jp": "まさか、{br}こんなところにいたとはな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_006:0171",
+   "jp": "だってここは…、{br}私とあなたの思い出の場所だもの。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_006:01A8",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_006:01B7",
+   "jp": "それで今日はなんの御用？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_006:01D4",
+   "jp": "魔女狩りが始まったのさ。{br}…もちろんお前も標的だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_006:020B",
+   "jp": "ふふふっ、そうでしょうね。{br}私は魔女ですもの。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_006:023E",
+   "jp": "やめようと思えば{br}いつでもやめれるだろう？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_006:026D",
+   "jp": "私はやめる気なんてないわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_006:028C",
+   "jp": "ふぅ…、強情なのは変わらねぇな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_006:02B1",
+   "jp": "あんたこそ口調が戻ってるわよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_006:02D4",
+   "jp": "お前もな。{icon1}{icon2}で？{br}これからどうするんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_006:0303",
+   "jp": "どうもこうもいつも通りよ？{br}私は私の目的のために。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_006:033A",
+   "jp": "やっぱりそうだよな…。{br}力ずくで止めるしかないか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_006:0371",
+   "jp": "この前は勝ちを譲ったけど…{br}今度は負けてあげないわよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_006:03AC",
+   "jp": "オレも手加減しないからな。{br}じゃあ、始めようぜ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_006:03E1",
+   "jp": "そうね、踊りましょう！{br}その命が尽きるまで！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_006:0412",
+   "jp": "………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_006:041F",
+   "jp": "{icon1}{icon2}部長！　どうですか？{br}今の良かったんじゃないですか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_006:045C",
+   "jp": "雨奏！　監督と呼べと言ってるだろう！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_006:0485",
+   "jp": "あははっ、{br}カナも部長も気合入りすぎ～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_006:04B2",
+   "jp": "だから監督と言え！　監督と！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_006:04D3",
+   "jp": "って、演劇部かよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_006:04F0",
+   "jp": "体育館の入り口には張り紙がしてあり、{br}『{color2}演劇部使用中立ち入り禁止！{color1}』{br}と書かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_006:0553",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

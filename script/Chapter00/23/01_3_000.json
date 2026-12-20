@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter00/23/01_3_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/23/01_3_000:0032",
+   "jp": "下級生に何か用なんですか？{br}…はっ！？　まさかロリ{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/23/01_3_000:006D",
+   "jp": "まほのクラスだろが！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/23/01_3_000:008E",
+   "jp": "それは知ってますよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/23/01_3_000:00A9",
+   "jp": "ったく…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/23/01_3_000:00C6",
+   "jp": "まほ…いないようだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/23/01_3_000:00F2",
+   "jp": "誰もいませんねぇ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/23/01_3_000:0117",
+   "jp": "まほは…いないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/23/01_3_000:013B",
+   "jp": "ぜんぜん会えませんねー。{br}シモベアクジは{br}避けられてるんじゃないですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

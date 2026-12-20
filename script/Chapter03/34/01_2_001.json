@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter03/34/01_2_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/34/01_2_001:000D",
+   "jp": "年月を感じさせる畳がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/34/01_2_001:0030",
+   "jp": "ちょっとボロボロになった畳がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

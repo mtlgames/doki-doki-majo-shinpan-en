@@ -1,0 +1,1059 @@
+{
+ "source": "_Data/Script/Chapter08/12/00_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter08/12/00_0_000:0014",
+   "jp": "カサっ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0027",
+   "jp": "ん…？　なんだこれ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0053",
+   "jp": "シモベよ、{br}なぜにそんなゴミを拾ってるですか…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0088",
+   "jp": "『{color2}ラキラキ巫女祭壇{color1}』…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:00B3",
+   "jp": "ん？　おぉ！？　これは！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:00D2",
+   "jp": "なんだ？　ルル、知ってるのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:00FB",
+   "jp": "ルル様が知るわけがないのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0128",
+   "jp": "でも、なんだか萌え要素が{br}たんまりな予感がしますねぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0163",
+   "jp": "萌えって…おいおい。{br}いつの間にそんな言葉を知ったんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:01AA",
+   "jp": "ふふん、ルル様を{br}甘くみないでもらいたいものですねー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:01EB",
+   "jp": "深夜にやっていた{br}{color2}ゲーオタだらけの大運動会{color1}という{br}番組で見たのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0238",
+   "jp": "なんだかディープな番組だな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0261",
+   "jp": "ぐだぐだな進行でしたが…{br}まぁあれはあれで{br}楽しい番組だったのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:02AC",
+   "jp": "おいおい…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:02C7",
+   "jp": "あの、アクジさん…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:02E4",
+   "jp": "ん？{br}まほ、どうした？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:02FF",
+   "jp": "萌えって…なんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:031A",
+   "jp": "そ…それはだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:033B",
+   "jp": "おぉ！？　アクジ！　シモベ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0362",
+   "jp": "なんだよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0377",
+   "jp": "このラキ巫女ですが{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0396",
+   "jp": "略すな！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:03A9",
+   "jp": "このゲーム、画面に表示される{br}キャラクターをタッチすることが{br}出来るようですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:03FE",
+   "jp": "それがどうかしたのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:041F",
+   "jp": "まったく、ニブイですねぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:043E",
+   "jp": "な、なんだよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:045B",
+   "jp": "二次元美少女キャラにあんなことや、{br}こんなことがやりたい放題なのですよ！{br}ぐへへへへ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:04B8",
+   "jp": "…………………………………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:04D9",
+   "jp": "…………………………………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:04FA",
+   "jp": "…………………………………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0525",
+   "jp": "この変態シモベがっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0540",
+   "jp": "オレは変態じゃねぇ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:055B",
+   "jp": "あんなことやこんなことって{br}一体なにを想像したんですかっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:059A",
+   "jp": "なにもしてねぇよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:05B9",
+   "jp": "まほさん、まほさん、{br}あそこの愚民はですねぇ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:05F2",
+   "jp": "おい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0603",
+   "jp": "え…？　え…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:061A",
+   "jp": "ルル！{br}お前は少し黙ってろ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0647",
+   "jp": "ふん！　なのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0668",
+   "jp": "あ、あの…萌えって{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0689",
+   "jp": "いやー、しかし{br}この『{color2}ラキラキ巫女祭壇{color1}』は{br}萌え要素が本当に高そうですねぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:06E4",
+   "jp": "やや！{br}巫女といえばあやめさんですが{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0715",
+   "jp": "それ以上言うと、あやめに言うぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0740",
+   "jp": "…ゲーオタにも{br}色々と聞いてみますかねぇ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0771",
+   "jp": "れんげのヤツなら{br}詳しく知ってそうだけれどな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:07B0",
+   "jp": "あの…萌えって{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:07CD",
+   "jp": "お！　ゲーオタ発見なのですっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:07F4",
+   "jp": "おい、いつもと様子が違うぞ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:081D",
+   "jp": "ゲームショップの前で{br}ウロウロしてるなんて、{br}一体何してるんでしょうねぇ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0871",
+   "jp": "れんげ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0895",
+   "jp": "みゅ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:08A2",
+   "jp": "お前、一体なにしてるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:08CB",
+   "jp": "うに！　今日のウルトラポテトは{br}{color2}サムライスピリッツデー{color1}なのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:091A",
+   "jp": "そして今日は歴代のサムスピの{br}ゲームしか置いてないのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:095F",
+   "jp": "はぁ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0972",
+   "jp": "さ、サムライ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:098D",
+   "jp": "今のこの時代に{br}サムライはいないですよー。{br}最後のサムライも倒れたのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:09DE",
+   "jp": "ところで…{br}なんで店の前でウロウロしてんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0A19",
+   "jp": "れんげどんも、{br}早くやりたいのですが、{br}混んでて入れないのですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0A62",
+   "jp": "そ、そうか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0A7B",
+   "jp": "ときに、ゲーオタ！{br}ラキラキ巫女{icon1}{icon0}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0AB2",
+   "jp": "あの…そのサムライなんとかって{br}いうゲームは面白いんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0AFD",
+   "jp": "うに！{br}よくぞ聞いてくれましたのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0B28",
+   "jp": "１９９３年にＳＮＫが制作した{br}江戸時代を舞台とした、{br}対戦型格闘ゲームシリーズなのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0B8B",
+   "jp": "え、江戸時代…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0BAA",
+   "jp": "うに！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0BB5",
+   "jp": "まほ…もうそれくらいにして{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0BE0",
+   "jp": "{speed1}当時は、手を中心とした{br}格闘ゲームばかりでしたが{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0C24",
+   "jp": "{speed1}サムスピは、武器を用いて{br}戦う点が注目されたのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0C66",
+   "jp": "はぁ…ゲーオタの魂に{br}火がついてしまいましたねぇ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0CA5",
+   "jp": "こんな状態じゃあ、{br}ラキ巫女の話が{br}聞けないじゃないですかー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0CE8",
+   "jp": "ルル…止めてこい…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0D07",
+   "jp": "それはルル様のセリフなのです。{br}シモベ、止めてくるがいいです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0D4A",
+   "jp": "ムリだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0D57",
+   "jp": "ルル様にもムリなのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0D7E",
+   "jp": "え…あの{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0D95",
+   "jp": "{speed1}サムスピの特筆すべきところは{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0DC5",
+   "jp": "{speed1}{color2}強斬り{color1}の攻撃力の高さで{br}通常時でも単発で３割ほどの体力を{br}奪っていくところなのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0E2B",
+   "jp": "{speed1}さらに！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0E3D",
+   "jp": "{speed1}ダメージを蓄積されると{br}{color2}怒り状態{color1}となり攻撃力は{br}さらに上昇するのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0E95",
+   "jp": "{speed1}真剣勝負による{color2}負け＝死{color1}{br}という演出でのシビアさが{br}緊張感を作り出し{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0EE7",
+   "jp": "{speed1}強斬りを受けずにどうやって{br}こちらの攻撃を当てていくかという{br}駆け引きが要求されるのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0F4F",
+   "jp": "{speed1}れんげどんも、{br}この強斬りには{br}何度もやられたのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0F97",
+   "jp": "{speed1}でも、この駆け引きがあるからこそ、{br}サムスピといえるのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:0FE1",
+   "jp": "{speed1}サムスピはＳＮＫ黄金時代を築くのに{br}一役買ったゲームのひとつなのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:1031",
+   "jp": "そ、そうか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:104E",
+   "jp": "あの…{br}まほ、よくわからなかったです…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:1085",
+   "jp": "みゅ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:1092",
+   "jp": "では、最初から{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:10AF",
+   "jp": "ゲーオタ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:10C8",
+   "jp": "みゅ？{br}ルルたん、どうしたのです？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:10F5",
+   "jp": "ゲーオタ、これを見るのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:1120",
+   "jp": "うみゅ！？{br}そ、それは{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:1147",
+   "jp": "ら、{color2}ラキラキ巫女祭壇{color1}ですかに！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:117A",
+   "jp": "おぉ！？{br}さすがはゲーオタ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:11A3",
+   "jp": "{color2}サムライスピリッツデー{color1}に{br}その話題をふってくるとは{br}ルルたんもなかなかのやり手なのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:120A",
+   "jp": "ラキ巫女の主役はもちろん、{br}{color2}羅将神ミヅキ{color1}嬢なのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:124F",
+   "jp": "ら、らしょうしん…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:126E",
+   "jp": "このゲームは{br}最恐の巫女であるミヅキたんを…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:12A7",
+   "jp": "色々なアイコンを使って{br}タッチしてラキラキさせる{br}ゲームなのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:12F0",
+   "jp": "ミヅキたんファンには{br}たまらない一本なのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:1329",
+   "jp": "ふむ…まぁよくはわかりませんが…{br}そのなんとかミヅキという巫女さんが{br}美少女であれば問題ないのですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:139C",
+   "jp": "その点は大丈夫なのですよー。{br}あやめたんといい勝負なのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:13E7",
+   "jp": "ををっ！！{br}それはぜひやってみたいですなぁ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:1422",
+   "jp": "うに！{br}れんげどんも楽しみなのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:1457",
+   "jp": "あの…アクジさん…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:1474",
+   "jp": "ん？　どうした、まほ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:148F",
+   "jp": "れんげさんがいってたキャラって{br}この人でしょうか…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:14C8",
+   "jp": "羅将神ミヅキ…{br}あ、ああ…間違いねぇな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:14F5",
+   "jp": "（ど、どこがあやめといい勝負なんだ？{br}　ものすごく怖ぇぞ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:1536",
+   "jp": "（まっ、ルルのヤツには{br}　夢を見させておいてやるか…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:1575",
+   "jp": "おい、ルル！{br}買い物の途中だろ？{br}フェーブ豆はいいのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:15BC",
+   "jp": "はっ！！　ルル様はこんなところで{br}とどまるわけにはいかないのですよー！{br}シモベ、さっさと買いに行くのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:162B",
+   "jp": "まほももう見るものはないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:1652",
+   "jp": "はいっ、大丈夫ですっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:166D",
+   "jp": "よし、じゃあ行くか。{br}れんげ…まぁ、なんだ…頑張れよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/12/00_0_000:16B2",
+   "jp": "みゅー！　がんばるのですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  }
+ ]
+}

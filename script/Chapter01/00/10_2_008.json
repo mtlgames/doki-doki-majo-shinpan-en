@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter01/00/10_2_008.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/10_2_008:0047",
+   "jp": "ふつうの扉だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/10_2_008:006A",
+   "jp": "開かない……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/10_2_008:007D",
+   "jp": "扉に何か引っかかってたりは……{br}してないか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/10_2_008:00B5",
+   "jp": "開かない扉がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

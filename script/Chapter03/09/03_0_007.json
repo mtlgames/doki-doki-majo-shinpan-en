@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter03/09/03_0_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/09/03_0_007:000E",
+   "jp": "キレイな天井だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/03_0_007:0023",
+   "jp": "特に何もなさそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/03_0_007:0040",
+   "jp": "（上がガラス張りだったら{br}　もっと明るいんだろうな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/03_0_007:007B",
+   "jp": "（でも１階じゃムリか…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/03_0_007:009C",
+   "jp": "蛍光灯が明るく照らしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/03_0_007:00BD",
+   "jp": "（明るく見えるような{br}　作りになってるんだなぁ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

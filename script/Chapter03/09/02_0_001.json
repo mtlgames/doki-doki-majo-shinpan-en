@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter03/09/02_0_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/09/02_0_001:000E",
+   "jp": "丈夫そうな手すりがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/02_0_001:002B",
+   "jp": "（落ちそうになったら{br}　掴まるとするかな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/02_0_001:0060",
+   "jp": "掴みやすい手すりだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/02_0_001:0079",
+   "jp": "ボキっ！！{br}なんて壊れたりしたら{br}大変だろうなぁ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/02_0_001:00B6",
+   "jp": "少し塗装がはげている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/02_0_001:00D1",
+   "jp": "（ちょっとだけ手が汚れるな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

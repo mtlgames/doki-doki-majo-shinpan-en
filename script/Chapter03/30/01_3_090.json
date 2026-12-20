@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter03/30/01_3_090.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/30/01_3_090:0034",
+   "jp": "机の上には色々な{br}商品が置いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/30/01_3_090:005D",
+   "jp": "が、普通の購買部とは違って{br}珍品ばかり並べられているのは{br}言うまでもない…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/30/01_3_090:00C0",
+   "jp": "ん？　なんの音だ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/30/01_3_090:00E1",
+   "jp": "机の裏に何かある？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/30/01_3_090:00F8",
+   "jp": "よっと！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/30/01_3_090:0112",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/30/01_3_090:0142",
+   "jp": "　{br}　　　逆パンダをつかまえた！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/30/01_3_090:0174",
+   "jp": "いったい何があったんだ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

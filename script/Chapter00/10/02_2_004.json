@@ -1,0 +1,141 @@
+{
+ "source": "_Data/Script/Chapter00/10/02_2_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/10/02_2_004:005B",
+   "jp": "さぁ！　メインイベントの{br}ロッカー探索ですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/02_2_004:008E",
+   "jp": "いや、だから赤井まほの{br}ロッカーはどこだよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/02_2_004:00C5",
+   "jp": "わからないなら調べる！{br}答えだけを求めては{br}成長できないですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/02_2_004:010E",
+   "jp": "お前は単に{br}色々物色したいだけだろが！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/02_2_004:0141",
+   "jp": "まあ、いいじゃないですか。{br}結果としてそうなるだけですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/02_2_004:0197",
+   "jp": "特に変わったものはないな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/02_2_004:01C9",
+   "jp": "これといってグッと来るものは{br}ありませんね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/02_2_004:01FE",
+   "jp": "その手に持っているのはなんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/02_2_004:022B",
+   "jp": "そんなに興味があるなら{br}あとで見せてあげるですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/02_2_004:0262",
+   "jp": "…ったく。何もないみたいだし{br}そろそろ行こうぜ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/02_2_004:029D",
+   "jp": "そうしますかねぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/02_2_004:02C0",
+   "jp": "ロッカー１",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/02_2_004:02D3",
+   "jp": "ロッカー１",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/02_2_004:02E6",
+   "jp": "ロッカー１",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/02_2_004:02F9",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

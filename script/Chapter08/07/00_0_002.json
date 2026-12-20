@@ -1,0 +1,456 @@
+{
+ "source": "_Data/Script/Chapter08/07/00_0_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter08/07/00_0_002:0005",
+   "jp": "この声はまほだ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:0050",
+   "jp": "アクジさん！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:0065",
+   "jp": "どうしたんだ、まほ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:0084",
+   "jp": "アクジさん、{br}お誕生日、おめでとうございます！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:00B7",
+   "jp": "………………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:00D4",
+   "jp": "アクジさん…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:00E7",
+   "jp": "あぁ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:00FE",
+   "jp": "ひゃ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:010B",
+   "jp": "そうだ、すっかり忘れてた！{br}今日はオレの誕生日じぇねぇか！{br}まほ、ありがとな！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:0164",
+   "jp": "は、はい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:0173",
+   "jp": "それで、プレゼントを…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:0194",
+   "jp": "ん…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:01A5",
+   "jp": "はい、アクジさん！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:01BC",
+   "jp": "まほ…。{br}ありがとう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:01E1",
+   "jp": "気に入ってもらえると{br}うれしいんですけど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:0212",
+   "jp": "まほのだったらなんだってうれしいよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:023B",
+   "jp": "アクジさん…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:024E",
+   "jp": "どれどれ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:0262",
+   "jp": "ゴソゴソゴソ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:0277",
+   "jp": "こ、これはっ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:0292",
+   "jp": "アクジさんならきっとこれが{br}いいかなぁって思って！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:02C9",
+   "jp": "まほ、ありがとう！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:02E0",
+   "jp": "でも、まほ…。{br}よくこんなの買えたな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:0311",
+   "jp": "あ、それはまほの手作りなんです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:0336",
+   "jp": "て、手作りっ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:0355",
+   "jp": "はいっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:0362",
+   "jp": "（そういえばここ最近{br}　なんかコソコソしてたなぁ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:039B",
+   "jp": "まほ…。{br}大切に使わせてもらうぜ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:03CC",
+   "jp": "はいっ！　まほもアクジさんに{br}よろこんでもらえてうれしいです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:040F",
+   "jp": "まほ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:0422",
+   "jp": "それと、もう１つ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:043F",
+   "jp": "ん…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:0450",
+   "jp": "アクジさんの応援ですっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:046D",
+   "jp": "まほ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:0480",
+   "jp": "み、見てもらえますか…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:049D",
+   "jp": "ああ、ぜひ見させてくれ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:04C0",
+   "jp": "じゃ、じゃあ、{br}グラウンドに来てくださいっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:04F1",
+   "jp": "ああ、行こう！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:0533",
+   "jp": "じゃあ…いきますねっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:057D",
+   "jp": "はぁ…はぁ…。{br}ど、どうでしたか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:05A4",
+   "jp": "まほ…ありがとな！！{br}今までで一番うれしい誕生日だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:05E3",
+   "jp": "アクジさん…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:05F6",
+   "jp": "そうだ、まほ。{br}帰りにパフェ食べにいかないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:0633",
+   "jp": "え！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:063E",
+   "jp": "まほがオレの誕生日を祝ってくれたろ？{br}そのお礼さ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:067F",
+   "jp": "で、でもっ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:0692",
+   "jp": "な？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:06A5",
+   "jp": "は、はいっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:06BC",
+   "jp": "まほ…うれしいですっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_002:06D7",
+   "jp": "（まほ…本当に、ありがとな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

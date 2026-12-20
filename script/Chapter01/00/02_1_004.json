@@ -1,0 +1,105 @@
+{
+ "source": "_Data/Script/Chapter01/00/02_1_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/02_1_004:0016",
+   "jp": "窓からバッグを持って、{br}校門に向かう生徒が見える。{br}どうやら、下校中のようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_004:0069",
+   "jp": "って、まだ放課後じゃねぇぞ。{br}もしかして、早退か？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_004:00AD",
+   "jp": "アクジよ、{color2}そーたい{color1}とはなんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_004:00D8",
+   "jp": "まぁ簡単に言うと、{br}気分が悪くなったヤツは{br}家に帰れること…かな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_004:0129",
+   "jp": "ほほぅ、それは素晴らしい…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_004:0156",
+   "jp": "{speed1}それでは、ルル様は{br}{speed1}{color2}そーたい{color1}させて{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_004:019A",
+   "jp": "はぶっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_004:01CF",
+   "jp": "し、シモベ！{br}なぜわかったのですか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_004:01FA",
+   "jp": "お前の行動は単純だからな…。{br}簡単に想像できたぜ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_004:023B",
+   "jp": "くっ！{br}まさか、シモベごときに{br}遅れを取るとは…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_004:027D",
+   "jp": "（あの生徒はもう家に帰ったようだ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

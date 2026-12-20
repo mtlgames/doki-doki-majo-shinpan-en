@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter01/00/05_3_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/05_3_007:000D",
+   "jp": "壁の端の方に{br}こげたあとがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_007:0032",
+   "jp": "（なぜこんなところに？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_007:0053",
+   "jp": "壁は少し汚れている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_007:006C",
+   "jp": "（汚れとは少し違う気もするけれどな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

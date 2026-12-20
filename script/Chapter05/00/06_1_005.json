@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter05/00/06_1_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/06_1_005:0016",
+   "jp": "ここには飲み物が置きっぱなしだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_005:003B",
+   "jp": "何々？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_005:0046",
+   "jp": "『松と竹と梅』のエキスを配合した{br}『松竹梅茶』。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_005:007B",
+   "jp": "……飲めるのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_005:0094",
+   "jp": "机の上には『松竹梅茶』が{br}置いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_005:00BF",
+   "jp": "飲めても飲みたくはないな……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

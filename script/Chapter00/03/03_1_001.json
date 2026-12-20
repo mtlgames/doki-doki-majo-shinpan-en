@@ -1,0 +1,186 @@
+{
+ "source": "_Data/Script/Chapter00/03/03_1_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/03/03_1_001:003A",
+   "jp": "ほれほれアクジ、{br}ルル様に注目しているのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_001:0079",
+   "jp": "いっきますよぉ～！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_001:0092",
+   "jp": "て～りゃりゃ～！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_001:00B3",
+   "jp": "おおっ、消えた！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_001:00C8",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_001:00D2",
+   "jp": "……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_001:00DE",
+   "jp": "………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_001:00EC",
+   "jp": "……ルル？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_001:0108",
+   "jp": "ふふん！　どうですかアクジ。{br}ルル様の能力がどれだけ{br}すごいかわかりましたか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_001:0171",
+   "jp": "ちなみに消えてる間は、{br}大声でアクジの悪口を{br}叫んでいたのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_001:01BE",
+   "jp": "お前…好き勝手しやがって。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_001:01E3",
+   "jp": "心配せずとも、{br}誰にも聞こえてはいませんよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_001:0214",
+   "jp": "………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_001:0221",
+   "jp": "ってことはなにか？{br}オレは人から見たら、ひとりで{br}しゃべってるあぶないヤツか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_001:027A",
+   "jp": "ん？　そういうことになりますねぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_001:02A1",
+   "jp": "（…気をつけよう）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_001:02C8",
+   "jp": "黙り込んでどうしたのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_001:02ED",
+   "jp": "Ａ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_001:02F8",
+   "jp": "Ｂ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_001:0303",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

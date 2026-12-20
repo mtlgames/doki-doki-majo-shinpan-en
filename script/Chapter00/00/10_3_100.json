@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter00/00/10_3_100.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/00/10_3_100:002A",
+   "jp": "飲み込みが早いですねー。{br}さすがはルル様が{br}見込んだだけのことはあります。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_100:0094",
+   "jp": "まほは魔女じゃありません！{br}そんなことしてもムダだと…思います！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_100:00D9",
+   "jp": "お前な…あれだけ堂々と{br}魔法を使っておいて…{br}今さらそれはないだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_100:0122",
+   "jp": "マジックミサイルか？{br}手元からビューッてなんか{br}飛ばしてきただろうが！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_100:0177",
+   "jp": "あ、あれは…ポンポン。{br}そう、応援用のポンポンです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_100:01C7",
+   "jp": "なんでもいいですよー。{br}どっちにしろもう、{br}抵抗は出来ないみたいですからねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_100:021E",
+   "jp": "ったく…。とにかく魔女の印か？{br}それを見つければいいんだな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_100:0265",
+   "jp": "そうですよー。{br}さぁさぁ、始めるですよー♪",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

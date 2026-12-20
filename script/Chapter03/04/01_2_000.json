@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter03/04/01_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/04/01_2_000:0019",
+   "jp": "それでマリア、{br}２２番目のくつ箱ってどこだよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/04/01_2_000:0059",
+   "jp": "知らないわよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/04/01_2_000:006C",
+   "jp": "知らねぇのかよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/04/01_2_000:0089",
+   "jp": "だからこうやって{br}手伝ってもらってるのよ！{br}わかった？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/04/01_2_000:00C4",
+   "jp": "にしても無計画すぎると言うか…。{br}もっと調べておいてくれよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/04/01_2_000:010B",
+   "jp": "むっ……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/04/01_2_000:011A",
+   "jp": "まぁ、協力はするけれどな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/04/01_2_000:013F",
+   "jp": "じゃあ私はこの辺りを調べるから、{br}アクジは下級生のくつ箱をお願いね。{br}いい？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/04/01_2_000:0190",
+   "jp": "わかったよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/04/01_2_000:01C5",
+   "jp": "さて、んじゃま、{br}ざっと調べるか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

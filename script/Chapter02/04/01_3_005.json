@@ -1,0 +1,222 @@
+{
+ "source": "_Data/Script/Chapter02/04/01_3_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/04/01_3_005:0014",
+   "jp": "（奇妙な人形が置いてある）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_005:0075",
+   "jp": "あっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_005:0080",
+   "jp": "どうしたまほ！{br}魔力の欠片あったのか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_005:00B3",
+   "jp": "見てください、アクジさん！{br}このお人形さんの羽、{br}思っていたより柔らかいです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_005:0106",
+   "jp": "それは良かったな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_005:0140",
+   "jp": "う～ん…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_005:0155",
+   "jp": "魔力は感じられません…。{br}別のところを探しましょう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_005:01AF",
+   "jp": "別のところを探してみましょう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_005:01E3",
+   "jp": "ええっと、ここは…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_005:0202",
+   "jp": "おっと、約束の{br}回数を超えたネ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_005:0227",
+   "jp": "そのへんまでに{br}してほしいアルよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_005:024E",
+   "jp": "あ、そうですね。{br}ありがとうございました！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_005:027D",
+   "jp": "またのご利用{br}お待ちしているアル。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_005:02A4",
+   "jp": "はい！　改めて、{br}ありがとうございました！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_005:02E8",
+   "jp": "まほ、どうだった？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_005:0305",
+   "jp": "はい、購買部の店員さんは{br}とてもいい人でした。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_005:0338",
+   "jp": "（オレには危険人物第１位に{br}　なるやつだと思うけどな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_005:0375",
+   "jp": "そっちじゃなくて、{br}魔力の結晶の方はあったか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_005:03AE",
+   "jp": "えっと、少し魔力を{br}感じるものもありましたけど、",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_005:03E3",
+   "jp": "魔力の結晶ができるほどの{br}ものはありませんでした。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_005:041A",
+   "jp": "そっか、ここはもう{br}探さなくても大丈夫だな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_005:0451",
+   "jp": "特に気になるところも{br}ないので大丈夫です。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_005:0480",
+   "jp": "じゃあ、次に行くか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_005:049F",
+   "jp": "はい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  }
+ ]
+}

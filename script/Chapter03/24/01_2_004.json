@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter03/24/01_2_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/24/01_2_004:000E",
+   "jp": "本堂の裏には林が続いている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/24/01_2_004:002F",
+   "jp": "昔はあの林で虫取りとかして{br}遊んでいた気がする。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/24/01_2_004:0068",
+   "jp": "神社と言えば周りには{br}木などの自然がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/24/01_2_004:0097",
+   "jp": "そうイメージが定着して{br}しまうのはどうしてだろうか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/24/01_2_004:00D4",
+   "jp": "わずかだけれど、{br}セミの鳴き声が聞こえてくる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/24/01_2_004:0107",
+   "jp": "季節を感じられずにはいられない…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

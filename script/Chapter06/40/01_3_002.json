@@ -1,0 +1,420 @@
+{
+ "source": "_Data/Script/Chapter06/40/01_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/40/01_3_002:0070",
+   "jp": "『連続けいじばん小説{br}　バイトＤＥ脱{color2}借金{color1}返済生活』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:00AB",
+   "jp": "（な、なんだか生々しいな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:00D0",
+   "jp": "連続けいじばん小説{br}バイトＤＥ脱{color2}借金{color1}返済生活",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:0105",
+   "jp": "とある村に幸せな一家がおり、{br}カイルとルーという兄妹がいました。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:014A",
+   "jp": "ある日、学校から帰った二人は{br}テーブルに置いてある{br}両親からの手紙を見て驚愕しました。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:01A5",
+   "jp": "カイルとルーへ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:01BA",
+   "jp": "ごめん。{br}どうしても家計が苦しくて{br}{color2}借金{color1}しちゃった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:01F7",
+   "jp": "パパたちは先に逃げるから{br}お前たちも二人で力を合わせて{br}逃げてくれ！　健闘を祈る！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:024E",
+   "jp": "（はぁ！？{br}　な、なんて両親だ！）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:0279",
+   "jp": "『お兄ちゃん…どうしよう…』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:029A",
+   "jp": "『どうしようって言ってもな…。{br}　父さんたちがどこにいるかも{br}　わからないし…』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:02EF",
+   "jp": "『うぅ…』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:02FE",
+   "jp": "『ああ！　泣くな！！{br}　頼むから{br}　泣くのだけは勘弁してくれ！』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:0343",
+   "jp": "『うぅ…』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:0352",
+   "jp": "妹には{br}めっぽう弱い兄のカイルであった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:037F",
+   "jp": "『ああ、もう！{br}　仕方ねぇ！』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:03A2",
+   "jp": "『{color2}借金{color1}で逃げてるなら、{br}　その借金返して{br}　父さんたちを呼び戻すぞ！』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:03F1",
+   "jp": "『パパたちが戻ってくるなら{br}　私、頑張るよ！』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:0424",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:0433",
+   "jp": "（やべぇ、切なくなってきた…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:045A",
+   "jp": "『お兄ちゃん、{br}　どうやって{color2}借金{color1}返すの？』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:048D",
+   "jp": "『そうだなぁ。{br}　やっぱりここは{br}　地道に働くしかねぇか…』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:04CE",
+   "jp": "『ルーも、頑張るよ！』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:04E9",
+   "jp": "『おう！{br}　じゃあ、早速職を探しにいこう！』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:051A",
+   "jp": "（おいおい…なんて兄妹だよ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:0541",
+   "jp": "兄妹は町に出て{br}職を探すも一向に見つかりません。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:0576",
+   "jp": "『なかなか見つからないね…』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:0597",
+   "jp": "『そうだなぁ…。{br}　このご時世、{br}　そう簡単に見つからないよなぁ…』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:05E0",
+   "jp": "『うぅ…』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:05EF",
+   "jp": "『ああ！{br}　頼む！　泣くなっ！！』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:0616",
+   "jp": "『うぅ…』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:0625",
+   "jp": "『ああっと！{br}　そうだ！{br}　ルー、お城に行こう！』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:065C",
+   "jp": "『お城…？』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:066D",
+   "jp": "『確かあそこで{br}　大量雇用してたはずだ！{br}　だから行ってみようぜ！』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:06B6",
+   "jp": "『うん！』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:06C5",
+   "jp": "（だ、大丈夫なのか…？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:06E6",
+   "jp": "カイルとルーは{br}お城で働くことが決まった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:0715",
+   "jp": "兄妹は朝から晩まで健気に働いて{br}コツコツをお金をためていきました。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:075C",
+   "jp": "ですが、その兄妹に{br}最大の試練が訪れました。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:078D",
+   "jp": "それは{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:079E",
+   "jp": "（それは…？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:07B5",
+   "jp": "続きは映画部発行の{br}{color2}フレンドムービー{color1}を購読してください！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:07FA",
+   "jp": "まてよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:0807",
+   "jp": "（この展開のどこが{br}　{color2}フレンド{color1}なんだよ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:083E",
+   "jp": "続きは映画部発行の{br}{color2}フレンドムービー{color1}を購読してください！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_002:087F",
+   "jp": "（そもそも、{br}　誰が映画部かわかんねぇよ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

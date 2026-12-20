@@ -1,0 +1,132 @@
+{
+ "source": "_Data/Script/Chapter00/20/01_3_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/20/01_3_000:0093",
+   "jp": "なにしてるですかー！{br}グラウンドに行きますよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/20/01_3_000:00E1",
+   "jp": "さあさあ！　教室なんか調べてないで{br}グラウンドでチア部をルックですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/20/01_3_000:0149",
+   "jp": "チア部を偵察に{br}行くのではなかったのですか？{br}真面目にやるですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/20/01_3_000:01B9",
+   "jp": "ここはアクジの教室ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/20/01_3_000:01DA",
+   "jp": "知ってるって！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/20/01_3_000:0208",
+   "jp": "そういえばあのメガネっ娘…{br}なかなかに{br}いいものを持ってましたなぁ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/20/01_3_000:0251",
+   "jp": "な！？　お前なに言ってんだよ！{br}ま、まぁ、確かにこのところ大きく…{br}ってなに言わせるんだ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/20/01_3_000:02B6",
+   "jp": "ん？　なんの話ですか？{br}メガネのことですよ？{br}きっといいブランドですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/20/01_3_000:0313",
+   "jp": "忘れ物を取りに来たオレは{br}そこで衝撃の事実を{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/20/01_3_000:0348",
+   "jp": "見ないし聞かない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/20/01_3_000:036C",
+   "jp": "まったく、夢がないですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/20/01_3_000:03A8",
+   "jp": "黒板を調べるのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/20/01_3_000:03C5",
+   "jp": "何かあるのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/20/01_3_000:03DE",
+   "jp": "いえいえー。{br}アクジが日直なだけですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter01/10/01_1_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/10/01_1_004:000D",
+   "jp": "今日はちょっと暑いな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/10/01_1_004:002E",
+   "jp": "そういえば、最近雨が降ってないな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

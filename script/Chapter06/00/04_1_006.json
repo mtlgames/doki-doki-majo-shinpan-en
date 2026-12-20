@@ -1,0 +1,69 @@
+{
+ "source": "_Data/Script/Chapter06/00/04_1_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/00/04_1_006:0034",
+   "jp": "（まさか、あやしいまじないとか{br}　やらないだろうな？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/04_1_006:0073",
+   "jp": "（こいつに任せたのは{br}　間違いだったかな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/04_1_006:00A8",
+   "jp": "（まったく、{br}　ノープランもいいとこだよな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/04_1_006:00DD",
+   "jp": "マリアと話せ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/04_1_006:00F4",
+   "jp": "マリアと話せ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/04_1_006:010B",
+   "jp": "マリアと話せ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/04_1_006:0122",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

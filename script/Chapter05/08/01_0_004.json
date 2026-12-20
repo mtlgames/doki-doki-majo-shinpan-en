@@ -1,0 +1,231 @@
+{
+ "source": "_Data/Script/Chapter05/08/01_0_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/08/01_0_004:0037",
+   "jp": "黒板をボーッと見てみる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_004:0054",
+   "jp": "そういや、さっきの授業、{br}なんだったっけ？{br}国語？　数学？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_004:0093",
+   "jp": "たぶん社会な気がする…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_004:00B7",
+   "jp": "黒板をボーッと見てみる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_004:00D4",
+   "jp": "マリアと紫仔が黒板に書かれていた{br}授業内容を消していく。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_004:0111",
+   "jp": "きっと今日の日直なんだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_004:013D",
+   "jp": "なんだな、じゃないわよ！{br}今日の日直あんたでしょ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_004:0176",
+   "jp": "え？　オレ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_004:018D",
+   "jp": "そうよ。{br}ほら、黒板にも書いてあるじゃない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_004:01C8",
+   "jp": "黒板の右隅に目をやると、{br}日直の下に紫仔と自分の名前が{br}書かれていた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_004:0213",
+   "jp": "あー…、なるほど。{br}わりぃ紫仔、ちょっとボーッとしてた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_004:025D",
+   "jp": "別にいいわよ。{br}この次はしっかりやってくれれば。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_004:02BF",
+   "jp": "ちょっと、私には何もないワケ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_004:02E6",
+   "jp": "ん？　なにがだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_004:0312",
+   "jp": "…むっ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_004:031F",
+   "jp": "冗談だって。{br}代わりに仕事やってくれたんだろ？{br}サンキューな、マリア。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_004:0381",
+   "jp": "私からもお礼を言うわ。{br}ありがとう、委員長さん。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_004:03CD",
+   "jp": "委員長として当然のことをしただけよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_004:040D",
+   "jp": "アクジはもっと日直とか{br}色々意識しておきなさいよね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_004:0446",
+   "jp": "はいはい、なるべく{br}気をつけるようにしますよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_004:049B",
+   "jp": "って、オレさっきの{br}授業内容まったく書いてない…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_004:04D2",
+   "jp": "黒板には特に何も書かれていない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_004:04F7",
+   "jp": "…まぁ、{br}今に始まったことじゃないしな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_004:0528",
+   "jp": "黒板には特に何も書かれていない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_004:054D",
+   "jp": "…まぁ、なんとかなるだろ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

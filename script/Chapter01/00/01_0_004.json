@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter01/00/01_0_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/01_0_004:0029",
+   "jp": "あんまり見ないで…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/01_0_004:004D",
+   "jp": "気にしてるんだから…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/01_0_004:0079",
+   "jp": "これでも頑張ってるのよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/01_0_004:009E",
+   "jp": "きゃっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/01_0_004:00AB",
+   "jp": "もう…あまり触らないで。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  }
+ ]
+}

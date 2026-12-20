@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter07/00/08_0_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/00/08_0_001:004A",
+   "jp": "１曲たったの千円で{br}弾いてあげてもいいわよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/08_0_001:007B",
+   "jp": "金取るのかよっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/08_0_001:00A7",
+   "jp": "（…マリアが弾いてるの{br}　最後に見たのはいつだったっけ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/08_0_001:00EA",
+   "jp": "ピアノが置いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/08_0_001:0107",
+   "jp": "当たり前だけれどピアノは黒い。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/08_0_001:012E",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

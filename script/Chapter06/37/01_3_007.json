@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter06/37/01_3_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/37/01_3_007:000E",
+   "jp": "お客さんは人を傷つける武器が、{br}嫌いじゃなかったアルか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_007:004B",
+   "jp": "！？{br}い、いや別に…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_007:0066",
+   "jp": "{speed8}………………{speed2}{br}そうアルか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_007:008D",
+   "jp": "（今の質問といい、{br}　今の間といいなんなんだ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_007:00C6",
+   "jp": "素人があまり手を触れちゃいけないね。{br}カブれるね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_007:00FD",
+   "jp": "わかった、触らないでおく。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_007:011C",
+   "jp": "チキンね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_007:012F",
+   "jp": "なんでそうなるんだよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_007:014E",
+   "jp": "伝説系統はここには置いてないネ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_007:0173",
+   "jp": "（…ここには？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

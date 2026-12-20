@@ -1,0 +1,69 @@
+{
+ "source": "_Data/Script/Chapter02/34/01_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/34/01_3_002:000F",
+   "jp": "視聴覚室ならではの机だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/34/01_3_002:0030",
+   "jp": "おっ！　魔法陣が消されてる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/34/01_3_002:0055",
+   "jp": "机には味噌汁の作り方が書かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/34/01_3_002:007E",
+   "jp": "なんでここに書いたんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/34/01_3_002:009F",
+   "jp": "前に来たときより{br}落書きが増えてるな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/34/01_3_002:00D9",
+   "jp": "おや？　シモベよ。{br}ルル様の芸術を見て、{br}声も出ないですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/34/01_3_002:011A",
+   "jp": "………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

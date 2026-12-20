@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter01/00/01_0_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/01_0_007:0029",
+   "jp": "西村クン、どうしたの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/01_0_007:004F",
+   "jp": "そんなに見つめないの…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/01_0_007:007D",
+   "jp": "照れるわ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/01_0_007:0096",
+   "jp": "照れるわ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  }
+ ]
+}

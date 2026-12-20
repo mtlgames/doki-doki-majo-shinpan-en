@@ -1,0 +1,150 @@
+{
+ "source": "_Data/Script/Chapter00/08/01_1_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/08/01_1_000:001E",
+   "jp": "お、委員ちょ{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/01_1_000:0033",
+   "jp": "そう…ね…、あ…ほう……よね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/01_1_000:0068",
+   "jp": "…マリアのやつ、{br}何一人でブツブツ言ってんだ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/01_1_000:00AA",
+   "jp": "ルル様には『あほう』としか{br}聞こえなかったのですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/01_1_000:00E9",
+   "jp": "しかしこれは怪しいですねー。{br}事件の匂いがするですよ！{br}アクジ！　シモベ！　追うのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/01_1_000:0146",
+   "jp": "おい！{br}集中してるみたいだから{br}邪魔するなよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/01_1_000:017F",
+   "jp": "ルル様が気になるといったら{br}シモベも気になるんですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/01_1_000:01BC",
+   "jp": "お前はどこの俺様だ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/01_1_000:01DF",
+   "jp": "ルル様はルル様です！{br}さぁ！　早く追うのですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/01_1_000:0216",
+   "jp": "オレは他人の後を追うほど{br}悪人じゃねぇよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/01_1_000:024B",
+   "jp": "なにを言ってるですか。{br}こんなの全然ちょい悪の範囲内ですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/01_1_000:028C",
+   "jp": "オレのちょい悪ポリシーに反する…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/01_1_000:02B9",
+   "jp": "ほら～、アクジがボヤボヤしてるから{br}逃げられたじゃないですか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/01_1_000:02FC",
+   "jp": "そもそも追いかけてねぇだろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/01_1_000:0323",
+   "jp": "もういいのです。{br}こうなったらルル様が直々に{br}探しに行くのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/01_1_000:0376",
+   "jp": "…変なことにならなきゃいいけれどな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

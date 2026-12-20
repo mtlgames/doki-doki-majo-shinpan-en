@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter03/09/01_1_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/09/01_1_006:000E",
+   "jp": "文明の利器はさすがだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_006:002B",
+   "jp": "（う…目がチカチカしてきたぜ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_006:0054",
+   "jp": "光があると心も明るくなるな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_006:0075",
+   "jp": "（って何言ってんだ、オレ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_006:009A",
+   "jp": "蛍光灯は白く光って{br}床を照らしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_006:00C5",
+   "jp": "（あまり長時間見ていると{br}　目が痛くなるな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter02/25/01_3_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/25/01_3_001:000E",
+   "jp": "落書きされた{br}机がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/25/01_3_001:002B",
+   "jp": "（油性のペンで書かれたみたいだな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/25/01_3_001:0058",
+   "jp": "机には小さい穴がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/25/01_3_001:0073",
+   "jp": "なんで穴なんかあいてんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/25/01_3_001:00A7",
+   "jp": "おや？　机の間に微妙な距離が…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/25/01_3_001:00CC",
+   "jp": "それは、男女の壁だ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

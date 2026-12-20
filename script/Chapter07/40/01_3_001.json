@@ -1,0 +1,264 @@
+{
+ "source": "_Data/Script/Chapter07/40/01_3_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/40/01_3_001:0045",
+   "jp": "実験道具ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_001:0060",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_001:0074",
+   "jp": "人体に有害そうな{br}液体が入れられている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_001:00A5",
+   "jp": "実験道具が置いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_001:00C4",
+   "jp": "実験道具が置いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_001:00DF",
+   "jp": "なんかあやしい液体が{br}入ってるな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_001:010C",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_001:011F",
+   "jp": "これは実験するしかないな！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_001:0141",
+   "jp": "謎の液体と謎の液体を混ぜる",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter07/40/01_3_001:015C",
+   "jp": "謎の液体に謎の物体を入れる",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter07/40/01_3_001:0177",
+   "jp": "謎の液体を謎の物体にかける",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter07/40/01_3_001:0196",
+   "jp": "コーヒー牛乳が出来上がった！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_001:01B7",
+   "jp": "ビーカーで飲むのが粋だな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_001:01DA",
+   "jp": "シャボン玉の元が出来上がった！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_001:01FD",
+   "jp": "マリアに付き合わされて調べた{br}この配合率ならなかなか割れないぜ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_001:0246",
+   "jp": "カレーライスが出来上がった！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_001:0267",
+   "jp": "……あれ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_001:027A",
+   "jp": "これは実験するしかないな！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_001:029C",
+   "jp": "謎の液体を謎の物体に入れる",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter07/40/01_3_001:02B7",
+   "jp": "謎の液体と謎の気体を混ぜる",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter07/40/01_3_001:02D2",
+   "jp": "謎の粉を謎の液体に入れる",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter07/40/01_3_001:02EF",
+   "jp": "これで３分待てば出来上がりだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_001:0318",
+   "jp": "気体はどこかへいってしまった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_001:033B",
+   "jp": "…失敗だな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_001:0350",
+   "jp": "ザラメを水で溶かして重曹を入れて…",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_001:0377",
+   "jp": "おお！　膨らむ、膨らむ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_001:0394",
+   "jp": "カルメラ焼きが出来上がった！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_001:03B5",
+   "jp": "…これって実験か？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

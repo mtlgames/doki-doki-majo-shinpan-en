@@ -1,0 +1,486 @@
+{
+ "source": "_Data/Script/Chapter05/14/01_1_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/14/01_1_002:0005",
+   "jp": "あいつはな…ゲーオタなんだぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:002E",
+   "jp": "そんなの見ればわかるでしょ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:004F",
+   "jp": "しかも相当ディープな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:0072",
+   "jp": "そ、そうね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:0083",
+   "jp": "そんなヤツをオレが{br}どうにかできるとでも思ってるのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:00C4",
+   "jp": "できると思ったから連れてきたのよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:00EB",
+   "jp": "ち…仕方ねぇな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:0108",
+   "jp": "じゃあ、頼んだわよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:0121",
+   "jp": "はいはい…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:0170",
+   "jp": "うりゃ！　とりゃ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:0187",
+   "jp": "れんげ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:019A",
+   "jp": "うに？{br}ねおぽ{icon1}{icon2}あーたん！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:01BB",
+   "jp": "れんげ…。{br}なんでこんなところでゲームしてんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:01F6",
+   "jp": "うにー…。{br}どこも人でいっぱいだったのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:0229",
+   "jp": "そ、そうか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:0240",
+   "jp": "うに！{br}ここは涼しくて静かでいいのですー！{br}だから図書室を占拠してるのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:0295",
+   "jp": "それでな…れんげ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:02B2",
+   "jp": "うに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:02BD",
+   "jp": "その…司書さんがな、{br}ここでゲームをするのは{br}やめてくれって言ってるんだけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:031A",
+   "jp": "うにー…。それでは、れんげどんは{br}どこでゲームをやればいいのですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:0365",
+   "jp": "そうだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:0379",
+   "jp": "ゲーセン",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:0382",
+   "jp": "屋上",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:0387",
+   "jp": "体育倉庫",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:0394",
+   "jp": "ゲーセンかな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:03A9",
+   "jp": "うにー…。まだ午後の授業が{br}残ってるのですよー…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:03E0",
+   "jp": "まぁ、そうだよな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:03FD",
+   "jp": "屋上はどうだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:0410",
+   "jp": "直射日光が強くて{br}画面が見辛いのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:043F",
+   "jp": "そ、そうか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:0456",
+   "jp": "それじゃあ、体育倉庫なんてどうだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:047D",
+   "jp": "あそこは暗いので{br}画面が見にくいのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:04AE",
+   "jp": "た、確かに…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:04C5",
+   "jp": "うーん…それじゃあ{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:04E8",
+   "jp": "うりゃ！　とりゃ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:04FF",
+   "jp": "オカ研だ！{br}あそこならきっと誰もいないぞ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:0534",
+   "jp": "うに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:053F",
+   "jp": "れんげ、オカ研に行こうぜ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:0564",
+   "jp": "うに？{br}静かなのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:0581",
+   "jp": "ああ、静かだ！{br}（どうだか知らねぇけれど…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:05B8",
+   "jp": "にー。それなられんげどん{br}移動するのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:05EB",
+   "jp": "じゃあ、一緒に行こうぜ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:060E",
+   "jp": "みゅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:0630",
+   "jp": "くすっ。{br}うまくやってくれたみたいね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:065B",
+   "jp": "ああ、これでいいんだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:067E",
+   "jp": "ええ、上出来よ。{br}ありがとう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:06A1",
+   "jp": "じゃあ、オレはいくぜ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:06BC",
+   "jp": "また何かあったら頼むわよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:06DB",
+   "jp": "勘弁してくれよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:06F8",
+   "jp": "くすっ、冗談よ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:0724",
+   "jp": "うにー！{br}あーたん、遅いのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:074B",
+   "jp": "ああ、じゃあな司書さん。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_002:077F",
+   "jp": "ええ、さようなら。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  }
+ ]
+}

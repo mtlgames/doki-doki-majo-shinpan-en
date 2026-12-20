@@ -1,0 +1,504 @@
+{
+ "source": "_Data/Script/Chapter03/12/01_1_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/12/01_1_000:001C",
+   "jp": "ええと…まほの順位は{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:003E",
+   "jp": "お、まほ、なにしてるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:0067",
+   "jp": "あ、アクジさん。{br}この前の中間テストの{br}順位を確認しているんです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:00AE",
+   "jp": "うーむ、この紙には{br}そんな意味があったのか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:00E9",
+   "jp": "い、今まで{br}知らなかったんですか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:0116",
+   "jp": "オレは勉強関係には{br}全く興味がないからな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:015C",
+   "jp": "{speed7}きっぱりと{speed1}　　　　　　　　　　　{br}　　{speed7}えらそうに言う{br}{speed1}　　　　　{speed7}バカアクジ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:01C5",
+   "jp": "句になってねえよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:01E2",
+   "jp": "でも、まほさんも気にする方には{br}見えませんけどねえ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:0227",
+   "jp": "なんと！{br}しかも思いっきり上位ではないですかー{br}本当は幼いというのにすごい知能です。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:0280",
+   "jp": "まあ、見た目ガキなのに{br}精神がオヤジな天使もいるけれどな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:02D1",
+   "jp": "いてっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:02F9",
+   "jp": "まほの場合は奨学金で学校に{br}通っていたので、気になるんです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:033A",
+   "jp": "もう気にすることなんて{br}ないのになぁ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:0380",
+   "jp": "おや、こっちには３年生の順位も{br}貼り出されてるですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:03C3",
+   "jp": "ふむふむ、シモベが悲惨なのは{br}見なくてもわかりますがなんと{br}マリアさんは１位なんですねぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:0422",
+   "jp": "まぁ委員長も{br}ダテじゃねぇってことだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:0466",
+   "jp": "マリアさん…すごいですっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:049C",
+   "jp": "しかし…{br}こっちの２年生の方ですが…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:04CD",
+   "jp": "オール満点ダントツ１位の{br}『{color2}小田れんげ{color1}』とは{br}誰のことでしょうかねぇ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:0533",
+   "jp": "お…小田？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:0543",
+   "jp": "れんげええええ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:0575",
+   "jp": "みゅ？　呼んだですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:0592",
+   "jp": "い、いや……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:05A8",
+   "jp": "お前、勉強ができたのか！",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:05C1",
+   "jp": "なにかの間違いじゃないのか？",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:05DE",
+   "jp": "ゲームのハイスコアだったら―",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:05FF",
+   "jp": "お、お前、勉強が出来たのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:0626",
+   "jp": "うげげげげげげげげー！{br}やめてくださいなのです！　勉強の{br}{color2}べ{color1}の字も聞きたくないのですよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:06BF",
+   "jp": "で、でもれんげさんは{br}１位じゃないですか！{br}すごいことだと思{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:0720",
+   "jp": "そ、そんなのは{br}どうでもいいのですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:0768",
+   "jp": "ひゃっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:078C",
+   "jp": "ただ単に点を取らないと母上に{br}{color2}ゲーム禁止{color1}にされてしまうから{br}仕方なくなのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:07E7",
+   "jp": "もう教科書も紙も{br}見たくないのですよ～！　うににー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:083B",
+   "jp": "仕方なく満点って…{br}とんでもないゲーオタですねぇ。{br}どうやって勉強を{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:08A4",
+   "jp": "またあああー！　うにに～！{br}やめてくださいなのですよ！{br}あんなのはまるごと丸暗記なのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:0903",
+   "jp": "今はすっかり全部{br}忘れてしまったのですよー！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:093C",
+   "jp": "ゲーム以外の知識なんて{br}一切いれたくないのですよー！{br}頭ががんがんする～！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:09A2",
+   "jp": "あ、行ってしまいました…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:09C1",
+   "jp": "あいつも、いろいろあるんだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:09ED",
+   "jp": "なにかの間違いじゃないのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:0A14",
+   "jp": "間違いだろうとなんだろうと{br}どうでもいいのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:0A4B",
+   "jp": "これで母上にゲーム禁止に{br}されなくてすむのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:0ABC",
+   "jp": "れんげさん、すごいです。{br}まほにも今度いろいろと{br}教えて欲しいです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:0B1C",
+   "jp": "うに。ただの丸暗記なので１日後には{br}すっかり忘れてしまってるのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:0B65",
+   "jp": "丸暗記なので満点以外は{br}取れないのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:0BB1",
+   "jp": "ゲーム以外に脳の容量を{br}一切使ってないんですねえ…{br}この魔女は。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:0C06",
+   "jp": "と、いうわけでサラバなのですよー！{br}今日は待ちに待った{br}ゲーム大会の日なのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:0C5F",
+   "jp": "ゲームのハイスコアだったら{br}よかったのにな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:0C96",
+   "jp": "うに！　れんげにとっては{br}こんな数字よりもよっぽど{br}価値があるものなのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:0CE9",
+   "jp": "最近はまってるのはなんなんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:0D12",
+   "jp": "『{color2}ＡＳＯ{color1}』ですかに？{br}アーマーの使い方がコツなのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:0D55",
+   "jp": "もう少しで近所のゲームセンター内で{br}ハイスコアなのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:0DD0",
+   "jp": "頑張ってください！{br}れんげさんファイト！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/12/01_1_000:0E14",
+   "jp": "うにー、ありがとうなのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  }
+ ]
+}

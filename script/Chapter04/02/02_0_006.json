@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter04/02/02_0_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/02/02_0_006:0041",
+   "jp": "アホ天使のおかげで、ゆーまに嘘{br}ついちゃったじゃねぇか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_006:007E",
+   "jp": "なにをいうのですかシモベよ！！{br}結果、美少年と今より親密に{br}なれたのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_006:00D1",
+   "jp": "この間の手品見せてください。{br}とか言われたらどうしよう……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_006:0120",
+   "jp": "床には、染み以外に目立った点はない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_006:0149",
+   "jp": "（この染みは、{br}　床を張り替えない限り不滅だろう）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_006:0184",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_006:0191",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_006:01A4",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_006:01B7",
+   "jp": "何もありませんよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

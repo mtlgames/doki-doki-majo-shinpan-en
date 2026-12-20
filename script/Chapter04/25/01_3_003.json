@@ -1,0 +1,114 @@
+{
+ "source": "_Data/Script/Chapter04/25/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/25/01_3_003:0010",
+   "jp": "（特に何もないな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/25/01_3_003:002D",
+   "jp": "天井からホコリが舞い降りてきた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/25/01_3_003:0052",
+   "jp": "図書室は、{br}ホコリ取りが大変なのかな…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/25/01_3_003:0083",
+   "jp": "天井からしおりが落ちてきた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/25/01_3_003:00A4",
+   "jp": "図書室の、{br}一風変わったサービスなんだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/25/01_3_003:00D5",
+   "jp": "……なわけないか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/25/01_3_003:00F4",
+   "jp": "うわっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/25/01_3_003:0101",
+   "jp": "天井から本が落ちてきた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/25/01_3_003:011E",
+   "jp": "なんなんだよ一体…{br}ん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/25/01_3_003:013B",
+   "jp": "天井には、{br}特に本を置けるようなスペースはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/25/01_3_003:0170",
+   "jp": "（本が当たりそうになったことより、{br}　そっちの方が怖ぇよ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/25/01_3_003:01B5",
+   "jp": "天井に読み物はない。{br}ラクガキもなさそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

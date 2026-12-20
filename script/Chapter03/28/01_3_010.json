@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter03/28/01_3_010.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/28/01_3_010:000D",
+   "jp": "机には実験用具が置かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/28/01_3_010:0030",
+   "jp": "これはマリアの私物か？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/28/01_3_010:004F",
+   "jp": "よく見ると液体が{br}こぼれていたりしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/28/01_3_010:007E",
+   "jp": "拭かないと危ないんじゃないのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

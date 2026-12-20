@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter00/13/01_1_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/13/01_1_004:0034",
+   "jp": "天井ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_004:004B",
+   "jp": "",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_004:005B",
+   "jp": "テンジョウ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_004:006E",
+   "jp": "テンジョウ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_004:0081",
+   "jp": "テンジョウ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_004:0094",
+   "jp": "エラー",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,753 @@
+{
+ "source": "_Data/Script/Chapter08/11/00_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter08/11/00_0_000:0025",
+   "jp": "うにに～ん、にに～ん。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:004A",
+   "jp": "アクジさん、あれを見てください！{br}れんげさんが変ですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:008D",
+   "jp": "まほさん、ゲーオタ魔女は{br}いつも変じゃないですかー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:00CB",
+   "jp": "れんげのヤツ…{br}大事そうに何を持ってるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:0113",
+   "jp": "うに、あーたんにまほたん！{br}…………ルルたん。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:0154",
+   "jp": "むきー！{br}なぜにルル様のときは{br}間が開くですかね！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:0197",
+   "jp": "うに～！{br}このカセットを見てくれなのですよ～！{br}とうとう手に入れたのですよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:01EE",
+   "jp": "{color2}どに、どっぐおそけん{color1}…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:0215",
+   "jp": "{color2}いかりつう、どごそけん{color1}…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:023E",
+   "jp": "なんですか？{br}この珍妙なタイトルは？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:0271",
+   "jp": "違うのですよ！！{br}『{color2}怒Ⅱ（ツー）ＤＯＧＯＳＯＫＥＮ{color1}』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:02B4",
+   "jp": "あの怒の続編！{br}{color2}怒号層圏{color1}のコンシューマ版なのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:02F1",
+   "jp": "その{color2}怒{color1}ってれんげが１コインクリア{br}できると豪語してるゲームだよな…。{br}その{color2}怒{color1}に続編があったのか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:036A",
+   "jp": "うに！　そうなのですよ～！！{br}今度は異世界でラルフとクラークが{br}戦うのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:03C1",
+   "jp": "あれ？　前は戦争アクションじゃ{br}なかったっけか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:0400",
+   "jp": "ちっちっち！{br}これからストーリーを話すので{br}とっくりと聞いてほしいのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:0457",
+   "jp": "ふああぁぁ…まほさん、{br}布団ありませんかねぇ～？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:048C",
+   "jp": "～れんげが語る{color2}怒号層圏{color1}ストーリー～{br}※{color2}ＳＮＫ　ＧＡＭＥ　ＭＵＳＩＣ{color1}{br}　より抜粋",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:04ED",
+   "jp": "怒～ＩＫＡＲＩ～の戦いの後、{br}将軍様がラルフとクラークの二人に…",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:0538",
+   "jp": "ご褒美にと、特別休暇＆バカンスを{br}プレゼントしてくれたのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:0583",
+   "jp": "２人は専用の貸し切り飛行機に乗って、{br}旅立ったのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:05C4",
+   "jp": "…でも２人は{color2}嫌な予感{color1}を{br}感じていたのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:05F9",
+   "jp": "じゃあ行くなよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:0616",
+   "jp": "すると突如として現れた{br}見たこともないような異空間に{br}引きずり込まれてしまったのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:0679",
+   "jp": "ラルフ曰く{color2}嫌な予感が的中したぜ…{color1}。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:06A4",
+   "jp": "それ的中しすぎだし、{br}それ以前にどんな{color2}予感{color1}してたんだよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:06EB",
+   "jp": "唖然としている２人の頭の中、{br}いや脳内に直接声が聞こえてきた！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:0734",
+   "jp": "{color2}今この世界は滅びの道を歩んでいます。{br}それを食い止める為に、あなた方は{br}選ばれ、そして招かれたのです。{color1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:07A7",
+   "jp": "勝手すぎるだろその声は！{br}というか{color2}食いとめる{color1}だけで{br}滅びを止められないのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:07FC",
+   "jp": "…そんな救いのない使命は{br}魔女探しより嫌だぞ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:0837",
+   "jp": "{color2}いったい何のことだ！{br}俺たちにどうしろって言うんだ！！{color1}{br}と彼らは叫んだのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:0896",
+   "jp": "謎の声は{color2}選ばれし者たちよ。{br}この世界を救いだして欲しい{color1}と{br}２人に言ったのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:08ED",
+   "jp": "それ、選んだヤツ自身が言う{br}セリフじゃなくねぇか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:092A",
+   "jp": "全く勝手の違う異空間での戦闘に不安を{br}隠せないラルフとクラークだったの{br}ですが、手にズシリと感じる重みが！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:099F",
+   "jp": "{color2}俺達愛用のマシンガンだ！{br}これがあれば俺達に不安などない。{color1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:09E2",
+   "jp": "ただの思い込みのような…{br}つーか弾が切れたら{br}また不安になるのかな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:0A31",
+   "jp": "{color2}俺達の血が騒ぐ、{br}そうだ俺達は戦闘のプロだ！{color1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:0A6C",
+   "jp": "{color2}そして戦場では常に{br}戦士としての勝利をつかんで来た！{br}この戦いでも勝利は俺達のものだ！{color1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:0AD1",
+   "jp": "…というわけなのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:0AFA",
+   "jp": "…あの、れんげさん…{br}このお話には２人の{color2}敵{color1}が{br}一切出てこないのですが…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:0B4B",
+   "jp": "彼らは誰と戦うんでしょう…？{br}いえ、なんでもありません…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:0B94",
+   "jp": "うにー！　とにかく、すごい{br}かっこいい話なのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:0BCD",
+   "jp": "…前作と全くストーリーが別物だ！{br}何で異世界にいきなり飛ばされるんだ？{br}敵はどんなヤツなんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:0C36",
+   "jp": "当時のゲームは続編が{br}まったく別世界になるのは{br}日常茶飯事なのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:0C83",
+   "jp": "アテナなんて出演作を見ても…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:0CAC",
+   "jp": "ファンタジー世界→荒廃した世界→{br}野球→ＲＰＧ→格闘大会→天界、と{br}全く互換性がない世界設定なのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:0D1D",
+   "jp": "うにに、とりあえず話は変わって、{br}このコンシューマ版の{br}怒号層圏は凄いのですよ～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:0D74",
+   "jp": "アーケードの移植物で{br}アーケード版の特徴であった{br}{color2}音声合成{color1}がちゃーんとあるのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:0DD1",
+   "jp": "おんせいごうせい？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:0DF2",
+   "jp": "声を疑似的にゲーム機に{br}落とし込む技術のことですよ～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:0E33",
+   "jp": "あーたんは声の出るゲームは{br}やったことはないのですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:0E70",
+   "jp": "ああ、やったことがあるなあ…。{br}あれってそんなに難しいことなのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:0EB7",
+   "jp": "今のゲーム機だと{br}それほど難しくはないのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:0EEA",
+   "jp": "{color2}サンプリング{color1}といって音を比較的{br}そのまま落とし込める機械（チップ）が{br}内蔵されているのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:0F51",
+   "jp": "でも、昔のゲーム機、{br}特に８ビット時代は声を出すのにも{br}一苦労だったのですよ～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:0FA6",
+   "jp": "サウンド用のチップが乗っていないので{br}各社技術を駆使してキレイなボイスを{br}出すためにしのぎを削ったのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:1017",
+   "jp": "へえ～、どんな風に聞こえるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:1042",
+   "jp": "そこでこの{color2}ＤＯＧＯＳＯＫＥＮ{color1}の{br}出番なのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:107B",
+   "jp": "さっそくあーたんの家で{br}実際に聞くのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:10B0",
+   "jp": "オレん家かよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:10F4",
+   "jp": "それではゲームスタートなのですよ～！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:111D",
+   "jp": "○×△○×××ッ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "ゲーム機",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:1136",
+   "jp": "あ…何か聞こえた…ような気がする…{br}ガビガビした何かが。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:117D",
+   "jp": "れんげさん、これは…声ではなく、{br}音じゃないでしょうか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:11C6",
+   "jp": "うにに！！{br}あーたん、まほたんなにを{br}いってるのですよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:1205",
+   "jp": "れんげどんには立派な声に{br}聞こえるのですよ～！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:1238",
+   "jp": "いや、このレゲー独特の雑音まじりの{br}音声が今まさに最高にＣＯＯＬ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:127F",
+   "jp": "新しいのですよ！{br}これぞレゲーサウンドの魂（ソウル）！{br}うににににに～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:12D6",
+   "jp": "れんげの心の中にはいつもガビガビの{br}音声合成が鳴っているのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:131D",
+   "jp": "だ、ダメだ、完全に自分の世界に{br}入ってしまっている！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:1356",
+   "jp": "ジモベ～{br}バヤグナガニイレルデズ～…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:138B",
+   "jp": "あっ！　アクジさん！{br}今まほにはちゃんと聞こえました！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:13C6",
+   "jp": "お！{br}たしかに今の声はなかなか{br}しっかり聞こえたぞ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:13FF",
+   "jp": "ルルザバハザムグデガナイマゼン～{br}イレルデズ～…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:1440",
+   "jp": "…なにか外から聞こえませんか？{br}この合成音声…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:1475",
+   "jp": "……………………あ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:149A",
+   "jp": "ルルさんを忘れてました！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:14C3",
+   "jp": "ジモベェ～{br}ナゼオゴジデクデナガッタノデズガ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:14F6",
+   "jp": "ルルザマハナツカゼヲ{br}ヒーデジマッダノデズヨ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:152B",
+   "jp": "わ、悪ぃ！{br}すーーーーっかり忘れてた！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:155C",
+   "jp": "ルルさん、温かくして寝てくださいね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:1585",
+   "jp": "で、いったい何なんだよこの話は…。{br}これがオチか？　ひでえ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/11/00_0_000:15D0",
+   "jp": "うにに！{br}一機も失わずに怒号層圏を{br}クリアしたのですよ～！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  }
+ ]
+}

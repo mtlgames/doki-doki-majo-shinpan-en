@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter06/09/01_3_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/09/01_3_000:002A",
+   "jp": "アクジさまぁ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/01_3_000:003D",
+   "jp": "ああ、メリーか、どうした？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/01_3_000:005C",
+   "jp": "アクジさまはぁ、ご飯とパン、{br}どっちが好きですぅ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/01_3_000:0097",
+   "jp": "んん…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/01_3_000:00AA",
+   "jp": "どっちですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/01_3_000:00BF",
+   "jp": "そうだな…どっちも好きだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/01_3_000:00E6",
+   "jp": "わかりましたぁ！{br}ありがとうございますぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/01_3_000:0123",
+   "jp": "あいつも変わったヤツだよな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter04/00/10_0_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/10_0_005:0025",
+   "jp": "アスファルトの道がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_005:0042",
+   "jp": "夏場は事務の人がよく{br}水撒きをしている姿を見かける。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_005:0082",
+   "jp": "校外なのに正門は{br}キレイにされている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_005:00AD",
+   "jp": "事務の人たちが掃除を{br}しているのだろうか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_005:00E3",
+   "jp": "どこにでも見かける{br}アスファルトの道がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

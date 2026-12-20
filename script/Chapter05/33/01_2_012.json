@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter05/33/01_2_012.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/33/01_2_012:000D",
+   "jp": "{color2}火の用心{color1}と書かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/33/01_2_012:002E",
+   "jp": "（この家に火の元があるのか？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/33/01_2_012:0055",
+   "jp": "そういえば、{br}この家に消火具って{br}置いてあるのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

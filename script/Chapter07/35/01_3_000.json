@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter07/35/01_3_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/35/01_3_000:0060",
+   "jp": "ここは視聴覚室。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/35/01_3_000:0075",
+   "jp": "真っ白いスクリーンだけが{br}この場所を見つめている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/35/01_3_000:00B0",
+   "jp": "……誰もいないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

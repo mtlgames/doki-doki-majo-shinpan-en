@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter05/26/01_2_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/26/01_2_001:000D",
+   "jp": "どこにでも見かける建物がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/26/01_2_001:0030",
+   "jp": "特に気にすることはないだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/26/01_2_001:0057",
+   "jp": "白い建物だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/26/01_2_001:0068",
+   "jp": "（この建物、なんの店だっけ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/26/01_2_001:008F",
+   "jp": "ま、窓の外に手形が！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/26/01_2_001:00AA",
+   "jp": "これはいったい何なんだ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

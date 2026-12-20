@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter00/13/01_1_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/13/01_1_002:0034",
+   "jp": "下駄箱ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_002:004D",
+   "jp": "",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_002:005D",
+   "jp": "ゲタバコ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_002:006E",
+   "jp": "ゲタバコ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_002:007F",
+   "jp": "ゲタバコ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_002:0090",
+   "jp": "エラー",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

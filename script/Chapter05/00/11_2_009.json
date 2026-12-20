@@ -1,0 +1,339 @@
+{
+ "source": "_Data/Script/Chapter05/00/11_2_009.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/11_2_009:0025",
+   "jp": "花屋ねぇ、{br}あんまり入ったことないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_009:0061",
+   "jp": "そういえばアクジさんの{br}お家の中、そんなにお花とか{br}ありませんね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_009:00A8",
+   "jp": "別に飾る気もないしな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_009:00CD",
+   "jp": "では、このルル様がシモベに{br}似合う花を選んで来てやるです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_009:010C",
+   "jp": "怪しい上に偉そうだ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_009:012D",
+   "jp": "安心して待っているがよいです。{br}ちょっと行ってくるですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_009:0176",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_009:0192",
+   "jp": "ルルさん、どんな花を{br}持ってくるのでしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_009:01C5",
+   "jp": "まぁ、あいつだから{br}どうせ食肉植物とか{br}持ってくるんだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_009:020E",
+   "jp": "あの…、{br}それは普通のお花屋さんに{br}置いてあるんでしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_009:0266",
+   "jp": "お待たせしましたですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_009:0285",
+   "jp": "で、どんな花だ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_009:02A0",
+   "jp": "これです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_009:02B9",
+   "jp": "お、まともな花だな。{br}なんて花だ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_009:02F7",
+   "jp": "これは黄色の{br}カーネーションですね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_009:0320",
+   "jp": "ルルにしちゃまともな花を{br}選んできたな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_009:0364",
+   "jp": "ルル様を甘く見て{br}もらっては困るですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_009:039B",
+   "jp": "あー、そーいえば{br}カーネーションの{br}花言葉って何だっけ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_009:03E3",
+   "jp": "まほ、知ってるか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_009:0404",
+   "jp": "え！？{br}あ、あの…{br}えっと…その……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_009:0435",
+   "jp": "ごめんなさい。{br}忘れてしまいました。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_009:046C",
+   "jp": "？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_009:047B",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_009:0494",
+   "jp": "どうしたのですか、アクジよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_009:04B5",
+   "jp": "ルル、この花の名前は？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_009:04D0",
+   "jp": "キクと言う花なのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_009:04ED",
+   "jp": "この花が主にどんな時に{br}使うか知ってるか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_009:0522",
+   "jp": "人間が天使界へ{br}召される時に必要なものでは？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_009:0553",
+   "jp": "分かっててこの花を{br}オレに渡すのか！？{br}どんな嫌がらせだコノヤロー！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_009:05C8",
+   "jp": "この花の花言葉、知らないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_009:05EF",
+   "jp": "えっと……、{br}まほはちょっと{br}良く覚えていません。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_009:0630",
+   "jp": "…何かよそよそしいな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_009:065C",
+   "jp": "ではでは早速この花を{br}アクジの机に飾りに行くですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_009:0695",
+   "jp": "頼むから勝手に{br}殺さないでくれ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_009:06C2",
+   "jp": "しかたないですねー。{br}テーブルに飾るぐらいで{br}かんべんしてあげますよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_009:070F",
+   "jp": "縁起悪いから戻してこい！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_009:073C",
+   "jp": "数え切れないほどの花がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

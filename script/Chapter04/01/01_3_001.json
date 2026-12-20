@@ -1,0 +1,114 @@
+{
+ "source": "_Data/Script/Chapter04/01/01_3_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/01/01_3_001:004B",
+   "jp": "私の顔に何かついてる？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_001:0066",
+   "jp": "私の顔を眺めたいのはわかるけど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_001:008D",
+   "jp": "じーーーー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_001:00B7",
+   "jp": "いつまで見てるのよ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_001:00D2",
+   "jp": "（からかいすぎたか）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_001:00F1",
+   "jp": "ＵＭＡのことちゃんと探しなさいよね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_001:0120",
+   "jp": "それにしてもあのきぐるみ、失礼よね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_001:0149",
+   "jp": "あ…ああ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_001:0158",
+   "jp": "（マリアのヤツ…{br}　相当嫌いなんだろうな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_001:018F",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_001:01A2",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_001:01CB",
+   "jp": "何もありませんよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

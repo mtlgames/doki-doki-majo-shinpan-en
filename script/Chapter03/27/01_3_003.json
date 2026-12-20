@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter03/27/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/27/01_3_003:000D",
+   "jp": "やはり音楽室。{br}壁の防音対策は万全だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/27/01_3_003:003C",
+   "jp": "所々に音符やらト音記号が{br}描かれていたりする。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/27/01_3_003:006F",
+   "jp": "さ、さすがは音楽室。{br}ラクガキも音楽関係とは…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

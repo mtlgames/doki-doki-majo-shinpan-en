@@ -1,0 +1,267 @@
+{
+ "source": "_Data/Script/Chapter08/08/00_0_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter08/08/00_0_005:0005",
+   "jp": "そうだ、メリー用に買ったんだ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_005:004F",
+   "jp": "メリー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_005:006D",
+   "jp": "あ、アクジさまぁ！　なんですかぁ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_005:009A",
+   "jp": "ああ、メリー、これ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_005:00BF",
+   "jp": "えぇ！？{br}こ、これはもしかしてぇ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_005:00EC",
+   "jp": "ホワイトデーのお返しだ。{br}ちなみに中身はキャンディーだぞ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_005:0131",
+   "jp": "ぶーぶー。メリィたん、てっきり{br}婚約指輪かと期待してたのにぃ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_005:0176",
+   "jp": "おいおい…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_005:018D",
+   "jp": "さっそく開けちゃいますねぇ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_005:01B1",
+   "jp": "ゴソゴソ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_005:01C2",
+   "jp": "……………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_005:01D3",
+   "jp": "ど、どうだ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_005:01F0",
+   "jp": "きゃわぁ！　すっごいキレイですぅ！{br}まるでメリィたんみたいですぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_005:0239",
+   "jp": "そ、そうか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_005:0256",
+   "jp": "アクジさまぁ！{br}あーんしてくださぁいっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_005:0283",
+   "jp": "あ、あーん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_005:0294",
+   "jp": "はいっ！{br}アクジさまにぃ最初に食べてぇ{br}もらいたいんですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_005:02D9",
+   "jp": "わ、わかった。{br}あーん…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_005:02F8",
+   "jp": "もごもご…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_005:030F",
+   "jp": "どうですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_005:0322",
+   "jp": "…うまい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_005:0337",
+   "jp": "じゃあ、アクジさまぁ{br}メリィたんに食べさせてくだいですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_005:0376",
+   "jp": "え！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_005:0387",
+   "jp": "はやくするですぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_005:03A0",
+   "jp": "わかった…。{br}ほら…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_005:03C1",
+   "jp": "もごもご…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_005:03DC",
+   "jp": "きゃはっ！　おいしいですぅ！{br}さすが、アクジさまですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_005:0419",
+   "jp": "ははは、喜んでもらえて嬉しいぜ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_005:0444",
+   "jp": "メリィたん全部、大切に食べるですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  }
+ ]
+}

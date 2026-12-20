@@ -1,0 +1,438 @@
+{
+ "source": "_Data/Script/Chapter04/01/01_3_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/01/01_3_000:0019",
+   "jp": "あいつが綿引メリーか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:0034",
+   "jp": "きぐるみだから見分けやすいっちゃ{br}見分けやすいけれど…{br}なぁ、なんでだ？　あれ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:0096",
+   "jp": "私が知るわけないじゃない。{br}人間色々！　１人や２人くらい{br}おかしな趣味の人間もいるわよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:00F3",
+   "jp": "なぜか、お前がそれを言うんだよな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:012E",
+   "jp": "なによー！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:015A",
+   "jp": "まぁまぁ。{br}ここは魔女容疑者を{br}警戒させないようにですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:019B",
+   "jp": "魔女や高貴な天使を外して{br}ご両人に行ってもらうという{br}ルル様のこの見事な大作戦！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:01F0",
+   "jp": "なお、失敗はもれなく{br}死を持ってつぐなってもらうですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:024A",
+   "jp": "ちょっと、だったら私はダメじゃない！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:028A",
+   "jp": "おほほほほ。{br}マリアさんは大魔女なのですからー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:02BF",
+   "jp": "そんじょそこらのヘッポコ魔女や{br}オタク魔女風情に{br}探知できるわけありませんよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:032F",
+   "jp": "まぁ、それもそうよね。{br}んふふふ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:0356",
+   "jp": "じゃ、行ってくるわ。{br}（ルルのヤツ、{br}　マリアの扱いうまくなったな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:03DD",
+   "jp": "なぁ、綿引さん。{br}ちょっと聞きたいことがあるんだけれど{br}いいか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:0422",
+   "jp": "ぽーっ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:044A",
+   "jp": "…あっ、あのぉっ！！{br}お名前はなんていうんですかぁ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:0485",
+   "jp": "ああ、そっか。{br}オレは３年の西村アクジ…で{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:04CF",
+   "jp": "私はこいつと同じクラスの{br}安倍マリアよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:0513",
+   "jp": "…てめぇには聞いてねぇよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:054B",
+   "jp": "！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:056B",
+   "jp": "じゃあアクジさまですねぇ！{br}メリィになにかご用ですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:05A8",
+   "jp": "そうだな……。{br}（いきなり様付けかよ。{br}　…まぁ、悪い気はしないけれどな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:05F7",
+   "jp": "キミが最近、噂のＵＭＡに{br}遭遇したって聞いたんだけれど、{br}詳しく聞かせてくれないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:0650",
+   "jp": "ゆぅまですかぁ？{br}あっそういえばメリィ、見たですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:0689",
+   "jp": "えっとぉ…帰りがおそくなった日にぃ、{br}近道して帰ろぉとぉ、オフィス街を{br}横切ったらぁ…見ちゃったんですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:06F8",
+   "jp": "ってことは、やっぱり夜に出るのか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:0721",
+   "jp": "それで、えっと…えっとぉ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:0742",
+   "jp": "屋根の上を走っててぇ、{br}月が明るかったから影になってて{br}よく見えなかったんですけどぉ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:079D",
+   "jp": "なんか人みたいな形をしてましたぁ！{br}あっ、頭に猫みたいな耳も{br}あった気がするですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:07F6",
+   "jp": "な、なるほどな…大体わかったよ。{br}ありがとう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:082D",
+   "jp": "いいえーっ！{br}アクジさまのお役に立てて{br}メリィ幸せですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:086C",
+   "jp": "そうだ！{br}いつの日のことか覚えてないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:0899",
+   "jp": "たしかぁ…満月っぽかったからぁ{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:08D7",
+   "jp": "満月だったら{br}ちょうど二週間くらい前ね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:091F",
+   "jp": "…外野は黙ってろつったろ…クズが。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:095D",
+   "jp": "…！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "ｱｸｼﾞ&ﾏﾘｱ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:0983",
+   "jp": "アクジさまぁ、{br}こんな感じでいいですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:09B2",
+   "jp": "ほかに聞きたいことはありますぅ？{br}たとえばっ！{br}メリィのスリーサイズとかぁ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:0A05",
+   "jp": "い、いや、間に合ってるつーか、{br}今はこの事件について調べてる{br}ところだからまた次の機会にな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:0A68",
+   "jp": "えーっ、残念ですぅ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:0A89",
+   "jp": "またなにかあったら{br}声をかけてくださいねぇっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:0AD3",
+   "jp": "どうですかー？{br}こうなにかグッと来るような{br}情報はゲットできたですかー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:0B20",
+   "jp": "例えばメリーさんの{br}スリーサイズとかですねぇー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:0B6C",
+   "jp": "なんなの、あの子！？{br}意味わかんない！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:0B97",
+   "jp": "なんか人当たりがいいっていうか、{br}悪いっていうか…{br}珍しいモノを見た気分だな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:0BF0",
+   "jp": "とにかく、苦労の甲斐はあったわ。{br}ＵＭＡは人みたいな形だって言ってたし{br}魔女が変身してる可能性は否めないわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:0C61",
+   "jp": "あれで苦労かよ？{br}話を聞いただけだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/01/01_3_000:0C92",
+   "jp": "心が苦労したのっ！　ほら、{br}わかったらちゃんと私の苦労に報いて{br}ＵＭＡ探ししなさいよっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  }
+ ]
+}

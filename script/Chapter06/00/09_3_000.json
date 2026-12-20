@@ -1,0 +1,627 @@
+{
+ "source": "_Data/Script/Chapter06/00/09_3_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/00/09_3_000:0019",
+   "jp": "残るは、まほとメリーか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:0045",
+   "jp": "早く思い出してあげた方がいいですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:006E",
+   "jp": "分かってるって。まほとは毎日、{br}家でちゃんと話してるんだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:00C8",
+   "jp": "それでも全然、記憶の戻らない{br}根性なしですいませんー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:0103",
+   "jp": "根性があろうとなかろうと、{br}戻らないものは仕方ないだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:0140",
+   "jp": "とりあえず{br}今はメリーの方に集中するぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:01A8",
+   "jp": "こんなところに呼び出してぇ、{br}メリィになにかごようですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:0200",
+   "jp": "わざわざすいません。{br}今日はメリーさんに{br}お願いしたいことがあるんです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:0268",
+   "jp": "アクジさまぁ！　２人っきりですしぃ、{br}ここならメリィといちゃいちゃしても{br}外には聞こえないですよぉ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:02E8",
+   "jp": "聞いちゃいませんね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:0303",
+   "jp": "ボクもルルさんも、{br}思いっきり無視されてるみたいですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:035B",
+   "jp": "シモベよ。{br}ルル様はなんだか腹が立ってきました。{br}今回もさっさと記憶を取り戻すですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:03B6",
+   "jp": "オレに当たるなよ？　記憶っていっても{br}メリーと知り合ったのは最近だしな…。{br}別に思い出って程のものもないだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:0440",
+   "jp": "言われてみれば、そうですね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:0463",
+   "jp": "それなら、メリーのことを{br}普通に話してくれるだけで{br}理解できるかもな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:04C5",
+   "jp": "それならぁ、メリィのことをぉ{br}アクジさまに教えてあげちゃいますぅ！{br}きゃはっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:0518",
+   "jp": "ま、まぁ…頼むわ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:0537",
+   "jp": "メリィはぁ綿引メリィっていう{br}ちょっとおしゃまな女の子でぇ、{br}大好きなものはアクジさまとぉ{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:05B5",
+   "jp": "待ってください綿引さん。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:05E9",
+   "jp": "…ぁんだよ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:0613",
+   "jp": "そういうことよりも、{br}魔女だと知られた時の{br}話をしてください。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:0671",
+   "jp": "…人が気持ち良く話してるってのに…{br}ワンコロは黙ってな！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:06C7",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:06F1",
+   "jp": "ワンコロ…ぷぷぷっ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:0725",
+   "jp": "…そこのちっこいの…？{br}お前も不気味に笑ってんじゃねぇよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:077D",
+   "jp": "ぶ、ぶきみ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:0790",
+   "jp": "あー、そういえばメリーって{br}こんなヤツだったよな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:07E0",
+   "jp": "アクジさまぁ？　そんな犬とチビは{br}放っておいてぇ、もっとメリィの話をぉ{br}聞いてくださいですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:0843",
+   "jp": "悪いな、メリー。そっちの話は{br}覚えてるからさ、今は魔女としての{br}メリーを思い出したいんだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:08A8",
+   "jp": "ぶーぶー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:08CE",
+   "jp": "…そ、それじゃ、ボクが説明しますね？{br}綿引さんの能力ですが、{br}わかりやすく言えば分身です。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:0933",
+   "jp": "魔女探しの時も、{br}これで何回か逃げられています。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:0968",
+   "jp": "ああ、そうだったな…。{br}付け狙ってくるようなヤツへの{br}目くらましには効果的だろうからな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:09CD",
+   "jp": "ただ、あまりよくわかっていない{br}能力ですから、意外な使い方が{br}あるかも知れませんね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:0A41",
+   "jp": "２人とも大甘ですねー。{br}そんなものは、ルル様がすでに{br}発見してあるですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:0A92",
+   "jp": "へぇ？{br}ちょっと聞かせてもらおうかな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:0AD4",
+   "jp": "ダメですぅ！{br}そんなちっこいののいうことはぁ、{br}きっとぉあてにならないですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:0B42",
+   "jp": "例えばですねー、外食をして{br}分身だけ残して店を出て行くというのは{br}なかなかよい使い方だと思うのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:0BC4",
+   "jp": "…けっ…やっぱり{br}当てになりゃしねぇ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:0BF1",
+   "jp": "少しでも期待したオレが{br}バカだったよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:0C35",
+   "jp": "西村さん。あんなこと言ってますけど…{br}ルルさんって、本当に天使なんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:0C84",
+   "jp": "…多分な。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:0CAA",
+   "jp": "どおですかぁ？{br}アクジさまはちゃんとメリィのことぉ、{br}思い出せましたかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:0CF9",
+   "jp": "メリィはもーっと、{br}お話してもぉいいですよぉ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:0D30",
+   "jp": "大丈夫だ。大体、思い出して来たよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:0D6E",
+   "jp": "やっぱり、メリーさんとは{br}付き合いが深くなかった分、{br}簡単に思い出せたみたいですね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:0DD1",
+   "jp": "…あ！　ごめんなさいっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:0E05",
+   "jp": "メリィもぉ、{br}アクジさまのお役に立ててぇ、{br}幸せですぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:0E5B",
+   "jp": "…あれ？　綿引さん。{br}怒らないんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:0EA3",
+   "jp": "それはぁ別にいいんですぅ！{br}だってぇ、アクジさまとの思い出はぁ、{br}これからいっぱい作るんですからぁ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:0F25",
+   "jp": "きぐるみにしては、{br}なかなかいいこと言いますねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:0F66",
+   "jp": "これは天国に行けるかもしれません！{br}もちろん死ねばですがー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:0FBE",
+   "jp": "あ、それでぇ…メリィはぁ、{br}アクジさまにぃおねがいがぁ…{br}あるんですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:1022",
+   "jp": "言ったそばから、これですよー。{br}ルル様は褒めて損しました！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:1067",
+   "jp": "さぁ、褒めた分を返しなさい！{br}ルル様を崇めるのです！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:10B9",
+   "jp": "…ちっこいのは、だぁってろ！！{br}…バラすぞ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:10EC",
+   "jp": "２人とも落ち着けよ？{br}ルルも協力してもらってるんだから、{br}話くらい聞いてやってもいいだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:1166",
+   "jp": "その言い方、西村さんらしいですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:118D",
+   "jp": "そんなもんかね…？{br}それでメリー、{br}オレになにをお願いしたいんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:11EB",
+   "jp": "あのぉ…おかえりなさいまセットぉ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:122B",
+   "jp": "おかえりな…？　何の話ですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:124E",
+   "jp": "ああ！　メニューのことだな。{br}…あの時のやり直しってわけか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:128F",
+   "jp": "そんなのでよければ、{br}また連れて行ってやるよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:12DD",
+   "jp": "ホントですかぁ！？　きゃはっ！{br}アクジさまぁ、メリィ感激ですぅ！！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:1326",
+   "jp": "（もしかして、ずっと気にしてたのか？{br}　なんだ可愛いとこあるじゃないか…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:13A8",
+   "jp": "とりあえず、一件落着か。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:13D2",
+   "jp": "それにしても、{br}あのきぐるみはなんなんですか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:1405",
+   "jp": "ルル様に敬意のかけらも{br}ないではありませんかー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/09_3_000:143A",
+   "jp": "それくらい許してやれよ？{br}根っから悪いヤツじゃねぇんだし…{br}意外と前向きなんだからさ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

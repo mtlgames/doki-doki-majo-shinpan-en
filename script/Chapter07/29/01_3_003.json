@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter07/29/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/29/01_3_003:0039",
+   "jp": "本棚ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/29/01_3_003:0050",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/29/01_3_003:0064",
+   "jp": "飛んで火に入るほにゃららら",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/29/01_3_003:0083",
+   "jp": "ほにゃらららって……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/29/01_3_003:00A2",
+   "jp": "魔女は女性だけではなく{br}男性の魔女も存在する。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/29/01_3_003:00D5",
+   "jp": "これは一般的に魔法使い、{br}魔術師と呼ばれる者たちとは{br}異なる存在である。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/29/01_3_003:0122",
+   "jp": "どう違うのかは書いてないのか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/29/01_3_003:014B",
+   "jp": "～捜査報告書～{br}ルージュ：行方不明",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/29/01_3_003:0172",
+   "jp": "ルージュって誰だよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/29/01_3_003:0191",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

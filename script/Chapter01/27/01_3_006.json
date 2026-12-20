@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter01/27/01_3_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/27/01_3_006:000E",
+   "jp": "理科室の床だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/27/01_3_006:0021",
+   "jp": "よく見ると、薬品が{br}こぼれた形跡がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/27/01_3_006:0052",
+   "jp": "床にボールペンが落ちている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/27/01_3_006:0073",
+   "jp": "ボールペンは薬品を被ったのか{br}一部分が変色している。{br}触らないようにしよう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/27/01_3_006:00D9",
+   "jp": "シモベよ。{br}なにか落ちてませんでしたか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/27/01_3_006:010A",
+   "jp": "いや、特になにもなかったぞ。{br}（なんか変な跡があったのは{br}　見つけたけれどな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

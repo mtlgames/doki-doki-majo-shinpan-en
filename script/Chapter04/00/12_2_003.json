@@ -1,0 +1,231 @@
+{
+ "source": "_Data/Script/Chapter04/00/12_2_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/12_2_003:0027",
+   "jp": "ＵＭＡに関係するものが{br}あるかもしれない。{br}調べてみよう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_003:0077",
+   "jp": "シモベよ。{br}はやくしらべるのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_003:00F4",
+   "jp": "街のビル群が立ち並んでいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_003:0122",
+   "jp": "おや？{br}まだ、電気がついている建物が{br}ありますねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_003:015B",
+   "jp": "ああ、きっと残業中なんだろ。{br}企業戦士も大変だな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_003:019A",
+   "jp": "企業戦士…？{br}ゲーオタの言っていた{br}ゲーム戦士の仲間ですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_003:01DB",
+   "jp": "いや、企業戦士ってのは{br}一生懸命仕事をしている人のことだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_003:0220",
+   "jp": "なるほど！{br}それなら、ルル様も{br}企業戦士なのですね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_003:0259",
+   "jp": "はぁ！？{br}なんでだよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_003:027A",
+   "jp": "ルル様は、毎日魔女探しという{br}仕事をしているのです…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_003:02BB",
+   "jp": "条件は十分満たしていますよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_003:02DC",
+   "jp": "（くそっ、絶対違うと思うけれど、{br}　反論する言葉が見つからない…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_003:0323",
+   "jp": "ふふふ、{br}ルル様は今日から{br}企業戦士なのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_003:0375",
+   "jp": "ルル様は企業戦士なのですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_003:0398",
+   "jp": "（オレにはこいつを止められない…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_003:03DE",
+   "jp": "騒いだらさらにお腹が…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_003:03FB",
+   "jp": "早くコンビニに行くですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_003:043B",
+   "jp": "うぅ…お腹がすいたのですー…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_003:045E",
+   "jp": "お腹と背中が{br}くっついちゃうのですよぉ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_003:048D",
+   "jp": "安心しろルル。{br}それはねぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_003:04AE",
+   "jp": "うぅ～…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_003:0521",
+   "jp": "ここには、何もないみたいですねー。{br}それよりルル様は{br}おなかがすいたのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_003:0595",
+   "jp": "シモベよ。{br}さぁさぁ帰りますよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_003:05DB",
+   "jp": "ルル様はお腹がすいたのですよー{br}わかってるんですかー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_003:0635",
+   "jp": "遠くで{br}美味しそうな匂いがするのですー…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter03/01/01_1_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/01/01_1_001:000E",
+   "jp": "学園窓口だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/01_1_001:001F",
+   "jp": "中に入ったことはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/01_1_001:003E",
+   "jp": "窓口の上の方に{br}{color2}受け付けはココ↓{color1}{br}と小さくかかれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/01_1_001:007F",
+   "jp": "（誰かのイラズラか…？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/01_1_001:00A0",
+   "jp": "今は誰もいないようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/01_1_001:00BB",
+   "jp": "（ちょっとでいいから{br}　この中に入ってみたいな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/Chapter00/24/01_2_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/24/01_2_001:0084",
+   "jp": "天井なんて調べてどうするのですか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_001:00B9",
+   "jp": "ごく普通の天井だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_001:00D4",
+   "jp": "ごく普通の天井だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_001:00FC",
+   "jp": "天井に何かありましたか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_001:0127",
+   "jp": "あやしいものはなさそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_001:014A",
+   "jp": "…ただの天井だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_001:0163",
+   "jp": "職員室の天井は特別仕様になっており{br}核シェルター並みの堅牢さを持つ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_001:01AC",
+   "jp": "んなわけねぇだろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_001:01D0",
+   "jp": "急にどうしたのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_001:0206",
+   "jp": "忍者に注意ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_001:023A",
+   "jp": "天井には忍者が{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_001:0251",
+   "jp": "いるはずないだろ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_001:0278",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

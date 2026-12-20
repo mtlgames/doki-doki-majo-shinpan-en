@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter01/30/01_3_092.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/30/01_3_092:0012",
+   "jp": "　{br}　　　逆パンダをつかまえた！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/30/01_3_092:0043",
+   "jp": "いつの間にそんなところに…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

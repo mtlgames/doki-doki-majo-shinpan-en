@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter05/20/01_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/20/01_3_002:0013",
+   "jp": "遮熱塗装されている{br}プールサイドだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/20/01_3_002:003C",
+   "jp": "これのおかげで{br}暑い日でもプールサイドを{br}歩くのは全然苦ではない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/20/01_3_002:0087",
+   "jp": "無地のタイル張りがされた{br}プールサイドがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/20/01_3_002:00BA",
+   "jp": "無地じゃなくて模様を入れたら{br}見栄え的にいい感じだと{br}思うのだけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/20/01_3_002:0107",
+   "jp": "それも相当金がかかるんだろうな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/20/01_3_002:013F",
+   "jp": "おぉ～、床が全然熱くないのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/20/01_3_002:0168",
+   "jp": "まぁ遮熱塗装されているからな。{br}どんなに熱に当てられても{br}快適ってことだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/20/01_3_002:01BD",
+   "jp": "なかなかリッチな学園ですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/20/01_3_002:01E0",
+   "jp": "確かに、ムダなとこにも{br}金を使っている学園だからな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

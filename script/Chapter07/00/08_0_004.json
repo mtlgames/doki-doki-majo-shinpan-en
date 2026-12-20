@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter07/00/08_0_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/00/08_0_004:003D",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/08_0_004:0051",
+   "jp": "音楽室の壁に穴があけられている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/08_0_004:0076",
+   "jp": "これは仕様だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/08_0_004:008D",
+   "jp": "音楽室の壁におかしな点はない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/08_0_004:00B4",
+   "jp": "音楽室の壁におかしな点はない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/08_0_004:00DB",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

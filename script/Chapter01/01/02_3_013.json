@@ -1,0 +1,195 @@
+{
+ "source": "_Data/Script/Chapter01/01/02_3_013.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/01/02_3_013:0034",
+   "jp": "なぜかトーテムポールがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_013:006A",
+   "jp": "シモベよ、これはなんなのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_013:008F",
+   "jp": "ああ、これはトーテムポール{br}とか言うやつだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_013:00C0",
+   "jp": "とーてむぽぅる？？{br}…なにに使うものなのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_013:00F9",
+   "jp": "いや、そこまでは知らないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_013:0124",
+   "jp": "まったく、使えないシモベですねー！{br}もっと勉強をしておけですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_013:0169",
+   "jp": "（こいつにだけは{br}　言われたくないな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_013:01B5",
+   "jp": "おや？　このとーてむぽぅるとやら、{br}羽がついてますねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_013:01F6",
+   "jp": "確かにあるな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_013:0213",
+   "jp": "ルル様の羽と比べると{br}かなり小汚いですねぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_013:024A",
+   "jp": "まぁ、比較対照がルル様では{br}しょうがないですけどねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_013:0289",
+   "jp": "おい、ルル。{br}そんなこと言って{br}呪われたりしても知らないぞ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_013:02D4",
+   "jp": "シモベよ…。{br}ルル様が天使であることを{br}忘れたのですか?",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_013:0310",
+   "jp": "こんな小汚いものが使う{br}呪い程度でこのルル様が{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_013:0348",
+   "jp": "………………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_013:035B",
+   "jp": "ど、どうしたんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_013:0372",
+   "jp": "{speed6}急に体が動かなくなったのですよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_013:03A3",
+   "jp": "あぁ～～～～！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_013:03D0",
+   "jp": "おい、ルル！{br}大丈夫か！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_013:041A",
+   "jp": "うぅ、やられたのですよ～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_013:0447",
+   "jp": "トーテムポールだ…。{br}特別な能力を持っているのは{br}間違いなさそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

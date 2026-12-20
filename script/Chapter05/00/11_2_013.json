@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter05/00/11_2_013.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/11_2_013:0016",
+   "jp": "空き缶やポイ捨てが{br}見当たらない。{br}よく掃除されている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_013:0057",
+   "jp": "アスファルトの道だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

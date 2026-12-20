@@ -1,0 +1,312 @@
+{
+ "source": "_Data/Script/Chapter05/00/03_1_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/03_1_000:0026",
+   "jp": "これはこれは、みなさん。{br}ちょうどいいところに{br}いましたですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_000:0084",
+   "jp": "なに？　事件でもあったの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_000:00A7",
+   "jp": "いや。{br}今回はゆーまのことで、ちょっとな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_000:00F1",
+   "jp": "…話が見えないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_000:0108",
+   "jp": "あいつ、今も一人で魔女探し{br}してるんだけれど、ちょっと息抜きでも{br}させようかと思ってるんだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_000:0180",
+   "jp": "まほは賛成です。{br}アクジさん…やっぱり優しいですね。{br}えへへ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_000:01DE",
+   "jp": "へぇ、あんたにしてはまともじゃない！{br}それで、なにをするつもり？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_000:023E",
+   "jp": "聞いて驚くです！{br}ゆーまさんを水着でウハウハ接待す{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_000:0279",
+   "jp": "このアホの話は真に受けるなよ？{br}暑いからみんなでプール。{br}シンプルだけれど悪くない話だろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_000:02EF",
+   "jp": "…待て、確かあいつは…{br}傷痕を気にしていなかったか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_000:032C",
+   "jp": "だから、集まるのは放課後だ。{br}それなら、人目も気にならないだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_000:038C",
+   "jp": "あっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_000:0397",
+   "jp": "どうした？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_000:03B0",
+   "jp": "…でも、プールの授業を休んでるなら{br}ゆーまさんは{br}水着を持っていないかもしれません…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_000:040B",
+   "jp": "そう言われても…{br}主役不在ってわけにはいかないからな。{br}…水着くらい購買部で買えるだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_000:047F",
+   "jp": "私が知ってるワケないでしょ！{br}…でもまぁ、この時期だし水着くらいは{br}売ってるんじゃないかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_000:04E2",
+   "jp": "そうか…それじゃ、あやめ。{br}後は頼んだぜ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_000:0528",
+   "jp": "ああ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_000:0538",
+   "jp": "…へ！？{br}あ、あたしが買うのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_000:055D",
+   "jp": "悪いな、立て替えておいてくれ。{br}オレたちは先に{br}ゆーまのところに行ってるぞ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_000:05AE",
+   "jp": "ち、ちょっと待て…！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_000:05E9",
+   "jp": "そういうわけで急な話なんだけれど、{br}放課後プールに集合だ。{br}忘れるなよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_000:0636",
+   "jp": "突然すぎますよ。{br}一体、どういうことなんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_000:0682",
+   "jp": "アクジさんは、{br}いつも頑張ってるゆーまさんに、{br}息抜きをしてもらいたいんです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_000:06D9",
+   "jp": "いや…まぁ、そんなところだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_000:0711",
+   "jp": "放課後なら、{br}あまり人目も気にならないでしょ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_000:075F",
+   "jp": "皆さんの気持ちは{br}ありがたいのですが…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_000:0790",
+   "jp": "水着のことか？{br}それなら、あやめのヤツが{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_000:07D7",
+   "jp": "…うん。{br}…あたしが買っておいた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_000:07FE",
+   "jp": "いいタイミングだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_000:0832",
+   "jp": "しかし、{br}男物の水着を堂々と買って来るとは、{br}あやめさんもなかなかやりますねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_000:089E",
+   "jp": "なっ…！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_000:08AD",
+   "jp": "ほら、あやめにも{br}恥かかせちまったんだ。{br}今さら断るなよな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_000:0905",
+   "jp": "は、はぁ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  }
+ ]
+}

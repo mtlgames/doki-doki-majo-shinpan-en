@@ -1,0 +1,114 @@
+{
+ "source": "_Data/Script/Chapter00/00/01_0_010.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/00/01_0_010:004C",
+   "jp": "おおー！　これが黒板ですかー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_010:006F",
+   "jp": "黒板がどうかしたのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_010:0090",
+   "jp": "黒板は、天使界で{br}高額で取引されているのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_010:00C5",
+   "jp": "ほ、本当か？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_010:00DC",
+   "jp": "うそですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_010:00ED",
+   "jp": "…………。{br}（だと思った）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_010:0121",
+   "jp": "黒板には何も書かれていない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_010:0146",
+   "jp": "昔ながらの黒板だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_010:015D",
+   "jp": "昔の黒板は、{br}板の色が緑ではなく、{br}文字通り黒だったらしい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_010:01A2",
+   "jp": "黒板には何も書かれていない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_010:01C3",
+   "jp": "黒板消しにも何も書かれていない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_010:01EC",
+   "jp": "目をそらしてんじゃないわよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  }
+ ]
+}

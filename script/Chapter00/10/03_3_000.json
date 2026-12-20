@@ -1,0 +1,339 @@
+{
+ "source": "_Data/Script/Chapter00/10/03_3_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/10/03_3_000:002A",
+   "jp": "ちょっと、西村！{br}あんたがストーカーだって{br}聞いたけどホント？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_000:006D",
+   "jp": "な！？　なんだそりゃ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_000:0090",
+   "jp": "今ね、チア部の間で{br}ウワサになってるみたい。{br}あんたが赤井さんのストーカーだって。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_000:00E7",
+   "jp": "待て…それはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_000:0115",
+   "jp": "ほう…アクジもついに{br}犯罪に手を染めましたかー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_000:014A",
+   "jp": "違うっての！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_000:0172",
+   "jp": "でも、赤井さんの教室で{br}待ち伏せしてたとか……",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_000:01A5",
+   "jp": "よりによって女子更衣室を{br}物色してたとか……{br}色々、目撃情報があるのよね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_000:01F8",
+   "jp": "そ…それは……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_000:0213",
+   "jp": "で、ホントのところ、どうなの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_000:0236",
+   "jp": "ひ、否定は出来ないけれど…{br}でも、誤解だ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_000:027C",
+   "jp": "またまたー。{br}ニヤニヤしながら{br}待ってたじゃないですかー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_000:02BB",
+   "jp": "違うだろ！{br}第一、お前もいただろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_000:02FD",
+   "jp": "さっきからなに勝手に{br}つっこみ入れてんの？{br}私はい・ま・せ・ん・でした！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_000:034A",
+   "jp": "いや、それはこっちの話でだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_000:0375",
+   "jp": "とにかく、それが本当なら{br}委員長として黙ってないわよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_000:03B0",
+   "jp": "マリア！　誤解だ！　信じてくれ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_000:03FA",
+   "jp": "あんたがそこまで言うなら{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_000:041B",
+   "jp": "（ポトリ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_000:0432",
+   "jp": "あれ？　これなに…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_000:044B",
+   "jp": "ん？？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_000:0460",
+   "jp": "ヘ、ヘンタイっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_000:0487",
+   "jp": "ぐおあっ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_000:04A5",
+   "jp": "ふん！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_000:04C1",
+   "jp": "なっ！？　なんなんだよ一体……ん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_000:04F5",
+   "jp": "あぁ！{br}それはルル様の大事なコレクション！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_000:0526",
+   "jp": "ルル！　お前か！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_000:0548",
+   "jp": "ルル様は知らないのですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_000:056E",
+   "jp": "あ！　おい！　待て！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_000:0589",
+   "jp": "くそ…卑怯なヤツめ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_000:05C3",
+   "jp": "ふぅ…、わかったわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_000:05DC",
+   "jp": "委員長さま…ありがとう！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_000:0612",
+   "jp": "ちぃ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_000:0636",
+   "jp": "とにかく、これに懲りて{br}疑われるような真似はもうしないこと！{br}いいわね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_000:0683",
+   "jp": "はいはい。わかってるよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_000:06A6",
+   "jp": "わかればいいのよ。{br}じゃあね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_000:06D7",
+   "jp": "ふぅ…。{br}これからは気をつけないとな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

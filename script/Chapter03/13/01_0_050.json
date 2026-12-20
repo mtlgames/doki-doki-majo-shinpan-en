@@ -1,0 +1,177 @@
+{
+ "source": "_Data/Script/Chapter03/13/01_0_050.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/13/01_0_050:001A",
+   "jp": "あーたんは携帯電話で{br}なにをするんですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_050:004B",
+   "jp": "特に決まって何かするわけじゃ{br}ねぇんだけれどな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_050:0086",
+   "jp": "ならばなぜに携帯電話を{br}いつも持ちあるくんですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_050:00BF",
+   "jp": "そうだなぁ、{br}あえて言うなら便利だからか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_050:00EE",
+   "jp": "メールとか電話とかできるし、{br}日付とか時間とかが{br}気軽に見られるからな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_050:0141",
+   "jp": "それならネオジオポケットの{br}出番なのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_050:0178",
+   "jp": "ネオジオポケットには{br}内臓ソフトとして、カレンダーと{br}世界時間があるのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_050:01C9",
+   "jp": "さらに星占いやアラームなどが{br}ついてとても豪華満載なのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_050:020C",
+   "jp": "そ、そうなのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_050:0227",
+   "jp": "ちなみに設定できるげんごは{br}じゃぱにーずといんぐりっしゅの{br}２種類になるのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_050:0282",
+   "jp": "あーたんもこれを機に{br}ぜひネオジオポケットを{br}あいようしてほしいのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_050:02CF",
+   "jp": "そして今度こそほんものの{br}ネオポケ君に生まれ変わ{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_050:0309",
+   "jp": "{icon1}{icon2}らねぇよ！！{br}つーか本物ってオレにゲーム機に{br}なれって言ってるのかよ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_050:0360",
+   "jp": "うにー、ひじょうに{br}ざんねんなのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_050:0396",
+   "jp": "携帯電話ゲームではれんげどんの{br}ちからはおよばないので、{br}これにて失礼するのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_050:03EF",
+   "jp": "ああ、またな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_050:0408",
+   "jp": "気が向いたらネオポケくんと{br}かいめいしてほしいのですよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_050:0447",
+   "jp": "それは絶対にない！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_050:0466",
+   "jp": "うにー…。{br}とりつくしまもないのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "source": "_Data/Script/Chapter04/30/01_3_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/30/01_3_007:0015",
+   "jp": "{color2}コウモリテレビ{color1}がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_007:0038",
+   "jp": "{color2}未来型テレビ{color1}がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_007:0059",
+   "jp": "{color2}天空のテレビ{color1}がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_007:007A",
+   "jp": "{color2}テレビの皮を被ったキツネ{color1}がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_007:00A7",
+   "jp": "{color2}テレビ型スピーカー{color1}がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_007:00CE",
+   "jp": "{color2}げんしそうち{color1}がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_007:00EF",
+   "jp": "{color2}紺色の化け物{color1}がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_007:0110",
+   "jp": "{color2}未来型マイク{color1}がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_007:0131",
+   "jp": "{color2}有料ゴミ{color1}がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_007:014E",
+   "jp": "{color2}視聴覚室の目{color1}がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_007:016F",
+   "jp": "あくまで通称だけれど。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

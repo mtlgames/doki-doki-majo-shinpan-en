@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter01/00/01_0_012.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/01_0_012:0029",
+   "jp": "なにか気になる…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/01_0_012:004B",
+   "jp": "先生の気になるとこ見ないの…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/01_0_012:0079",
+   "jp": "二の腕より…{br}アソコの方がやわらかいのよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  }
+ ]
+}

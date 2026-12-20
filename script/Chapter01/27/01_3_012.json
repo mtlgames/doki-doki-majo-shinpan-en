@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter01/27/01_3_012.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/27/01_3_012:000D",
+   "jp": "逆パンダが電灯の上に座っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/27/01_3_012:0036",
+   "jp": "逆パンダが何かを見下ろしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/27/01_3_012:005B",
+   "jp": "（いったい何を見てるんだ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

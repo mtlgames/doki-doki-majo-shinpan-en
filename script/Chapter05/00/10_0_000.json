@@ -1,0 +1,429 @@
+{
+ "source": "_Data/Script/Chapter05/00/10_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/10_0_000:0019",
+   "jp": "昨日の話は、まほから聞いたよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:0049",
+   "jp": "それで、{br}西村さんの方はどうだったんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:0091",
+   "jp": "さえない顔見ればわかるわよ。{br}どうせ、うまく行かなかったんでしょ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:00D8",
+   "jp": "大きなお世話！{br}っと言いたいところだけれど…{br}はぐらかされて、情報なしだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:012D",
+   "jp": "結局、振り出しね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:014A",
+   "jp": "いまだに、どうしてきぐるみ{br}なのかすらわからないからな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:019E",
+   "jp": "逆に気になることが{br}増えてしまいましたね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:01E6",
+   "jp": "……？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:0208",
+   "jp": "昨日アクジさんがきぐるみのことを{br}聞いても、メリーさんは{br}怒らなかったみたいなんです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:0267",
+   "jp": "怒りもしなかったが、{br}答えてもくれなかったけれどな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:02B7",
+   "jp": "そうですか…。{br}やっぱり、彼女にとって{br}西村さんは特別なんですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:02FE",
+   "jp": "あまり考えたくないが…{br}恋愛感情ってヤツか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:0339",
+   "jp": "好きな人には、可愛く思われたい。{br}そんな、女の子らしい{br}気持ちがあるんでしょうね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:03A7",
+   "jp": "そんなのアクジの前では、{br}猫かぶってるだけじゃない！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:03F7",
+   "jp": "この場合はウサギではないでしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:0437",
+   "jp": "いえ、メリーと言うくらいですから、{br}羊かもしれませんよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:0474",
+   "jp": "なんの話だか{br}わからなくなってきたぞ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:04B8",
+   "jp": "あなたたち？{br}図書室では静かにしなさい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:0500",
+   "jp": "ひゃっ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:0526",
+   "jp": "…また、あなたたちなの？{br}他の生徒からも苦情が出てるのよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:0565",
+   "jp": "悪かったな…。{br}ところで、あんた誰だ？{br}どこかで見た気もするんだけれど。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:05C9",
+   "jp": "もう、失礼なこと言わないの！{br}図書室の司書さんでしょ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:0606",
+   "jp": "冗談だっての。{br}んなこと知ってるって。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:0637",
+   "jp": "あんたの冗談は{br}本気にしか聞こえないわ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:067D",
+   "jp": "くすっ…いいのよ。{br}それで、今日は一体なんの{br}悪だくみかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:06C0",
+   "jp": "ったく、失礼な人だな…。{br}今日はちょっとした{br}人生相談ってヤツだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:0707",
+   "jp": "あら、それなら教師とか{br}親を交えるべきじゃなくて？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:0742",
+   "jp": "だったら、司書さんの{br}大人の意見でも聞かせてもらおうかな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:0781",
+   "jp": "おあいにくさま。{br}こう見えてもヒマじゃないのよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:07B6",
+   "jp": "でも…何か一つくらいなら{br}答えてあげてもいいかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:080A",
+   "jp": "アクジさん。{br}せっかくですから{br}なにか聞いてみませんか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:0847",
+   "jp": "そうだな…。知り合いに{br}なにを考えているのか{br}わからないヤツがいるんだけれど{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:08B3",
+   "jp": "そう！　普段からありえない{br}格好をしてる上に、周りにあたり{br}散らしてるようなヤツなのよね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:092D",
+   "jp": "情報が偏ってますよ？{br}普段はおとなしい子らしいですから。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:0981",
+   "jp": "その子のことを、{br}理解したいというわけね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:09B0",
+   "jp": "まぁな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:09BD",
+   "jp": "そうね…その子は、{br}とても繊細なのかも知れないわね？{br}人前で自分を出すのが怖いとか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:0A33",
+   "jp": "周りから怖がられるような人でも{br}そうなのでしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:0A83",
+   "jp": "わからないわよ？{br}人目が気になるから優等生を演じたり、{br}強気に出ることだってあるでしょう？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:0AE2",
+   "jp": "人目ってのはわかるかな…。{br}でも別に、ムリしてまで{br}演じるようなもんじゃないだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:0B3F",
+   "jp": "あなたみたいな子には{br}一生分からないでしょうね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:0B7C",
+   "jp": "でも、私にはわかるわ！{br}ずっと日陰を歩いて来た私には！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:0BB9",
+   "jp": "そうよ！　ことあるごとに姉さんと{br}比べられたり、実力以上の期待を{br}かけられたり…冗談じゃない！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:0C1C",
+   "jp": "なんだ不幸自慢か…。{br}ヒマじゃないわりによく喋る人だな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:0C72",
+   "jp": "それに、なんだかすごく{br}感情がこもってますね…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:0CC2",
+   "jp": "でも、これは個人的な{br}意見であって、大人の意見じゃ{br}ありませんよね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/10_0_000:0D19",
+   "jp": "付き合いきれないな。{br}とりあえず、解散しようぜ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

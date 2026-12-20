@@ -1,0 +1,321 @@
+{
+ "source": "_Data/Script/Chapter03/31/02_3_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/31/02_3_000:0019",
+   "jp": "ここにいると{br}思ったんだけどな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/02_3_000:003E",
+   "jp": "どこ行ったんだ御堂あやめは？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/02_3_000:005F",
+   "jp": "あれ？{br}こんなとこで何してるの西村クン。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "？？？",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/02_3_000:008C",
+   "jp": "ん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/02_3_000:00A2",
+   "jp": "なんだ、紫仔か。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/02_3_000:00BD",
+   "jp": "なんだ、とはご挨拶ね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/02_3_000:00D8",
+   "jp": "西村クンが不審人物扱いで{br}補導される前に声を{br}かけてあげたっていうのに。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/02_3_000:0125",
+   "jp": "学園内で不審人物にされてたまるかよ！{br}どっからどう見ても{br}ここの生徒だろうが！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/02_3_000:017E",
+   "jp": "その制服姿で言っても説得力ないわよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/02_3_000:01A7",
+   "jp": "まぁ、確かにそうだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/02_3_000:01C4",
+   "jp": "それで、何か探し物でもしてたの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/02_3_000:01E9",
+   "jp": "{color2}捜し者{color1}って意味ならあってるな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/02_3_000:0210",
+   "jp": "誰かつけ回しているの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/02_3_000:022B",
+   "jp": "オレはストーカーじゃねぇ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/02_3_000:0252",
+   "jp": "冗談よ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/02_3_000:025F",
+   "jp": "…ったく。そうだ紫仔、{br}お前あやめと仲良かったよな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/02_3_000:029E",
+   "jp": "あやめと？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/02_3_000:02AD",
+   "jp": "ああ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/02_3_000:02B8",
+   "jp": "まぁ仲はいいわね。{br}長い付き合いだし。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/02_3_000:02E3",
+   "jp": "ならあいつが今{br}どこにいるか知らないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/02_3_000:0310",
+   "jp": "さっきから全然{br}見当たらなくて困ってんだよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/02_3_000:0347",
+   "jp": "まほちゃんの次はあやめ？{br}西村クン、移り気が早すぎるわよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/02_3_000:0386",
+   "jp": "だからそうじゃねぇっての！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/02_3_000:03AD",
+   "jp": "男心と夏の空…か。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/02_3_000:03C4",
+   "jp": "んなことわざねぇよ！{br}だいたいどういう意味だよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/02_3_000:03FB",
+   "jp": "夏の男子は血気溢れてるって意味よ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/02_3_000:0422",
+   "jp": "初めて聞いたぞ、そんな言葉…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/02_3_000:0445",
+   "jp": "それよりあやめの行方だったわね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/02_3_000:046A",
+   "jp": "そうだ、{br}何か知ってたら教えてくれ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/02_3_000:0493",
+   "jp": "今はどこにいるかは知らないけど、{br}昼休みになると時々屋上に{br}行ってるみたいよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/02_3_000:04E6",
+   "jp": "屋上？　屋上で何してんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/02_3_000:0505",
+   "jp": "さぁ？{br}それは自分で確かめてみたら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/02_3_000:052E",
+   "jp": "なるほど…。{br}有力情報サンキュー紫仔！{br}じゃあな！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/02_3_000:056B",
+   "jp": "つけ回し過ぎは良くないわよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/02_3_000:058C",
+   "jp": "だからストーカーじゃねぇっての！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,348 @@
+{
+ "source": "_Data/Script/Logue/Chapter01/00_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Logue/Chapter01/00_0_000:0021",
+   "jp": "…誰だよ？　まったく…。{br}電話ごときでオレの朝飯の{br}邪魔をできると思うなよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:0083",
+   "jp": "まほが出ましょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:009C",
+   "jp": "いいよ、ほっとけ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:00B3",
+   "jp": "やっぱり、まほが出ますね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:00D2",
+   "jp": "いいって。ならオレが出てやるよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:0108",
+   "jp": "…はい、西村です。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:011F",
+   "jp": "ツー、ツー、ツー……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:013A",
+   "jp": "イタズラ電話かよ。{br}…なんだかオレだけ損した気分だな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:017B",
+   "jp": "ふむ。{br}おいルル、電話だぞ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:01AD",
+   "jp": "こんなに朝早くから、だれですかー？{br}はいはい、ルル様ですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:01F0",
+   "jp": "ツー、ツー、ツー……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:0211",
+   "jp": "切れてますねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:0247",
+   "jp": "はい、西村ですけれど？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:0262",
+   "jp": "ツー、ツー、ツー……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:0281",
+   "jp": "またかよ。{br}…ほれルル、電話だぞ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:02B9",
+   "jp": "一体だれなのですかー？{br}はいはいはーい、{br}またまたルル様ですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:0300",
+   "jp": "ツー、ツー、ツー……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:0321",
+   "jp": "また、切れとりますねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:0360",
+   "jp": "さっきから、一体だれなんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:0385",
+   "jp": "わからねぇ。イタズラ電話だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:03B0",
+   "jp": "でも、さっきからルルさんに…　　{br}　　　　　",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:03EA",
+   "jp": "あっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:03FB",
+   "jp": "アクジさん、ダメですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:0418",
+   "jp": "オレは{color2}電話だぞ{color1}としか言ってないぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:045E",
+   "jp": "シモベよ、{br}一体だれからだったのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:0495",
+   "jp": "もしかして、絶対儲かる{br}先物取引とかではないですか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:04D0",
+   "jp": "まさか…お前、勝手に{br}電話受けたりしてないだろうな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:0520",
+   "jp": "それにしてもイタズラ電話だなんて、{br}一体だれなんでしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:0561",
+   "jp": "さぁな、どーせどこかの暇人だろ？{br}こんな朝っぱらからご苦労なこった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:05B4",
+   "jp": "ほら、アクジさん{br}のんびりしてないで！{br}早く出ないと遅刻しちゃいますよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:0601",
+   "jp": "あー、面倒くせー…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:0640",
+   "jp": "えへへっ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:0653",
+   "jp": "ん。どうした、まほ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:066C",
+   "jp": "なんでもないです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:0689",
+   "jp": "ただ、こうやってアクジさんと{br}一緒に登校してるなんて、{br}なんだか不思議だなって…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:06E0",
+   "jp": "…まーな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:06FA",
+   "jp": "あの……アクジさん…{br}…まほは………まほは{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter01/00_0_000:0745",
+   "jp": "おい、どうしたんだ！？{br}しっかりしろって！{br}とりあえず、近いのは…保健室か！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

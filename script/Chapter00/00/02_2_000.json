@@ -1,0 +1,170 @@
+{
+ "source": "_Data/Script/Chapter00/00/02_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/00/02_2_000:004B",
+   "jp": "放課後のグラウンドでは{br}様々な部活が練習を行っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_000:0086",
+   "jp": "熱のこもった掛け声が響く中、{br}チアリーディング部が{br}声援を送っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_000:00D1",
+   "jp": "その中でもひときわ目立っているのが{br}ターゲットである{color2}赤井まほ{color1}だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_000:012B",
+   "jp": "地区大会突破おめでとうございますっ！{br}この調子でがんばってくださいっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_000:017C",
+   "jp": "ふ・ぁ・い・と・ぉ・♪",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_000:01A1",
+   "jp": "他の子たちと比べても{br}一人だけ気合い入ってるな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_000:01E7",
+   "jp": "魔女のくせに一番かわいいですねー。{br}ルル様の若い頃そっくりですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_000:0230",
+   "jp": "つっこむ",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter00/00/02_2_000:0239",
+   "jp": "つっこまない",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter00/00/02_2_000:024E",
+   "jp": "それはねぇ！！{br}大体、お前の方が小さいだろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_000:0285",
+   "jp": "なんですとー！{br}シモベアクジ風情が、{br}ルル様に向かって何たる暴言！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_000:02D6",
+   "jp": "…それに好きでこんなに{br}プチなわけじゃないのですよぉ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_000:0311",
+   "jp": "な、なんだよ？{br}泣くことないだろ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_000:0340",
+   "jp": "まぁ、それは置いといて{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_000:036A",
+   "jp": "さっさと{br}聞き込みでもするがいいですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_000:0397",
+   "jp": "一体なんなんだよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_000:03BE",
+   "jp": "（つっこむのはやめておこう…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_000:03EB",
+   "jp": "せっかくだから{br}ちょっとこいつらに聞いてみるか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

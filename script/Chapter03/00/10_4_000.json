@@ -1,0 +1,312 @@
+{
+ "source": "_Data/Script/Chapter03/00/10_4_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/10_4_000:0019",
+   "jp": "それにしても、{br}巫女でメイドで魔女容疑者の{br}クラスメイトか…わけわかんねぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/10_4_000:0077",
+   "jp": "結構、悩んでるみたいじゃない？{br}かわいそうだし、私の仮説を{br}聞かせてあげてもいいわよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/10_4_000:00D6",
+   "jp": "うわっ！{br}お前一体どこから{br}わいてきたんだよ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/10_4_000:0111",
+   "jp": "失礼ねー。{br}ちゃ・ん・と・玄関から{br}入ってきましたっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/10_4_000:0167",
+   "jp": "…通しちゃいけませんでしたか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/10_4_000:018A",
+   "jp": "あ…まぁ、いいんだけれどな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/10_4_000:01AD",
+   "jp": "それでマリア、{br}随分と自信ありそうだけれど、{br}お前の仮説って何なんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/10_4_000:020F",
+   "jp": "ふふん。よぉく聞きなさい？{br}私の仮説はこうよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/10_4_000:0242",
+   "jp": "まず、私たちが屋上で会ったあのとき、{br}御堂さんは異様に慌てて去っていった！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/10_4_000:0291",
+   "jp": "私たちって…お前はいなかっただろ。{br}それにあやめのやつも{br}別に慌ててなかったと思うけれどな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/10_4_000:02F8",
+   "jp": "シャラップ！　お黙りなさい！！{br}いちいち余計なことは{br}言わなくていいの！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/10_4_000:0345",
+   "jp": "人の話は最後まで聞・き・な・さ・い！{br}いい？　わかった？　返事は？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/10_4_000:03A3",
+   "jp": "は、はいっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/10_4_000:03CB",
+   "jp": "とにかく慌ててたのよっ！{br}それからアクジが色々と{br}調べまわった上で彼女に問いただした。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/10_4_000:0426",
+   "jp": "そのすぐあとよね？　れんげちんの{br}くつ箱が開かなくなったのは。{br}これって偶然かしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/10_4_000:0496",
+   "jp": "偶然じゃないと、どうなるんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/10_4_000:04BD",
+   "jp": "疑われていると思ったあやめが、{br}オレたちの目を逸らすために{br}巫力を使ったって言いたいんだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/10_4_000:0535",
+   "jp": "なんだ、わかってるんじゃない。{br}それなら話が早いわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/10_4_000:0585",
+   "jp": "その場合、あのお守りも{br}正体を隠すためのカモフラージュ…",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/10_4_000:05C6",
+   "jp": "あれ？　でも、魔女なのに{br}巫力って使えるんでしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/10_4_000:0601",
+   "jp": "こんなルルみたいな駄天使でも{br}使えるくらいだからな。{br}結構いい加減なもんなんだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/10_4_000:066F",
+   "jp": "なんですとぉーむにゃむにゃ{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/10_4_000:06A9",
+   "jp": "！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/10_4_000:06C9",
+   "jp": "あ、いつもの寝言ですから、{br}気にしなくても大丈夫ですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/10_4_000:0706",
+   "jp": "しかし、{br}あやめが怪しいのは確かなんだけれど、{br}状況証拠だけなんだよな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/10_4_000:076C",
+   "jp": "状況証拠だけ突きつけて…魔女の印？{br}あれを無理矢理{br}調べるって手もあるけど。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/10_4_000:07BD",
+   "jp": "でも素直に従うような{br}証拠じゃないものね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/10_4_000:07EC",
+   "jp": "（そういうのも、{br}　あるにはあるんだけれどな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/10_4_000:0827",
+   "jp": "やっぱり、決定的な証拠とか{br}現場を押さえる必要があるワケよね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/10_4_000:0881",
+   "jp": "証拠と現場…{br}あやめさんなにかしているみたいだし、{br}やっぱり屋上でしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/10_4_000:08E9",
+   "jp": "ううん。屋上のことは{br}彼女も知ってるワケじゃない？{br}たぶん難しいでしょうね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/10_4_000:093A",
+   "jp": "そうねー。他に人が少なくて、{br}御堂さんが安心できる{br}場所があればいいんだけど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/10_4_000:098F",
+   "jp": "ま、それっぽいところを{br}当たってみるしかないだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/10_4_000:09CA",
+   "jp": "早く終わらせないと、{br}これじゃあ本当に{br}ストーカーになっちまうよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

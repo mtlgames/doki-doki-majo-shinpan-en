@@ -1,0 +1,330 @@
+{
+ "source": "_Data/Script/Chapter04/28/01_3_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/28/01_3_004:002C",
+   "jp": "すがすがしい青空が、{br}学園全体に広がっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_004:005F",
+   "jp": "今日もいい天気だ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_004:007C",
+   "jp": "窓には暗幕カーテンが{br}設置されている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_004:00A7",
+   "jp": "（ドラキュラの真似は、{br}　今ではもう誰もやってない）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_004:00E4",
+   "jp": "変わった雲が、{br}青空の中心で静かに浮かんでいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_004:0119",
+   "jp": "（タ、タコさんウインナーみたいだ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_004:0140",
+   "jp": "（うーん、{br}　アレがＵＭＡってことで{br}　いいんじゃないか？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_004:018C",
+   "jp": "太陽が{br}グラウンドを照り付けている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_004:01B5",
+   "jp": "（紫外線はちょい悪の敵だ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_004:01D4",
+   "jp": "太陽が{br}グラウンドに敵を送り込んでいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_004:0205",
+   "jp": "変わった雲が、{br}青空の中心で静かに浮かんでいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_004:023A",
+   "jp": "（マ、マッシュルームみたいだ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_004:025D",
+   "jp": "（アレがＵＭＡってことで{br}　いいんじゃないか？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_004:0292",
+   "jp": "（…ちょっとムリがあるかな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_004:02B7",
+   "jp": "窓からの光のきらめきが、{br}体育館をまた違った雰囲気にさせる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_004:02F8",
+   "jp": "（ちなみに、{br}　きらめいているのはホコリだ。{br}　案外フケもきらめくかもしれない）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_004:0351",
+   "jp": "グラウンドで{br}部活動が行われている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_004:037A",
+   "jp": "あれは{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_004:0390",
+   "jp": "将棋部がランニングをしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_004:03B3",
+   "jp": "（文武両道ってところか。{br}　…あっ、倒れた。人は裏返っても{br}　成れないんだぞ…？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_004:040E",
+   "jp": "野球部が練習試合をしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_004:0442",
+   "jp": "（ストライク、{br}　にしても今の速かったな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_004:047A",
+   "jp": "（ボールか…{br}　オレだったら空振りしてるな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_004:04B6",
+   "jp": "！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_004:04BF",
+   "jp": "（あぁ…{br}　打ったのはいいけど、{br}　バットがへし折れてるぞ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_004:0502",
+   "jp": "野球部がボールを探しているが、{br}一向にみつからなさそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_004:0541",
+   "jp": "（サヨナラホームラン？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_004:0567",
+   "jp": "！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_004:0570",
+   "jp": "（い、痛そう…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_004:0589",
+   "jp": "金魚すくい部が素振りをしている。{br}テニス部にも見えなくない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_004:05CA",
+   "jp": "（全員浴衣着てるけどな、{br}　ん…アレは？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_004:05F9",
+   "jp": "金魚すくい部の中心で、{br}浴衣姿の先生がなにか叫んでいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_004:0636",
+   "jp": "われわれ金魚救い部は！{br}あらゆる金魚の生命を助ける部活{br}である！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "？？？",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_004:067D",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_004:068C",
+   "jp": "……………………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_004:06A7",
+   "jp": "あの先生を救ってやった方が{br}いいんじゃねえか…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

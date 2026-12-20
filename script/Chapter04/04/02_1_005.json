@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter04/04/02_1_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/04/02_1_005:000E",
+   "jp": "怪しいところは見つからない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/02_1_005:002F",
+   "jp": "（って、オレは何をしてるんだ…？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/02_1_005:005A",
+   "jp": "たまにタオルが{br}かけられている時もある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/02_1_005:008B",
+   "jp": "『３{icon2}Ａ』と書かれた{br}クラスの表札がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/02_1_005:00BA",
+   "jp": "（オレのクラスだ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

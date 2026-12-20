@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter03/00/01_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/01_0_000:0019",
+   "jp": "確か同じクラスにいるって{br}マリアのヤツ言ってたけれど…、",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_000:0056",
+   "jp": "御堂あやめはどこだ…っと、いた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_000:0088",
+   "jp": "さて、どうやって{br}話しかけたもんかな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

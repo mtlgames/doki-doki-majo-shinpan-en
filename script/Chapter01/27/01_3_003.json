@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter01/27/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/27/01_3_003:000F",
+   "jp": "理科のプリントが貼ってある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/27/01_3_003:0030",
+   "jp": "イオン記号…？{br}なんだそれ…{br}全然聞いたことないぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/27/01_3_003:006D",
+   "jp": "酸性雨のしくみが書かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/27/01_3_003:0090",
+   "jp": "酸性雨…{br}ああ、あの髪の毛に{br}害をなすやつか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/27/01_3_003:00C7",
+   "jp": "高気圧と低気圧について書かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/27/01_3_003:00F0",
+   "jp": "興味ないな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/27/01_3_003:0114",
+   "jp": "シモベよ。{br}なにか変わったことは{br}書いてありますか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/27/01_3_003:0151",
+   "jp": "ああ、{color2}ルル参上{color1}って書いてあるぜ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

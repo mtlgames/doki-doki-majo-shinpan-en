@@ -1,0 +1,287 @@
+{
+ "source": "_Data/Script/Chapter06/09/03_1_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/09/03_1_000:0026",
+   "jp": "あ、アクジさまぁ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/03_1_000:003D",
+   "jp": "なんだ、メリー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/03_1_000:005C",
+   "jp": "メリィ、アクジさまのためにぃ、{br}{color2}特製アクジさまお弁当{color1}を{br}作ってきたんですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/03_1_000:00B1",
+   "jp": "そ、そうか。{br}（今までの質問はそのためか）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/03_1_000:00E0",
+   "jp": "食べてくださぁいっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/03_1_000:0110",
+   "jp": "メリーさんからお弁当だなんて、{br}アクジさんよかったですね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/03_1_000:016A",
+   "jp": "…ガキは黙ってろ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/03_1_000:019A",
+   "jp": "………………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/03_1_000:01B7",
+   "jp": "（な…なんだこれは…。{br}　怪しいものばかりじゃないか…。{br}　しかも意見が反映されてねぇ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/03_1_000:0216",
+   "jp": "（ん？　なんだ、これは…？{br}　い、イナゴ…？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/03_1_000:0256",
+   "jp": "ほう…。シモベのくせにやりますな。{br}どれ…ルル様が一口…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/03_1_000:02A4",
+   "jp": "ぱげらっ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/03_1_000:02DF",
+   "jp": "な、何するですか！{br}このきぐるみが！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/03_1_000:0325",
+   "jp": "…誰がテメェにやるっつったよ？{br}残飯でも食ってろ…カスがッ。{br}…すり潰すぞ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/03_1_000:0378",
+   "jp": "め、メリー…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/03_1_000:0395",
+   "jp": "あわわ、何ですかぁ？　アクジさまぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/03_1_000:03C0",
+   "jp": "ごめん！",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter06/09/03_1_000:03C9",
+   "jp": "う、うまそうだな",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter06/09/03_1_000:03DE",
+   "jp": "ごめん！　オレ、さっき{br}飯を食ったばかりで食えないんだよ。{br}だからまた今度な。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/03_1_000:043B",
+   "jp": "そ、そんなぁ…。{br}あ、アクジさまはひどいですぅ…！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/03_1_000:0474",
+   "jp": "お、おい…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/03_1_000:048B",
+   "jp": "メリィたん早起きして作ったのにぃ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/03_1_000:04B4",
+   "jp": "す、すまん。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/03_1_000:04CB",
+   "jp": "やっぱりぃ、メリィはぁ{br}前のアクジさまの方がよかったですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/03_1_000:0518",
+   "jp": "前のオレ…か…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/03_1_000:0534",
+   "jp": "う、うまそうだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/03_1_000:0551",
+   "jp": "ほんとぉですかぁ！？{br}メリィたん、早起きして{br}作ったかいがあるですぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/03_1_000:05A8",
+   "jp": "メリィはぁ、どっちのアクジさまもぉ、{br}好きになっちゃいますよぉ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/03_1_000:05ED",
+   "jp": "どっちのオレでも…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/03_1_000:0606",
+   "jp": "はいですぅ！{br}アクジさまぁ、早く食べてくださぁい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/03_1_000:063D",
+   "jp": "あ、ああ。{br}（こりゃあ、あとで薬飲むかな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

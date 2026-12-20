@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter01/22/01_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/22/01_3_002:000D",
+   "jp": "シャーペンの芯が{br}落ちている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/22/01_3_002:0034",
+   "jp": "分度器が落ちている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,330 @@
+{
+ "source": "_Data/Script/Chapter08/00/00_0_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter08/00/00_0_005:0006",
+   "jp": "生徒席にでも行ってみるか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_005:003F",
+   "jp": "ふぅ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_005:0050",
+   "jp": "よう、ゆーま、お前もサボりか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_005:007D",
+   "jp": "に、西村さんっ！{br}ボクはサボりじゃないですよ。{br}見学です。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_005:00BC",
+   "jp": "そうか。{br}そうだよな、そのケガだし…すまん。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_005:00F3",
+   "jp": "良いんですよ。{br}ボクはこうして西村さんと{br}ここで話せただけでうれしいです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_005:0142",
+   "jp": "ゆーま…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_005:0155",
+   "jp": "ぐふふふふ…。{br}めくるめく、禁断の{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_005:0186",
+   "jp": "違うだろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_005:019B",
+   "jp": "に、西村さん！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_005:01B0",
+   "jp": "す、すまん。{br}今、ルルの声が{br}聞こえたような気がしてな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_005:01F5",
+   "jp": "そ、そうですか。{br}ボクも…競技に出たかったなぁ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_005:022C",
+   "jp": "…ゆーま。{br}よし、ゆーま！{br}競技に出るぞ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_005:0267",
+   "jp": "え！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_005:0272",
+   "jp": "ほら、行くぞ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_005:0291",
+   "jp": "はいっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_005:02AE",
+   "jp": "ゆーま、何に出てみたいんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_005:02E0",
+   "jp": "そ、そうですね。{br}ボクは…二人三脚に出てみたいです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_005:0319",
+   "jp": "そうか。{br}それじゃあ、行くぞ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_005:0346",
+   "jp": "はいっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_005:0364",
+   "jp": "いち{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_005:0382",
+   "jp": "に{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_005:0391",
+   "jp": "いち{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_005:03A2",
+   "jp": "に{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_005:03B5",
+   "jp": "ゆーま、大丈夫か？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_005:03D6",
+   "jp": "は、はいっ！{br}西村さんと一緒なら大丈夫です！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_005:0407",
+   "jp": "ゆーま…。{br}よし、あと少しだ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_005:042A",
+   "jp": "頑張りましょう！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_005:0441",
+   "jp": "いち{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_005:0458",
+   "jp": "に{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_005:0467",
+   "jp": "いち{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_005:0478",
+   "jp": "に{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_005:0487",
+   "jp": "ゴールだ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_005:04A2",
+   "jp": "西村さんっ！{br}体育祭って楽しいんですね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_005:04D3",
+   "jp": "ああ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_005:04E4",
+   "jp": "西村さんのおかげで楽しかったです！{br}ありがとうございます！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  }
+ ]
+}

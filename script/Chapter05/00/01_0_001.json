@@ -1,0 +1,429 @@
+{
+ "source": "_Data/Script/Chapter05/00/01_0_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/01_0_001:001D",
+   "jp": "プールの中で水中格闘戦を{br}しているやつらがいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:0052",
+   "jp": "一人がボディーブローを{br}くらって水死体のように{br}水面へ浮上してきた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:009B",
+   "jp": "大丈夫か、あいつ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:00B8",
+   "jp": "さっきから息つぎなしで{br}プールを何往復もしている{br}やつがいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:00FB",
+   "jp": "すごい肺活量だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:0114",
+   "jp": "プールにある両側のうきに{br}手でつかみ、体操選手のような{br}ポーズをしているやつがいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:016D",
+   "jp": "なにやたらとても{br}得意げな顔をしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:019A",
+   "jp": "なら陸でやれ陸で。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:01F2",
+   "jp": "うひゃひゃひゃひゃ！{br}見るですよシモベ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:021F",
+   "jp": "ここはルル様が夢に見た{br}トウゲンキョウに{br}間違いないのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:026C",
+   "jp": "今さらながら思うけれど{br}こいつは本当に天使なのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:02B2",
+   "jp": "ちょっと怪しいわね……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:02E6",
+   "jp": "しかし、ここからだと{br}水中の花園は見れませんねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:0323",
+   "jp": "そこでシモベよ！{br}この{color2}エンゼル１分カメラ{color1}で水中の{br}花園を撮ってくるのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:0376",
+   "jp": "誰がそんな犯罪まがいなことするか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:03A3",
+   "jp": "心配はむようなのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:03C4",
+   "jp": "この{color2}エンゼル１分カメラ{color1}はじゅうらいの{br}カメラに比べ映像が映し出される時間が{br}２分もちぢまったのです！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:0433",
+   "jp": "これを使えば、すばやく仕事が{br}こなせるようになるのですよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:0474",
+   "jp": "問題点はそこじゃねぇよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:0499",
+   "jp": "しまったです！{br}防水加工を忘れていたのですよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:04CE",
+   "jp": "人の話を聞けぇーー！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:050B",
+   "jp": "まほ、何かおもりになるようなもの{br}持ってないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:0540",
+   "jp": "えっと……、{br}デッキブラシならありますが。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:056F",
+   "jp": "十分だ、貸してくれ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:058C",
+   "jp": "何に使うんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:05A7",
+   "jp": "このアホな駄天使を{br}望みどおりプールの底に{br}沈めてやるのさ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:05FF",
+   "jp": "放すですよー！！{br}この鬼！　悪魔！　天使ごろし！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:0636",
+   "jp": "ルル様にこのようなボウトクは{br}天使界が黙っちゃいないですよー！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:0696",
+   "jp": "ひゃっ！{br}ア、アクジさん落ち着いてください！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:06C7",
+   "jp": "何があったかは分かりませんが{br}そんなことしたらルルさんが{br}しんじゃいますよ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:071A",
+   "jp": "しょうがねぇな{br}水責めはかんべんしてやるか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:076D",
+   "jp": "あやめ。{br}悪魔を封印するための札とか{br}いま持ってるか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:07AC",
+   "jp": "一応あるが、いったい何に{br}使うのだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:07D9",
+   "jp": "ああ、{br}この邪神もどきを封印する。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:0817",
+   "jp": "ルル様を悪鬼のたぐいと一緒に{br}しないでもらいたいのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:0854",
+   "jp": "ルル様は高潔で清らかなる{br}天使なのですよ！　なぜに封印{br}されねばならないのですか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:08C4",
+   "jp": "この邪天使を封印できないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:08E9",
+   "jp": "そのレベルまでいくと封印術を{br}使わなければならないのだが…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:092A",
+   "jp": "術を行使するには{br}自分の命と引き換えになるぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:095D",
+   "jp": "なにぃ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:096C",
+   "jp": "しかも、その封印術は{br}タイミングよく電子ポットに{br}入れなければ失敗する。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:09B9",
+   "jp": "失敗すればキミが無駄死にに{br}なるだけだが、それでもやるか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:0A0F",
+   "jp": "（くっ、こんなアホ天使のために{br}　自分の命を引き換えにしなければ{br}　ならないなんて……）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:0A6C",
+   "jp": "バカらしくて{br}そんなことできるか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:0A99",
+   "jp": "やっと解放されたですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:0AD3",
+   "jp": "カメラがないのは{br}非常に残念ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_001:0AFE",
+   "jp": "まだ言ってるよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

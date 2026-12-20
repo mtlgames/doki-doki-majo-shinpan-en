@@ -1,0 +1,159 @@
+{
+ "source": "_Data/Script/Chapter03/01/04_2_011.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/01/04_2_011:0016",
+   "jp": "あと行っていない場所は{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_011:00A4",
+   "jp": "Ｎｏ．１{br}保健室の怪音{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_011:00CA",
+   "jp": "Ｎｏ．２{br}渡り廊下にある{br}謎のコンクリートスペース{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_011:010C",
+   "jp": "Ｎｏ．３{br}昇降口の２２番目のくつ箱{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_011:013E",
+   "jp": "Ｎｏ．４{br}購買部に置いてある{br}エキゾチック人形のまばたき{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_011:0186",
+   "jp": "Ｎｏ．５{br}職員室にある{br}宇宙からのメッセージ{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_011:01C2",
+   "jp": "Ｎｏ．６{br}屋上の笑い声{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_011:01E8",
+   "jp": "Ｎｏ．７{br}１３段ある階段{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_011:027F",
+   "jp": "{icon1}{icon2}の１ヶ所ね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_011:0298",
+   "jp": "{icon1}{icon2}の２ヶ所ね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_011:02B1",
+   "jp": "{icon1}{icon2}の３ヶ所ね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_011:02CA",
+   "jp": "{icon1}{icon2}の４ヶ所ね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_011:02E3",
+   "jp": "{icon1}{icon2}の５ヶ所ね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_011:02FC",
+   "jp": "{icon1}{icon2}の６ヶ所ね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_011:0315",
+   "jp": "{icon1}{icon2}の７ヶ所ね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_011:0330",
+   "jp": "って！{br}１つも回ってないじゃない！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_011:0363",
+   "jp": "早く残りの場所を{br}調査しに行きましょう！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter03/32/01_3_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/32/01_3_007:000E",
+   "jp": "ルルのラクガキとよく似た{br}絵が壁に描かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_007:0043",
+   "jp": "まさか、あいつ…。{br}こんなとこまで侵攻しやがったのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_007:0082",
+   "jp": "ゴンゴンゴン。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_007:0095",
+   "jp": "よし、防音対策は完璧だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_007:00B2",
+   "jp": "って、んなこと分かるわけねぇだろ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_007:00EA",
+   "jp": "う～ん…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_007:00F9",
+   "jp": "どうしたんだ、まほ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_007:0118",
+   "jp": "いえ、このラクガキどこかで{br}見たような気がするんですが{br}どこで見たか思い出せなくて…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_007:0173",
+   "jp": "ああ、たまにラクガキと{br}一緒にサインが描かれてるから{br}色んなとこ回れば犯人分かるぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_007:01CC",
+   "jp": "そ、そうなんですか？{br}じゃあまた今度見てみます。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  }
+ ]
+}

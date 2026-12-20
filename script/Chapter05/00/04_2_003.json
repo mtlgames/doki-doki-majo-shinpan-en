@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter05/00/04_2_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/04_2_003:0023",
+   "jp": "音がしているのは{br}こっちじゃないな……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/04_2_003:0054",
+   "jp": "人様のくつ箱を開けるのは{br}いい趣味じゃないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/04_2_003:008B",
+   "jp": "特に気になるものはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

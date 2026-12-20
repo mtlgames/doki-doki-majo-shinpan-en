@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/Chapter04/03/03_2_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/03/03_2_005:0034",
+   "jp": "募金を呼びかけるチラシが貼ってある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_005:0061",
+   "jp": "（そういえば募金なんて{br}　全然したことないな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_005:00A5",
+   "jp": "アクジよ。何を見ているのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_005:00D4",
+   "jp": "おお！　募金の呼びかけですねー。{br}アクジにしてはめずらしい{br}ものを見ていますねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_005:012B",
+   "jp": "いや、募金なんてする気ないけどな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_005:0152",
+   "jp": "まぁ、募金がしたくなったらルル様に{br}言うのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_005:0189",
+   "jp": "お前、それを理由にオレを{br}善人にする気だな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_005:01C4",
+   "jp": "うけけけけけっ。{br}ばれてしまいましたか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_005:01F1",
+   "jp": "バレバレだろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_005:0212",
+   "jp": "他にもいくつか掲示されているが{br}興味がわかないものばかりだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_005:0257",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_005:026A",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_005:027D",
+   "jp": "何もありませんよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

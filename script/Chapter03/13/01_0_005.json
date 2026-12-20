@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter03/13/01_0_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/13/01_0_005:000E",
+   "jp": "見上げても{br}特に気になるものはなさそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_005:0041",
+   "jp": "ふと上を見上げると{br}女子生徒と目があったような気がした。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_005:0082",
+   "jp": "ここからでも{br}２階の廊下が見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

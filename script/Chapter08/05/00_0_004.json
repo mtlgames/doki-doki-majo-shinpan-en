@@ -1,0 +1,204 @@
+{
+ "source": "_Data/Script/Chapter08/05/00_0_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter08/05/00_0_004:0006",
+   "jp": "個人メドレーにでも出てみるかな！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_004:0049",
+   "jp": "アクジさん！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_004:005E",
+   "jp": "お、まほ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_004:006F",
+   "jp": "アクジさんもこれに出るんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_004:0098",
+   "jp": "おう！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_004:00A9",
+   "jp": "まほ、応援しますね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_004:00C6",
+   "jp": "頼んだぜ！{br}じゃあ、行ってくる！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_004:00F5",
+   "jp": "アクジさん、ファイトです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_004:011E",
+   "jp": "飛び込み台に立つと、{br}気が引き締まるな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_004:0151",
+   "jp": "そういえばメドレーって{br}どうするんだっけ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_004:0182",
+   "jp": "えーと…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_004:01A2",
+   "jp": "アクジさん！{br}頑張ってください！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_004:01C7",
+   "jp": "そうだ！{br}最初はバタフライからだ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_004:01EE",
+   "jp": "アクジさん！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_004:0217",
+   "jp": "　　　　　　～１０分後～",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_004:0249",
+   "jp": "アクジさん！{br}１位おめでとうございます！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_004:0276",
+   "jp": "おう！　応援ありがとな！{br}まほが応援してくれたから{br}１位取れたんだぜ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_004:02C9",
+   "jp": "ま、まほは応援しかしてないです！{br}だからそれはアクジさんの実力ですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_004:0314",
+   "jp": "まほの応援があったから勝てたんだ。{br}オレはそう思うぜ。{br}だから、ありがとう！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_004:0369",
+   "jp": "アクジさん…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_004:037C",
+   "jp": "今度はオレがまほのことを{br}応援する番だ。{br}頑張ってこいよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_004:03C5",
+   "jp": "はいっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  }
+ ]
+}

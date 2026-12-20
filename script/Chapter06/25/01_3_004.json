@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter06/25/01_3_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/25/01_3_004:0016",
+   "jp": "天井だ。{br}お腹が空いている時は天丼に見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/25/01_3_004:0047",
+   "jp": "場合によってはカツ丼にも見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/25/01_3_004:006C",
+   "jp": "（文字にすると、だけれど）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/25/01_3_004:008B",
+   "jp": "カツ丼に見えた時は、{br}多分手遅れだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/25/01_3_004:00BF",
+   "jp": "天井だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/25/01_3_004:00CC",
+   "jp": "（特に何もなさそうだ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/25/01_3_004:00EB",
+   "jp": "天丼だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/25/01_3_004:00F8",
+   "jp": "（オレ、お腹空いてんのかな…{br}　回りはこんなにクサイのに）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/25/01_3_004:013B",
+   "jp": "カツ丼だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/25/01_3_004:0150",
+   "jp": "…………食堂へ行くか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter07/24/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/24/01_3_003:0039",
+   "jp": "床ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_003:004E",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_003:0062",
+   "jp": "おかしいことはない。{br}さあ、床を満喫しよう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_003:0093",
+   "jp": "って、違うだろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_003:00AC",
+   "jp": "おかしいところはない。{br}やはりいつも通りの床だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_003:00E1",
+   "jp": "いつも通りだと{br}いまいち緊張感がないな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_003:0114",
+   "jp": "おかしいところはない。{br}やはりいつも通りの床だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_003:0149",
+   "jp": "学園をそのままって感じだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_003:016E",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter06/00/08_2_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/00/08_2_005:0034",
+   "jp": "地面に血痕が{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_005:0049",
+   "jp": "そんなものはないぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_005:0062",
+   "jp": "……………。{br}（ボケ潰しか…やるようになったな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_005:00AB",
+   "jp": "地面に血痕などはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_005:00CA",
+   "jp": "駐車場には一台の車もない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_005:00ED",
+   "jp": "駐車場には一台の車もない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_005:010C",
+   "jp": "（昼間もとまってなかったりしてな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_005:0139",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

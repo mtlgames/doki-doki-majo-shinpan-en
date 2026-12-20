@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter00/05/01_0_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/05/01_0_004:0034",
+   "jp": "まぁ、どこの教室も同じだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/05/01_0_004:0066",
+   "jp": "アクジのクラスには{br}人の顔がありますけどねぇ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/05/01_0_004:009B",
+   "jp": "あれはただのシミだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/05/01_0_004:00C4",
+   "jp": "ふつうの天井だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/05/01_0_004:00E6",
+   "jp": "アクジ、そんなことより{br}まほさんの秘密を探すのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/05/01_0_004:0138",
+   "jp": "テンジョウ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/05/01_0_004:014B",
+   "jp": "テンジョウ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/05/01_0_004:015E",
+   "jp": "テンジョウ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/05/01_0_004:0171",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

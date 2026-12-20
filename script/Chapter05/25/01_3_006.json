@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter05/25/01_3_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/25/01_3_006:000D",
+   "jp": "薄い草色をした天井は{br}何だか心を落ち着かせる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/25/01_3_006:0040",
+   "jp": "そういうことを配慮した{br}塗装なのだろうか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/25/01_3_006:0073",
+   "jp": "実は食堂の照明は行事によって{br}色々と付け替えられる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/25/01_3_006:00AC",
+   "jp": "ある行事ではシャンデリアに。{br}またある行事ではミラーボールにも{br}なったりする。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/25/01_3_006:00FF",
+   "jp": "色んな意味ですごい学園だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

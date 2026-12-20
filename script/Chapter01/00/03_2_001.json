@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter01/00/03_2_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/03_2_001:0012",
+   "jp": "うーむ、先日と一緒ですかー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_001:0033",
+   "jp": "これだけゴチャゴチャしてると{br}どれが呪いの原因か{br}さっぱり分かりませんねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_001:0084",
+   "jp": "ここで調べてる時間はないし、{br}落ち着ける場所まで運ぶとするか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_001:00D1",
+   "jp": "それならルル様も手伝いますよ。{br}ひひひ、{color2}あやしいモノ{color1}は{br}片っ端から持っていくのですよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_001:0136",
+   "jp": "なんだか嫌な予感がするな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

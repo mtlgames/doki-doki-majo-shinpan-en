@@ -1,0 +1,69 @@
+{
+ "source": "_Data/Script/Chapter01/20/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/20/01_3_003:0028",
+   "jp": "開かない窓がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_003:0054",
+   "jp": "あ、アクジ！！{br}窓に人の顔が写ったですよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_003:0085",
+   "jp": "それは、お前の顔だ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_003:00AE",
+   "jp": "この窓は紫外線を{br}カットしてくれるタイプ{br}なのだろうか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_003:00ED",
+   "jp": "まぁ、紫外線とかあまり{br}意識しないけれどな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_003:0131",
+   "jp": "アクジ！{br}う、うぃんどぉ？　ですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_003:015A",
+   "jp": "自信がないなら無理して言うなよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

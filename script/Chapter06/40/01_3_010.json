@@ -1,0 +1,161 @@
+{
+ "source": "_Data/Script/Chapter06/40/01_3_010.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/40/01_3_010:0016",
+   "jp": "黒板には何も書かれていない。{br}とてもキレイな状態だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_010:004F",
+   "jp": "……………………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_010:0066",
+   "jp": "はっ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_010:0073",
+   "jp": "何故かガッカリしてしまった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_010:009E",
+   "jp": "黒板の粉受け板に、{br}水性ペンが何本か置いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_010:00D3",
+   "jp": "（…黒板に使うのか？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_010:0101",
+   "jp": "（なんか、{br}　お決まりのような気がするが…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_010:0134",
+   "jp": "上下にスライドさせる",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter06/40/01_3_010:0149",
+   "jp": "別にスライドさせない",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter06/40/01_3_010:0162",
+   "jp": "ま、折角だしやってくか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_010:018E",
+   "jp": "{color2}黒板の上側{color1}を手に入れた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_010:01B4",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_010:01C3",
+   "jp": "（何故だかわからないけれど、{br}　ちょっぴり空しくなった）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_010:0204",
+   "jp": "（別にしなくてもいいか）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_010:0225",
+   "jp": "オレの黒板が、{br}理科室に飾ってある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_010:024E",
+   "jp": "（ハッハッハ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_010:0267",
+   "jp": "いらねぇ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

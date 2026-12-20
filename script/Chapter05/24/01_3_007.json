@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter05/24/01_3_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/24/01_3_007:000D",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/24/01_3_007:001C",
+   "jp": "オレはかつて、これほど理科室に{br}恐怖を覚えたことはあっただろうか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/24/01_3_007:0065",
+   "jp": "なんだ…。{br}この、人の形をした焦げ後は…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/24/01_3_007:0098",
+   "jp": "理科室の壁は薬品対策や{br}傷がつきにくいように加工されて{br}いるはずなのだけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/24/01_3_007:00ED",
+   "jp": "その防壁加工もむなしく、{br}彼らはただただ悪魔によって{br}その身を焦がされていく。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/24/01_3_007:0140",
+   "jp": "恐るべし、安倍マリア。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

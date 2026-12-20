@@ -1,0 +1,550 @@
+{
+ "source": "_Data/Script/Chapter03/31/01_3_010.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/31/01_3_010:002B",
+   "jp": "あれ？　西村クンじゃない。{br}どうしたの？　こんなところで。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:006A",
+   "jp": "いや、別に用があってここに{br}来たわけじゃないけれどな。{br}ただ何となくぶらぶらしてるだけだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:00C9",
+   "jp": "暇なのね。{br}体を動かしたり勉強したり、{br}時間を有効活用しないの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:010E",
+   "jp": "ふっ、ちょい悪のオレに{br}そんなものは似合わないさ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:0145",
+   "jp": "もったいないわね。{br}西村クンって結構{br}運動得意じゃない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:0182",
+   "jp": "嫌いじゃないけれど{br}汗水流すほど好きなわけじゃない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:01BB",
+   "jp": "それに今から入っても{br}３年の夏だぜ？{br}どう考えても遅すぎる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:0202",
+   "jp": "それもそうね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:0215",
+   "jp": "そういう紫仔は何してんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:023A",
+   "jp": "私は見ての通りよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:0251",
+   "jp": "チアリーディングの練習か？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:0276",
+   "jp": "ええ。{br}うかうかしていたら後輩たちに{br}追い越されちゃうからね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:02B9",
+   "jp": "時間がある時はこうして{br}振り付けの確認とかしているの。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:02F4",
+   "jp": "はぁ、チア部はみんな真面目なんだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:0323",
+   "jp": "そういうわけだから、{br}私はそろそろ練習に戻るわね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:035A",
+   "jp": "ああ、邪魔して悪かったな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:0379",
+   "jp": "いいえ、話し掛けたのは私の方だし{br}ちょっとした休憩にもなったから{br}ちょうど良かったわよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:03DC",
+   "jp": "じゃあまた教室でね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:03F5",
+   "jp": "ああ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:040C",
+   "jp": "オレも他の場所に行くかな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:0445",
+   "jp": "西村クン？{br}またうろうろしてるの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:046C",
+   "jp": "人を暇な人みたいな{br}言い方は止めてくれ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:049F",
+   "jp": "事実でしょ？　用もないのに{br}こんなとこにいるんだから{br}間違ってないと思うけど？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:04F2",
+   "jp": "そう言われると{br}何も言い返せねぇな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:0530",
+   "jp": "私は教室に戻るけど、{br}西村クンはまだ散歩するの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:0565",
+   "jp": "ん？　そうだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:057E",
+   "jp": "もう少し散歩する",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:058F",
+   "jp": "教室に戻る",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:059E",
+   "jp": "いや、もう少しぶらぶらしてく。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:05C1",
+   "jp": "それじゃ、私は先に教室に{br}戻ってるわね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:05F4",
+   "jp": "放浪癖は良くないわよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:060F",
+   "jp": "違うっつーの！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:0632",
+   "jp": "やることも特にないし、{br}オレも教室に戻るか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:0669",
+   "jp": "それが正しい判断ね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:0688",
+   "jp": "それじゃあ、行きましょうか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:06A9",
+   "jp": "ああ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:06CB",
+   "jp": "私はそろそろ練習に戻るけど、{br}西村クンはまだ散歩するの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:0708",
+   "jp": "ん？　そうだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:0721",
+   "jp": "もう少し散歩する",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:0732",
+   "jp": "家に帰る",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:073F",
+   "jp": "いや、もう少しぶらぶらしてく。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:0768",
+   "jp": "あんまりフラフラして、{br}まほちゃんを泣かせちゃダメよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:07A3",
+   "jp": "な、何でまほが出て来るんだよ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:07C8",
+   "jp": "さぁ？　まぁ頑張りなさい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:07F1",
+   "jp": "ったく、何なんだいったい…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:0816",
+   "jp": "いや、もう家に帰ろうかと{br}思ってたところだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:084D",
+   "jp": "そうしなさい。{br}あんまりフラフラしてたら{br}まほちゃんが心配しちゃうからね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:089C",
+   "jp": "まほが？{br}知らない間に心配かけてたのか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:08D1",
+   "jp": "そうよ。{br}分かったら寄り道せず{br}真っ直ぐ家に帰りなさい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:090E",
+   "jp": "ああ、じゃあな紫仔！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:092D",
+   "jp": "ええ、また明日。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:0962",
+   "jp": "西村クン、また散歩？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:097B",
+   "jp": "いいだろ別に。{br}散歩は趣味みたいなもんだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:09B0",
+   "jp": "若者の趣味とは言いがたいわね。{br}でも、西村クンぽくていいけどね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:09F5",
+   "jp": "…ほめられてない気がするけれど？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:0A1A",
+   "jp": "そういう紫仔も{br}またチアリーディングの練習か？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:0A53",
+   "jp": "ええ、継続は力なりってね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:0A72",
+   "jp": "じゃあ今は継続しなくていいのかよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:0A99",
+   "jp": "今は休憩中よ。{br}疲れた体で練習しても{br}身につくものも身につかないわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_010:0AE2",
+   "jp": "ふぅん、なるほどな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

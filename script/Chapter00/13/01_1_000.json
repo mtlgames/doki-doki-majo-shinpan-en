@@ -1,0 +1,233 @@
+{
+ "source": "_Data/Script/Chapter00/13/01_1_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/13/01_1_000:0026",
+   "jp": "あっ！　ストーカーのセンパイ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_000:004B",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_000:0060",
+   "jp": "に、西村センパイってば！！{br}無視しないでくださいよぉ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_000:00A1",
+   "jp": "…ん？　オレのことか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_000:00C2",
+   "jp": "他に誰がいるんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_000:00DD",
+   "jp": "オレはストーカーじゃねぇ。{br}…じゃあな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_000:0110",
+   "jp": "ちょ、ちょっと待ってください！{br}前言撤回！　謝ります！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_000:014B",
+   "jp": "で、なんの用だ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_000:0166",
+   "jp": "まほ見かけませんでしたか？{br}さっきから探してるんですけど{br}見つからないんですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_000:01BD",
+   "jp": "適当に答える",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter00/13/01_1_000:01CA",
+   "jp": "見ていないとハッキリ言う",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter00/13/01_1_000:01E7",
+   "jp": "ああ、赤井まほなら{br}さっきグラウンドで見た気がするな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_000:0228",
+   "jp": "グラウンドですね！{br}さっすがストーカーセンパイ！！{br}じゃあ行ってきますねー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_000:0285",
+   "jp": "……まぁ、ちょい悪の範囲内だな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_000:02AE",
+   "jp": "見てないぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_000:02C5",
+   "jp": "え～！？　センパイなら最近、{br}まほをストーキングしてるから{br}知ってると思ったのにー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_000:0322",
+   "jp": "だから誰がストーカーだ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_000:0347",
+   "jp": "じゃあ見かけたら教えてくださいね！{br}ストーカーセンパイ♪　ではでは！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_000:03AD",
+   "jp": "{color2}センパイ{color1}って呼ばれたくらいで{br}なにをニヤニヤしてるんですかぁ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_000:03F4",
+   "jp": "してねぇよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_000:040B",
+   "jp": "あれですか。実は後輩萌えですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_000:0430",
+   "jp": "誰がだよ！　…ったく、{br}お前と一緒にするんじゃねぇよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_000:0471",
+   "jp": "そういう趣味は早めに{br}大っぴらにした方がいいですよー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_000:04B0",
+   "jp": "そんなことをしたら{br}その時点で人生終わるっての…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_000:04E7",
+   "jp": "って、そんなキャラじゃねぇよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

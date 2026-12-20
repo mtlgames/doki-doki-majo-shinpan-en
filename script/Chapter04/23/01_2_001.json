@@ -1,0 +1,152 @@
+{
+ "source": "_Data/Script/Chapter04/23/01_2_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/23/01_2_001:001D",
+   "jp": "（めぼしい物はないようだ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_001:0042",
+   "jp": "山あれば谷ありの棚だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_001:005D",
+   "jp": "（もうちょっと整頓しろよな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_001:0084",
+   "jp": "資料が詰め込まれている棚だ。{br}開くとあふれ落ちてきそう…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_001:00C5",
+   "jp": "開けてみる",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter04/23/01_2_001:00D0",
+   "jp": "やめておこう",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter04/23/01_2_001:00E1",
+   "jp": "（よし…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_001:00F0",
+   "jp": "あふれそうなので、{br}そっと開けてみる…",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_001:011B",
+   "jp": "（だいじょうぶみた{icon1}{icon2}）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_001:013C",
+   "jp": "うわっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_001:0149",
+   "jp": "資料のスキマから、{br}ハトが飛び出してきた…",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_001:0178",
+   "jp": "そして何故か、{br}飛び出した先となる棚の奥から、{br}あかりがもれている…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_001:01C3",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_001:01D9",
+   "jp": "（危なそうだから{br}　やめておこう）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_001:0204",
+   "jp": "得体のしれない棚だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_001:021D",
+   "jp": "（手品でも{br}　この光までは説明できないよな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

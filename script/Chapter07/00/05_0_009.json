@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter07/00/05_0_009.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/00/05_0_009:003D",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/05_0_009:0051",
+   "jp": "（ルルも復活したし、{br}　オレも気合入れて{br}　あいつらを守らないとな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/05_0_009:00A0",
+   "jp": "救急箱が置いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/05_0_009:00BD",
+   "jp": "救急箱は新品同様だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/05_0_009:00DA",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

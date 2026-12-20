@@ -1,0 +1,393 @@
+{
+ "source": "_Data/Script/Chapter02/00/05_2_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/00/05_2_001:0012",
+   "jp": "そうですねー。{br}ちょうどこの中心であれば{br}上手くいきそうですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:0057",
+   "jp": "れんげさん、こっちへ来るのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:009B",
+   "jp": "れんげさん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:00C3",
+   "jp": "すやすや…ついに念願の{br}風雲拳の使い手になったのですよぉ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:011B",
+   "jp": "…寝てます。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:0159",
+   "jp": "ずこぉ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:016A",
+   "jp": "おいっ！　れんげ！　起きろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:01A6",
+   "jp": "むにゃむにゃ…う、うにー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:01CF",
+   "jp": "れんげはさもやる気のなさそうに{br}ルルの傍へと向かう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:0215",
+   "jp": "まほさん、魔力の集合体を{br}れんげさんの足元へ{br}優しく置いてください。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:0279",
+   "jp": "はいっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:029D",
+   "jp": "これでれんげちんの{br}眠っている魔力を引き出すのね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:02DE",
+   "jp": "ルルはスカートの中から{br}パソコンの初心者マニュアルのような{br}ものを取り出した。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:033E",
+   "jp": "では、はじめますかねえ。{br}えーと{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:0367",
+   "jp": "…めにお…みください……、{br}えーとそのー、魔力の…き…し{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:03BF",
+   "jp": "マリアさん、これはなんて{br}書いてあるんですかねぇー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:040F",
+   "jp": "{color2}初めにお読みください{color1}と{br}{color2}魔力の引き出し方{color1}ね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:044C",
+   "jp": "頼りねえなぁ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:047C",
+   "jp": "ふん、ルビが振ってないから{br}仕方ないのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:04C4",
+   "jp": "おろかで愚民なシモベは{br}黙ってるがいいですっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:04F9",
+   "jp": "漢字もロクに読めないヤツに{br}愚民扱いされたくねぇな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:0532",
+   "jp": "…それより、{br}そっちに集中したほうが{br}いいんじゃないのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:0588",
+   "jp": "ふん、アクジに言われずとも{br}わかっているのですよ！{br}…後で覚えてやがれ、です。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:05F2",
+   "jp": "ではまぁ…{br}覚えてる範囲でやりますよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:061F",
+   "jp": "（それで大丈夫なのかよ…？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:0657",
+   "jp": "ではれんげさん、瞳を閉じて{br}足元にある魔力の集合体に{br}意識を集中させるのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:06C5",
+   "jp": "うみゅ。{br}はやく終わらせて{br}ゲーセンでもいきたいのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:0721",
+   "jp": "れんげさん、ふぁいと！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:0746",
+   "jp": "れんげは言われた通りに瞳を閉じ、{br}足元に意識を集中させ始めた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:0796",
+   "jp": "（あそこの着地時にちゃんと入力が{br}　間に合えば勝てるのですよ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:07DC",
+   "jp": "（あと４フレーム…うにに、{br}　３フレームほど早く動けば{icon1}{icon2}）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:081E",
+   "jp": "すると、足元に置かれていた{br}光の塊が少しずつ浮き始める。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:085B",
+   "jp": "（いったん距離をとって{br}　回避に専念して……）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:088F",
+   "jp": "ゆらゆらと動く光球は次第に{br}胸の高さにまで達し、動かなくなった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:08EB",
+   "jp": "そこでジャンプなのですよ！{br}　　　　　　　　　　　　　　　　　　",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:0947",
+   "jp": "次の瞬間それは跡形もなく消えていた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:0987",
+   "jp": "ど、どうなったんですか、アクジさん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:09B0",
+   "jp": "成功…したのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:09E0",
+   "jp": "むー、ようわからんのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:0A16",
+   "jp": "さぁ、アクジ、この腕輪を！{br}きっと今なら魔女である証が{br}浮かびあがるはずですー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:0A6B",
+   "jp": "よし！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:0A8D",
+   "jp": "に。ＲＰＧのヒーローみたいなのです！{br}れんげどんにも貸してくれなのですー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_2_001:0ADC",
+   "jp": "えぇい、うっとーしい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/Chapter06/40/01_3_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/40/01_3_001:0016",
+   "jp": "器具が出しっぱなしだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_001:0031",
+   "jp": "（片付けてないのか、{br}　一種の挑戦状なのか…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_001:006F",
+   "jp": "（プリントなども一切ないから、{br}　何が入っているかわからない）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_001:00B2",
+   "jp": "何が入ってるかも言えない{br}こんなビーカーじゃ…",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_001:00E5",
+   "jp": "（毒薬かもしれない）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_001:0114",
+   "jp": "試験管の底にヒビが入っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_001:0137",
+   "jp": "（危ねぇな…。{br}　てか、なんで液が漏れないんだ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_001:016E",
+   "jp": "試験管の底から泡が出ている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_001:01AC",
+   "jp": "なんだ今の光！？{br}試験管から出たように…。{br}{speed8}………{speed2}ん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_001:01EF",
+   "jp": "多分、底が割れた試験管から{br}光が発せられたはずなのだけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_001:0232",
+   "jp": "（…底の割れていない試験管しかない）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_001:025F",
+   "jp": "底の割れている試験管は見当たらない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_001:0288",
+   "jp": "（お願いだから、{br}　こういうのは他でやってくれよ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

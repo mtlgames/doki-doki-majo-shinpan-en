@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter04/00/05_0_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/05_0_001:0034",
+   "jp": "見慣れた時計塔が見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_001:0059",
+   "jp": "ここからだと時計の針は{br}見えそうにない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_001:008E",
+   "jp": "ここからじゃ時計の針は{br}よく見えない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_001:00B9",
+   "jp": "れんげのヤツなら見えるんだろうな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_001:00EA",
+   "jp": "高くそびえ立つ時計塔が見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_001:010D",
+   "jp": "（あそこって中に入れるんだっけ…？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "source": "_Data/Script/Chapter02/25/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/25/01_3_003:000F",
+   "jp": "ここの窓は金網が入っている{br}タイプではない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/25/01_3_003:0044",
+   "jp": "窓に目隠しシートは貼られてないな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/25/01_3_003:006D",
+   "jp": "まぁ、貼る必要もないしな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/25/01_3_003:0092",
+   "jp": "窓は少しベトベトしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/25/01_3_003:00B1",
+   "jp": "うぉ、なんだよこれ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/25/01_3_003:00DD",
+   "jp": "アクジ、見なさい！！{br}不細工な顔が写っているです！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/25/01_3_003:0116",
+   "jp": "お前の顔だぞ…それ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

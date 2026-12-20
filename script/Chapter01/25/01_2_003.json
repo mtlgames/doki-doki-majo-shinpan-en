@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter01/25/01_2_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/25/01_2_003:0013",
+   "jp": "天井裏になにかいそうだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/25/01_2_003:0038",
+   "jp": "天井は少し変色している。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/25/01_2_003:006A",
+   "jp": "シモベよ…。{br}この天井裏に{br}なにかいるですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/25/01_2_003:009D",
+   "jp": "どうせウソなんだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/25/01_2_003:00BC",
+   "jp": "いいえ、本当ですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/25/01_2_003:00D5",
+   "jp": "………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/25/01_2_003:00FD",
+   "jp": "天井はシミだらけですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/25/01_2_003:0120",
+   "jp": "お前、まほの前では{br}そういうこと言うなよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

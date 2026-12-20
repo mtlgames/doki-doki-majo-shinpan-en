@@ -1,0 +1,366 @@
+{
+ "source": "_Data/Script/Chapter05/00/12_4_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/12_4_000:002D",
+   "jp": "呼び出して悪かったな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:0055",
+   "jp": "まったくですよー。{br}人を呼びつけて、お茶とお菓子を{br}出さないとは何事ですかっ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:00AA",
+   "jp": "なんでお前が要求するんだよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:00E2",
+   "jp": "漫才はいいから、{br}早く本題に入ってくれないかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:0134",
+   "jp": "あやめさんやゆーまさんたちは、{br}待たなくていいんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:018C",
+   "jp": "今のセリフ、{br}なにげにゲーオタの優先順位が{br}低いところがポイントですね～？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:01F6",
+   "jp": "え！？　ち、違いますよ。{br}そんなつもりじゃありません…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:0233",
+   "jp": "おいおい。{br}あんまりまほをいじめるなよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:0277",
+   "jp": "どっちにしても、{br}他の人たちは来れないのよね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:02AA",
+   "jp": "ゆーまは例の見回り、{br}あやめはバイト中だからな。{br}…れんげはどうせゲームだろ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:02FD",
+   "jp": "それで、どうしたっていうのよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:0337",
+   "jp": "はい。今日の放課後、{br}メリーさんと話をしてたんです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:0370",
+   "jp": "ま、結局は{br}逃げられちまったんだけれどな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:03BC",
+   "jp": "それじゃ、前と変わらないじゃない？{br}そんなことで呼んだワケ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:0416",
+   "jp": "呼んだわけなのですか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:0437",
+   "jp": "お前は見てた側だろうが！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:046D",
+   "jp": "もう、一体なにを見たっていうのよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:04AF",
+   "jp": "あの…メリーさんが、{br}３人になって逃げてたんです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:04FD",
+   "jp": "は…？{br}でもまぁ、まほちゃんが言うなら{br}ウソじゃないんでしょうね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:055B",
+   "jp": "はい。きぐるみ姿でしたから、{br}見間違いじゃありません。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:059A",
+   "jp": "遭遇したオレたちが{br}信じられないくらいだからな。{br}普通のヤツが見たら、絶対に引くぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:060A",
+   "jp": "しかも、あのきぐるみ集団が{br}襲いかかって来たらと考えると、{br}恐ろしいものがありますねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:0682",
+   "jp": "とりあえず、{br}あいつが怪しいのはよくわかったわ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:06B7",
+   "jp": "あとは、きぐるみの{br}感触がおかしかったことか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:0703",
+   "jp": "おかしいだけではわからないですよ？{br}フワフワとかブヨブヨとか、{br}もっとわかりやすく説明するです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:0768",
+   "jp": "なんていったらいいのか…{br}もにゅもにゅ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:07AC",
+   "jp": "もにゅもにゅ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:07D6",
+   "jp": "むにゅむにゅじゃないの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:080A",
+   "jp": "まにゅまにゅですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:0825",
+   "jp": "それはこの際、どうでもいいんだよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:0863",
+   "jp": "まにゅ…ふむ。そうなるとそれは、{br}魔法的な物質の{br}可能性がありますねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:08C7",
+   "jp": "もしかして…エクトプラズム？{br}分身にも関係あるかも？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:0900",
+   "jp": "そうするとドッペルゲンガーとか…{br}ううん。バイロケーション？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:095C",
+   "jp": "マリアさん。ドッペルなんとかって、{br}なんでしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:09AC",
+   "jp": "え？　そうね…簡単に言えば、{br}魔法的な分身ってところかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:0A04",
+   "jp": "まぁ能力の目星もつきましたし、{br}あとは印を見つけて{br}ハイお終いですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:0A55",
+   "jp": "待てよ。一番の問題は{br}どうやって捕まえるのかだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:0AA3",
+   "jp": "人手が必要よね？{br}ゆーまちんたちには{br}私が連絡しておくわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:0AFD",
+   "jp": "アクジさん。{br}一緒に頑張りましょう？{br}ふぁいとです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/12_4_000:0B40",
+   "jp": "しかし、こんな形で{br}正体が分かるとは思わなかったぞ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter01/25/01_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/25/01_2_000:00AE",
+   "jp": "まほに無断で来ちまったな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/25/01_2_000:00DA",
+   "jp": "まぁ、せっかく来たんですから{br}色々と調べていくですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

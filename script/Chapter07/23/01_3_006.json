@@ -1,0 +1,216 @@
+{
+ "source": "_Data/Script/Chapter07/23/01_3_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/23/01_3_006:0045",
+   "jp": "床ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/23/01_3_006:005A",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/23/01_3_006:006E",
+   "jp": "どこの教室も床は一緒だし、{br}おかしいとこはないみたいだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/23/01_3_006:00B1",
+   "jp": "床に変化は見られない。{br}普段の床とまったく同じだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/23/01_3_006:00EC",
+   "jp": "床に変化は見られない。{br}普段の床とまったく同じだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/23/01_3_006:0123",
+   "jp": "智の迷宮って空間隔離するだけなのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/23/01_3_006:0150",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/23/01_3_006:0163",
+   "jp": "オレは○○○を見つけた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/23/01_3_006:0183",
+   "jp": "○○○！？",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter07/23/01_3_006:018E",
+   "jp": "…○○○……",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter07/23/01_3_006:019B",
+   "jp": "○、○○○？",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter07/23/01_3_006:01AC",
+   "jp": "ブルマ！？{br}なんでこんなもんが落ちてるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/23/01_3_006:01E1",
+   "jp": "…○○○……",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/23/01_3_006:01F2",
+   "jp": "おお！{br}串に刺さった団子に見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/23/01_3_006:021D",
+   "jp": "パ、パンツ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/23/01_3_006:022E",
+   "jp": "まぁ、ジーパンのことなんだけれど…{br}なんでここに落ちてるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/23/01_3_006:0275",
+   "jp": "教室で落とし物といったら{br}やっぱりこれ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/23/01_3_006:02A8",
+   "jp": "金塊だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/23/01_3_006:02B5",
+   "jp": "机の上に置いていて{br}うっかりぶつけて落してしまう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/23/01_3_006:02EC",
+   "jp": "って、金塊なんか{br}誰も持ってこねぇよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/23/01_3_006:031D",
+   "jp": "消しゴムだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/23/01_3_006:032E",
+   "jp": "机の上に置いていて{br}うっかりぶつけて落してしまう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/23/01_3_006:0365",
+   "jp": "オレも今までに{br}どれだけの犠牲を出したことか……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

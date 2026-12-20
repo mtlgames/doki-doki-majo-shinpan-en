@@ -1,0 +1,378 @@
+{
+ "source": "_Data/Script/Chapter06/27/01_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/27/01_3_002:0016",
+   "jp": "外から丸見えの床だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:002F",
+   "jp": "特に見えても問題はない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:0057",
+   "jp": "外から丸見えの床だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:0070",
+   "jp": "特に見えても問題はない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:008D",
+   "jp": "そう、{br}この床こそが今話題の{color2}見せ床{color1}だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:00BC",
+   "jp": "（…今も、そしてこれからも、{br}　話題になることはないだろうな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:0103",
+   "jp": "この床が全面トランポリンだったら{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:012F",
+   "jp": "楽しい",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:0136",
+   "jp": "危ない",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:013D",
+   "jp": "試しに雰囲気だけだしてみる",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:015C",
+   "jp": "（楽しいはずだ、{br}　青空の下で跳ね放題だからな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:0191",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:01A0",
+   "jp": "（ホントか？{br}　なんだか自信がなくなってきた）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:01D3",
+   "jp": "確かに、ある意味{br}楽しいような気はするのだけれど。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:020E",
+   "jp": "（危ない危ない。{br}　間違えたら、トランポリンのつもりが{br}　ヒモなしバンジーになっちまう）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:026B",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:027A",
+   "jp": "（ある意味楽し{icon1}{icon0}{br}　いやいや、ロクでもない）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:02B1",
+   "jp": "（ちょっと演技してみようか）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:02D2",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:02E1",
+   "jp": "この思考に至った理由が思い出せない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:030A",
+   "jp": "…………よし。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:0321",
+   "jp": "ポヨン。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:032F",
+   "jp": "わ、わーい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:0340",
+   "jp": "（その場で跳ねてるのもなんだから、{br}　移動してみようか…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:0383",
+   "jp": "ポヨン。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:0391",
+   "jp": "おおっと。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:03A4",
+   "jp": "ポヨン。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:03B2",
+   "jp": "わわーい。{br}ひゃっほーい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:03D5",
+   "jp": "ポヨーン。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:03E9",
+   "jp": "こいつは気持ちイイー！{br}（ちょっと楽しくなってきた）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:0426",
+   "jp": "ポヨヨン。{br}ポヨヨン。{br}ポヨヨン。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:0452",
+   "jp": "うわっ、押すなって！{br}キャートマレない！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:0483",
+   "jp": "ポヨヨヨヨーン。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:04A0",
+   "jp": "浮いてる！　浮いてるぞ！{br}ドンつくつくつくドンつくつくつ{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:04E9",
+   "jp": "ホップステップジャンプ…{br}かーるいす！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:0535",
+   "jp": "ざんねん！！{br}わたしのぼうけんは{br}これでおわってしまった！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:0585",
+   "jp": "ん…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:0596",
+   "jp": "今って何してたんだっけ…？{br}こけたんだっけ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:05CB",
+   "jp": "くそっ、思い出せない…{br}まさか記憶喪失か！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:0600",
+   "jp": "床に靴がそろえて置いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_002:0621",
+   "jp": "な、なんだ靴を乾かしてるだけか。{br}紛らわしいことしやがって…！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

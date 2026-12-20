@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter02/00/01_0_009.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/00/01_0_009:0025",
+   "jp": "マリアのヤツ、レアゲーの効果を{br}甘く見ているな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_009:0060",
+   "jp": "確かにそろそろ教室に行かないと遅刻に{br}なりそうだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_009:009D",
+   "jp": "マリアが怒り出した……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter01/29/01_3_013.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/29/01_3_013:000B",
+   "jp": "水晶玉はキラキラと{br}光っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/29/01_3_013:0030",
+   "jp": "この水晶の反応は{br}{color2}２００トルカ{color1}くらいかな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/29/01_3_013:0063",
+   "jp": "{speed8}………{speed2}トルカってなんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/29/01_3_013:008C",
+   "jp": "これはマリアの水晶と{br}同じタイプのものなのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/29/01_3_013:00BF",
+   "jp": "まぁ、どっちでもいいんだけれどな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

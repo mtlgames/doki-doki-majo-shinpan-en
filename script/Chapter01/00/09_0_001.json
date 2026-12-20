@@ -1,0 +1,366 @@
+{
+ "source": "_Data/Script/Chapter01/00/09_0_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/09_0_001:0016",
+   "jp": "（ルルのヤツが逃げるように{br}　離れていく……なんでだ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:0057",
+   "jp": "カサ{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:0075",
+   "jp": "あれ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:0084",
+   "jp": "どうしたんだ、まほ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:009D",
+   "jp": "いえ、足元からなにか{br}聞こえたような{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:00D3",
+   "jp": "カサカサッ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:00EF",
+   "jp": "……………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "ｱｸｼﾞ&まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:0100",
+   "jp": "カサカサカサ{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:0115",
+   "jp": "行った…みたいだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:0130",
+   "jp": "いきなり出てこられると{br}ビックリするな…。{br}まほ、大丈夫か？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:0171",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:0180",
+   "jp": "まほ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:01A0",
+   "jp": "お、おい！　まほ！{br}しっかりしろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:01D8",
+   "jp": "愚民アクジよ…。{br}ここは、このルル様に任せるのです…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:0217",
+   "jp": "お前、なんとかできるのか？{br}って、お前さっきまでどこに{br}いたんだよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:0264",
+   "jp": "ルル様は、黒い悪魔の気配を{br}いち早く察知して、避難をしていた{br}だけですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:02B3",
+   "jp": "さて、早速まほさんを{br}治すとしましょう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:02E7",
+   "jp": "{icon1}{icon2}とその前に、まほさんを治したら、{br}ルル様に{color2}フェーブ豆{color1}と{color2}イブローニュ{color1}の{br}セットを用意してもらうですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:0360",
+   "jp": "くっ、お前とことん卑怯だな。{br}わかったよ、約束するよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:039F",
+   "jp": "いひひひ、それでは始めると{br}するですかねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:03D6",
+   "jp": "と言っても、こういう場合は{br}気付けをすれば大抵治るので…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:041B",
+   "jp": "これで、{color2}ポカッ{color1}とやれば{br}いいだけなのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:0452",
+   "jp": "それは、{color2}ポカッ{color1}てレベルじゃねぇよ！{br}お前、仮にも天使なんだから{br}天使らしい方法で解決しろよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:04BD",
+   "jp": "仕方ないですねー。{br}では、上級天使にしか使えない{br}{color2}浄化の光{color1}を使うとするですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:0514",
+   "jp": "この{color2}浄化の光{color1}は、邪気を祓うだけでなく{br}照らされた者を健康な状態にする{br}効果も持っているのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:057B",
+   "jp": "名前からして、お前には使えそうに{br}ないんだけれど…。{br}それに、お前って上級なのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:05DC",
+   "jp": "ごちゃごちゃとうるさいですねー！{br}いいから見てろです！{br}いくですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:0648",
+   "jp": "う、うーん。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:0680",
+   "jp": "あ、アクジさん…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:0697",
+   "jp": "おぉ、気が付いたみたいだな…。{br}ルル、お前もやるときは…{br}ってルル？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:06E6",
+   "jp": "……………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:06FB",
+   "jp": "おい！　ルル？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:070E",
+   "jp": "……………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:0723",
+   "jp": "おい、しっかりしろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:079F",
+   "jp": "……………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:07B6",
+   "jp": "ルルさん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:07DC",
+   "jp": "……………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:07F7",
+   "jp": "あ、アクジさん！{br}ルルさんが大変です！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:0822",
+   "jp": "ハァ………。{br}仕方ない、{br}このまま連れて行こう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_001:085B",
+   "jp": "えぇっ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter03/01/01_1_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/01/01_1_003:000E",
+   "jp": "他の生徒のくつ箱だ。{br}気になることはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/01_1_003:0041",
+   "jp": "少しだけ凹んでいる。{br}誰かが殴ったのだろうか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/01_1_003:0078",
+   "jp": "（意外と臭わないんだよなぁ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

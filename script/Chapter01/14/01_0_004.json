@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter01/14/01_0_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/14/01_0_004:000D",
+   "jp": "天井に変わったところはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/14/01_0_004:0032",
+   "jp": "光が弱くなった蛍光灯がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

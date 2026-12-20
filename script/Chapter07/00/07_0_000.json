@@ -1,0 +1,681 @@
+{
+ "source": "_Data/Script/Chapter07/00/07_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/00/07_0_000:0026",
+   "jp": "あっ、ゆーまさん！？{br}本当です。アクジさんの{br}言った通りでしたね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:0088",
+   "jp": "随分下がにぎやかだと思ってたら、{br}やっぱり西村さんたちだったんですね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:00D3",
+   "jp": "あのな…。{br}最初に言っておくが、騒がしいのは{br}オレのせいじゃないからな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:0137",
+   "jp": "む？　ルル様のせいだとでも{br}言うつもりですかー！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:0174",
+   "jp": "それより、もっと元凶と言うべき人間が{br}いるのではないでしょうかね～？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:01D8",
+   "jp": "なによ！？{br}どうして、そうなるのよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:0207",
+   "jp": "れんげちんはともかく、{br}私にはやましいところなんて、{br}これっぽっちもないわよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:0271",
+   "jp": "うに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:0293",
+   "jp": "あの、理由はともかく…{br}れんげさんはさっきから静かですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:02ED",
+   "jp": "あはは。やっぱり思った通りです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:0329",
+   "jp": "…まぁ、普段通りなわけだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:0348",
+   "jp": "でも、ゆーまの方こそ無事でよかった。{br}心配したんだぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:039A",
+   "jp": "え？　西村さんも、ボクのことを{br}心配してくれたんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:03DD",
+   "jp": "そんな…うれしいです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:03F8",
+   "jp": "オレとお前の関係を考えれば、{br}当たり前のことだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:0433",
+   "jp": "あ…西村さん。{br}ボク…そういうの慣れてなくて…{br}恥ずかしいです…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:0495",
+   "jp": "なんだか怪しい雰囲気ですねー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:04B8",
+   "jp": "だから、そういう{br}関係じゃねえって言ってるだろうが！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:0508",
+   "jp": "とにかく助かりました。{br}下の階に戻れなくて困っていたんです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:0549",
+   "jp": "さすがにあの壁は壊せなかったんだろ？{br}今じゃもう、炎くらいしか{br}通じなくなってるからな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:05AC",
+   "jp": "そうなんですか？{br}そんな特殊な壁だなんて{br}考えてもみませんでした。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:060A",
+   "jp": "そう、西村クンたちには少し話したけど{br}ここは禁呪で作られた結界の中なの。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:0672",
+   "jp": "結界って、その場所に{br}出入りが自由に出来なくなるっていう、{br}あの有名な結界よね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:06DE",
+   "jp": "うみゅ！　ゲームでも結構出てくる{br}設定なので、それなられんげどんも{br}知っているのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:073B",
+   "jp": "有名かどうかは知らないけどな。{br}それを作ったのが{br}ルルの上司の大天使ってわけだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:07A7",
+   "jp": "元・上司ですよ！　これはまさしく{br}天使界に背く犯罪行為ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:07EC",
+   "jp": "やがて天使界から、{br}ルル様のような屈強な天使の軍隊が{br}差し向けられるでしょう！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:083F",
+   "jp": "ルルのような…か。{br}あまり見たくない光景だな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:088B",
+   "jp": "そんな話になっているとは{br}思いませんでした。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:08C0",
+   "jp": "勝手な真似をして、{br}迷惑をかけてしまったみたいですね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:0914",
+   "jp": "そんなことありません！{br}ゆーまさんは、取り残された人を{br}探す為に頑張ったんじゃないですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:0979",
+   "jp": "それはもっと胸を張っていいことだと{br}まほは思うんです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:09B4",
+   "jp": "そうだな…。{br}オレたち以外には誰もいない、{br}そうわかっただけでも意味はあるよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:0A1E",
+   "jp": "小難しい話は終わったのですかに？{br}それでは、ラスボスを倒しに{br}旅を再開するのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:0A8E",
+   "jp": "ちょっと待って！{br}軍隊が来るなら、私たちは{br}待ってるだけでいいんじゃない？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:0AF4",
+   "jp": "そうもいかないの。今の学校は{br}強力な結界で包まれているわ。{br}ちょっとした要塞みたいなものね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:0B55",
+   "jp": "外からじゃ、天使界の軍隊でも{br}歯が立たないでしょうね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:0BAB",
+   "jp": "れんげどんにはちっちゃな{br}小屋にしか見えないのですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:0BE6",
+   "jp": "さすがにそれは言いすぎだけどな…{br}そんな大層な物だとは思わなかったな。{br}大体、火に弱いってのは致命的だろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:0C6C",
+   "jp": "残念だけど、それは{br}内側にいるからこそ言える話なの。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:0CAB",
+   "jp": "そうね…皮表紙の本に例えれば{br}わかりやすいかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:0CE2",
+   "jp": "そんなもんなのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:0CFD",
+   "jp": "どっちにしろ、そんな物騒なものなら{br}しっかり鍵でもかけて{br}しまっておいてくれよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:0D58",
+   "jp": "あれは魔力で創って、巫力で動かす物。{br}残念だけど、本来なら{br}鍵をかける必要もないものだったの。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:0DD2",
+   "jp": "そうですね、{br}両方の力を持つ人がいなければ、{br}警戒する必要なんてないですよね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:0E40",
+   "jp": "しかも魔女と力を合わせようと{br}思っても、魔女との接触は{br}許されていませんからねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:0E9D",
+   "jp": "ルル様は選ばれた{br}特別な天使というわけですよー。{br}えっへん！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:0EF5",
+   "jp": "…結局は、だまされていたのだがな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:0F1C",
+   "jp": "そういうわけで、オレたちは{br}イブ先生と一緒にそいつを{br}止めに行こうってわけなんだけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:0F7B",
+   "jp": "ゆーま。お前はどうするんだ？{br}嫌なら抜けてもいいんだぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:0FD3",
+   "jp": "西村さん…。{br}答えがわかっているのに聞くなんて{br}意地悪ですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:102D",
+   "jp": "仕方ないでしょ？{br}こいつは昔から、そういうヤツなのよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:107F",
+   "jp": "…結局、望月も含めて脱落者はなしか。{br}当然と言えば当然だな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:10D7",
+   "jp": "そうですね。皆さん全員揃って…{br}あれ？　綿引さんいつの間に…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:1131",
+   "jp": "どうかしたんですか？{br}メリーさんなら、ずっと{br}まほたちと一緒でしたよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:1197",
+   "jp": "そんな！？　ボクは確かに、{br}メリーさんを３階で見かけてるんです。{br}間違いありません。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:11F0",
+   "jp": "そうは言ってもな…。{br}メリーも幽霊じゃあるまいし、{br}出たり消えたりするわけないだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:1260",
+   "jp": "グ、ガガガ{icon1}{icon2}ア…ブ{icon2}クレ{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:12B0",
+   "jp": "おやぁ？　消えてしまいましたねぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:12F2",
+   "jp": "あら、どうしたのかしら？{br}先生びっくりしちゃったわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:1342",
+   "jp": "あの…イブ先生。驚くなら{br}もう少し本気で驚かないと…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:137D",
+   "jp": "（これって、絶対に知ってたよな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:13BB",
+   "jp": "ホント、急に大人しくなって{br}変だとは思っていたけど、{br}ドッペルゲンガーの方だったのね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:142F",
+   "jp": "そうすると、ボクが見た方が{br}本物の綿引さんだったと{br}いうわけですか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:147A",
+   "jp": "まったく…。まさか{br}メリーまで勝手に行動してるなんてな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:14B7",
+   "jp": "それにしても、{br}いつから入れ替わってたんだよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:1501",
+   "jp": "いつからだって関係ないわ。{br}ほら、ぐずぐずしてるヒマなんて{br}ないんでしょ？　先に進むわよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:1560",
+   "jp": "ちょっと待てよ！{br}メリーはどうするんだよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:1599",
+   "jp": "だ・か・ら、そのきぐるみを{br}探しに行くって言ってるんでしょ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:15DC",
+   "jp": "なるほど。マリア…お前、{br}思ってたより優しいとこあるんだな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:1623",
+   "jp": "こんな時に何よ？　…バカ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:1659",
+   "jp": "ゆーまさんが見かけた場所も{br}ここですし、メリーさんがいるとしたら{br}やっぱり３階でしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:16D3",
+   "jp": "うにっ！　マッピングの方は{br}れんげどんが完璧にしてあるのです！{br}任せるのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:1728",
+   "jp": "マッピングって、{br}オレたちの学園じゃねーか。{br}なんの意味があるんだよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_000:1773",
+   "jp": "そんなもん眺めてないで、{br}さっさと捜しに行こうぜ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

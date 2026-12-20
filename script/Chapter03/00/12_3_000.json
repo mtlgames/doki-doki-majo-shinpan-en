@@ -1,0 +1,240 @@
+{
+ "source": "_Data/Script/Chapter03/00/12_3_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/12_3_000:002A",
+   "jp": "シモベよ。でかしましたですよー。{br}くっくっくっく、{br}この勝負ルル様の勝ちです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/12_3_000:007D",
+   "jp": "なぁ、お前なにかしたのか…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/12_3_000:00B9",
+   "jp": "…はぁはぁ…はぁ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/12_3_000:00ED",
+   "jp": "あの、あまり気を{br}落とさないでくださいね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/12_3_000:0133",
+   "jp": "別にいいさ…。{br}あたしは勝負に負けただけだ。{br}やましいところなどひとつもない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/12_3_000:018A",
+   "jp": "おまえな。{br}この期に及んで、まだ言うのか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/12_3_000:01BB",
+   "jp": "お札に式神、{br}やりたい放題だったじゃねえか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/12_3_000:01F2",
+   "jp": "う…。そ、そう言う{br}キミの剣だって十分怪しいぞ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/12_3_000:0227",
+   "jp": "それに、そこの天使は！？{br}どう説明するつもりだ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/12_3_000:025E",
+   "jp": "くっ…。確かに{br}存在自体がややこしいヤツだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/12_3_000:02C9",
+   "jp": "まぁまぁ、２人とも。{br}ここは委員長の私が{br}仕切らせてもらうわよ？　いいわね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/12_3_000:0335",
+   "jp": "…う、うむ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/12_3_000:035D",
+   "jp": "公正を期して、民主主義でいくわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/12_3_000:03A1",
+   "jp": "それって、もしかして…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/12_3_000:03D5",
+   "jp": "そう、多数決。{br}御堂さんを調べることに賛成な人、{br}手を挙げてー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/12_3_000:0431",
+   "jp": "なっ…！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/12_3_000:0463",
+   "jp": "はいはい！{br}ルル様は大賛成なのですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/12_3_000:04A7",
+   "jp": "ちなみにルル様の挙手は{br}一挙当千なので{br}有罪は確定なのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/12_3_000:04F0",
+   "jp": "そんな単語は存在しねぇよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/12_3_000:052C",
+   "jp": "賛成４。反対、未決２で{br}この議題は可決されました！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/12_3_000:0563",
+   "jp": "マリア…お前な。{br}抵抗もできない相手に{br}容赦なさすぎだろ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/12_3_000:05C3",
+   "jp": "これは一種の{br}ハメ技のようなものなのですねぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/12_3_000:0612",
+   "jp": "まだ見つかると{br}決まったわけでもあるまい…。{br}勝手にしろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/12_3_000:0651",
+   "jp": "それじゃ調べさせてもらうぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/12_3_000:0689",
+   "jp": "シモベ！？　腕輪、腕輪！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/12_3_000:06AC",
+   "jp": "お、おう！{br}（巫女さんか…なんだか、{br}　緊張してきたぞ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

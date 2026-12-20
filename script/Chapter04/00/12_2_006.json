@@ -1,0 +1,168 @@
+{
+ "source": "_Data/Script/Chapter04/00/12_2_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/12_2_006:0027",
+   "jp": "ＵＭＡに関係するものが{br}あるかもしれない。{br}調べてみよう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_006:0077",
+   "jp": "シモベよ。{br}はやくしらべるのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_006:00E9",
+   "jp": "ここのフェンスは{br}何でこんなに高いんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_006:0116",
+   "jp": "しかも、ねずみ返しみたいなものが{br}付いてるし…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_006:0153",
+   "jp": "もしかして、防犯用か？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_006:016E",
+   "jp": "もし、防犯用だったら、{br}オレたちが入れてる時点で{br}ダメだろ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_006:01B9",
+   "jp": "ねずみ返し付きの{br}フェンスがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_006:01E0",
+   "jp": "（ねずみが沢山でるのか…？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_006:0250",
+   "jp": "フェンスをじっと見ていると{br}なんだか捕まっている気分に{br}なってきますねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_006:02BE",
+   "jp": "崇高な天使のルル様に{br}獄中暮らしを連想させるとは…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_006:02F7",
+   "jp": "ここはいっちょ、{br}叩き潰して{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_006:031E",
+   "jp": "待て！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_006:032B",
+   "jp": "ち…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_006:0336",
+   "jp": "天使が舌打ちすんなよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_006:0351",
+   "jp": "うるさいですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_006:0385",
+   "jp": "この程度の高さじゃ、{br}ルル様は捕まえられないのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_006:03C0",
+   "jp": "いひひひひひひ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_006:03D5",
+   "jp": "（おいおい…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

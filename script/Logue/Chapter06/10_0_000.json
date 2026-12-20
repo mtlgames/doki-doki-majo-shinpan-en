@@ -1,0 +1,627 @@
+{
+ "source": "_Data/Script/Logue/Chapter06/10_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Logue/Chapter06/10_0_000:001F",
+   "jp": "見つけたぞ！　これで魔女確定だな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:0057",
+   "jp": "でも、まほたちの印とは{br}少し違う気がします。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:009F",
+   "jp": "あら、そうかしら？{br}とにかくこれで、完全に先生の負けね。{br}みんな、ご苦労さま。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:00F2",
+   "jp": "なんか余裕たっぷりで言われても、{br}まるで勝った気がしないぞ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:013F",
+   "jp": "あら、そんなことないわ。{br}西村クンだって、頑張ったんでしょう？{br}もっと胸を張りなさい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:019A",
+   "jp": "まぁ…な。{br}…ん？　ルル、どうした？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:01C3",
+   "jp": "いつもなら、大きく胸を張るのは{br}先生がするべきだとか{br}言い出しそうなもんだけれど…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:0233",
+   "jp": "な…！　あんた、また{br}そんなこと考えてたワケ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:026C",
+   "jp": "バカだけじゃ足りないわ。{br}やっぱヘンタイよ！　バカヘンタイ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:02C6",
+   "jp": "そういうのは仲間としても、{br}ちょっと恥ずかしいので{br}やめてもらいたいです…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:0317",
+   "jp": "だから、オレじゃなくて、{br}ルルのヤツが…！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:035F",
+   "jp": "…あの天使は何も言ってないぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:0399",
+   "jp": "そんなにぃ興味があるならぁ{br}メリィがぁ、いろいろして{br}さしあげちゃいますよぉ？　きゃっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:03FA",
+   "jp": "だから誤解なんだって！{br}…まほ、お前もなんとか言ってくれよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:0452",
+   "jp": "アクジさん。{br}人のせいにしたらダメですよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:0483",
+   "jp": "ぐっ…。オレが悪かったよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:04BB",
+   "jp": "ほらほら！{br}いつまでも騒いでいたら、{br}契約が進まないわよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:04FA",
+   "jp": "なんか調子狂うよな。{br}…それじゃルル。頼んだぞ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:0546",
+   "jp": "あ、はいはい～。{br}それではせん越ながら～…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:05A6",
+   "jp": "滞りなくすみましたですが、{br}ほんとによろしかったでしょーかねー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:05EB",
+   "jp": "ルル。お前、ちょっと変だぞ？{br}待望のパツキンお色気ねーちゃんと{br}契約できただろうが。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:064A",
+   "jp": "なにをいっとるですかー。{br}このバチあたりの変態シモベがー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:0689",
+   "jp": "前言撤回…。いつもと変わらんな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:06C5",
+   "jp": "西村クン。あなたはいつもと{br}変わらないのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:06FE",
+   "jp": "言われてみれば、いつもの契約より…{br}重いっていうのか？{br}ちょっと変な感じだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:0768",
+   "jp": "アクジさん！　…大丈夫ですよね？{br}もうおかしくなったりしませんよね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:07B1",
+   "jp": "ああ、心配ないって。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:07D0",
+   "jp": "でも……でも……！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:07E7",
+   "jp": "まほは…オレのこと、{br}信じてくれるんだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:081C",
+   "jp": "はい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:0842",
+   "jp": "うふふふ。心配ないわよ。{br}先生も保証してあげるわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:0894",
+   "jp": "…あぁ！？{br}…今度何かしやがったら、{br}わかってんだろうな…！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:08EE",
+   "jp": "あわわわ。だ、誰かこの{br}きぐるみを止めるですよー！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:093E",
+   "jp": "やめましょう、綿引さん。{br}聖夜先生はもう仲間なんですから。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:0994",
+   "jp": "…そうだな。契約もしているんだ。{br}心配する必要はないだろう？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:09E0",
+   "jp": "ま、これでなんとか、一件落着だな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:0A20",
+   "jp": "な、なんだ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:0A47",
+   "jp": "きゃわぁ！！　アクジさまぁー！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:0A89",
+   "jp": "な、なに、地震！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:0ABE",
+   "jp": "おおおおおお！{br}こ、これは揺れが激しくて、{br}立っていられないですよー！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:0B0B",
+   "jp": "飛んでるヤツは揺れねえんだよっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:0B42",
+   "jp": "いやいや、{br}これまた実に天使としての{br}優越感にひたれる瞬間ですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:0BA2",
+   "jp": "でも天井が崩れてきたら、{br}真っ先にお陀仏よね…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:0BF2",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:0C23",
+   "jp": "あら、もう始まったのかしら…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:0C64",
+   "jp": "きゃっ…！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:0C7D",
+   "jp": "まほはオレにつかまってろ！{br}よし、れんげ！　バリアだ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:0CD1",
+   "jp": "みゅ？　バリアには{br}あと２つカプセルが足りんのですよ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:0D25",
+   "jp": "どうしてこの非常時に、{br}ゲームなんかしてるんですか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:0D77",
+   "jp": "聞くだけ野暮というものだろう…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:0D9C",
+   "jp": "カプセルならこっちに２個あるから、{br}お前はさっさとバリアを張ってくれ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:0DFE",
+   "jp": "シモベがゲーオタに話をあわせるなんて{br}…岩でも当たったですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:0E58",
+   "jp": "みゅぅ…。それならやってはみますが{br}バリアは障害物に効果がないのですよ？{br}知らんのですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:0EB9",
+   "jp": "いいから早くしてくれっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:0EF1",
+   "jp": "あらあら、大変ね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:0F1F",
+   "jp": "もうっ！{br}先生も他人事じゃないでしょ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:0F6A",
+   "jp": "よーわからんですが、やるのです。{br}…うにっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:0FBF",
+   "jp": "おおっ！？　れんげどんは{br}こんなこともできたのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:0FFA",
+   "jp": "またこのパターンか…。{br}とにかく、全力で脱出だ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:1048",
+   "jp": "はぁい！{br}メリィも急いで…",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:1071",
+   "jp": "あわわっ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:1099",
+   "jp": "ひゃっ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:10A8",
+   "jp": "いてっ！　…な、なんなんだよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:10E2",
+   "jp": "うにゅ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:1106",
+   "jp": "小田さん。{br}あなたが進んでくれないと{br}移動できません！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:1145",
+   "jp": "…ったく。ほら、れんげ！{br}ゲームの続きは外でやろうぜ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:1180",
+   "jp": "マイペースなのは構わんが、{br}少しは状況を見てみろよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:11D7",
+   "jp": "むー？　これは地震だったのですか？{br}携帯機にしては{br}振動が強すぎると思ったのですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/10_0_000:1240",
+   "jp": "よし。今度こそ…。{br}今度こそ脱出だ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

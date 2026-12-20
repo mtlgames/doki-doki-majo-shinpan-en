@@ -1,0 +1,159 @@
+{
+ "source": "_Data/Script/Chapter04/21/01_3_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/21/01_3_001:0010",
+   "jp": "机がある。{br}大きさはどの教室も一緒のようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/21/01_3_001:0041",
+   "jp": "ちなみに色は{br}数パターン用意されていて、{br}入学時に選ぶことができる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/21/01_3_001:008A",
+   "jp": "ちゃいろ、{br}つちいろ、{br}こはくいろ、",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/21/01_3_001:00B3",
+   "jp": "らくだいろ、{br}きんちゃ、{br}にっけいいろ、の６パターン",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/21/01_3_001:00EC",
+   "jp": "（違いはよくわかんねぇけれど）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/21/01_3_001:0113",
+   "jp": "こっそりと、{br}空いてる椅子に座ってみる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/21/01_3_001:0140",
+   "jp": "（…にしても、{br}　椅子の数がおかしい気がする）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/21/01_3_001:0173",
+   "jp": "椅子を４脚使って寝転んでみる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/21/01_3_001:0196",
+   "jp": "（全然余ってるな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/21/01_3_001:01AF",
+   "jp": "椅子を１２脚使って、{br}ベッドをつくってみる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/21/01_3_001:01E0",
+   "jp": "（まだまだ余ってる…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/21/01_3_001:01FB",
+   "jp": "椅子を２８８脚使って、{br}ジャングルジムをつくってみる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/21/01_3_001:0236",
+   "jp": "（…椅子だけで校舎が出来そうだな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/21/01_3_001:0261",
+   "jp": "（やけに机がキレイだな…{br}　全体掃除でもしたのか？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/21/01_3_001:029E",
+   "jp": "顔が映るぐらい、{br}机がピカピカにみがかれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/21/01_3_001:02D3",
+   "jp": "（見たくないところまで、{br}　見えてしまいそうだな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/21/01_3_001:0310",
+   "jp": "１ミリのずれもないぐらい、{br}キレイに机が並んでいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

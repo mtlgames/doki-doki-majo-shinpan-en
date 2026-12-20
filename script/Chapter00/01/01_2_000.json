@@ -1,0 +1,231 @@
+{
+ "source": "_Data/Script/Chapter00/01/01_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/01/01_2_000:001C",
+   "jp": "そろそろ帰ろうかと思っていると、{br}パンと牛乳を抱えた赤井まほがいた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/01_2_000:0065",
+   "jp": "今から帰るのだろうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/01_2_000:0080",
+   "jp": "オレは見つからないように{br}そっと身を隠す。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/01_2_000:00BB",
+   "jp": "{icon1}{icon2}っと思ったけれど、{br}赤井まほは体育館の方へ消えていった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/01_2_000:0100",
+   "jp": "どこへ行くんだ？{br}…追いかけるぞルル！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/01_2_000:0145",
+   "jp": "ほら、みんなおいで。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/01_2_000:015E",
+   "jp": "ミャー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "こねこ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/01_2_000:016B",
+   "jp": "（あれは…ノラ猫？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/01_2_000:0184",
+   "jp": "赤井まほはノラ猫の一家に、{br}さきほど抱えていた{br}パンと牛乳をあげていた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/01_2_000:01D1",
+   "jp": "ごめんね、遅くなっちゃって…{br}みんな待ってたよね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/01_2_000:020C",
+   "jp": "でもね！{br}今日は友達に、エビフライも{br}もらっちゃったんだよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/01_2_000:024D",
+   "jp": "あっ、エビフライの衣は消化に悪いから{br}ちっちゃい子は食べないようにしてね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/01_2_000:029C",
+   "jp": "ニャーン♪",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "こねこ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/01_2_000:02AB",
+   "jp": "子猫たちが赤井まほにすり寄っていく。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/01_2_000:02D4",
+   "jp": "…みんなはお母さんがいていいね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/01_2_000:02F9",
+   "jp": "ナァ～ゥ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "ねこ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/01_2_000:0308",
+   "jp": "励ましてくれるの？{br}ありがとう…優しいんだね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/01_2_000:033B",
+   "jp": "まほも頑張るからみんなも頑張ってね！{br}ふ・ぁ・い・と・ぉ・♪",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/01_2_000:0396",
+   "jp": "なぞの応援好きな女の子{br}{color2}赤井まほ{color1}か…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/01_2_000:03D6",
+   "jp": "アクジよ？　どうしたんですかー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/01_2_000:03FF",
+   "jp": "わ！　ルル！{br}あ、う、いや、なんでもねーよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/01_2_000:0436",
+   "jp": "むむむ、{br}いなくなってしまったですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/01_2_000:0463",
+   "jp": "くそ、ルルがつっこむからだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/01_2_000:0490",
+   "jp": "辺りを見渡すと{br}ちょうど体育倉庫の扉が{br}閉まるところだった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/01_2_000:04D1",
+   "jp": "どうやら体育倉庫に{br}入ってしまったらしい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

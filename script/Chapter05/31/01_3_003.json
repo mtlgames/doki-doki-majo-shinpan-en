@@ -1,0 +1,69 @@
+{
+ "source": "_Data/Script/Chapter05/31/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/31/01_3_003:0025",
+   "jp": "壁を叩いてみる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/31/01_3_003:003A",
+   "jp": "ゴンゴンゴン。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/31/01_3_003:004D",
+   "jp": "別に何ともない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/31/01_3_003:0069",
+   "jp": "もう一度壁を叩いてみる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/31/01_3_003:0086",
+   "jp": "ゴンゴンゴン。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/31/01_3_003:00A0",
+   "jp": "…どっからか電話のコールが…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/31/01_3_003:00DA",
+   "jp": "壁は壁であって壁以外の何物でもない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

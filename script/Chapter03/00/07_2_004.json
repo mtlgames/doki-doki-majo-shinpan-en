@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter03/00/07_2_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/07_2_004:0025",
+   "jp": "（周りのくつ箱がボロボロだ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_004:0048",
+   "jp": "（意外なところで魔女パワー発動か？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_004:0075",
+   "jp": "どうでもいいけれど{br}今のお前の力は巫力なのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_004:00B5",
+   "jp": "ぜぇ…ぜぇ…。{br}あ、当たり前なのですよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_004:00EE",
+   "jp": "（虫の息だな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_004:0107",
+   "jp": "ボコボコになっている{br}くつ箱がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

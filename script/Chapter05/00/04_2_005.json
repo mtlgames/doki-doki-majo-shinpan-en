@@ -1,0 +1,186 @@
+{
+ "source": "_Data/Script/Chapter05/00/04_2_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/04_2_005:0032",
+   "jp": "２階には誰もいない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/04_2_005:004B",
+   "jp": "まぁ、こんな時間だしな。{br}当たり前といえば当たり前か。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/04_2_005:008A",
+   "jp": "２階の廊下は物音一つせず{br}シーンッとしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/04_2_005:00BD",
+   "jp": "ここまで静かだと{br}少し恐怖を感じてしまう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/04_2_005:0104",
+   "jp": "アクジよ。{br}２階には誰もいないのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/04_2_005:0135",
+   "jp": "ん？{br}たぶん、いないと思うけれど？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/04_2_005:0162",
+   "jp": "つまらないですねー。{br}イベントは発生して{br}いないのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/04_2_005:01A5",
+   "jp": "ったく、いったい{br}なんのイベントがあるってんだよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/04_2_005:01E4",
+   "jp": "それはほれ、夜遅くの放課後に{br}親密になった男女がすることですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/04_2_005:0231",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/04_2_005:0240",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/04_2_005:0268",
+   "jp": "ぐへへへへ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/04_2_005:027D",
+   "jp": "お前はいったい何を考えてんだ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/04_2_005:02AC",
+   "jp": "おや？　愚民アクジもこの前{br}まほさんと一緒に同じことを{br}していたのではなかったのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/04_2_005:0309",
+   "jp": "な、なな、何いってんだ！！{br}オレがまほにそんなことするわけ{br}ねぇだろうが！！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/04_2_005:035C",
+   "jp": "シモベよ、なにをそんなに{br}慌てているのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/04_2_005:038F",
+   "jp": "ルル様はシモベとまほさんが{br}一緒に勉強していたことを{br}いっているのですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/04_2_005:03DE",
+   "jp": "なっ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/04_2_005:03F5",
+   "jp": "変態シモベはいったい{br}何を考えていたんですかねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/04_2_005:042C",
+   "jp": "く、屈辱だ…。{br}ルルごとき謀られるなんて…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "source": "_Data/Script/Chapter00/11/02_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/11/02_2_000:001E",
+   "jp": "おっ、またあの子がいるぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/02_2_000:0054",
+   "jp": "いつもいるみたいですねー。{br}そんなにあの最新薄型超大画面テレビが{br}欲しいんですかねー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/02_2_000:00AF",
+   "jp": "どれどれ…今日は何を見てるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/02_2_000:00DA",
+   "jp": "覗きとは悪趣味ですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/02_2_000:00F7",
+   "jp": "おい、ルル！{br}これは覗きじゃねぇんだよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/02_2_000:012A",
+   "jp": "はいはい～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/02_2_000:013B",
+   "jp": "ったく…。おとなしくしてろよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/02_2_000:0168",
+   "jp": "お、今日はニュースを見てるのか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/02_2_000:019E",
+   "jp": "あっ、この前のお兄さん…。{br}こ、こんばんは…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "少女",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/02_2_000:01D1",
+   "jp": "…こんばんは。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/02_2_000:01E4",
+   "jp": "何か気になるニュースでもあったのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/02_2_000:0213",
+   "jp": "はいっ。世の中のことに{br}詳しくなれるのでたくさん見てたほうが{br}いいかなって思って見てるんです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "少女",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/02_2_000:0276",
+   "jp": "そうか。勉強熱心なんだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/02_2_000:029F",
+   "jp": "えへへ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "少女",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/02_2_000:02C5",
+   "jp": "いつまでやってるですか、シモベ！{br}さっさと{color2}イブローニュ{color1}を{br}買いにいくですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/02_2_000:0326",
+   "jp": "悪ぃ、じゃあオレ、行くわ。{br}またな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/02_2_000:035C",
+   "jp": "うん、お兄さんまたね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "少女",
+   "status": "untranslated"
+  }
+ ]
+}

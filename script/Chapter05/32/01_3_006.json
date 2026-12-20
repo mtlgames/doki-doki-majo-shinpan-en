@@ -1,0 +1,1152 @@
+{
+ "source": "_Data/Script/Chapter05/32/01_3_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/32/01_3_006:004A",
+   "jp": "返事がない、{br}ただの観葉植物のようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0075",
+   "jp": "返事はなくとも、{br}この観葉植物はちゃんと生きている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:00B2",
+   "jp": "観葉植物は枯れてしまっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:00D5",
+   "jp": "…そういえば、{br}一度も世話してなかったっけ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:010A",
+   "jp": "観葉植物は枯れてしまった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0129",
+   "jp": "…もう少し、{br}ちゃんと世話してあげれば良かったな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:01A0",
+   "jp": "ん…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:01AB",
+   "jp": "土が干からびているようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:01CA",
+   "jp": "（水、やらなきゃな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0200",
+   "jp": "{speed8}………………{speed2}よし。{br}これぐらいあげれば大丈夫だな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0243",
+   "jp": "{speed8}………………{speed2}土はこれぐらいか。{br}後は余った水を霧吹きに入れて、{br}葉っぱに水分を与えよう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:02BF",
+   "jp": "{speed8}………{speed2}よし。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:02DC",
+   "jp": "水を喜んでくれているみたいだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:02FF",
+   "jp": "（気持ちの問題だけれど。{br}　植物の心なんかわかんねぇからな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0346",
+   "jp": "観葉植物が置いてある。{br}水分は十分なようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0377",
+   "jp": "葉っぱもうるおってるし、{br}今のところは大丈夫そうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:03F0",
+   "jp": "（葉に害虫が這っている…。{br}　どけておこう）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0429",
+   "jp": "はっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0436",
+   "jp": "{speed8}………{speed2}よし。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0453",
+   "jp": "観葉植物は、{br}害虫の危険からまぬがれた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0480",
+   "jp": "（…ちょっと大げさか。{br}　また見つけたら取り除いておこう）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:04C3",
+   "jp": "観葉植物が置いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:04DE",
+   "jp": "（害虫は…{br}　この様子じゃいなさそうだな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0511",
+   "jp": "（葉に害虫が…ん？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:052A",
+   "jp": "観葉植物の葉の表面に、{br}見たことのない赤い虫が止まっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:056B",
+   "jp": "（なんかこの虫、{br}　人みたいな姿をしてるな。{br}　…触っても問題ないよな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:05BC",
+   "jp": "はっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:05C9",
+   "jp": "{speed8}………{speed2}あれ？{br}かわされたみたいだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:05FA",
+   "jp": "オレの手をかわした赤い虫が、{br}植物の周りを円状に滑空している。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:063D",
+   "jp": "そして土の表面に降り立ち………{br}{speed8}………{speed2}消えた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:067C",
+   "jp": "はぁ！？{br}…いや、また葉っぱに止まってる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:06AB",
+   "jp": "気が付くとまた葉から飛び立ち、{br}赤い何かを地面に降らしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:06EE",
+   "jp": "そして赤色が重なった部分だけ、{br}クレーターが出来ている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:072B",
+   "jp": "なんかタダごとじゃすまねぇな。{br}とりあえず…どけるか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0773",
+   "jp": "赤い虫が滑空して左にいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0795",
+   "jp": "左に、はっ！",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:07A2",
+   "jp": "真ん中に、はっ！",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:07B3",
+   "jp": "右に、はっ！",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:07C4",
+   "jp": "赤い虫が真ん中の葉にいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:07E6",
+   "jp": "左に、はっ！",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:07F3",
+   "jp": "真ん中に、はっ！",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0804",
+   "jp": "右に、はっ！",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0815",
+   "jp": "赤い虫が左から真ん中に滑空している。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0841",
+   "jp": "左に、はっ！",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:084E",
+   "jp": "真ん中に、はっ！",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:085F",
+   "jp": "右に、はっ！",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0874",
+   "jp": "はっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0881",
+   "jp": "{speed8}………{speed2}またかわされた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:08AC",
+   "jp": "はっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:08BD",
+   "jp": "うっ！{br}刺されちまったのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:08E4",
+   "jp": "…ってあれ？{br}手ごたえはあったと思ったんだけれど。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:091B",
+   "jp": "虫の姿がどこにも見えない。{br}手の痛みだけが残っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0956",
+   "jp": "なんか、不思議な気分だな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:097B",
+   "jp": "土だけではなく、{br}葉もなんだか乾いているようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:09B4",
+   "jp": "土にだけ水をやっててもダメなのか？{br}困ったな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:09E9",
+   "jp": "確か{color2}植物でお困りの際は{color1}って見出しで、{br}回覧版に広告が出てたっけ…。{br}ソコに電話すれば何とかなるかな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0A56",
+   "jp": "（…って、回覧版ねぇな。{br}　確か番号は語呂合わせだったはず）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0A9C",
+   "jp": "地獄の沙汰も金次第",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0AAF",
+   "jp": "気になる気になる木になる",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0AC8",
+   "jp": "泣くようぐいすエイリアン",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0AE5",
+   "jp": "よし。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0AF9",
+   "jp": "じ{icon1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0B06",
+   "jp": "ご{icon1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0B13",
+   "jp": "く{icon1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0B20",
+   "jp": "の{icon1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0B2D",
+   "jp": "さ{icon1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0B3A",
+   "jp": "た{icon1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0B47",
+   "jp": "も{icon1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0B54",
+   "jp": "か{icon1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0B61",
+   "jp": "ね{icon1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0B6E",
+   "jp": "し{icon1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0B7B",
+   "jp": "だ{icon1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0B88",
+   "jp": "い{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0B99",
+   "jp": "{speed8}…………………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0BB2",
+   "jp": "この電話は地獄へは{br}つなげないですよ～。{br}なので有無をいわさず切るのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0C01",
+   "jp": "ブチッ。{br}ツー、ツー、ツー……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0C2B",
+   "jp": "なんだったんだ今のは…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0C48",
+   "jp": "（まぁ、{br}　間違えてるのは知ってたんだけれど）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0C7F",
+   "jp": "よし。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0C93",
+   "jp": "な{icon1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0CA0",
+   "jp": "く{icon1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0CAD",
+   "jp": "よ{icon1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0CBA",
+   "jp": "う{icon1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0CC7",
+   "jp": "ぐ{icon1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0CD4",
+   "jp": "い{icon1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0CE1",
+   "jp": "す{icon1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0CEE",
+   "jp": "え{icon1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0CFB",
+   "jp": "い{icon1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0D08",
+   "jp": "り{icon1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0D15",
+   "jp": "あ{icon1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0D22",
+   "jp": "ん{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0D33",
+   "jp": "{speed8}…………………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0D4C",
+   "jp": "この電話番号は、{br}{color2}現代{color1}使われておりません。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0D7F",
+   "jp": "ブチッ。{br}ツー、ツー、ツー……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0DA9",
+   "jp": "{color2}時代{color1}が違ったみたいだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0DCC",
+   "jp": "よし。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0DE0",
+   "jp": "き{icon1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0DED",
+   "jp": "に{icon1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0DFA",
+   "jp": "な{icon1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0E07",
+   "jp": "る{icon1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0E14",
+   "jp": "き{icon1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0E21",
+   "jp": "に{icon1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0E2E",
+   "jp": "な{icon1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0E3B",
+   "jp": "る{icon1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0E48",
+   "jp": "き{icon1}{icon0}{icon0}{icon0}{icon0}{icon0}{icon0}{icon0}{icon0}{icon0}{icon0}{icon0}{icon0}{icon0}{icon0}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0E77",
+   "jp": "に！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0E84",
+   "jp": "な{icon1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0E91",
+   "jp": "る{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0EA2",
+   "jp": "{speed8}………{speed2}間違えるとこだった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0EC9",
+   "jp": "間違い電話ですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "おっちゃん",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0EE0",
+   "jp": "うわっ！{br}いや、違うんだ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0EFF",
+   "jp": "そうですか、{br}改めてお電話ありがとうございます。{br}{color2}フラワーショップＡＫＡＳＥ{color1}です。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "おっちゃん",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0F5A",
+   "jp": "{color2}ＡＫＡＳＥ{color1}では現在キャンペーンを{br}行っておりまして、ストリートファイト{br}用の鉢植えが大変お買い得に{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "おっちゃん",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:0FC9",
+   "jp": "キャンペーンも違う！{br}っと、観葉植物のことで聞きたいことが{br}あるんだけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:101C",
+   "jp": "わわっ！{br}スミマセンスミマセン…。{br}観葉植物がどうなさいましたか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "おっちゃん",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:1063",
+   "jp": "んと、水はちゃんと{br}与えてるつもりなんだけれど、{br}葉っぱのほうがどうにも乾いてて…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:10BC",
+   "jp": "なるほど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "おっちゃん",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:10CD",
+   "jp": "一概にはいえませんが、{br}霧吹きなどで葉っぱに{br}水を振り掛けてみてはどうでしょう？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "おっちゃん",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:1122",
+   "jp": "水どうでしょう？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "おっちゃん",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:1137",
+   "jp": "…繰り返す意味はわからないが、{br}意味は伝わってるから大丈夫。{br}霧吹きは家にあるんでやってみるぜ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:119C",
+   "jp": "わかりました。{br}またそれで症状が改善されない場合は、{br}当店にいらして下さい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "おっちゃん",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:11F1",
+   "jp": "ん？{br}（……商店街にあるんだっけ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:121A",
+   "jp": "わかったよ、それじゃ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:123A",
+   "jp": "霧吹きか…{br}たしか水差しと同じとこにあったな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:127B",
+   "jp": "{speed8}………………{speed2}土は大丈夫だ、{br}あと霧吹きで{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_006:12CB",
+   "jp": "{speed8}………{speed2}こんな感じかな。{br}次からは葉の乾きもチェックしよう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

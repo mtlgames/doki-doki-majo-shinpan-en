@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter02/28/01_2_009.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/28/01_2_009:000D",
+   "jp": "空のペットボトルがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/28/01_2_009:002A",
+   "jp": "捨てて置けよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/28/01_2_009:0043",
+   "jp": "チア部員が飲んだと思われる{br}ペットボトルがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/28/01_2_009:0078",
+   "jp": "もし、今ルルがいたら…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/28/01_2_009:0095",
+   "jp": "……考えないようにしよう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

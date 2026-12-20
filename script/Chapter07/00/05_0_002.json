@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter07/00/05_0_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/00/05_0_002:003D",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/05_0_002:004A",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/05_0_002:0057",
+   "jp": "（ルルは天使って言うより{br}　悪魔だからな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/05_0_002:008C",
+   "jp": "いつのまにか{br}地下への入り口が消えている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/05_0_002:00BF",
+   "jp": "床はキレイに掃除してある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/05_0_002:00E2",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

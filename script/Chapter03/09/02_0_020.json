@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter03/09/02_0_020.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/09/02_0_020:0014",
+   "jp": "痛いのとか優しいのとか…{br}何だってあの人はそんな{br}言い方するのか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/02_0_020:0063",
+   "jp": "まったく、愚民アクジは{br}なにも分かっちゃいませんねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/02_0_020:009E",
+   "jp": "あれぞ大人の美女だけに{br}許された最強の呪文なのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/02_0_020:00DB",
+   "jp": "ただ言い回し方が{br}間違ってるだけじゃねぇか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/02_0_020:011F",
+   "jp": "ほれほれ、こんなところでボサッと{br}立ってないで教室に行くですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/02_0_020:0166",
+   "jp": "それもそうだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

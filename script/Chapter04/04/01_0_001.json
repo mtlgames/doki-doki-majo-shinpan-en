@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter04/04/01_0_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/04/01_0_001:0041",
+   "jp": "今度コックリさんをやるときは{br}お金を宙に浮かせてあげるですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/01_0_001:0086",
+   "jp": "さすがにそこまで{br}やったらびっくりするだろうな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/01_0_001:00BB",
+   "jp": "いや…マリアだったら{br}逆に喜びそうだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/01_0_001:00F8",
+   "jp": "頼むからオレの前で{br}ポルターガイスト的なことはやるなよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/01_0_001:0142",
+   "jp": "ん！？　何をいっているのですか？{br}シモベよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/01_0_001:0173",
+   "jp": "いやだからオレの前で{br}変なことするなっていってんだよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/01_0_001:01AE",
+   "jp": "ほんとに愚民のいうことは{br}理解できませんねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/01_0_001:01E1",
+   "jp": "（とぼけてるとこをみると{br}　絶対やる気だな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/01_0_001:022F",
+   "jp": "ルルはとぼけた顔をしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/01_0_001:025E",
+   "jp": "（天使なのにこいつは…良いことに{br}　力を使ってないと思うのは{br}　オレの気のせいか…？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter02/00/05_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/00/05_3_003:0007",
+   "jp": "壁がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_3_003:001C",
+   "jp": "よく見ると壁の下のほうに足跡が{br}いくつか残っている……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_3_003:0059",
+   "jp": "どうやら誰かが{br}壁を蹴ったようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_3_003:0084",
+   "jp": "触れると壁の{br}冷たさが手に伝わってくる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

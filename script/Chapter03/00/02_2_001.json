@@ -1,0 +1,105 @@
+{
+ "source": "_Data/Script/Chapter03/00/02_2_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/02_2_001:0038",
+   "jp": "みんなでやろう！{br}バスゲット部！！{br}入部希望の方は３{icon2}Ｃ組へ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_001:007B",
+   "jp": "バスケットね。{br}どれくらい部員いるんだ…ろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_001:00AC",
+   "jp": "釣りざおは忘れずにね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_001:00C7",
+   "jp": "よく見たら『ケ』のところに{br}濁点がついていた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_001:00FA",
+   "jp": "紛らわしいこと{br}この上ないな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_001:0123",
+   "jp": "みんなでやろう！{br}カバディ部！！{br}入部希望の方はグラウンドへ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_001:0166",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_001:0175",
+   "jp": "誰かオレにこの{br}マイナースポーツが{br}どんなものか教えてくれ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_001:01BC",
+   "jp": "集えバスケットマン！！{br}目指せ全国制覇！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_001:01EB",
+   "jp": "そういえば、バスケット部って{br}一回廃部になってるんだっけ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_001:022E",
+   "jp": "部活の入部募集の{br}紙が貼られている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

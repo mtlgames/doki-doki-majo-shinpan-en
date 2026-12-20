@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter02/33/01_3_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/33/01_3_007:000E",
+   "jp": "蛍光灯が明るく照らしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/33/01_3_007:0033",
+   "jp": "天井に気になるところはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/33/01_3_007:0058",
+   "jp": "天井を目を凝らして見ても、{br}なにも見つからない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

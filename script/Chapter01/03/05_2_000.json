@@ -1,0 +1,186 @@
+{
+ "source": "_Data/Script/Chapter01/03/05_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/03/05_2_000:002C",
+   "jp": "あら、西村クンいらっしゃい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/03/05_2_000:0064",
+   "jp": "いらっしゃいました～～！{br}今日もサービスしてくだせぇ…。{br}へっへっへ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/03/05_2_000:00AF",
+   "jp": "おいおい…どこの店だよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/03/05_2_000:00E5",
+   "jp": "ふふ…どうしたのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/03/05_2_000:0102",
+   "jp": "あ、いや、なんでもない…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/03/05_2_000:0127",
+   "jp": "隠しごとはダメよ？{br}先生にはみんな{br}わかっちゃうんだから。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/03/05_2_000:0166",
+   "jp": "じ、じゃあ…。{br}最近、学園のあちこちでイブ先生を{br}見かけるんだけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/03/05_2_000:01B9",
+   "jp": "あらあら、先生だって先生ですもの。{br}学園内は普通に歩きまわるわよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/03/05_2_000:0200",
+   "jp": "いや…そうじゃなくて…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/03/05_2_000:0227",
+   "jp": "うふふっ…。{br}女には誰にだって秘密があるものよ？{br}解き明かそうとしちゃダ・メ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/03/05_2_000:027A",
+   "jp": "わ、わかりました…。{br}失礼します…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/03/05_2_000:02CE",
+   "jp": "シモベよ、ダメダメなのです！{br}これじゃ、あのパツキン美女の{br}弱みを握れないじゃないですかー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/03/05_2_000:032F",
+   "jp": "お前は弱みを握って何がしたいんだ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/03/05_2_000:035C",
+   "jp": "何って…{br}あんなことやーこんなことですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/03/05_2_000:038B",
+   "jp": "ですよ？　って…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/03/05_2_000:03A2",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "ｱｸｼﾞ&ﾙﾙ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/03/05_2_000:03CA",
+   "jp": "この変態シモベッ！{br}何を想像してたんですかー！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/03/05_2_000:03FF",
+   "jp": "想像させたのはお前だろっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/03/05_2_000:041E",
+   "jp": "想像したのはシモベなのですっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/03/05_2_000:0441",
+   "jp": "ちっ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

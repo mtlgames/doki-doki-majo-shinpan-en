@@ -1,0 +1,69 @@
+{
+ "source": "_Data/Script/Chapter03/00/06_0_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/06_0_002:000E",
+   "jp": "教室の扉だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/06_0_002:001F",
+   "jp": "そういえば、女子更衣室の{br}扉はもう直ったんだっけか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/06_0_002:005C",
+   "jp": "教室では次の授業の準備を{br}している生徒たちがたくさんいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/06_0_002:009B",
+   "jp": "あぁ…、次の授業は移動教室かぁ、{br}めんどくせぇな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/06_0_002:00D6",
+   "jp": "扉を横に動かしてみる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/06_0_002:00F1",
+   "jp": "ガラガラガラガラ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/06_0_002:0108",
+   "jp": "扉の調子はいいみたいだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

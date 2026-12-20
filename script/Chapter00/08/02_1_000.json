@@ -1,0 +1,105 @@
+{
+ "source": "_Data/Script/Chapter00/08/02_1_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/08/02_1_000:001E",
+   "jp": "お、マリアだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/02_1_000:0037",
+   "jp": "…しまった。あっちが先だったわね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/02_1_000:0070",
+   "jp": "またおかしな本にでも{br}影響されてんのか…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/02_1_000:00AC",
+   "jp": "あ！　あのメガネっ娘は！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/02_1_000:00C9",
+   "jp": "お、そういえばこの前マリアを{br}追いかけてったよな。{br}どうだったんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/02_1_000:0118",
+   "jp": "意外とすばしっこいのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/02_1_000:0137",
+   "jp": "そうか。って、いや、{br}オレが聞きたいのはそこじゃない！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/02_1_000:017C",
+   "jp": "スリーサイズなら{br}アクジが聞いてくるがいいですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/02_1_000:01B3",
+   "jp": "聞けるかっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/02_1_000:01CA",
+   "jp": "愚民アクジよ、うるさいのですよ。{br}他の生徒がこっちを見てるのです。{br}ルル様は恥ずかしいのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/02_1_000:0231",
+   "jp": "お前のせいだろうが！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/Chapter00/24/01_2_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/24/01_2_005:0084",
+   "jp": "学生名簿に（魔女）とか{br}書いてないですかねぇ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_005:00B7",
+   "jp": "それはないだろ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_005:00DA",
+   "jp": "棚にはいくつもの{br}ファイルが詰め込まれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_005:0111",
+   "jp": "棚にはいくつもの{br}ファイルが詰め込まれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_005:0155",
+   "jp": "ふむふむ。{br}メガネっ娘は優等生ですな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_005:018E",
+   "jp": "棚には成績なんかが{br}ファイルされている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_005:01CC",
+   "jp": "アクジの成績は{br}目も当てられませんね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_005:0214",
+   "jp": "情報をゲット…{br}もとい流出ですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_005:023D",
+   "jp": "はいはい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_005:0267",
+   "jp": "これなんかあやしくないですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_005:02A5",
+   "jp": "どのファイルにも{br}魔女のことは書いてないようですね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_005:02DE",
+   "jp": "そりゃそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_005:02FF",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

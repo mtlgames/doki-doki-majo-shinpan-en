@@ -1,0 +1,3576 @@
+{
+ "source": "_Data/Script/Chapter08/02/00_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter08/02/00_0_000:0029",
+   "jp": "シモベよ！{br}{color2}ヴァレンティオンデー{color1}とは{br}何なのですか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0068",
+   "jp": "{color2}バレンタインデー{color1}か？{br}…どこで聞いたんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:009B",
+   "jp": "さっきピチピチギャルが{br}話していたのを聞いたのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:00D4",
+   "jp": "そうか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:00E9",
+   "jp": "アクジ、ルル様に{br}チョコレートを献上するのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0122",
+   "jp": "オレがもらう側だろうが！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0145",
+   "jp": "そうなのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:015A",
+   "jp": "ああ、そうなんだよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:017D",
+   "jp": "けったいですねー。{br}男ばかりが得して、{br}ルル様は納得できませんよぉ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:01C6",
+   "jp": "おいおい…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:01DD",
+   "jp": "退屈なので{br}ルル様は先に家に帰るのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0216",
+   "jp": "さて…どうするかな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0231",
+   "jp": "家に帰る",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:023A",
+   "jp": "期待を込めて学校に残る",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:026F",
+   "jp": "家に帰ってきたはいいけれど…。{br}どうするかな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:02A4",
+   "jp": "ルルを探す",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:02AF",
+   "jp": "まほの帰りを待つ",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:02C5",
+   "jp": "おい、ルル！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:02F6",
+   "jp": "愚民よ！　泣いて喜ぶが良い！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0319",
+   "jp": "なんだよ、騒がしいな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0336",
+   "jp": "チョコレートなのです！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0357",
+   "jp": "は…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0368",
+   "jp": "ルル様が直々に愚民のために{br}用意してやったのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:039F",
+   "jp": "へぇ、気がきいてるな。{br}さっきはあーだこーだ言ってたのに。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:03E4",
+   "jp": "何の話ですか？{br}ルル様はやるときはやるのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0419",
+   "jp": "へいへい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0432",
+   "jp": "シモベよ、ホワイトデーのお返しは{br}フェーブ豆とイブローニュ１年分で{br}我慢してやるのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0493",
+   "jp": "それが目当てか！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:04B0",
+   "jp": "他に何があるんですかねぇ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:04D3",
+   "jp": "くそ…ちゃっかりホワイトデーの話を{br}知ってやがるとは…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0510",
+   "jp": "ふふん、ルル様に{br}抜け目はないのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:053B",
+   "jp": "…じゃあ、こんな話を知ってるか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0566",
+   "jp": "なんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0577",
+   "jp": "人間界ではな、{br}バレンタインにチョコレートを{br}渡すってことはな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:05BE",
+   "jp": "…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:05C7",
+   "jp": "相手のことを好きだって{br}言ってるんだぜ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:05FA",
+   "jp": "か、返せなのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0611",
+   "jp": "はっはっは。{br}イヤだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:062C",
+   "jp": "あ、アクジの意地悪っ！！{br}愚民！　変態！　ストーカー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:066B",
+   "jp": "そんなに返して欲しいのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0690",
+   "jp": "…べ、別に返さなくてもいいのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:06B7",
+   "jp": "ルル…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:06C4",
+   "jp": "ルル様は心が海のように広いですから{br}そんな小さなことは気にしないのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0711",
+   "jp": "…ルル、さっき返せって言ってたろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0738",
+   "jp": "言ったのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:074B",
+   "jp": "返すぜ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:075E",
+   "jp": "な、なんですとー！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0777",
+   "jp": "返せっていうから返したんだぜ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:07A0",
+   "jp": "る、ルル様からの{br}プレゼントを返すとは…{br}バチが当たりますですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:07E7",
+   "jp": "これは責任を持って{br}アクジがちゃんと食べるがいいです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0822",
+   "jp": "どっちなんだよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0839",
+   "jp": "ほら、さっさと食べろなのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:085C",
+   "jp": "わかったよ。お前の気持ち、{br}ありがたくもらっておくぜ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:089B",
+   "jp": "まほの帰りでも待つか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:08C9",
+   "jp": "アクジさん！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:08DA",
+   "jp": "お、まほお帰り。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:08EF",
+   "jp": "アクジさん、はい、これ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:090C",
+   "jp": "これは…チョコレートか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:092D",
+   "jp": "はいっ！{br}今日はバレンタインって聞いたんです！{br}だからアクジさんに{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0978",
+   "jp": "まほ、ありがとう！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0993",
+   "jp": "喜んでもらえて{br}まほもうれしいです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:09BC",
+   "jp": "まほ、一緒に食おうぜ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:09E1",
+   "jp": "え…でも、それは…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:09FA",
+   "jp": "まほと一緒に食べた方がうまいし、{br}それに…オレがうれしい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0A3F",
+   "jp": "アクジさん…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0A5C",
+   "jp": "はいっ！　一緒に食べましょう！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0A7F",
+   "jp": "これ、まほの手作りか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0AA0",
+   "jp": "お口に合いませんでしたか…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0AC5",
+   "jp": "いや、市販品とか{br}高級チョコレートみたいに{br}美味いからさ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0B04",
+   "jp": "これがまほの手作りだったら{br}すごいなって。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0B39",
+   "jp": "アクジさん…。{br}まほ、うれしいですっ！{br}ありがとうございますっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0B7E",
+   "jp": "アクジさんのために{br}作ったかいがあります！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0BAD",
+   "jp": "あ、まほ、ほっぺたに{br}チョコレートがついてるぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0BE8",
+   "jp": "え？　どこですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0BFF",
+   "jp": "ここだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0C16",
+   "jp": "ひゃあ！！{br}な、なめないでください～～！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0C43",
+   "jp": "ああ、ご、ごめん。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0C60",
+   "jp": "もう…。{br}あ、アクジさんもほっぺたに…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0C8D",
+   "jp": "ん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0C9C",
+   "jp": "ペロっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0CA9",
+   "jp": "ま、まほっ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0CC6",
+   "jp": "さっきの、お返しですっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0CE3",
+   "jp": "まほ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0CF4",
+   "jp": "ま、まぁ、もう少し学校にいるか。{br}しかし、どこに行くかな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0D38",
+   "jp": "教室に残る",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0D43",
+   "jp": "保健室へ！",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0D4E",
+   "jp": "廊下にでも出てみるか",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0D67",
+   "jp": "動くのも面倒だな。{br}お、あそこに見えるのは…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0D9C",
+   "jp": "マリアだ",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0DA5",
+   "jp": "あやめだ",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0DD0",
+   "jp": "アクジ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0DE1",
+   "jp": "ん？　なんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0DF4",
+   "jp": "これをあげるわ。{br}狂喜乱舞して食べなさい？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0E23",
+   "jp": "ん？　チョコレート？{br}これ…オレにくれるのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0E5C",
+   "jp": "なによ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0E73",
+   "jp": "いや…何か入ってそうだなぁと。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0EA0",
+   "jp": "失礼ね！　ちゃんとまともなものよ！{br}いらないなら{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0ED9",
+   "jp": "ああ！　いる！{br}いります！　委員長様！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0F0A",
+   "jp": "ふふん。わかればいいのよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0F29",
+   "jp": "（ま、何が入っていようが{br}　こいつが作ったものは{br}　ちゃんと食べるつもりだぜ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0F7E",
+   "jp": "じゃあ、さっそく…。{br}パクッ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0FA9",
+   "jp": "…どう？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0FB6",
+   "jp": "うん…。その…なんというか…。{br}お前も食ってみろ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0FED",
+   "jp": "…パクッ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:0FFC",
+   "jp": "………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:100F",
+   "jp": "あら、美味しいじゃない？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:102C",
+   "jp": "だろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:103D",
+   "jp": "さっきなんでマズそうな顔したのよっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1066",
+   "jp": "お前を騙したんだよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1085",
+   "jp": "酷いわね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1094",
+   "jp": "ははは、ごめん。{br}でもこれ手作りか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:10C3",
+   "jp": "そうよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:10D0",
+   "jp": "あまりにも美味くて{br}どっかで買ってきたのかと思ったぜ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1111",
+   "jp": "あ、ありがとう…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1128",
+   "jp": "な、マリア。{br}お前もこっちきて一緒に食おうぜ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:115B",
+   "jp": "わ、わかったわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1170",
+   "jp": "早くしないと全部食うぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1193",
+   "jp": "あ、待ちなさいよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:11B3",
+   "jp": "あやめ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:11DE",
+   "jp": "なんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:11EB",
+   "jp": "ん。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:11F4",
+   "jp": "なんだ、その手は？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:120B",
+   "jp": "何って、チョコレートは？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:122E",
+   "jp": "あいにくだが、{br}そんなものは持ってきていない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1261",
+   "jp": "な、なにぃ！？{br}そ、そんな…。{br}貰えると思っていたのに…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:12A6",
+   "jp": "…そ、そんなに欲しいか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:12C3",
+   "jp": "ああ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:12D2",
+   "jp": "なら、バイト先でサービスしてやる…。{br}あとで来い。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1309",
+   "jp": "い、いいのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1322",
+   "jp": "な、何度も言わせるな！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1360",
+   "jp": "す、少し待っていろ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:137D",
+   "jp": "おう！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1392",
+   "jp": "（いやー、すっかりオレも{br}　ここの常連だな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:13D2",
+   "jp": "お待たせしました、ご主人さまぁ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:13F7",
+   "jp": "おう、待ったぜ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:140C",
+   "jp": "本日は{color2}スペシャルガトーショコラ{color1}を{br}ご用意させていただきました。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1453",
+   "jp": "オレは差し出された皿を見て驚いた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:147A",
+   "jp": "こ、これはっ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:148F",
+   "jp": "バレンタインデーの{br}特別仕様になっております。{br}では、残さず召し上がりください。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:14E4",
+   "jp": "そう…そこには{icon1}{icon0}{br}{color2}ご主人様　大好きっ{color1}、と書かれていた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1525",
+   "jp": "ご丁寧にハートまで書いてある…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:154A",
+   "jp": "（こ…これは…。{br}　あやめ…本気なのかっ！？{br}　それとも店のサービスかっ！？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:15A3",
+   "jp": "どうかなさいましたか？　ご主人さま？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:15CC",
+   "jp": "い、いや。ありがとう。{br}いただきます…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:15FF",
+   "jp": "どうだ？　うまいか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1618",
+   "jp": "ああ。うまいぞ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:162D",
+   "jp": "それはあたしが作ったんだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:164C",
+   "jp": "へぇ、じゃあこの文字は…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:166B",
+   "jp": "なっ！？{br}そ、それは店のサービスだ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1696",
+   "jp": "そうか…。残念だな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:16AF",
+   "jp": "た、ただ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:16C0",
+   "jp": "ただ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:16CD",
+   "jp": "は、ハートは店のサービスにはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:16F4",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1703",
+   "jp": "（ってことは…。{br}　あやめがオレのために{br}　書いてくれたのか！？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:174A",
+   "jp": "なんだ、その反応はっ！？{br}じ、邪魔だったのなら謝る。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1783",
+   "jp": "ああ、いや、あまりにもうれしくてな。{br}ありがとな、あやめ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:17C2",
+   "jp": "さ、さっさと食べろ！{br}あ、あたしは仕事に戻る！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:17FF",
+   "jp": "くそ…今のところ収穫は０だな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1824",
+   "jp": "こうなったら{br}イブ先生のところにでも{br}行ってみるかな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:188B",
+   "jp": "あら？　西村クン、いらっしゃい。{br}どうしたのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:18C4",
+   "jp": "い、イブ先生…。{br}（い、言えるワケないよな。{br}　チョコレートくださいだなんて…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:191F",
+   "jp": "うふふ…西村クン、どうしたのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:194C",
+   "jp": "い、いや…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1967",
+   "jp": "西村クン、目を瞑って手を出して…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:199E",
+   "jp": "こ、こうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:19B9",
+   "jp": "ええ。ふふ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:19CC",
+   "jp": "（ん？　手に何か…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:19E5",
+   "jp": "はい、いいわよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1A02",
+   "jp": "イブ先生！？{br}もしかしてこれは…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1A2F",
+   "jp": "ええ、チョコレートよ？{br}西村クンに、特別に…ね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1A64",
+   "jp": "イブ先生…ありがとう！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1A7F",
+   "jp": "気にしなくていいわ。{br}先生を満足させてくれれば{br}それで良いから……ね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1ACA",
+   "jp": "せ、先生っ…。{br}（くー相変わらず刺激が強いぜ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1B03",
+   "jp": "うふふっ…さっそくあけてみなさい？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1B2A",
+   "jp": "あ、ああ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1B39",
+   "jp": "オレはゴソゴソと包みを開けた。{br}するとそこには{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1B72",
+   "jp": "イブ先生これって…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1B8B",
+   "jp": "ええ。西村クンは{br}こういうの好きかなって思って。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1BC0",
+   "jp": "そこにあったものは、{br}{color2}天使の形をしたチョコレート{color1}だった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1C01",
+   "jp": "そして、そのチョコの解説に{br}{color2}滋養強壮剤入り{color1}と記されている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1C44",
+   "jp": "……………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1C5B",
+   "jp": "どうかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1C6C",
+   "jp": "こ、こんなのがあるのか…。{br}どこで買ったんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1CA5",
+   "jp": "ふふ…。秘密よ。{br}さ、食べてみて…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1CCE",
+   "jp": "うまい…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1CE1",
+   "jp": "うふふっ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1CF0",
+   "jp": "イブ先生、うまかったよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1D13",
+   "jp": "全部食べたのね。{br}それじゃあ、運動しないと…ね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1D48",
+   "jp": "う、運動！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1D59",
+   "jp": "ええ。激しいことしないと。{br}先生も一緒にイッてあげるから…ね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1D9C",
+   "jp": "え…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1DAD",
+   "jp": "チョコレートって{br}結構カロリーあるのよ？{br}ちゃんと運動しないと太っちゃうわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1DFE",
+   "jp": "ああ…なんだ…そうか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1E25",
+   "jp": "ふふ…なにを想像してたのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1E4A",
+   "jp": "な、なんでもないですっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1E69",
+   "jp": "（オレって毎回、翻弄されてるよな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1E96",
+   "jp": "とりあえず廊下にでも出てみるか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1ED7",
+   "jp": "（ん？　今、誰かに呼ばれた気が…。{br}　誰だ…？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1F11",
+   "jp": "メリー",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1F18",
+   "jp": "ゆーま",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1F1F",
+   "jp": "いや、違う…",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1F37",
+   "jp": "アークージーさーまぁ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1F86",
+   "jp": "うぐっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1FA6",
+   "jp": "きゃわぁ！{br}アクジさまぁ、大丈夫ですぅ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:1FD9",
+   "jp": "あ、ああ。大丈夫だ。{br}そ、それよりどうした？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2010",
+   "jp": "アクジさまぁ？{br}今日はぁなんの日だかわかりますぅ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:204B",
+   "jp": "ああ。わかるぞ。{br}グラハム・ベルが{br}電話の特許を取った日だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:208C",
+   "jp": "ちなみにれんげ的に言えば{br}某ゲーム機の発売記念日だな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:20C7",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:20D6",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:20EF",
+   "jp": "今日はぁ、バレンタインですぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2114",
+   "jp": "ああ！　気がつかなかったぜ…。{br}（自分で言ってて悲しくなるな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2159",
+   "jp": "それでぇ、メリィ、アクジさまにぃ{br}チョコレートを作ってきたんですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:21A2",
+   "jp": "本当か？　ありがとな、メリー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:21C5",
+   "jp": "残さず食べてくださいねぇ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:21EA",
+   "jp": "どれどれ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:21FB",
+   "jp": "オレは、メリーから貰った箱を開けた。{br}そう…この瞬間から{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:223C",
+   "jp": "いや…。メリーと出遭ったその瞬間から{br}恐怖は始まっていたのだ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2281",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2290",
+   "jp": "…メリー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:229F",
+   "jp": "はぁい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:22AC",
+   "jp": "そう…オレの見たものは…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:22CB",
+   "jp": "……これ、トカゲに見えるんだけれど？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:22FE",
+   "jp": "きゃはっ！　栄養がつきそうなものをぉ{br}どんどこいれちゃいましたぁ！！{br}トカゲなんて入ってないですぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2369",
+   "jp": "……………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:237A",
+   "jp": "残さずぅ食べてくださいねぇ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:239B",
+   "jp": "（恐怖のバレンタインだ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:23C0",
+   "jp": "食べないんですか…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:23DD",
+   "jp": "いや！　た、食べるよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:23FA",
+   "jp": "ちょい悪なこのオレだけれど…{br}先立つ不幸をどうか許してくれ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:243D",
+   "jp": "も、モグモグ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2458",
+   "jp": "アクジさまぁ、どうですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2489",
+   "jp": "う…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2494",
+   "jp": "あ、アクジさまぁ！！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:24BF",
+   "jp": "ん…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:24CE",
+   "jp": "あ、アクジさまぁ…えぐえぐっ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:24F1",
+   "jp": "め、メリー…？　オレは一体…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2514",
+   "jp": "アクジさまは倒れたんですぅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2535",
+   "jp": "そ、そうか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:254E",
+   "jp": "そんなにぃ、失神するほど{br}メリィたん特製チョコが{br}おいしかったんですぅ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:259D",
+   "jp": "チョコ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:25B2",
+   "jp": "アクジさま、あーんしてくださいっ！{br}メリィたんが食べさせてあげますぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:25FD",
+   "jp": "あ、ああ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:260C",
+   "jp": "お口をあけるですぅ！{br}はぁい、あ～～～ん…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2641",
+   "jp": "うっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:264E",
+   "jp": "それを口にした時、{br}全てを思い出した…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2681",
+   "jp": "あ、アクジさまぁぁぁあ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:26BE",
+   "jp": "ん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:26C7",
+   "jp": "アクジさま…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:26DA",
+   "jp": "め、メリー！！　そ、そうだ！{br}このチョコ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2711",
+   "jp": "ほぇ……？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2720",
+   "jp": "家に持って帰って食ってもいいか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:274F",
+   "jp": "そんなことですかぁ？　きゃはっ！{br}おうちでじっくり味わいたいん{br}ですねぇ？　いいですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:27BC",
+   "jp": "オレはこの提案で保健室のベッドで{br}力尽きることだけは阻止できた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2801",
+   "jp": "もちろん家に帰ってから、{br}何度も気を失ったけれど、{br}ちゃんと全部…残さずに食べた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2858",
+   "jp": "他にもなにか大切なものも{br}失った気がするけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:289A",
+   "jp": "ゆーま！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:28C5",
+   "jp": "っ！？　あ、西村さんか…。{br}よかったです…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:28F6",
+   "jp": "おう、どうしたんだ？{br}そんなにビクビクして。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2927",
+   "jp": "あ、あの実は…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2940",
+   "jp": "は？　女子からチョコを{br}もらいすぎて困ってるって？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:297D",
+   "jp": "はい…。{br}ボク、そんなに感謝されること{br}してないのに…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:29BA",
+   "jp": "（ん？　感謝？）{br}…お前はうらやましいヤツだな！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:29F3",
+   "jp": "に、西村さん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2A06",
+   "jp": "だって、それって{br}お前のことが好きってことだろ？{br}みんな、お前のことが好きなんだよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2A69",
+   "jp": "西村さん…。{br}あ、あの、西村さん、これを…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2A9E",
+   "jp": "ん…？　これは…チョコ…？{br}ゆ、ゆーまオレにはそんな気は{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2AE5",
+   "jp": "はいっ！　今日は感謝している人に{br}チョコを渡す日ですよね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2B24",
+   "jp": "ボク、西村さんのために{br}どれがいいか迷っちゃいました。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2B5F",
+   "jp": "そ、そうか。{br}（オレの勘違いか…。{br}　でも残念な気がするのはなぜだ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2BB0",
+   "jp": "どうかしましたか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2BC7",
+   "jp": "い、いや、なんでもないぞ！{br}そうだ、ゆーま、お前も一緒に食うか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2C10",
+   "jp": "え？　で、でも、それは{br}西村さんのために…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2C41",
+   "jp": "オレは一人で食うよりも{br}ゆーまと一緒に食いたいんだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2C80",
+   "jp": "西村さん…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2C91",
+   "jp": "折角おいしそうなチョコだし、{br}一人で食うなんて寂しいぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2CCE",
+   "jp": "わかりました。{br}ご一緒させていただきます。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2CFD",
+   "jp": "ほら、ゆーま手を出せ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2D22",
+   "jp": "はいっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2D2F",
+   "jp": "うまいな。{br}ゆーまのセンスはさすがだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2D60",
+   "jp": "そんな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2D6F",
+   "jp": "謙遜するなよ。{br}どうだ？　うまいか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2D9E",
+   "jp": "はい、おいしいです。{br}なんだか、西村さんと一緒に食べると{br}普段よりもおいしく感じます。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2DF9",
+   "jp": "そ、そうか。{br}オレもだぜ、ゆーま。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2E24",
+   "jp": "なんだかうれしいです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2E3F",
+   "jp": "そうか。{br}そうだ、ひとつ言い忘れてたけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2E78",
+   "jp": "…………？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2E87",
+   "jp": "ありがとな、ゆーま。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2EA6",
+   "jp": "はいっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2EB7",
+   "jp": "ゆーまとメリーじゃないな…。{br}じゃあ{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2EE9",
+   "jp": "司書さん",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2EF2",
+   "jp": "れんげ",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2EF9",
+   "jp": "いや、違うな…",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2F0D",
+   "jp": "司書さん…んなわけないか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2F46",
+   "jp": "ちょっと…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2F57",
+   "jp": "さて、どうすっかな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2F78",
+   "jp": "ちょっと、待ちなさい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2F93",
+   "jp": "図書室では大声を出しちゃ{br}いけないんじゃなかったか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:2FCC",
+   "jp": "誰のせいよ。{br}それにここは図書室じゃありません。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3001",
+   "jp": "それで何か用かよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3022",
+   "jp": "くすっ。{br}今日はなんの日かしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3047",
+   "jp": "…聖ヴァレンティヌスが{br}殉教した日だろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:307A",
+   "jp": "………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3087",
+   "jp": "なんだよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3096",
+   "jp": "あなたの口から{br}そんな言葉が出てくるなんて…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:30C9",
+   "jp": "悪いか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:30D6",
+   "jp": "いえ、意外だっただけよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:30F3",
+   "jp": "それで何の用だよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3110",
+   "jp": "はい、これ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3121",
+   "jp": "なんだ、これ…？{br}爆弾か？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:314A",
+   "jp": "違うわよ。{br}チョコレートよ。{br}今日はバレンタインでしょ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:318B",
+   "jp": "ああ、ありがたく受け取っておくぜ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:31B8",
+   "jp": "大事に食べなさいよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:31D5",
+   "jp": "司書さんも一緒に食わないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:31FC",
+   "jp": "え？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3205",
+   "jp": "どうせ、ここは図書室じゃないんだし。{br}ちょっとくらい付き合えよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3250",
+   "jp": "わ、わかったわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3285",
+   "jp": "驚いた。{br}こんなところに案内されるなんて。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:32B4",
+   "jp": "どこだったら意外じゃないんだよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:32DF",
+   "jp": "そうね…。{br}思いつかないわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3300",
+   "jp": "おいおい…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3317",
+   "jp": "くすっ。{br}それよりも食べないの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:333C",
+   "jp": "ああ、じゃあいただくぜ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3359",
+   "jp": "オレは箱をあけた。{br}そこにはレトロちっくな{br}一口サイズのハートのチョコがあった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:33B4",
+   "jp": "何がいいかわからなかったから{br}オーソドックスなものにしただけよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:33F9",
+   "jp": "ほら、手、出せよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3416",
+   "jp": "あら、先に食べろって？{br}毒見させる気？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3441",
+   "jp": "なに言ってんだよ。{br}先に渡しただけだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3478",
+   "jp": "くすっ。言ってみただけよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3497",
+   "jp": "じゃあ、一口…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:34AC",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:34BB",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:34CA",
+   "jp": "へぇ、うまいじゃないか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:34ED",
+   "jp": "そうね。市販品ですもの。{br}おいしくなきゃ売り出されないわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3530",
+   "jp": "ひねくれてんな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3547",
+   "jp": "それじゃ一口いただくわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:356A",
+   "jp": "ふぅん、結構おいしいのね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3589",
+   "jp": "だろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3594",
+   "jp": "もう１個いい？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:35A7",
+   "jp": "ああ。一人で食べるよりも{br}一緒に食べた方がうまいしな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:35EC",
+   "jp": "くすっ。{br}期待しちゃうじゃない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3615",
+   "jp": "ん？{br}なんか言ったか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3630",
+   "jp": "ふふっ、何も言ってないわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3671",
+   "jp": "あーたん！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3682",
+   "jp": "おう！{br}どうした？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:369F",
+   "jp": "はい、なのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:36B8",
+   "jp": "ん？　こ…これはチョコレートか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:36E3",
+   "jp": "そうなのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:36F8",
+   "jp": "れんげ…。お前ってただの{br}ゲーオタじゃなかったんだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:373B",
+   "jp": "うにー！{br}失礼なのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:375A",
+   "jp": "悪ぃ。どれ…味見を…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3775",
+   "jp": "オレは包みを開けて驚愕した。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3796",
+   "jp": "…おい、れんげ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:37B5",
+   "jp": "うみゅ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:37C2",
+   "jp": "これは一体なんなんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:37DD",
+   "jp": "みゅ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:37E8",
+   "jp": "どこの世界にゲーム機型の{br}チョコレートを送るヤツがいるんだ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:382F",
+   "jp": "今日はその携帯ゲーム機の{br}発売記念日なのです！　だから{br}あーたんのために作ったのですー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3890",
+   "jp": "なっ！？　作った！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:38AD",
+   "jp": "うにー。そうなのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:38CC",
+   "jp": "そ、そうか。{br}じゃあ食うぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:38ED",
+   "jp": "オレはそのチョコを割ろうとした。{br}すると{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:392A",
+   "jp": "あーたん！！{br}割ったらゲームができなくなるのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3961",
+   "jp": "もともとできねぇだろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3986",
+   "jp": "うにに。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3993",
+   "jp": "それにな、オレは、{br}れんげがオレのために作ってくれたって{br}いうチョコが早く食いたいんだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:39F6",
+   "jp": "みゅ。わかったのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3A11",
+   "jp": "じゃあ、いただくぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3A2A",
+   "jp": "はいなのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3A3F",
+   "jp": "オレはそのチョコを{br}食べやすいサイズに{br}割ろうとしたけれど{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3A88",
+   "jp": "硬ぇ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3A9B",
+   "jp": "にゅ？　割れないのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3ABA",
+   "jp": "あ、ああ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3AD3",
+   "jp": "にー。れんげどんにかすのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3AF8",
+   "jp": "（何をする気だ…？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3B1F",
+   "jp": "にっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3B35",
+   "jp": "…わ、割れた？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3B4E",
+   "jp": "割れたのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3B61",
+   "jp": "（まさか女のれんげに負けるとは…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3B88",
+   "jp": "あーたん、どうぞなのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3BAD",
+   "jp": "ん？{br}（こ、これは！！{br}　あーんの体勢じゃないか！！）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3BF2",
+   "jp": "みゅ？　早くしないと溶けるのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3C1B",
+   "jp": "あ、ああ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3C2A",
+   "jp": "パクっ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3C37",
+   "jp": "………………う、うまい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3C5E",
+   "jp": "にー。れんげどんさすがなのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3C85",
+   "jp": "れんげも食うか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3CA4",
+   "jp": "うみゅ？{br}食べるのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3CC1",
+   "jp": "ほら、口開けろ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3CD6",
+   "jp": "うに。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3CE1",
+   "jp": "けれど、あの異常な硬さは{br}なんだったんだ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3D18",
+   "jp": "あーたん。{br}来年もれんげどんが{br}チョコをあげるのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3D57",
+   "jp": "あ、ああ、楽しみにしてるぜ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/02/00_0_000:3D7C",
+   "jp": "司書さんとれんげじゃないな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

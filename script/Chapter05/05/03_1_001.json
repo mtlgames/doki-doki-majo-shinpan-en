@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter05/05/03_1_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/05/03_1_001:000C",
+   "jp": "（チア部の練習に猫の世話か…{br}　忙しそうだな、まほ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/03_1_001:0045",
+   "jp": "（せめて猫の世話を当番制に{br}　するとか考えてみるか…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/03_1_001:0084",
+   "jp": "（朝は朝練、昼休みは自主練、{br}　放課後も練習…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/03_1_001:00B9",
+   "jp": "（大丈夫かよ、まほのやつ…。{br}　倒れたりしなきゃいいけれど…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/03_1_001:0100",
+   "jp": "グラウンドからは{br}野球やサッカーで遊んでいる{br}生徒たちが見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/03_1_001:0145",
+   "jp": "（まほも息抜きすればいいのにな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

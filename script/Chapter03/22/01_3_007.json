@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter03/22/01_3_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/22/01_3_007:000D",
+   "jp": "天井には蛍光灯がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/22/01_3_007:0028",
+   "jp": "日が暮れると点いているのだけれど、{br}今は点いていない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/22/01_3_007:0067",
+   "jp": "特にこれと言って気になる点はない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter07/26/01_3_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/26/01_3_007:0039",
+   "jp": "ボックスですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/26/01_3_007:0054",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/26/01_3_007:0068",
+   "jp": "早退届などの紙が入っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/26/01_3_007:008D",
+   "jp": "早退届などの紙が入っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/26/01_3_007:00AE",
+   "jp": "普通に読めるってことは{br}智の迷宮の影響を受けてないのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/26/01_3_007:00EF",
+   "jp": "これは身体測定の結果か？{br}どれどれ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/26/01_3_007:0118",
+   "jp": "って、オレも{br}ずいぶんルルに毒されてきたな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/26/01_3_007:014F",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

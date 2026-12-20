@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter03/27/01_3_009.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/27/01_3_009:000E",
+   "jp": "楽譜立てには何も書かれていない{br}楽譜ノートが置かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/27/01_3_009:0051",
+   "jp": "とりあえず、何か書き込んでおくか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/27/01_3_009:0078",
+   "jp": "二部休符、四部休符、全休符っと。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/27/01_3_009:009D",
+   "jp": "何か休んでばっかだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/27/01_3_009:00BE",
+   "jp": "音符は確かおたまじゃくしに{br}似ていると言われた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/27/01_3_009:00F3",
+   "jp": "じゃあ、その通りにやってみるか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/27/01_3_009:0118",
+   "jp": "カキカキ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/27/01_3_009:0127",
+   "jp": "って！！{br}どこの世界に手足が生えた{br}音符が存在すんだよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

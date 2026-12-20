@@ -1,0 +1,366 @@
+{
+ "source": "_Data/Script/Chapter07/99/00_0_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/99/00_0_001:002B",
+   "jp": "アクジさん。{br}お待たせしました。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:0050",
+   "jp": "悪いな、まほ。{br}こんなところに呼び出して…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:0087",
+   "jp": "いいえ、まほは全然気にしません。{br}それに、人間界の夕焼けって{br}大好きなんです。…とってもキレイ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:00EC",
+   "jp": "そうか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:0101",
+   "jp": "それで、お話ってなんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:0122",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:0137",
+   "jp": "…アクジさん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:014A",
+   "jp": "お前は…、まほは{br}お母さんに会えたら、その…{br}魔女界か？　そこに帰るんだよな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:019D",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:01B0",
+   "jp": "そうだよな…まほは、{br}いいところのお嬢さんみたいだし。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:01EB",
+   "jp": "仕方ないか。{br}オレなんかとは住む世界が違うもんな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:0222",
+   "jp": "ア、アクジさん！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:0239",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:0248",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:025B",
+   "jp": "…まほ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:0268",
+   "jp": "一生のお願いだ。帰るなよ！{br}ずっとここにいて欲しいんだッ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:02A9",
+   "jp": "ア、アクジさん！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:02C0",
+   "jp": "嫌ならいいんだ。{br}お前だって故郷には帰りたいもんな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:02FB",
+   "jp": "悪りぃ！　はは、今のは冗談、冗談だ。{br}二度と会えなくなる{br}わけじゃないんだしな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:0358",
+   "jp": "アクジさん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:0369",
+   "jp": "ん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:0372",
+   "jp": "まほの{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:0388",
+   "jp": "まほの故郷はここです。{br}アクジさんとの思い出がいっぱい{br}詰まっているこの、人間界です！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:03E3",
+   "jp": "えっ！？　それじゃあ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:0406",
+   "jp": "なんのとりえもない魔女ですが、{br}これからもまほをお願いしますっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:0455",
+   "jp": "まほも……{br}アクジさんのそばにいたいんです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:0486",
+   "jp": "ずっと、もっと…{br}アクジさんと一緒に色んなものを見て、{br}色んなことを知って…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:04DF",
+   "jp": "ふ、ふたりで…{br}楽しんだり、し…したいですっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:0512",
+   "jp": "まほ……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:0521",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:0530",
+   "jp": "まほ…目をつぶって{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:0554",
+   "jp": "え…あ！　アクジさん！？{br}その…今のまほじゃ、こんな姿じゃ{br}アクジさんと釣り合わないです…！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:05B5",
+   "jp": "せめて、変身を{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:05CC",
+   "jp": "そのままのまほで…いいんだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:05F3",
+   "jp": "…アクジさん。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:063B",
+   "jp": "こうして、オレの{br}魔女探しは終わりを迎えた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:066C",
+   "jp": "一連の魔女騒ぎでのんびりした時間とか{br}平穏な生活なんてものは{br}失くしてしまったけれど、",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:06C7",
+   "jp": "いつもオレの隣にまほがいて、{br}まほの隣にはオレがいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:0702",
+   "jp": "そんな当たり前で幸せな時間を{br}オレたちは積み重ねて{br}いくことになるんだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_001:0753",
+   "jp": "これからもずっと、ずっと{icon1}{icon0}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

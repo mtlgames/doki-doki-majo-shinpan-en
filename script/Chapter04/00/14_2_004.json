@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter04/00/14_2_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/14_2_004:002F",
+   "jp": "あらあら、西村クン。{br}そんなに机を見つめても{br}プライベートな物はないわよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_004:0084",
+   "jp": "あるとすれば西村クンの{br}個人情報くらいね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_004:00B3",
+   "jp": "な、なんでオレの情報があるんだよ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_004:00E2",
+   "jp": "それは保健の先生だもの。{br}生徒の身長や体重を管理している{br}データはあるわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_004:0131",
+   "jp": "あ、そういうことか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_004:0152",
+   "jp": "うふふ、何だと思ったのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_004:0175",
+   "jp": "なんでもねぇよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_004:0194",
+   "jp": "イブ先生の机だ。{br}生徒の診断表や医学の参考書などが{br}置いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_004:01D9",
+   "jp": "（一応、保健の先生は{br}　やってたんだな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_004:020E",
+   "jp": "（これ以上、詮索するのはやめよう…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

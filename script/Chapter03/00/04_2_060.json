@@ -1,0 +1,339 @@
+{
+ "source": "_Data/Script/Chapter03/00/04_2_060.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/04_2_060:0025",
+   "jp": "だが、こう言っては{br}申し訳ないのだが…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_060:0052",
+   "jp": "兄妹にしては{br}あまり似ていないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_060:0079",
+   "jp": "いや、まぁ。{br}実の妹ってわけじゃないから。{br}（そもそも妹じゃないけれどな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_060:00CC",
+   "jp": "ふむ…、従妹か{br}なにかなのだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_060:00F3",
+   "jp": "そんなところだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_060:0108",
+   "jp": "しっかりと{br}妹を養ってやれ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_060:0129",
+   "jp": "（養うって…、何か違う{br}　気がするんだけれどな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_060:0164",
+   "jp": "すまないが、もう一つだけ{br}聞いてもいいか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_060:0197",
+   "jp": "ああ、なんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_060:01AA",
+   "jp": "その子、結構学園で見かけるが{br}どこのクラスだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_060:01DD",
+   "jp": "同じ学年…、ではないだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_060:01FE",
+   "jp": "あって１年生か、それより{br}下の年齢に見えるのだが。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_060:0235",
+   "jp": "…う、それは…だな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_060:0267",
+   "jp": "少し背が低くて、{br}よく間違えられますけど{br}１年生なんです…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_060:02DE",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_060:0308",
+   "jp": "あの…、どうしたんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_060:0327",
+   "jp": "いや、キミそっくりな娘を{br}どこかで見たような気がして…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_060:037F",
+   "jp": "え！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_060:038A",
+   "jp": "確かチアリーディング部の{color2}赤井まほ{color1}{br}と言う娘だったような…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_060:03E4",
+   "jp": "ま、まほはそんな人は{br}見たことありませんけど？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_060:0417",
+   "jp": "まほ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_060:0439",
+   "jp": "あっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_060:045D",
+   "jp": "えっと…えっと…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_060:0486",
+   "jp": "あやめ、あんまり{br}まほを困らせないでくれるか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_060:04B9",
+   "jp": "他人の空似、同姓同名{br}なんてよくある話だろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_060:04EA",
+   "jp": "…そうだな、すまなかった。{br}変な詮索をして申し訳ない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_060:0525",
+   "jp": "どんな事情であれ{br}兄妹の仲が良い{br}ということはいいことだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_060:0568",
+   "jp": "あたしはそろそろ{br}仕事に戻るがいいか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_060:0593",
+   "jp": "ああ、邪魔して悪かった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_060:05C3",
+   "jp": "ふぅ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_060:05DD",
+   "jp": "向こうの正体を探って{br}危うくこっちの正体が{br}暴かれちゃうとこだったわね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_060:062A",
+   "jp": "ちょっとヤバかったな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_060:0660",
+   "jp": "アクジさん！{br}助けてくれて{br}ありがとうございました！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_060:0699",
+   "jp": "いや、{br}あれ以上聞かれてたら{br}フォローできなかった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_060:06E9",
+   "jp": "しかし、シモベにしては{br}ナイスなタイミングですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_060:0726",
+   "jp": "魔女と確定する前に、こちらの{br}正体がバレたらルル様の{br}首が飛びかねませんからねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_060:077D",
+   "jp": "別にお前のフォローを{br}したわけじゃないけれどな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

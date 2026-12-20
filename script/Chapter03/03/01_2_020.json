@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter03/03/01_2_020.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/03/01_2_020:0021",
+   "jp": "あの不自然にくぼんでいる{br}場所がきっとそうよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/03/01_2_020:0073",
+   "jp": "ここの謎はもう解けたから{br}次の場所に行きましょう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  }
+ ]
+}

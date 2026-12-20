@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter03/14/02_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/14/02_2_000:0019",
+   "jp": "あふ…あふぅ…{br}あのドキュッチョどもめぇ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "柾楽マサル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/14/02_2_000:004A",
+   "jp": "またボクちんを…フラフラするぅ…ん？{br}あれはアクジの奴か？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "柾楽マサル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/14/02_2_000:0089",
+   "jp": "おおぉぉぉぉぉぉぉ！{br}今日はあの幼天使ちゃんが見える！！{br}今度は声まで聞こえるぞ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "柾楽マサル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/14/02_2_000:00E0",
+   "jp": "ふむふむ…ルルちゃんっていうのかあ…{br}かわいい子だなぁ…。{br}服のセンスは最悪だけど、よぉし！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "柾楽マサル",
+   "status": "untranslated"
+  }
+ ]
+}

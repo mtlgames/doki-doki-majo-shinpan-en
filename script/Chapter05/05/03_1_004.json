@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter05/05/03_1_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/05/03_1_004:000C",
+   "jp": "昼寝には最適な天気だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/03_1_004:002B",
+   "jp": "自由気ままに流されていく{br}雲が見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/03_1_004:0056",
+   "jp": "オレも早く自由になりたい…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/03_1_004:007B",
+   "jp": "空には飛行機雲が{br}浮かび上がっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/03_1_004:00A6",
+   "jp": "なんとなく、夏って感じだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,938 @@
+{
+ "source": "_Data/Script/Chapter08/09/00_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter08/09/00_0_000:0021",
+   "jp": "おやおや皆さん。{br}ちょうどよいところにきましたねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:005E",
+   "jp": "なんだよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0077",
+   "jp": "今日は、ルル様の住む天使界の{br}素晴らしさについて教えるのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:00BE",
+   "jp": "いらねーよ！{br}別に知りたくもねぇしな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:00EF",
+   "jp": "アクジは黙ってて！{br}私は興味あるわね。{br}さ、ルルちん、話して！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:013E",
+   "jp": "はい。まほも知りたいです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0167",
+   "jp": "天使界の話なんて{br}滅多に聞けませんからね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:01A0",
+   "jp": "どんなところなんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:01B9",
+   "jp": "おいおい…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:01D4",
+   "jp": "ぐへへへ。{br}愚民以外は興味あるみたいですねぇ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0207",
+   "jp": "そんな愚民は一人寂しくどこか行ったら{br}いいんじゃないですかねぇ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:024C",
+   "jp": "ぐ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:025B",
+   "jp": "立ち去る",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0264",
+   "jp": "ルルの話を聞く",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0277",
+   "jp": "ち…それじゃあ、{br}お前らだけで楽しめよ！{br}じゃあな！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:02C2",
+   "jp": "いや…オレも聞くぜ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:02E5",
+   "jp": "ふん…まぁいいでしょう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0308",
+   "jp": "ルルちん！　早く早く！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:032D",
+   "jp": "ふむ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0341",
+   "jp": "ルルさん！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0363",
+   "jp": "コホン…。{br}まず、天使界には天使が{br}ゴチャゴチャいてですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:03AC",
+   "jp": "みんなルル様にそっくりなんですよぉ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:03D5",
+   "jp": "訳：天使界には、自分のような{br}　　かわいい天使がたくさんいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0422",
+   "jp": "ふむふむ。ルルちんと同じ顔、{br}同じ性格の天使がいっぱい…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:046B",
+   "jp": "ひゃあ、すごいです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:04B6",
+   "jp": "（…なんかとんでもない光景を{br}　想像してしまったぞ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:04F1",
+   "jp": "（…あやめが一瞬、すごい顔してたのは{br}　きっと気のせいだよ…な…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:055D",
+   "jp": "貧しいので、一切れのパンをみんなで{br}わけて食べるのですよっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:05A0",
+   "jp": "訳：貧しい者がいれば、みんなで{br}　　パンや食事をわけあって食べる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:05ED",
+   "jp": "寂しい暮らしなんですね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:060C",
+   "jp": "（…ルルのヤツは絶対に{br}　そんなことしねぇだろうな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:064D",
+   "jp": "悲しいですね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0668",
+   "jp": "そんなに食生活に困ってるのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0695",
+   "jp": "さらに家には扉も何もないので、{br}盗まれる心配もありません。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:06D4",
+   "jp": "訳：善人だけの温暖な気候の天使界には{br}　　鍵も扉も必要もない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:071D",
+   "jp": "想像するだけで{br}悲しくなってきちゃいました…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0756",
+   "jp": "どうですか？{br}この素晴らしい世界は！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0786",
+   "jp": "人間界のほうがいい",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0799",
+   "jp": "い、いいんじゃない…のか？",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:07B4",
+   "jp": "まぁ、頑張れ",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:07CB",
+   "jp": "さすがの私も、{br}生き地獄は遠慮したいわね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0804",
+   "jp": "何を言っとるですかー。{br}天使界ほど素晴らしい{br}場所はありませんですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:084F",
+   "jp": "オレも人間界のほうがいいな。{br}少なくとも飯には困らないもんな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:089C",
+   "jp": "あ、ルルさん。{br}今日も枝豆とビールは必要でしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:08DF",
+   "jp": "はぅ…。たしかにそれは、{br}天使界では貴重品ですからして{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0924",
+   "jp": "じゃあ、用意しますね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:093F",
+   "jp": "そうだな。これからはちゃんと{br}用意してやんねぇとな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:097E",
+   "jp": "ど、どうしたのですか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:099F",
+   "jp": "ん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:09AE",
+   "jp": "さ、ルルちん…たんとお食べ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:09D5",
+   "jp": "あ！　そ、それはトウモロコシ！！{br}食べるのですー！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0A0E",
+   "jp": "もぐもぐ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0A29",
+   "jp": "あの…ルルさん…これ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0A50",
+   "jp": "おぉ！？{br}飴玉を持っているとは気が利くのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0A8D",
+   "jp": "ふむ…これをやる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0AAE",
+   "jp": "な、な…。{br}こ、これはおまんじゃないですかっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0AE5",
+   "jp": "いひひひひ！{br}愚民どもに貢物を差し出されるとは{br}今日はとてもハッピーな日なのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0B3C",
+   "jp": "ルル…困ったことがあったら言えよな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0B6B",
+   "jp": "まほたちで力になれるなら{br}いつでも言ってくださいね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0BAA",
+   "jp": "そうよ！{br}私もできる限り手伝うわ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0BD7",
+   "jp": "ボクもです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0BEE",
+   "jp": "あ、あたしもだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0C0D",
+   "jp": "ぐふふふふ！{br}なんて忠実なルル様の{br}シモベ達なんでしょう！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0C4C",
+   "jp": "いやー今日は素晴らしい日なのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0C73",
+   "jp": "（ルル…オレたちの知らないところで{br}　お前も苦労してたんだな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0CC6",
+   "jp": "まぁ…い、いいんじゃないか？{br}絶対行きたくはないけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0D0B",
+   "jp": "なんだか、ひどく現実的な世界ね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0D38",
+   "jp": "まだ天使界の素晴らしさが{br}わかってないのですかー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0D6F",
+   "jp": "どうやらあなたたちは、{br}ルル様の話を{br}信じていないようですねぇ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0DB5",
+   "jp": "いや…お前のそんな話を聞くとな…{br}…なぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0DF7",
+   "jp": "そうねぇ…。{br}一度は行ってみたかったんだけど{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0E36",
+   "jp": "はい…そんな寂しいところだなんて{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0E65",
+   "jp": "思いませんでした…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0E84",
+   "jp": "そうだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0E99",
+   "jp": "なに言ってるんですかー？{br}天使界は楽園ですよー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0ED4",
+   "jp": "天使界で音楽が奏でられれば{br}たちまち天使たちが集まり歌いだし、{br}愉快なパレードになるのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0F35",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0F4A",
+   "jp": "うーん…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0F5F",
+   "jp": "そんな悲惨なところだと{br}葬列のようにしか思えないな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0FA0",
+   "jp": "です…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:0FB7",
+   "jp": "失礼ですねー！！　もう、いいのです！{br}この素晴らしさが{br}わからない愚民どもめが！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:1016",
+   "jp": "おいおい…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:1034",
+   "jp": "あれで楽園と言ってるなんて…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:105D",
+   "jp": "そうだな…。{br}意外と質素に暮らしてたんだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:1094",
+   "jp": "まほの暮らしより酷いです…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:10BB",
+   "jp": "ルルさんにとって天使界は故郷。{br}だから、素晴らしいと{br}言ってるんでしょうかね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:110E",
+   "jp": "ああ、そうかもしれねぇな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:1133",
+   "jp": "どんな酷いところでも{br}住めば都っていうしね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:116C",
+   "jp": "そうだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:1187",
+   "jp": "ルル…お前にとって、{br}ここが第二の故郷になるといいな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:11C8",
+   "jp": "まぁ…なんだ。強く生きてくれ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:11F5",
+   "jp": "そうです。{br}きっといつか、いいことあります。{br}ルルさん。ふぁいと！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:1242",
+   "jp": "そうよ！　ルルちん、{br}なにか辛いことがあったら言ってね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:1285",
+   "jp": "そうですよ！{br}自分だけで抱え込んじゃダメですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:12C0",
+   "jp": "希望は捨てるな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:12DB",
+   "jp": "…？　なんだかよくわかりませんが、{br}応援されるのは気分がいいですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:132C",
+   "jp": "ルルさん、なにかボクたちで{br}力になれることがあったら{br}言ってくださいね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:137F",
+   "jp": "そうですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:1396",
+   "jp": "そうだな。{br}多少なら手伝えるぞ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:13C1",
+   "jp": "ルルちん、なにかあったら言ってね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:13EE",
+   "jp": "な、なんだか気持ち悪いのです…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:141D",
+   "jp": "でも、よい気分なのですー！{br}さぁ、愚民どもよ！{br}ルル様を崇め奉るのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/09/00_0_000:146A",
+   "jp": "（ルル…たくましく生きろよ！）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

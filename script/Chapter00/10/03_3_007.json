@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter00/10/03_3_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/10/03_3_007:0034",
+   "jp": "机ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_007:0049",
+   "jp": "",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_007:0059",
+   "jp": "ツクエ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_007:0068",
+   "jp": "ツクエ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_007:0077",
+   "jp": "ツクエ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_007:0086",
+   "jp": "エラー",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

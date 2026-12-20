@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter05/30/01_3_100.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/30/01_3_100:001A",
+   "jp": "おお！！{br}こ、これは念願の肉まんでは！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/30/01_3_100:0055",
+   "jp": "いや、それ模造品だから食えないぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/30/01_3_100:008D",
+   "jp": "ならこんなところには用はないのです！{br}さっさとプールに向かうのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/30/01_3_100:00D8",
+   "jp": "はいはい…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

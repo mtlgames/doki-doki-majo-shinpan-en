@@ -1,0 +1,446 @@
+{
+ "source": "arm9.bin",
+ "kind": "arm9",
+ "entries": [
+  {
+   "id": "arm9:0x020B6158",
+   "jp": "選択肢",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Backlog speaker label for choices"
+  },
+  {
+   "id": "arm9:0x020BED88",
+   "jp": "セーブしてもよろしいですか？",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Save confirmation prompt"
+  },
+  {
+   "id": "arm9:0x020BEDA8",
+   "jp": "セーブ中です",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Saving progress message"
+  },
+  {
+   "id": "arm9:0x020BEDB8",
+   "jp": "．",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Saving animated dot"
+  },
+  {
+   "id": "arm9:0x020BEDBC",
+   "jp": "セーブが終わりました",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Save complete message"
+  },
+  {
+   "id": "arm9:0x020C0D84",
+   "jp": "はい",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Yes button/choice"
+  },
+  {
+   "id": "arm9:0x020C0D8C",
+   "jp": "いいえ",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "No button/choice"
+  },
+  {
+   "id": "arm9:0x020C1068",
+   "jp": "データを書けませんでした。{nl}電源を切って、カードを差込み直してください",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Save write error (copy 1)"
+  },
+  {
+   "id": "arm9:0x020C10B0",
+   "jp": "データを読めませんでした。{nl}電源を切って、カードを差込み直してください",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Save read error (copy 1)"
+  },
+  {
+   "id": "arm9:0x020C1264",
+   "jp": "０",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Save slot fullwidth digit 0"
+  },
+  {
+   "id": "arm9:0x020C1268",
+   "jp": "１",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Save slot fullwidth digit 1"
+  },
+  {
+   "id": "arm9:0x020C126C",
+   "jp": "２",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Save slot fullwidth digit 2"
+  },
+  {
+   "id": "arm9:0x020C1270",
+   "jp": "３",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Save slot fullwidth digit 3"
+  },
+  {
+   "id": "arm9:0x020C1274",
+   "jp": "４",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Save slot fullwidth digit 4"
+  },
+  {
+   "id": "arm9:0x020C1278",
+   "jp": "５",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Save slot fullwidth digit 5"
+  },
+  {
+   "id": "arm9:0x020C127C",
+   "jp": "６",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Save slot fullwidth digit 6"
+  },
+  {
+   "id": "arm9:0x020C1280",
+   "jp": "７",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Save slot fullwidth digit 7"
+  },
+  {
+   "id": "arm9:0x020C1284",
+   "jp": "８",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Save slot fullwidth digit 8"
+  },
+  {
+   "id": "arm9:0x020C1288",
+   "jp": "９",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Save slot fullwidth digit 9"
+  },
+  {
+   "id": "arm9:0x020C128C",
+   "jp": "データが壊れています",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Corrupted save data"
+  },
+  {
+   "id": "arm9:0x020C12A4",
+   "jp": "クリアデータ",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Clear save label"
+  },
+  {
+   "id": "arm9:0x020C12B4",
+   "jp": "★",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Clear star marker"
+  },
+  {
+   "id": "arm9:0x020C12B8",
+   "jp": "最終話",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Final chapter label in save slot"
+  },
+  {
+   "id": "arm9:0x020C12C0",
+   "jp": "第%s話",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Chapter N format in save slot"
+  },
+  {
+   "id": "arm9:0x020C12C8",
+   "jp": "%s%s日目",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Day N format in save slot"
+  },
+  {
+   "id": "arm9:0x020C12D4",
+   "jp": "終了",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Chapter end marker in save slot"
+  },
+  {
+   "id": "arm9:0x020C12DC",
+   "jp": "真夜中",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Time of day: Midnight"
+  },
+  {
+   "id": "arm9:0x020C12E4",
+   "jp": "午前",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Time of day: Morning"
+  },
+  {
+   "id": "arm9:0x020C12EC",
+   "jp": "午後",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Time of day: Afternoon"
+  },
+  {
+   "id": "arm9:0x020C12F4",
+   "jp": "放課後",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Time of day: After School"
+  },
+  {
+   "id": "arm9:0x020C17E4",
+   "jp": "ロードしてもよろしいですか？",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Load confirmation prompt"
+  },
+  {
+   "id": "arm9:0x020C1804",
+   "jp": "ロード中です",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Loading progress message"
+  },
+  {
+   "id": "arm9:0x020C1814",
+   "jp": "．",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Loading animated dot"
+  },
+  {
+   "id": "arm9:0x020C1818",
+   "jp": "ロードが終わりました",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Load complete message"
+  },
+  {
+   "id": "arm9:0x020C2C4C",
+   "jp": "サバイバルモードが追加されました",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Unlock notice: Survival Mode"
+  },
+  {
+   "id": "arm9:0x020C2C70",
+   "jp": "フリー魔女チェックモードが追加されました",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Unlock notice: Free Witch Check"
+  },
+  {
+   "id": "arm9:0x020C2C9C",
+   "jp": "エクストラエピソードが追加されました",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Unlock notice: Extra Episodes"
+  },
+  {
+   "id": "arm9:0x020C2CC4",
+   "jp": "データを書けませんでした。{nl}電源を切って、カードを差込み直してください",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Save write error (copy 2)"
+  },
+  {
+   "id": "arm9:0x020C2D0C",
+   "jp": "データを読めませんでした。{nl}電源を切って、カードを差込み直してください",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Save read error (copy 2)"
+  },
+  {
+   "id": "arm9:0x020C2DF4",
+   "jp": "データを読めませんでした。{nl}電源を切って、カードを差込み直してください",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Save read error (copy 3)"
+  },
+  {
+   "id": "arm9:0x020C31F4",
+   "jp": "データを書けませんでした。{nl}電源を切って、カードを差込み直してください",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Save write error (copy 3)"
+  },
+  {
+   "id": "arm9:0x020C323C",
+   "jp": "バックアップメモリの初期化中です",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Backup memory init message"
+  },
+  {
+   "id": "arm9:0x020C3260",
+   "jp": "．",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Backup init animated dot"
+  },
+  {
+   "id": "arm9:0x020C35EC",
+   "jp": "セーブしてもよろしいですか？",
+   "en": "",
+   "max": 0,
+   "box": "arm9",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "Save confirmation prompt (copy 2)"
+  }
+ ]
+}

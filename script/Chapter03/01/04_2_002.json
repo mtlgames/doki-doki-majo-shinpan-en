@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter03/01/04_2_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/01/04_2_002:0019",
+   "jp": "早く書いてある７ヶ所を{br}回りましょう？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_002:005F",
+   "jp": "そういえば、{br}理科室の七不思議は{br}ないわね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_002:00AB",
+   "jp": "理科室を調べても{br}なにもないわよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  }
+ ]
+}

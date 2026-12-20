@@ -1,0 +1,224 @@
+{
+ "source": "_Data/Script/Chapter02/00/05_3_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/00/05_3_000:001B",
+   "jp": "さすがにこの時間にやるのはまずいか…{br}知らないヤツに{br}見られるかもしれねぇし。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_3_000:006E",
+   "jp": "さて、部活が終わるくらいまで{br}適当に時間潰すか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_3_000:00A7",
+   "jp": "部活が終わるまで待つ",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter02/00/05_3_000:00BC",
+   "jp": "他のところへ行く",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter02/00/05_3_000:00D1",
+   "jp": "じゃあ適当に時間潰すか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_3_000:0112",
+   "jp": "まっ、今のうちに{br}ちょっとぶらついてみるか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_3_000:0152",
+   "jp": "部活動が終わるのを待って、{br}オレたちは体育館に忍び込んだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_3_000:0191",
+   "jp": "来た道を振り返る。{br}すでに空気は闇に溶け、{br}伝わる必要のないものを遮断していた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_3_000:0209",
+   "jp": "ちょっと！{br}私のいないとこで{br}なに勝手に進めてんのよ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_3_000:0246",
+   "jp": "あ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_3_000:0257",
+   "jp": "あ、じゃないわよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_3_000:026E",
+   "jp": "せっかく人があんたたちのために{br}裏方に徹してやったっていうのに{br}最後まで置いてけぼり？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_3_000:02CF",
+   "jp": "ふざけんじゃないわよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_3_000:02EA",
+   "jp": "（こ、怖ぇぇ…{br}　ここは素直に{br}　謝っといたほうがいいよな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_3_000:032D",
+   "jp": "わ、わりぃ。別にお前のことを{br}忘れてたわけじゃなくって{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_3_000:0383",
+   "jp": "あ、アクジさんは、{br}きっとこれから{br}呼びにいこうとしていたんですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_3_000:03CC",
+   "jp": "そ、そうそう！{br}そういうことなんだって、マリア。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_3_000:041C",
+   "jp": "ふぅん…そう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_3_000:042F",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_3_000:0445",
+   "jp": "まほちゃんがそう言うんだったら{br}許してあげるわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_3_000:0491",
+   "jp": "あ、ありがとうございます！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_3_000:04BA",
+   "jp": "（ふぅ…助かった…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_3_000:04E2",
+   "jp": "…で、どうすればいいの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/05_3_000:0516",
+   "jp": "場所さえ確保できれば、{br}あとはルル様にど～んと{br}任せておけばいいのですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

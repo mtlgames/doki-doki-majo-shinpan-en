@@ -1,0 +1,348 @@
+{
+ "source": "_Data/Script/Chapter08/07/00_0_009.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter08/07/00_0_009:0005",
+   "jp": "この声は司書さんか？{br}とりあえず図書室にでも行ってみるか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:007A",
+   "jp": "あら、ちょうど{br}探しにいこうと思ってたのよ。{br}…よくわかったわね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:00C5",
+   "jp": "まぁ、そんな気がしたんだよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:00EC",
+   "jp": "はいこれ、プレゼントよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:010D",
+   "jp": "プレゼントって…。{br}どういう風の吹き回しだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:0144",
+   "jp": "今日、誕生日じゃないの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:0161",
+   "jp": "誕生日…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:0170",
+   "jp": "ええ。そう聞いたわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:0189",
+   "jp": "あっ！　そういえば{br}今日はオレの誕生日じゃねぇか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:01C6",
+   "jp": "あきれた…。{br}忘れてたのね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:01EB",
+   "jp": "ああ。この頃、忙しくてな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:020A",
+   "jp": "なにが忙しいんだか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:0225",
+   "jp": "こう見えてもオレはな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:0242",
+   "jp": "ＮＯＭＡにＧＡＮＢＡだろ、{br}それにＯＣＣとゲイツ…同時に４つの{br}英会話スクールに通ってるんだぜ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:02AF",
+   "jp": "…ウソね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:02BE",
+   "jp": "ち…ひっかからねぇか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:02DF",
+   "jp": "あたりまえじゃない。{br}そんなのにひっかかるわけないでしょ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:031E",
+   "jp": "…手ごわいな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:0337",
+   "jp": "そんなんで私を騙そうとしてもムダよ。{br}それよりもさっさとそれ、{br}開けなさいよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:038E",
+   "jp": "ん？　ああ、そうだな。どれ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:03B4",
+   "jp": "ゴソゴソゴソ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:03C9",
+   "jp": "こ、この本は…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:03E8",
+   "jp": "それ、限定品で{br}世界に１００冊しかない貴重なものよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:0421",
+   "jp": "へぇ…そんな本が存在するんだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:044C",
+   "jp": "ええ。大切にしなさいよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:046D",
+   "jp": "あ、ああ。わかった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:048C",
+   "jp": "で、読んだら私にも見せてね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:04AD",
+   "jp": "そうきたか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:04C4",
+   "jp": "もちろん。{br}私だって興味あるわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:04E9",
+   "jp": "わかったよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:0500",
+   "jp": "それじゃあ私は仕事に戻るわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:0521",
+   "jp": "そうだ、司書さん。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:0538",
+   "jp": "なによ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:0545",
+   "jp": "これ、ありがとな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:0562",
+   "jp": "べ、別にお礼を言って欲しくて{br}あげたわけじゃないわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:059F",
+   "jp": "…素直じゃねぇな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:05C0",
+   "jp": "それはお互いさまでしょ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/07/00_0_009:05DD",
+   "jp": "ま、なんにしろ、ありがとな！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

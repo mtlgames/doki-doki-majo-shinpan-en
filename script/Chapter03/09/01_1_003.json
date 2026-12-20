@@ -1,0 +1,69 @@
+{
+ "source": "_Data/Script/Chapter03/09/01_1_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/09/01_1_003:000E",
+   "jp": "床の下に、秘密の隠し通路！{br}なんてあったら凄いよな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_003:0047",
+   "jp": "って、{br}ここ渡り廊下だから下は外か…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_003:0076",
+   "jp": "広い廊下だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_003:0087",
+   "jp": "（たまに男子生徒が{br}　ふざけているのを見るな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_003:00BC",
+   "jp": "（ちょい悪のオレは{br}　そんなことはしねぇけどな！）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_003:00F7",
+   "jp": "物が反射して映るほど{br}床はキレイにみがかれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_003:012E",
+   "jp": "（ここだけ掃除に{br}　気合が入ってるなぁ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

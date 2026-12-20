@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter01/14/01_0_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/14/01_0_001:000D",
+   "jp": "机に目立ったところはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/14/01_0_001:0030",
+   "jp": "魔法陣の描かれた机はもうないようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

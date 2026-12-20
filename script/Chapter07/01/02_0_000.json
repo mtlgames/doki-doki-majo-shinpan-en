@@ -1,0 +1,2421 @@
+{
+ "source": "_Data/Script/Chapter07/01/02_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/01/02_0_000:001B",
+   "jp": "場所はここでいいか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0041",
+   "jp": "いいんじゃない？{br}じゃ、そっち持っててね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0070",
+   "jp": "お前、レジャーシートなんて{br}どこから出したんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:00AF",
+   "jp": "こんなこともあろうかと{br}ワンダーフォーゲル部から{br}拝借してきたのよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:00F8",
+   "jp": "ほら、ちゃんと開いてよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0119",
+   "jp": "ん…あ、ああ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0143",
+   "jp": "ささっ、みなさん遠慮せずに{br}すわるがいいですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0195",
+   "jp": "うにに。ようやっと{br}おべんとなのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:01DB",
+   "jp": "あ！　こらテメ{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0213",
+   "jp": "み゛ー。{br}なにするですかにー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:024D",
+   "jp": "アクジさまの隣はぁ{br}メリィって決まってるんですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:028E",
+   "jp": "…捨て駒が調子にのってんじゃねぇぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:02B7",
+   "jp": "ふぅ…、ほら、隣に座っていいから{br}落ち着けよメリー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:02F6",
+   "jp": "はぁい、アクジさまぁ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0313",
+   "jp": "まほも早く座っちまいな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0347",
+   "jp": "あ…は、はい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0371",
+   "jp": "そして何気なくシモベの隣に座るとは…{br}まほさんもやりますなぁ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:03CF",
+   "jp": "そ、そんなつもりじゃ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0403",
+   "jp": "もう！　そんなことどうでもいいから{br}お弁当のお披露目、始めるわよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0450",
+   "jp": "ジャジャ～～ン！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:047E",
+   "jp": "うわぁ！　すごいですね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:04B2",
+   "jp": "ああ、和洋折衷、いろいろあるぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:04D7",
+   "jp": "へぇ。結構うまそうじゃねえか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0515",
+   "jp": "うふふ。それじゃあ、{br}西村クンどうぞ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:054A",
+   "jp": "それじゃあ{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0562",
+   "jp": "サバ味噌",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:056B",
+   "jp": "マーボー豆腐",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0578",
+   "jp": "他のは…",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0588",
+   "jp": "デミハンバーグ",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0597",
+   "jp": "いびつなおむすび",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:05A8",
+   "jp": "他のは…",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:05B8",
+   "jp": "おでんの大根",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:05C5",
+   "jp": "ゆで卵＆塩セット",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:05D6",
+   "jp": "他のは…",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:05E6",
+   "jp": "ルル…先に食ってもいいぞ？",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0601",
+   "jp": "ゆーまをいただこうかな",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0618",
+   "jp": "いや、ちゃんと選ばないとな",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:066D",
+   "jp": "なんかすんごい{br}見られてる気がするけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:069E",
+   "jp": "せっかく作ってくれてるんだし、{br}ちゃんと食べないと悪いかな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:06E9",
+   "jp": "最初はサバ味噌かな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0702",
+   "jp": "パクッ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:070F",
+   "jp": "ん、骨もやわらかいし{br}やっぱりうまいよな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:073E",
+   "jp": "でも…どこかで食べた味だな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:076C",
+   "jp": "その…、実はサバ缶の中身を{br}温めなおしただけなんです…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:07A9",
+   "jp": "そうか！{br}どうりで食べたことある味なわけだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:07E4",
+   "jp": "ほ、本当は{br}肉じゃがを作りたかったんです…。{br}でもジャガイモがなくて…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0848",
+   "jp": "あーあ、でもこれで{br}まほちゃんの勝ちか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:087B",
+   "jp": "まほの勝ち？　何の話だ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:08AF",
+   "jp": "にゅ！　あーたんが{br}だれの料理を最初にたべるかを{br}あらそっていたのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0917",
+   "jp": "勝ったら西村クンに{br}お願いを聞いてもらえるって{br}賞品をつけてね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:095C",
+   "jp": "…オレは同意してないんだけれどな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:098F",
+   "jp": "あら？　知らせちゃったら{br}面白くないでしょ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:09C0",
+   "jp": "ったく、それで…{br}まほのお願いはなんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0A04",
+   "jp": "べ、別にいいんです…{br}まほたちが勝手に{br}決めたことなんですし…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0A49",
+   "jp": "なんでも言ってみろって。{br}勝者の権利なんだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0A86",
+   "jp": "あの…。無事に帰れたら…{br}まほはふれあい動物園に{br}行ってみたいです…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0AE8",
+   "jp": "ほぉ～。{br}デートの申し込みですなぁ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0B28",
+   "jp": "ひゃ！？{br}そんなんじゃ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0B4B",
+   "jp": "ルルは黙っとけって！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0B64",
+   "jp": "…動物園か。{br}いいぜ。今度連れてってやるよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0B9F",
+   "jp": "…はいっ！{br}ありがとうございます！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0BDD",
+   "jp": "それじゃあ、みんなで食べましょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0C1D",
+   "jp": "ではいただきますですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0C43",
+   "jp": "ここはやっぱりマーボー豆腐だな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0C68",
+   "jp": "パクッ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0C75",
+   "jp": "そうそう、この絶妙な{br}ピリ辛具合がいいんだよな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0CB7",
+   "jp": "でしょ？{br}あんた辛いの好きだったもんね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0CE4",
+   "jp": "これ…マリアが？{br}材料は…いや、言わなくていい…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0D25",
+   "jp": "なにそれ？{br}まあいいわ、私の勝ちー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0D4E",
+   "jp": "勝ち？　何の話だ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0D7C",
+   "jp": "うむ、実はな。キミが{br}誰の料理に最初に手を付けるかを{br}みんなで賭けていたのだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0DE6",
+   "jp": "勝ったら西村クンに{br}お願いを聞いてもらえるって{br}賞品をつけてね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0E2B",
+   "jp": "…オレは同意してないんだけれどな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0E5E",
+   "jp": "あら？　知らせちゃったら{br}面白くないでしょ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0EA6",
+   "jp": "そういうワケであんたには{br}私のお願いを聞く義務があるってワケ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0EE9",
+   "jp": "何でそうなるんだよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0F0C",
+   "jp": "おいしいもの作ってもらって{br}タダで帰れると思ってんの？{br}当然、支払いはしてもらわなきゃ。　",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0F6B",
+   "jp": "…はめられた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0F7E",
+   "jp": "ええい！　オレも男だ。{br}何でもいいやがれ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0FB3",
+   "jp": "月に行きたい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0FC6",
+   "jp": "…無理だっての！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0FE1",
+   "jp": "うん。知ってる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:0FF6",
+   "jp": "もっと普通なのを頼むわ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:101B",
+   "jp": "じゃあ、魔女に会いたい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1038",
+   "jp": "よりどりみどりだろうが！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:105D",
+   "jp": "そ、これでお願い終了よ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:107A",
+   "jp": "そんなんでいいのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:109D",
+   "jp": "私の長年の夢が叶ったのは{br}あんたのおかげでしょ？{br}それでいいじゃない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:10E8",
+   "jp": "マリア…。{br}（お前の強引な努力の賜物とも{br}　言えるんだけれど…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1148",
+   "jp": "うふふっ{br}それじゃあ、みんなで食べましょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1192",
+   "jp": "ではいただきますですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:11B8",
+   "jp": "おっ！　このハンバーグは{br}うまそうだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:11E5",
+   "jp": "パクッ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:11F2",
+   "jp": "へぇ、デミグラスソースも{br}抜群にうまい…！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1232",
+   "jp": "うふふ、喜んでもらえて{br}うれしいわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:125B",
+   "jp": "これイブ先生が作ったのか？{br}レストランのシェフでも{br}やっていけるんじゃないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:12B4",
+   "jp": "もう…そんなにほめたって{br}何もでないわよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:12FA",
+   "jp": "むしろ出すのはアクジのほうでしょ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1321",
+   "jp": "なっ！？　なに言ってんだマリア！{br}オレが何を出すんだよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1379",
+   "jp": "あの…実はアクジさんが{br}最初に誰の料理を食べるのか{br}競っていたんです…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:13DD",
+   "jp": "勝ったらアクジに{br}お願いを聞いてもらえるって{br}賞品付きでね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:141E",
+   "jp": "あ…そういうことか…。{br}…って、勝手すぎるだろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1459",
+   "jp": "おいしいもの食べられるんだから{br}それくらいはするでしょ、普通？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:14B3",
+   "jp": "嫌なら、いいんですよ？{br}まほたちが勝手に{br}決めたことなんですし…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:14FE",
+   "jp": "いや、ここで引いたら男が廃る…{br}何でも聞いてやろうじゃねえか！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:155A",
+   "jp": "それじゃあ、勉強を{br}頑張ってもらおうかしら。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:158F",
+   "jp": "はぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:15A4",
+   "jp": "だって西村クン、この前のテスト{br}散々だったでしょう？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:15DD",
+   "jp": "学生らしく、ちゃんと勉強も{br}しなきゃいけないと思うの。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1618",
+   "jp": "…ガンバリマス…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1639",
+   "jp": "うふふっ、期待…してるわよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1660",
+   "jp": "さっ、それじゃあ、{br}みんなで食べましょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:16A8",
+   "jp": "ではいただきますですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:16CE",
+   "jp": "とりあえず{br}米を食いたいところだけれど…{br}これはちょっと勇気がいるな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1719",
+   "jp": "ええいっ、オレは米が食いたいんだ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1742",
+   "jp": "パクッ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:174F",
+   "jp": "お？　見た目はあれだけれど、{br}塩加減とかいい感じだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:179B",
+   "jp": "そ、そうか…{br}いや、よかったよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:17C0",
+   "jp": "なんだ、これあやめが作ったのか？{br}それにしても下手だな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1803",
+   "jp": "…言うな。{br}料理はちょっと専門外なだけだ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1838",
+   "jp": "専門はコスプレだからな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:185B",
+   "jp": "なっ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1883",
+   "jp": "あやめさんはお菓子作りが{br}上手なんですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:18C9",
+   "jp": "御堂さんがお菓子作り？{br}まさか、ハートのクッキーとか{br}作ってるの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1927",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1951",
+   "jp": "この前も、いただいたんですけど{br}カワイイ動物さんのクッキーで、",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1994",
+   "jp": "本当にかわいくて{br}食べるのがもったいなかったです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:19E6",
+   "jp": "おおー！{br}あれはあやめさんのでしたかー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1A13",
+   "jp": "ルル様も食べましたが、{br}味もなかなかのものでしたよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1A65",
+   "jp": "…内緒だと言っておいただろう…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1AA5",
+   "jp": "あっ！？　そ、そうでした。{br}す、すいませんまほったら{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1AE2",
+   "jp": "別にいいだろ？{br}気にすんなよまほ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1B09",
+   "jp": "それにしてもあやめがねぇ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1B45",
+   "jp": "……あたしだって女なんだ…。{br}…それくらい、いいだろう…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1B9B",
+   "jp": "ところで、御堂さん。{br}アクジへのお願いは何にするの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1BD4",
+   "jp": "なんだそれ？　初耳だぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1C08",
+   "jp": "実はアクジさんが{br}最初に誰の料理を食べるのか{br}競っていたんです…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1C6A",
+   "jp": "勝ったらアクジに{br}お願いを聞いてもらえるって寸法よ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1CA3",
+   "jp": "…オレは同意してないんだけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1CD0",
+   "jp": "そして、大穴の御堂さんが{br}権利を獲得。…理解した？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1D07",
+   "jp": "なんとなく…。{br}とりあえずお願いの内容を{br}聞いてから考えたいんだけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1D71",
+   "jp": "…あの写真を…返して欲しい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1D92",
+   "jp": "ああ、それくらいならお安い御用だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1DD0",
+   "jp": "話はまとまったのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1DF1",
+   "jp": "おう、一応な。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1E0A",
+   "jp": "それじゃあ、みんなで食べましょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1E4A",
+   "jp": "ではいただきますですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1E95",
+   "jp": "ところであの写真てなんなんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1ED3",
+   "jp": "し、知らなくていい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1F03",
+   "jp": "あやしいわね…。{br}ほら、白状しちゃいなさいよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1F4D",
+   "jp": "だ、誰が言うものかッ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1F6F",
+   "jp": "おでんといえば大根だよな！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1F8E",
+   "jp": "パクッ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1F9B",
+   "jp": "く～、だしが染みててうめー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1FC9",
+   "jp": "うにににに。{br}れんげどんの勝ちなのですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:1FFA",
+   "jp": "な、なんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2026",
+   "jp": "あの…実はアクジさんが{br}最初に誰の料理を食べるのか{br}競っていたんです…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:208A",
+   "jp": "勝ったら西村クンに{br}お願いを聞いてもらえるって{br}賞品をつけてね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:20CF",
+   "jp": "…オレは初めて聞いたぞ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:20F8",
+   "jp": "あら？　知らせちゃったら{br}面白くないでしょ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2144",
+   "jp": "そしてれんげどんが勝ったので、{br}あーたんにお願いを{br}聞いてもらえるのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2193",
+   "jp": "っていうかこのおでん…{br}れんげが作ったのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:21CE",
+   "jp": "そうなのですよ？{br}母上は『料理が出来れば、{br}男なんていくらでも釣れる』と、",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:221D",
+   "jp": "それでれんげどんも、無理矢理{br}料理を教え込まれたのですが…",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2262",
+   "jp": "まさか、こんなところで{br}いきてくるとは思わんかったのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:22A5",
+   "jp": "いや、確かにうまかったけれど…{br}なんていうか、意外だな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:22E2",
+   "jp": "…それで？{br}れんげのお願いってのはなんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2317",
+   "jp": "特にないのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:232E",
+   "jp": "ないってお前、{br}さっき喜んでただろうが！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2365",
+   "jp": "あーたんは徹ゲーにも{br}付き合ってくれるし、{br}不満はないのですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:23AA",
+   "jp": "…ったく、ないならないで{br}別にいいけれどな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:23F2",
+   "jp": "話はまとまったのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2413",
+   "jp": "ああ…まあ、一応な。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2432",
+   "jp": "それじゃあ、みんなで食べましょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2472",
+   "jp": "ではいただきますですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2498",
+   "jp": "ゆで卵に塩…最強の組み合わせだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:24BF",
+   "jp": "パクッ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:24CC",
+   "jp": "うん、予想を裏切らないおいしさだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2502",
+   "jp": "アクジさまぁ、おいしいですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2527",
+   "jp": "ああ、うまいぞ。{br}メリーも食うか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2558",
+   "jp": "これってぇ間接{icon1}{icon0}{br}きゃわぁ！　アクジさまってばぁ{br}だ・い・た・ん…ですぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:25B1",
+   "jp": "でもぉ、愛情たっぷりのたまごはぁ{br}ぜーんぶぅアクジさまにぃ{br}食べて欲しいんですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:261F",
+   "jp": "まさか、お湯に{br}タマゴ放り込んだだけの{br}料理ともいえないのに負けるなんて…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:268B",
+   "jp": "きゃはっ！　そうでしたぁ！{br}アクジさまぁ？　メリィのぉ{br}お願いぃ聞いてくれますかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:26E4",
+   "jp": "な、なんの話だ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2710",
+   "jp": "うむ、実は…キミが{br}誰の料理に最初に手を付けるかを{br}みんなで賭けていたのだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:277C",
+   "jp": "勝ったら西村クンに{br}お願いを聞いてもらえるって{br}賞品をつけてね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:27D8",
+   "jp": "だからぁ、メリィのぉ{br}お願いぃ聞いて欲しいんですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2811",
+   "jp": "勝手に決められてたのは{br}釈然としないけれど…{br}とりあえず言ってみな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2864",
+   "jp": "メリィはぁ、アクジさまとぉ{br}ペアルックでデートがしたいですぅ♪",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:28A7",
+   "jp": "ぺ、ペアルックぅ…！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:28DD",
+   "jp": "それってアクジが{br}きぐるみを着るってこと？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2912",
+   "jp": "しかもデートってことは、{br}大小のウサギがチョコチョコと{br}街を歩くんでしょ？　壮絶な光景ね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:298E",
+   "jp": "…それはそれでいい…かも…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:29AF",
+   "jp": "いいわけあるか！{br}さすがにきぐるみはごめんだぞ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:29FD",
+   "jp": "それならぁデートだけでいいですぅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2A28",
+   "jp": "それくらいなら、{br}付き合ってやるよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2A57",
+   "jp": "きゃわぁぁ！　あ、アクジさまぁ！{br}どさくさまぎれに告白ですかぁ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2A9E",
+   "jp": "い、いや、そういう{br}意味じゃなくてだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2AD1",
+   "jp": "どっちでもいいですぅ！{br}メリィとデートしたらぁ…{br}忘れられなくなるですぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2B22",
+   "jp": "…あ、ああ…。{br}（違う意味で忘れられなくなりそうだ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2B72",
+   "jp": "話はまとまったかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2B93",
+   "jp": "それじゃあ、みんなで食べましょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2BD3",
+   "jp": "ではいただきますですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2BF9",
+   "jp": "（なんか注目されてると{br}　選びづらいな…）　",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2C2A",
+   "jp": "そうだルル！{br}腹減ってるんだろ？{br}お前、先に食っていいぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2C7A",
+   "jp": "おー！　シモベアクジにしては{br}気がきいてますねー。{br}ではいただきますですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2CD7",
+   "jp": "モグモグ…モグモグ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2CFF",
+   "jp": "こ、これはー！{br}みなさんいい腕してますねぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2D3A",
+   "jp": "これなら{br}いつお嫁にでてもへいきですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2D80",
+   "jp": "あ～あ。これじゃ勝負は無効よね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2DAB",
+   "jp": "勝負ってなんの話だよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2DDD",
+   "jp": "アクジさまがぁ、{br}誰の料理を最初に食べるかをぉ{br}勝負してたんですぅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2E3D",
+   "jp": "勝ったら西村クンに{br}お願いを聞いてもらえるって{br}賞品をつけてたんだけど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2E90",
+   "jp": "そんなことしてたのか…。{br}あぶねぇあぶねぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2ED8",
+   "jp": "アクジさん…、ごめんなさい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2EF9",
+   "jp": "別に謝らなくてもいいさ。{br}それより仲良く食おうぜ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2F3A",
+   "jp": "はいっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2F5E",
+   "jp": "げっふぅう…。{br}ふはぁー、おいしかったのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2F99",
+   "jp": "……まさか、全部食ったのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:2FC0",
+   "jp": "なにいってるんですかー。{br}シモベが食べてもいいと{br}いったんじゃないのですか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:3011",
+   "jp": "オレは先に食っていいとしか{br}言わなかったぞ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:304C",
+   "jp": "はて、聞き間違えましたかねぇ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:3075",
+   "jp": "まぁ、いびつなおむすびは{br}あやしいので手を付けてないですから、{br}それでも食べればいいですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:30ED",
+   "jp": "か、形がうまくいかなかっただけだ！{br}変なものなど入れてないぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:3130",
+   "jp": "あやめのヘタなおむすびだけか…、{br}仕方ない、これで我慢しとくか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:317F",
+   "jp": "し、仕方ないとか言うな！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:31A5",
+   "jp": "それじゃあ、{br}ゆーまをいただこうかな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:31E1",
+   "jp": "ぼ、ボクを…ですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:3211",
+   "jp": "なに追い詰められて、{br}ワケわかんないこと言ってんの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:3265",
+   "jp": "あ、あの…{br}西村さんになら…いいですよ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:32AB",
+   "jp": "そ、それって…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:32D7",
+   "jp": "ダメですぅ！！{br}アクジさまとイチャイチャするのはぁ{br}メリィたんだけですぅ！！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:3341",
+   "jp": "西村クンは先生とじゃ不満なの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:337B",
+   "jp": "なっ！？{br}キミは聖夜先生となにを……！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:33BF",
+   "jp": "ほら！　あんたが変なこと言うから{br}収拾がつかなくなったじゃない！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:340A",
+   "jp": "いや、まさかこんなことになるなんて…{br}ははは…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:3456",
+   "jp": "うみゅ。だから、{br}黙って全部食べればいいと{br}いったのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:34B4",
+   "jp": "げふぅ！　そうですよー。{br}笑いなど狙わずに、ちゃんと{br}食べればよかったのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:3524",
+   "jp": "『げふぅ！』ってルルちん…。{br}ウソ！？　全部食べちゃったの！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:357E",
+   "jp": "みなさんなかなかやりますなぁ。{br}これならいつお嫁にだしても{br}恥ずかしくないですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:35EC",
+   "jp": "あぁ～！　メリィたん特製ゆで卵ぉ…。{br}アクジさまのために作ったのにぃ。{br}えぐえぐっ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:365E",
+   "jp": "まほのサバ味噌もありません！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:3696",
+   "jp": "先生…隅々まで{br}舐められちゃったわ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:36C1",
+   "jp": "…ソースを…だろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:36EF",
+   "jp": "れんげどんのおでんも{br}もうないのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:3739",
+   "jp": "まぁまぁ、いびつなおむすびは{br}あやしいので手を付けてないですから、{br}それでも食べればいいですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:37B5",
+   "jp": "か、形がうまくいかなかっただけだ！{br}変なものなど入れていないぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:37FA",
+   "jp": "あやめのヘタなおむすびだけか…、{br}いっきに寂しくなったな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:3854",
+   "jp": "大体あんたのせいでしょ！{br}ほら、謝んなさい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:3885",
+   "jp": "…悪かったよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:38B3",
+   "jp": "それでは甘いですねー。{br}やっぱり土下座ですよ、土下座。{br}そして靴でも舐めるがいいです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:390E",
+   "jp": "お前がしてろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:3930",
+   "jp": "みぎゃ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:3971",
+   "jp": "あいたたたた…。{br}なにするですかー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:39A0",
+   "jp": "ええい！{br}カルマレーザーをくらうがいいですっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:39F0",
+   "jp": "れんげ、バリアだ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:3A1E",
+   "jp": "みゅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:3A5A",
+   "jp": "はわっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:3A67",
+   "jp": "はははっ。{br}数々の激闘で鍛えられたオレに{br}勝てるとでも思ったか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:3AC3",
+   "jp": "さっすがアクジさまですぅ！！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:3AFD",
+   "jp": "すみません、すみません。{br}私が悪かったのです…。{br}ごめんなさいです…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:3B48",
+   "jp": "どうかお許しください西村アクジ殿…！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:3B75",
+   "jp": "ったく、わかればいいんだよ。{br}（殿…？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:3BAC",
+   "jp": "じゃあ、あやめのおむすび{br}食ったら行こうぜ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:3BFB",
+   "jp": "すみません、すみません。{br}すみません、すみま{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/01/02_0_000:3C3B",
+   "jp": "はっ！？　ルル様は一体なにを…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

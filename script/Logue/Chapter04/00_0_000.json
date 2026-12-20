@@ -1,0 +1,474 @@
+{
+ "source": "_Data/Script/Logue/Chapter04/00_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Logue/Chapter04/00_0_000:0019",
+   "jp": "ふぁーあ、それにしてもヒマだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:004B",
+   "jp": "退屈そうだな、キミは。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:0066",
+   "jp": "なんだあやめか。{br}…バイトはどうした？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:0097",
+   "jp": "今日は休みだ。{br}これから本屋でも回ろうかと思ってな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:00D0",
+   "jp": "そういえば、まほが{br}かわいいネコの絵本が出たとか{br}言ってたな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:011B",
+   "jp": "……そうか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:0132",
+   "jp": "そこ！　何をだらけているですかー。{br}そんなことだから天使界の有力な情報も{br}宝の持ちぐされなのですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:019D",
+   "jp": "有力つったって{br}{color2}他にも魔女がいるはず{color1}だけじゃ{br}わからねえっての。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:01EC",
+   "jp": "そういえば、１年に{br}季節はずれの転校生が入って来たと{br}聞いたが…さすがに関係ないよな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:0251",
+   "jp": "おおー、転校生！{br}いい響きですなぁ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:0280",
+   "jp": "それは女ですか？{br}美人だったりしませんか？{br}さっそく見に行くのですよー！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:02CF",
+   "jp": "このオヤジ天使め…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:02FA",
+   "jp": "ちょっとちょっと、コレ見てよ！{br}これよ。もう間違いないわ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:0339",
+   "jp": "バンッ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:036B",
+   "jp": "は？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:0374",
+   "jp": "『は？』じゃないわよ！{br}もう、しっかりしてよね。{br}このページ見て、ピンと来ない？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:03C9",
+   "jp": "なになに？{br}必ず儲かる開運秘石…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:03F0",
+   "jp": "主婦じゃねぇんだから、{br}マリア、お前ほどほどにしておけよ。{br}付箋まで付けて恥ずかしい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:044B",
+   "jp": "これは…護符のようなものなのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:0474",
+   "jp": "シ、シ、シモベよ！{br}こ、これを速やかに手に入れるですっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:04B1",
+   "jp": "あんたたち寝ぼけてんの！？{br}そこじゃないわよ。その上よっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:04F2",
+   "jp": "『{color2}月夜を駆ける黒い影！！{color1}』{br}『{color2}真夜中の怪物？{br}　大都会のＵＭＡか！？{color1}』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:0545",
+   "jp": "…ありがちな都市伝説の類だな。{br}それで？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:0597",
+   "jp": "なによ、その顔は。{br}全く信用してないわね！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:05C8",
+   "jp": "というかマリア、{br}オレは魔女と天使で手いっぱいだ。{br}残念だけれど他をあたってくれ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:0625",
+   "jp": "ふ～っ。{br}まったくしょうがないわねぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:0656",
+   "jp": "ニブイあんたにもわかるように{br}説明してあげるから、{br}ちゃんと聞きなさいよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:06A5",
+   "jp": "ハイハイ、手短にたのむわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:06CA",
+   "jp": "１！　魔女は実在するっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:06E7",
+   "jp": "いるな。あやめもそうだしな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:070E",
+   "jp": "うん、そうだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:0729",
+   "jp": "２！　変身能力を持つ魔女もいるっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:0754",
+   "jp": "ああ、まほがそうだしな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:0777",
+   "jp": "ふたつの事実から成り立つ仮説。{br}変身出来る魔女が、ユーマに化けて{br}夜な夜な人の生き血をすすっている！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:07E8",
+   "jp": "どう？　この推理。{br}私が仲間だったことに感謝しなさい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:0827",
+   "jp": "いや、その理屈はおかしいだろ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:0850",
+   "jp": "…あ、うん…その、あたしは{br}バイトがあるので先に帰らせてもらう。{br}詳しい話はあとでな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:08B9",
+   "jp": "（に、逃げやがった…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:08E1",
+   "jp": "まぁ、いいわ。それで、アクジ？{br}どこがおかしいのかハッキリ{br}説明してもらいましょうか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:093E",
+   "jp": "だいたい証拠がなさ過ぎだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:095D",
+   "jp": "１つ！{br}誰も襲われてないし、{br}そんな事件はねえ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:0998",
+   "jp": "う…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:09A3",
+   "jp": "２つ！{br}写真が暗すぎるしピンボケで{br}なにが写っているのかサッパリだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:09EC",
+   "jp": "正体は風に飛ばされた{br}ゴミ袋だったとかな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:0A21",
+   "jp": "うぅ……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:0A30",
+   "jp": "３つ！{br}雑誌自体が胡散臭すぎて、{br}まるで証拠にならねぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:0A73",
+   "jp": "…な、なによ、証拠証拠って。{br}そっちこそユーマがいないっていう{br}証拠なんてあるの！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:0AD7",
+   "jp": "アクジのバカッ！！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:0AFE",
+   "jp": "あっ…。{br}（やり過ぎちまったか）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:0B23",
+   "jp": "まぁ、ちょっと話に{br}ついて行けなかったしな。{br}ルル、お前はどう思う？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:0B84",
+   "jp": "開運秘石{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/00_0_000:0B95",
+   "jp": "まだそこかよっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter03/34/01_2_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/34/01_2_002:000D",
+   "jp": "少し変色しているところがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/34/01_2_002:0034",
+   "jp": "壁には所々ひびが入っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/34/01_2_002:0055",
+   "jp": "シロアリとかいないよな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/34/01_2_002:0078",
+   "jp": "壁にはシミがかなりある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/34/01_2_002:0099",
+   "jp": "この家…、{br}強い地震がきたら{br}崩れちまうんじゃないのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

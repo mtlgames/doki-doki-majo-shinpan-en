@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter02/00/02_2_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/00/02_2_007:000D",
+   "jp": "壁に変わったところはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/02_2_007:0030",
+   "jp": "掃除をされていないのか、{br}壁はかなり汚れている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,483 @@
+{
+ "source": "_Data/Script/Chapter03/01/04_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/01/04_2_000:0043",
+   "jp": "ちょっと、遅いじゃない！{br}待ってたのよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:0074",
+   "jp": "ったく…{br}せっかくわざわざ理科室まで{br}来てやったのにそういう態度かよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:00C7",
+   "jp": "いいからいいから。{br}はい、そこ、座って！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:00F4",
+   "jp": "はいよ。で、なんの企みだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:011D",
+   "jp": "失礼ね！{br}れっきとしたオカ研の活動よ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:014C",
+   "jp": "オレは部員じゃないだろうが！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:0173",
+   "jp": "いいからいいから。{br}ずっと前からまとめてた{br}学園七不思議が集まったのよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:01C0",
+   "jp": "学園七不思議…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:01DB",
+   "jp": "そう。よくあるでしょ？{br}オカ研の名にかけて{br}放っておくワケにもいかないしね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:0232",
+   "jp": "この前の体育倉庫は{br}違ったみたいだけどね。この機会に{br}真相を究明してやろうと思って。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:028B",
+   "jp": "なるほどな…、{br}それでオレに手伝えってか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:02C0",
+   "jp": "その通り！{br}さすが付き合いが長いと{br}物分りもいいわね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:02FB",
+   "jp": "まぁな…。{br}仕方ねぇ、手伝ってやるよ。{br}で、何をすればいいんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:0346",
+   "jp": "まずはこれを見てちょうだい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:0367",
+   "jp": "なんだこれ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:037E",
+   "jp": "じゃーん！　マリア様直筆、{br}学園七不思議ノート！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:03B5",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:03CE",
+   "jp": "これは私が長年追い求めた{br}不思議がたくさん詰まっている{br}ノートなのよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:0419",
+   "jp": "で、その色んな意味での{br}不思議ノートでオレに{br}何をさせたいんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:0464",
+   "jp": "だからさっきも言ったでしょ！？{br}この学園の七不思議を{br}解明するのよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:04AD",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:04C2",
+   "jp": "とりあえず読んでみて？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:04DD",
+   "jp": "はいはい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:04F6",
+   "jp": "マリアミステリーファイル。{br}通称、{color2}ＭＭＦＩＬＥ{color1}。{br}この世の謎を追い求めたノート。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:054F",
+   "jp": "ＭＭＦＩＬＥ　Ｎｏ１{br}保健室の怪音。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:0578",
+   "jp": "無人の保健室に響く怪音。{br}医療ミスで失われた幼い命か？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:05B3",
+   "jp": "医療ミスって…。{br}そんな話聞いたことねぇぞ？{br}なにげにイブ先生に失礼だしな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:0606",
+   "jp": "ＭＭＦＩＬＥ　Ｎｏ２{br}渡り廊下の謎。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:062F",
+   "jp": "渡り廊下にある{br}コンクリート詰めのスペース。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:0660",
+   "jp": "無数の人骨が{br}埋められているという話だが{br}真実はいかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:069D",
+   "jp": "ただの設計ミスだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:06B6",
+   "jp": "ＭＭＦＩＬＥ　Ｎｏ３{br}２２番目のくつ箱。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:06E3",
+   "jp": "夜な夜なすすり泣く声が{br}聞こえてくるという２２番目のくつ箱。{br}いじめを苦に自殺した女生徒の声か？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:0748",
+   "jp": "２２番目ってどこだよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:0763",
+   "jp": "ＭＭＦＩＬＥ　Ｎｏ４{br}人形の眼。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:0788",
+   "jp": "購買部に入荷された{br}エキゾチックな人形。{br}彼の眼がまばたきするという伝説だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:07D9",
+   "jp": "そういう仕掛けなんじゃねぇのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:07FE",
+   "jp": "ＭＭＦＩＬＥ　Ｎｏ５{br}職員室の怪奇。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:0827",
+   "jp": "黒板にこの世の文字とは{br}思えない奇妙な文字や絵が{br}書かれているらしい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:0872",
+   "jp": "未来からのお告げか、{br}それとも我々に対する警告なのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:08AD",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:08BC",
+   "jp": "ＭＭＦＩＬＥ　Ｎｏ６{br}屋上から漏れる笑い声。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:08ED",
+   "jp": "誰もいない屋上から{br}時折漏れる笑い声。{br}それは私たちをあざ笑うかのよう…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:093C",
+   "jp": "なんか被害妄想チックだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:095D",
+   "jp": "ＭＭＦＩＬＥ　Ｎｏ７{br}１３階段。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:0982",
+   "jp": "あるはずのない{br}１３段目が存在するという。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:09B1",
+   "jp": "その１３段を踏みしめた者は…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:09D4",
+   "jp": "どうせ数え間違いかなんかだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:0A04",
+   "jp": "ざっと読めたみたいね？{br}どう？　わくわくするでしょ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:0A3D",
+   "jp": "しねぇよ！　どれも思い込みとか{br}気のせいで済みそうな話だろ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:0A93",
+   "jp": "まっ、乗りかかった船だ。{br}一通りは調べてやるよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:0ACE",
+   "jp": "そうこなくっちゃ！{br}このノートはここに置いていくわ。{br}荷物は軽いほうがいいでしょ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_000:0B32",
+   "jp": "んじゃあ、まぁ、行くか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

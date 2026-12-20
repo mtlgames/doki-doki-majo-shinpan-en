@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter07/25/01_3_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/25/01_3_000:0038",
+   "jp": "ここは昇降口。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/25/01_3_000:004B",
+   "jp": "普段なら聞こえてくるざわめきは、{br}今、聞こえることはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/25/01_3_000:008E",
+   "jp": "……誰もいないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

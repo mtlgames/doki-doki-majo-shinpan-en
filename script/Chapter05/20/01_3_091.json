@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter05/20/01_3_091.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/20/01_3_091:0005",
+   "jp": "準備運動をしている逆パンダがいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/20/01_3_091:002C",
+   "jp": "これからプールに{br}飛び込むところなのだろうか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

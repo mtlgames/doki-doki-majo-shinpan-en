@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter03/06/01_2_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/06/01_2_003:000E",
+   "jp": "さすが職員室なだけにピッカピカだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_003:003B",
+   "jp": "スケートが出来そうなほど{br}キレイにされている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_003:006E",
+   "jp": "誰か滑ったりしないだろうか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_003:0095",
+   "jp": "（床に魔法陣を{br}　書いたようなあとが残っている…。{br}　マリアの仕業だろうか…？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_003:00EA",
+   "jp": "（マリアの仕業だったら{br}　あいつ、根性あるよなぁ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

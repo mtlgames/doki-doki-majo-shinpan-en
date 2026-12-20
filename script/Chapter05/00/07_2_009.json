@@ -1,0 +1,321 @@
+{
+ "source": "_Data/Script/Chapter05/00/07_2_009.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/07_2_009:0066",
+   "jp": "流し台はキレイにされている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_009:0087",
+   "jp": "が、所々溶けたような焦げたような{br}あとが見られる。一体何を流せば{br}こんな風に溶けるのだろうか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_009:00EE",
+   "jp": "室内に流し台が設置されているのは{br}理科室ぐらいなものだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_009:0133",
+   "jp": "な、流し台に切られた指が…！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_009:0156",
+   "jp": "と、思ったらよくできた{br}模造品のようだった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_009:018B",
+   "jp": "あの黒い生命体らしきものは{br}もう流し台にはいない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_009:01E9",
+   "jp": "西村さん…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_009:01FE",
+   "jp": "ん？　どうしたゆーま？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_009:021F",
+   "jp": "な、流し台に{br}黒くてクネクネ動いている{br}変なものがあるのですが…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_009:0283",
+   "jp": "はぁ！？{br}なんで流し台にそんなものが…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_009:02B8",
+   "jp": "はぁ！？{br}さっき流し台見たとき、{br}そんなものいなかったぞ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_009:02FD",
+   "jp": "って、うわっ！　ホントにいるよ！{br}気味わりぃな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_009:0341",
+   "jp": "何なんでしょうね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_009:0358",
+   "jp": "そりゃここの主の仕業に決まってる！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_009:037F",
+   "jp": "おいマリア！！{br}なんだよこの謎の物体Ｘは！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_009:03C7",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_009:03D6",
+   "jp": "マリア？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_009:03E9",
+   "jp": "あっ！！{br}アクジ！　ゆーまちん！{br}うしろにも！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_009:0435",
+   "jp": "なっ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_009:0442",
+   "jp": "いつの間に！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_009:045F",
+   "jp": "…って、いない？{br}マリア、後ろに何もないぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_009:049D",
+   "jp": "あ、ううん。{br}私の見間違いだったみたい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_009:04D0",
+   "jp": "ところで流し台がどうしたの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_009:04F1",
+   "jp": "いやだから変な生物が流し台に…、{br}ってあれ？　いなくなってる…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_009:054D",
+   "jp": "本当です…。{br}いったいどこへ行ったんでしょう？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_009:0597",
+   "jp": "二人してどうしたのよ？{br}そんな変な生き物が{br}こんなところにいるワケないじゃない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_009:05EC",
+   "jp": "いや、確かにいたはず…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_009:060F",
+   "jp": "まったく人騒がせね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_009:0636",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_009:0652",
+   "jp": "あの生物…何だったんでしょうね？{br}西村さんはどう思いますか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_009:0693",
+   "jp": "ゆーま、この件に関しては{br}あまり首を突っ込まない方が{br}たぶん身のためだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_009:06E6",
+   "jp": "{speed9}…………。{br}{speed3}安倍さんってすごい人なんですね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_009:073C",
+   "jp": "この件に関しては{br}触れない方が賢明みたいですね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_009:0773",
+   "jp": "そういうことだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_009:07A3",
+   "jp": "（今のちょっと危なかったわね…。{br}　これからはもっと気をつけないと…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  }
+ ]
+}

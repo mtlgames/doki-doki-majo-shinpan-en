@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter03/10/02_2_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/10/02_2_007:000E",
+   "jp": "小さなフックがついてる…。{br}何かをつるすのだろうか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/02_2_007:0047",
+   "jp": "（これが使用されているのは{br}　見たことがないな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/02_2_007:0082",
+   "jp": "手を伸ばせば{br}届きそうな気はするが届かない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/02_2_007:00B3",
+   "jp": "（気だけじゃどうにもなんねぇな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/02_2_007:00DE",
+   "jp": "蛍光灯が明るく照らしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/02_2_007:00FF",
+   "jp": "やっぱり人工でも明るいのはいいな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

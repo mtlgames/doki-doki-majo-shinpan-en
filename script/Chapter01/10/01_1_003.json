@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter01/10/01_1_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/10/01_1_003:000E",
+   "jp": "グラウンドに見知った顔は{br}いないようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/10/01_1_003:004C",
+   "jp": "シモベよ！{br}少しは運動をしたらどうですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/10/01_1_003:007B",
+   "jp": "フッ、ちょい悪に{br}運動は似合わないんだよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/10/01_1_003:00B8",
+   "jp": "運動をしている女子達がいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

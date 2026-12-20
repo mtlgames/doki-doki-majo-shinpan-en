@@ -1,0 +1,426 @@
+{
+ "source": "_Data/Script/Chapter05/10/02_1_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/10/02_1_000:0020",
+   "jp": "イブ先生、なんで保健室に呼ん{icon1}{icon0}{br}ってこれは何だ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:005F",
+   "jp": "ふふ、放送機材借りてきちゃったの。{br}放送室は狭いでしょ？{br}だから、お願いしてきたのよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:00BA",
+   "jp": "そ、そうか。{br}（だ、大丈夫なのか…？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:00EF",
+   "jp": "うふふっ…。{br}それとも、先生と狭い密室で{br}二人きりの方がよかったのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:0141",
+   "jp": "あ、ああ",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:014A",
+   "jp": "オレも狭いところは…",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:015F",
+   "jp": "先生と一緒ならどこでも",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:017A",
+   "jp": "あ、ああ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:01A0",
+   "jp": "狭い密室に二人きりですかー。{br}げひひひひひ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:01EA",
+   "jp": "ふふ、うれしいわね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:0207",
+   "jp": "オレも狭いところは…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:0222",
+   "jp": "ふふ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:0233",
+   "jp": "先生と一緒ならどこでもいいぜ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:0260",
+   "jp": "あら、うれしいわ。{br}先生も西村クンとだったら、{br}どこへでもいけちゃうわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:02AD",
+   "jp": "そんな、からかわないでください…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:02DA",
+   "jp": "ふふ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:02F1",
+   "jp": "それじゃ、始めるわね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:0326",
+   "jp": "そう、いいわっ…そこよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:034A",
+   "jp": "うふふっ…優しく入れて…ね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:0370",
+   "jp": "あんっ！　ダメよ…{br}そんなに激しくしちゃ…。{br}もっとゆっくり…ね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:03BC",
+   "jp": "いいわ…上手よ…？{br}そのままイッて…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:03EC",
+   "jp": "うふふっ、大丈夫よ。{br}そう、抜くときもゆっくりね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:0451",
+   "jp": "はい、成功よ西村クン。{br}やっぱり西村クンに頼んでよかったわ。{br}なんでもできちゃうのね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:04AC",
+   "jp": "イブ先生…なんか途中、声だけ{br}聞いてたらすっげぇ誤解されそうな{br}感じだったんですけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:0515",
+   "jp": "あら？{br}何をどう誤解するのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:053C",
+   "jp": "スイッチを優しく入れて、{br}お昼の曲をゆっくり{br}フェードインさせて…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:058B",
+   "jp": "なにもおかしなところはないわよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:05B0",
+   "jp": "…………。{br}（この人は絶対に狙ってやってるな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:05EB",
+   "jp": "でも、西村クンのおかげで{br}助かっちゃったわ。{br}なにか、お礼をしないと…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:0653",
+   "jp": "お礼ですと！？{br}それならば、その巨乳に{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:0687",
+   "jp": "礼はいらない",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:0694",
+   "jp": "それなら…",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:069F",
+   "jp": "ルルを怒る",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:06B2",
+   "jp": "礼なんていらないって。{br}オレ、お礼目的でやったんじゃないし。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:06F9",
+   "jp": "な、なんですと！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:072B",
+   "jp": "ふふ。わかったわ。{br}今日はありがとう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:075A",
+   "jp": "それなら…ぜひ、{br}是非その胸に顔をうずめたい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:07A8",
+   "jp": "あらあら…それはダメよ。{br}まだ早いわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:07D3",
+   "jp": "だ、だよな！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:07FB",
+   "jp": "ちっ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:080F",
+   "jp": "お前はいつもパツキンとか巨乳とか…{br}そんなんばっかりかよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:0865",
+   "jp": "に、西村クン…？{br}そんな…ひどいわ……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:0892",
+   "jp": "いや、せ、先生！{br}これはイブ先生にじゃなくて…その！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:08D1",
+   "jp": "先生の髪と胸…嫌い？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:08EA",
+   "jp": "そんなことないって！{br}イブ先生はキレイだし、素敵だし…{br}誰も嫌いになんかならねぇだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/02_1_000:094F",
+   "jp": "うふふっ…お世辞でも嬉しいわ。{br}ありがと、西村クン。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  }
+ ]
+}

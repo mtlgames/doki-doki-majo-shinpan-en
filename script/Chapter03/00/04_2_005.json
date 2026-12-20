@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter03/00/04_2_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/04_2_005:000E",
+   "jp": "しっかりとした石畳。{br}ここでコケたら痛そうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_005:0045",
+   "jp": "石畳がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_005:0056",
+   "jp": "こういうのって天然なのか？{br}それとも作ったものなのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_005:0091",
+   "jp": "だとしたら、いくらぐらいの{br}費用がかかってんだろうな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_005:00D0",
+   "jp": "こけたら痛そうな石畳がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_005:00F1",
+   "jp": "試しにルルでも転がしてみようかな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

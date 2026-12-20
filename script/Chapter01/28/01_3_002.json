@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter01/28/01_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/28/01_3_002:000F",
+   "jp": "視聴覚室ならではの机だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_002:0030",
+   "jp": "机には魔法陣が書かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_002:0051",
+   "jp": "これって、誰が消すんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_002:0072",
+   "jp": "机には落書きがされている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_002:00A2",
+   "jp": "～～～～♪",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_002:00B1",
+   "jp": "落書きなんかしてんじゃねぇ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

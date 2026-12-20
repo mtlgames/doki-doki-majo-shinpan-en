@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter07/00/08_0_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/00/08_0_002:003D",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/08_0_002:0051",
+   "jp": "偉大なる音楽家の肖像画は{br}智の迷宮の影響なのか、{br}文字で描かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/08_0_002:00A0",
+   "jp": "（こんなもの見て楽しいのか？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/08_0_002:00C7",
+   "jp": "音楽家に興味はない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/08_0_002:00E4",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

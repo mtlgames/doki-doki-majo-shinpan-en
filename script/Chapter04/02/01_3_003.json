@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter04/02/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/02/01_3_003:0034",
+   "jp": "見慣れた時計塔が見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/01_3_003:0059",
+   "jp": "ここからじゃあ時計の針は{br}見えそうにない。{br}結構りっぱな時計塔だったりする。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/01_3_003:00B0",
+   "jp": "ここからじゃあ時計の針は{br}はっきりは見えない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/01_3_003:00E9",
+   "jp": "メッセージ　Ａ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/01_3_003:0100",
+   "jp": "メッセージ　Ｂ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/01_3_003:012D",
+   "jp": "エラーなのですよー",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

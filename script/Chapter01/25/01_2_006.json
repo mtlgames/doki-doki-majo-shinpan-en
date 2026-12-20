@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter01/25/01_2_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/25/01_2_006:000F",
+   "jp": "時代の流れを感じさせる窓がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/25/01_2_006:0038",
+   "jp": "窓の外には大量のティーパックが{br}干してある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/25/01_2_006:0069",
+   "jp": "なんでティーパックなんか干してんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/25/01_2_006:0096",
+   "jp": "窓の外には線路がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/25/01_2_006:00B5",
+   "jp": "うわ…、テープで補修されてる…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/25/01_2_006:00DA",
+   "jp": "………まほは器用なんだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter01/00/05_3_009.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/05_3_009:000D",
+   "jp": "天井には、{br}特に変わったところはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_009:003C",
+   "jp": "天井に落書きはされていないようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

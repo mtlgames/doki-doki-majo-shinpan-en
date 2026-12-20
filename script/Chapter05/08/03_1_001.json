@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter05/08/03_1_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/08/03_1_001:000E",
+   "jp": "学園窓口だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/03_1_001:001F",
+   "jp": "中に入ったことはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/03_1_001:003E",
+   "jp": "なんだあれ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/03_1_001:004F",
+   "jp": "学園窓口のところに何か置いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/03_1_001:0076",
+   "jp": "『学園資料の配布を開始しました』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/03_1_001:009B",
+   "jp": "そんなことまでやり始めたのか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/03_1_001:00C4",
+   "jp": "なんだあれ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/03_1_001:00D5",
+   "jp": "学園窓口のところに何か置いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/03_1_001:00FC",
+   "jp": "『冷やし中華始めました』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/03_1_001:0119",
+   "jp": "誰のいたずらだ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

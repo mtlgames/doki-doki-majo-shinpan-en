@@ -1,0 +1,312 @@
+{
+ "source": "_Data/Script/Chapter05/00/03_1_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/03_1_001:0058",
+   "jp": "掲示板には今期のテストの{br}順位が書かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_001:008B",
+   "jp": "ふっ、ちょい悪には{br}まったく関係ない話さ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_001:00BE",
+   "jp": "昼休みの掲示板は{br}生徒たちの奇天烈掲示板と{br}変貌してしまう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_001:00FF",
+   "jp": "今日はいったいどんなものが{br}貼られているのだろうか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_001:0154",
+   "jp": "う～ん、やはり魔女情報は{br}のっていないみたいですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_001:018F",
+   "jp": "まぁ、そこらへんに載ってたら{br}お前の存在価値が９割５分ぐらい{br}なくなるだろうな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_001:01EA",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_001:01F9",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_001:021D",
+   "jp": "こ、これは！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_001:0230",
+   "jp": "どうしたルル？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_001:0249",
+   "jp": "いつぞやの開運秘石！{br}シモベよ！{br}今すぐ手に入れてくるのですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_001:0290",
+   "jp": "それ応募品じゃねぇか。{br}とっくに期限切れてるぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_001:02DA",
+   "jp": "うぅ…、ルル様の秘石…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_001:02F7",
+   "jp": "（そんなに欲しかったのか？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_001:0348",
+   "jp": "あっ！{br}アクジさん、見てください！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_001:036F",
+   "jp": "どうした？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_001:0384",
+   "jp": "今日サバ缶が半額なんです！{br}買いだめしておくチャンスですね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_001:03C5",
+   "jp": "おう！{br}でもまぁ、ほどほどでいいからな？{br}そんなにサバ缶あってもキツイし…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_001:042B",
+   "jp": "ティッシュが１箱２０円！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_001:0450",
+   "jp": "すごいです！{br}これも買いだめするチャンスです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_001:0498",
+   "jp": "今日からサバ缶料理のお祭りですね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_001:04E5",
+   "jp": "あぁ！！{br}こんなトコにまた貼ってある！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_001:0512",
+   "jp": "なんだよいきなり…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_001:0531",
+   "jp": "アンチのやつらよ！{br}あいつらまだ{br}こりてなかったみたいね！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_001:0572",
+   "jp": "まだいたのかアンチオカルト研究会…。{br}あれでまだやるってなかなか{br}根性のあるヤツらだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_001:05D5",
+   "jp": "アクジが最後の方で{br}情けをかけたからあいつら{br}またこんなこと仕掛けだしたのよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_001:062C",
+   "jp": "いや、あそこで間に入って{br}いかなかったら間違いなく{br}向こうに死人が出ていた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_001:0683",
+   "jp": "なら今度こそあいつらに{br}とどめをさしてあげましょう！{br}行くわよアクジ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_001:06D0",
+   "jp": "だからシャレにならないから{br}全面抗争はやめてくれ！！{br}てかオレを巻き込まないでくれ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_001:073C",
+   "jp": "今度こそ、あの醜悪な思想と共に{br}跡形もなく消し去ってあげるわ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_001:0781",
+   "jp": "頼むから、平和的{br}話し合いで解決してくれよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_001:07CE",
+   "jp": "ふむ、今週の{color2}ベア＆キャットニュース{color1}は{br}まだ更新されていないのか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_001:082A",
+   "jp": "（なっ！？　今日発行するはずの{br}　{color2}ワンダフルパラダイス{color1}が{br}　誰かに持ち去られている…！）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_001:0891",
+   "jp": "（くっ！　どこの誰だか知らないが、{br}　あたしの楽しみを奪った罪、{br}　償ってもらうぞ！）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "source": "_Data/Script/Chapter05/00/06_1_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/06_1_003:0034",
+   "jp": "こっちのテーブルには{br}カレーが置いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_003:0063",
+   "jp": "匂いでカレーだと言うことは{br}分かるんだけれど……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_003:009A",
+   "jp": "しかし、この真っ赤に近い色の{br}物体を本当にカレーと呼んでいい{br}ものだろうか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_003:00EF",
+   "jp": "見ている内に何だか好奇心と言うか{br}探究心と言うか、この物体が本当に{br}カレーなのか確かめたくなってきた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_003:015A",
+   "jp": "幸い、まだ手を{br}付けていないみたいだけれど……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_003:0191",
+   "jp": "食べてみる",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter05/00/06_1_003:019C",
+   "jp": "やめておく",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter05/00/06_1_003:01AB",
+   "jp": "まぁ、死ぬことはないだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_003:01CC",
+   "jp": "パクッ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_003:01D9",
+   "jp": "……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_003:01E4",
+   "jp": "………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_003:01F1",
+   "jp": "…………！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_003:0204",
+   "jp": "～～～～～っ！！！！！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_003:0221",
+   "jp": "（尋常じゃない！{br}　なんだこの辛さは！{br}　人の食えるレベルじゃないぞ！！）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_003:0281",
+   "jp": "おや？{br}シモベよ、急に足をバタバタ{br}させてどうしたのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_003:02C2",
+   "jp": "もしや、それは{br}タップダンスの練習ですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_003:02F1",
+   "jp": "（違う！{br}　辛すぎて苦しいんだよ！！{br}　いいから水くれ！！）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_003:0332",
+   "jp": "と、口を指でさしたあとに{br}コップを突き出す。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_003:0369",
+   "jp": "ま、待つですよ！{br}そんな小さな器にリバース{br}しては溢れてしまうですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_003:03B4",
+   "jp": "（誰が戻すかアホォー！！）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_003:03DD",
+   "jp": "（とにかく水！　水をくれ！！）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_003:0419",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_003:0435",
+   "jp": "願いは叶えてやった。{br}では、さらばだ、です。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_003:0474",
+   "jp": "待てコラ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_003:0490",
+   "jp": "何用ですかー？{br}願いは１年に１回って{br}決まっているのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_003:04D3",
+   "jp": "そうじゃねぇよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_003:04E8",
+   "jp": "確かにオレは水が欲しい{br}と思ってたけれど、お前{br}理解してなかっただろ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_003:053B",
+   "jp": "ふふふふ…、愚民ごときの{br}心を読むなど、この大天使{br}ルル様には朝飯前なのですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_003:0590",
+   "jp": "ウソつけ！{br}ってか何でバケツ１杯分の{br}水なんだよ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_003:05CF",
+   "jp": "そこはセルフサービス{br}なのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_003:05F8",
+   "jp": "（絶対、嫌がらせだ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_003:0621",
+   "jp": "やめておくか。{br}なんか命に関わりそうだからな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_003:0658",
+   "jp": "（尋常じゃない辛さだったな。{br}　とても二口目はいけない……）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_003:069D",
+   "jp": "カレーはもういい……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

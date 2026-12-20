@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter03/00/03_1_020.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/03_1_020:0016",
+   "jp": "結局、あの声は誰だったんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_020:0047",
+   "jp": "あやめさん以外に人が{br}いなかったわけですから、",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_020:007A",
+   "jp": "やっぱり{br}あの声はあやめさんでは{br}ないでしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_020:00B1",
+   "jp": "あやめの声にしちゃずいぶん{br}違って聞こえたけれどな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_020:0101",
+   "jp": "まぁ、ここで話し合っても{br}しょうがないのでサクサク{br}調査を再開するですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_020:0152",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_020:0161",
+   "jp": "おや？{br}どうしたのですかアクジよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_020:0188",
+   "jp": "（ものすごく久々に{br}　こいつの口からまともな{br}　意見を聞いたような気がする…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_020:01DF",
+   "jp": "サクサク調査を再開するですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_020:0204",
+   "jp": "（やる気が出ていて{br}　いいことなのに…、{br}　なんだ、この違和感は…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/Chapter04/23/01_2_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/23/01_2_005:0025",
+   "jp": "なんだか目がチカチカする。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_005:0044",
+   "jp": "（おかしいな…{br}　職員室の外では{br}　なんともなかったんだけれどな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_005:008D",
+   "jp": "（……ん？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_005:009E",
+   "jp": "先生の机の上にある、{br}ウサギの形をしたデジタル時計。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_005:00D7",
+   "jp": "その時計についているランプが{br}点滅している。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_005:0108",
+   "jp": "（アラーム？{br}　音は鳴っていないけれど…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_005:013B",
+   "jp": "せっかくだから止めてこう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_005:015A",
+   "jp": "（１秒間に１６回ぐらい{br}　点滅してたからな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_005:018D",
+   "jp": "（…ん？{br}　点滅が止まった）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_005:01AE",
+   "jp": "手にしたとたん点滅が止まった。{br}とりあえず机の上にもどしてみる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_005:01F3",
+   "jp": "（……点滅しだした。{br}　なんなんだコレ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_005:0226",
+   "jp": "ウサギ型のデジタル時計が、{br}寂しそうに点滅している。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_005:0263",
+   "jp": "どうすりゃいいんだ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

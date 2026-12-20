@@ -1,0 +1,258 @@
+{
+ "source": "_Data/Script/Chapter08/00/00_0_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter08/00/00_0_002:0005",
+   "jp": "徒競走にでも出るかな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_002:003F",
+   "jp": "シモベよ！　豪快に転ぶのですっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_002:0068",
+   "jp": "おい！{br}普通の応援をしろ！　普通の！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_002:009B",
+   "jp": "アクジ！{br}ルル様のシモベなら１位を{br}取って当然ですよねー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_002:00DA",
+   "jp": "そこ！{br}変なプレッシャーを与えるな！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_002:0109",
+   "jp": "じゃあ{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_002:0118",
+   "jp": "そこで見てろよ。{br}ちょい悪の凄さってヤツを見せてやる！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_002:0159",
+   "jp": "ほう…。{br}それじゃあ、楽しみにみてるですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_002:0198",
+   "jp": "はぁ…はぁ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_002:01B8",
+   "jp": "し、シモベのヤツ…。{br}意外と速いのです…。{br}結構カッコ{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_002:01FB",
+   "jp": "ルル！！{br}どうだ！　１位だぜ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_002:022A",
+   "jp": "ふ…ふん！{br}はぁはぁして{br}気持ち悪かったのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_002:0263",
+   "jp": "走ったあとならそうなるだろっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_002:0286",
+   "jp": "ま、ちょい悪のオレなら{br}１位くらい余裕だったぜ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_002:02C1",
+   "jp": "なにを言いますか！{br}ルル様のシモベなら当然なのですっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_002:02FC",
+   "jp": "そういうお前は走れんのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_002:0321",
+   "jp": "なっ！？{br}あたりまえなのですっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_002:0346",
+   "jp": "お前いつも空飛んでるだろ？{br}たまには歩くところも見せろよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_002:038B",
+   "jp": "天使のルル様は{br}こんな汚い地に足はつけないのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_002:03C4",
+   "jp": "本当は走れないんだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_002:03E5",
+   "jp": "走れるのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_002:03F8",
+   "jp": "じゃあ、オレとあそこまで競争だ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_002:0423",
+   "jp": "望むところなのですっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_002:043E",
+   "jp": "じゃあ、位置に着いて…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_002:0469",
+   "jp": "よーい{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_002:048D",
+   "jp": "先にいくのですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_002:04A6",
+   "jp": "あ！　ルル、汚ねぇぞ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_002:04C3",
+   "jp": "ふふん、ルル様が勝つのですー！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

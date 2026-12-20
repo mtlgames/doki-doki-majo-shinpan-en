@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter05/26/01_2_009.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/26/01_2_009:000E",
+   "jp": "花屋か…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/26/01_2_009:001D",
+   "jp": "オレには永遠に{br}縁のなさそうな場所だな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/26/01_2_009:004E",
+   "jp": "店の中には予想以上に{br}花だらけだった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/26/01_2_009:007D",
+   "jp": "店員が花の手入れをしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/26/01_2_009:009E",
+   "jp": "これ全部一人でやるって言ったら{br}大変だろうな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

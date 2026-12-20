@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter04/05/01_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/05/01_2_000:0014",
+   "jp": "そういえば司書さんって{br}どんな仕事してるんだ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/01_2_000:0049",
+   "jp": "イメージだとヒマそうなんだけれど…{br}ちょっと見てみるか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/01_2_000:0093",
+   "jp": "はい、どうぞ。{br}返却期限は守ってくださいね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/01_2_000:00C4",
+   "jp": "ふむふむ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/01_2_000:00D5",
+   "jp": "あら？　なにしてるの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/01_2_000:00F4",
+   "jp": "ああ、司書って{br}どんな仕事なのかと思ってな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/01_2_000:012B",
+   "jp": "くすっ。{br}興味あるの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/01_2_000:0146",
+   "jp": "まぁ、気になっただけだ。{br}邪魔なら行くぜ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/01_2_000:017B",
+   "jp": "そうね。{br}今は忙しいから{br}気になるならまた来なさい？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/01_2_000:01B4",
+   "jp": "わかった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

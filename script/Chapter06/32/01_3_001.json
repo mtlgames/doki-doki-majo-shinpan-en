@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter06/32/01_3_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/32/01_3_001:0016",
+   "jp": "スライド式の小窓だ。{br}やはりこの倉庫にはこの窓だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_001:0058",
+   "jp": "スライド式の小窓だ。{br}スライディングのみで破壊可能。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_001:0091",
+   "jp": "（よし。{br}　…何を決心したんだオレは）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_001:00C0",
+   "jp": "窓の外にいる犬が、{br}オレをじっと見つめている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_001:00F3",
+   "jp": "（まだ何も悪さしてないぞ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_001:0118",
+   "jp": "足元にはスライド式の小窓がある。{br}倉庫内が水没しそうになった時は、{br}ここから水を抜くことが出来る。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_001:017F",
+   "jp": "（ってどんな状態だよソレは…。{br}　例えそんなことになってもドアを{br}　開ければ解決しそうだけれど）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_001:01E4",
+   "jp": "足元にはスライド式の小窓がある。{br}脱水用だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_001:0215",
+   "jp": "（…なんだか納得してしまった）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

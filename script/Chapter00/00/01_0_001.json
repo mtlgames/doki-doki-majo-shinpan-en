@@ -1,0 +1,159 @@
+{
+ "source": "_Data/Script/Chapter00/00/01_0_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/00/01_0_001:0034",
+   "jp": "机の上に{br}あやしげな水晶玉が置いてある…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_001:0063",
+   "jp": "…っていうか、{br}なんでこんなところに置いてあるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_001:00AD",
+   "jp": "さわらないで！！！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_001:00D7",
+   "jp": "うあっ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_001:00F3",
+   "jp": "あれ？　西村じゃない。{br}なんか用なの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_001:011E",
+   "jp": "…人を突き飛ばしておいて{br}なんか用はないだろマリア…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_001:0163",
+   "jp": "あんたが勝手に{br}私の水晶玉を触ろうとするからよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_001:0198",
+   "jp": "なんだ、やっぱりお前のかよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_001:01BB",
+   "jp": "こんなくだらねーものを持ってるのは{br}オカルト委員長の{br}お前くらいしかいないもんな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_001:0218",
+   "jp": "ふん、くだらないとはおあいにくさま！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_001:024B",
+   "jp": "この学園に来てから、長年この水晶玉を{br}眺めてるけど、こんな反応は初めて！{br}２０００トルカを超えたのよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_001:02B6",
+   "jp": "（『{color2}長年{color1}』って…{br}　入学して、たかが数年じゃねえか…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_001:0325",
+   "jp": "水晶玉ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_001:0345",
+   "jp": "スイショウ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_001:0358",
+   "jp": "スイショウ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_001:036B",
+   "jp": "スイショウ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_001:037E",
+   "jp": "その水晶玉いいでしょ？{br}見てもいいけどあげないわよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  }
+ ]
+}

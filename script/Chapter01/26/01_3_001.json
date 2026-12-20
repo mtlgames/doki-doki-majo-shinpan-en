@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter01/26/01_3_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/26/01_3_001:000E",
+   "jp": "学園窓口だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/26/01_3_001:001F",
+   "jp": "中に入ったことはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/26/01_3_001:003E",
+   "jp": "窓口の中に誰かがいたところって{br}見たことないけど、{br}本当に使われてるのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/26/01_3_001:0091",
+   "jp": "中には、なにか保管されているものが{br}あるのだろうか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

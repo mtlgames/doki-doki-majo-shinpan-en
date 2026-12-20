@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter07/20/01_3_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/20/01_3_007:0039",
+   "jp": "机ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/20/01_3_007:004E",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/20/01_3_007:0062",
+   "jp": "机から取り出した教科書は{br}文字化けして{br}異国の文字のようになっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/20/01_3_007:00AD",
+   "jp": "もっとも、異常がなくても{br}オレは理解できないけれどな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/20/01_3_007:00EC",
+   "jp": "机から取り出したノートは{br}文字化けして{br}異国の文字のようになっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/20/01_3_007:0137",
+   "jp": "これじゃ宿題が写せないじゃないか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/20/01_3_007:0162",
+   "jp": "机と椅子は逆になっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/20/01_3_007:0181",
+   "jp": "机の上に座って、{br}椅子にノートなんかを…{br}使いづらいことこの上ないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/20/01_3_007:01CC",
+   "jp": "…てか、オレが使い方を{br}逆にしてるだけじゃねぇのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/20/01_3_007:0209",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

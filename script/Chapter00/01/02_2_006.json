@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter00/01/02_2_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/01/02_2_006:0034",
+   "jp": "消したすぐ後なのか、{br}黒板には何も書かれていない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/02_2_006:006F",
+   "jp": "なにやらルルがラクガキをしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/02_2_006:00A3",
+   "jp": "ふっふっふっ、{br}人間よ！　大天使ルル様の芸術を{br}後世にのこすがいい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/02_2_006:00F6",
+   "jp": "…明日には消されてるな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/02_2_006:0117",
+   "jp": "大天使ルル様の{br}{color2}ケッサク{color1}が描かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/02_2_006:014C",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/02_2_006:015F",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/02_2_006:0175",
+   "jp": "何もありませんよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

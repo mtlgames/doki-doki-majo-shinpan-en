@@ -1,0 +1,150 @@
+{
+ "source": "_Data/Script/Chapter03/01/02_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/01/02_2_000:0014",
+   "jp": "ふふふふ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_000:0032",
+   "jp": "…気持ち悪いのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_000:0051",
+   "jp": "なんだ？{br}体調でも悪いのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_000:0078",
+   "jp": "違いますよー。{br}何を聞いてたんですか？　耳が{br}腐ってるんじゃないですかねぇ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_000:00C9",
+   "jp": "ぐ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_000:00DA",
+   "jp": "シモベアクジが気持ち悪いのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_000:0101",
+   "jp": "しかし…来たのはいいけれど…{br}誰もいないな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_000:013A",
+   "jp": "待つのですっ！{br}アクジに恋文を出した犯人を{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_000:016D",
+   "jp": "なんで犯人なんだ！？{br}ついでに恋文じゃねぇっての！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_000:01AE",
+   "jp": "いひひひひ、あれは挑戦状に{br}見せかけた恋文ですぞぉ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_000:01EB",
+   "jp": "お前もしつこいな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_000:0204",
+   "jp": "仕方ねぇ…。{br}待ってやるか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_000:0239",
+   "jp": "　　　　　　～１時間後～",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_000:026C",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_000:0288",
+   "jp": "誰もきませんね{icon2}？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_000:029F",
+   "jp": "…くそ！　いたずらかよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

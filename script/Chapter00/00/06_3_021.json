@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter00/00/06_3_021.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/00/06_3_021:0005",
+   "jp": "逆パンダが{br}屋根の上でたそがれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/06_3_021:0030",
+   "jp": "嫌なことでもあったのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

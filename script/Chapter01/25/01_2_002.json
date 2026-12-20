@@ -1,0 +1,69 @@
+{
+ "source": "_Data/Script/Chapter01/25/01_2_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/25/01_2_002:000E",
+   "jp": "少し変色しているところがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/25/01_2_002:0035",
+   "jp": "壁には所々ひびが入っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/25/01_2_002:0056",
+   "jp": "シロアリとかいないよな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/25/01_2_002:0079",
+   "jp": "壁にはシミがかなりある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/25/01_2_002:009A",
+   "jp": "この家…、{br}強い地震がきたら{br}崩れちまうんじゃないのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/25/01_2_002:00E8",
+   "jp": "し、シモベよ…。{br}さすがに壁にひびが入っているのは{br}危険ではないですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/25/01_2_002:0135",
+   "jp": "まぁ…、危険だろうな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

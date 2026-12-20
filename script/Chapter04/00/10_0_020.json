@@ -1,0 +1,384 @@
+{
+ "source": "_Data/Script/Chapter04/00/10_0_020.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/10_0_020:0025",
+   "jp": "アクジよ。{br}ルル様にも労いの言葉を{br}かけるのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:005C",
+   "jp": "はいはい頑張ってください。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:0081",
+   "jp": "なんですか！{br}その投げやりな言葉は！？{br}全然心がこもっていないのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:00CE",
+   "jp": "テーブルの上に枝豆とビール。{br}見ていたテレビはつけっぱなし。{br}ソファーの上でグーグー、と。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:012D",
+   "jp": "お前のあの姿のどこに{br}労いの言葉をかければいいか{br}オレには分かんねぇよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:0180",
+   "jp": "ふん、仕事も順調にいかず{br}上司から色々と言われてルル様は{br}日々精神が疲れているのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:01E1",
+   "jp": "イブローニュを飲まずして{br}やってられますかぁー！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:0218",
+   "jp": "どこの酔っ払いオヤジだよ、お前…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:024C",
+   "jp": "それにルル様は毎日ちゃんと{br}仕事しているですよー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:0283",
+   "jp": "仕事って…、何してんだよ？{br}魔女探しじゃないよな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:02C0",
+   "jp": "ふっ、今となってはそれは{br}副業にすぎないのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:02F9",
+   "jp": "勝手に変えんなよ…。{br}で、その本職って何だ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:032A",
+   "jp": "それは{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:0339",
+   "jp": "それは？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:034C",
+   "jp": "まほさんの成長を{br}暖かく見守ることですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:037D",
+   "jp": "…具体的な仕事内容は？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:039E",
+   "jp": "まほさんの体が一日にどれくらい{br}成長しているか調査しますです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:03E7",
+   "jp": "主な活動場所としては{br}アクジの家のお風呂と女子更衣室に{br}なるのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:044C",
+   "jp": "ムギュッ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:0473",
+   "jp": "な、何するですかー！？{br}手を放すですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:04A0",
+   "jp": "えー、それでは被告人天使ルルの{br}罪状に対して判決を取りたいと{br}思います。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:04ED",
+   "jp": "罪状は多件に及ぶ、のぞき見、盗撮。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:0514",
+   "jp": "それでは陪審員の皆様、{br}お答えください。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:0558",
+   "jp": "有罪。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:057A",
+   "jp": "……有罪。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:05A0",
+   "jp": "ぬわぁー！！{br}２決で有罪確定ですか！？{br}ルル様は認めないのですよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:05ED",
+   "jp": "それでは判決を言い渡す。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:0618",
+   "jp": "被告人{color2}天使ルル{color1}は、赤井まほ氏の{br}入浴現場、並びにプライベートな{br}部分を盗み見た罪により{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:067D",
+   "jp": "５年間のフェーブ豆、{br}イブローニュの飲食禁止の刑に処する！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:06C2",
+   "jp": "なッ…！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:06DB",
+   "jp": "なんですとぁーー！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:06FE",
+   "jp": "そんな刑を渡されたら{br}ルル様は２日と持たないのですよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:073B",
+   "jp": "お前のエネルギーは豆と酒かよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:0760",
+   "jp": "とりあえず反省しろ。{br}それでいいよな、まほ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:07A8",
+   "jp": "そうですね…。{br}ルルさん、今回ばかりは{br}あきらめて下さい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:07FE",
+   "jp": "うぅ、ルル様の周りは{br}鬼畜生の集まりなのです…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:0833",
+   "jp": "自業自得だろうが。{br}お前は犯罪に手を染めすぎなんだから{br}これを機に更正しろ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:088A",
+   "jp": "今は天狗になっていれば良いです！{br}いつか必ずリベンジを果たして{br}やるのですよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:08E9",
+   "jp": "あ、おいどこ行くんだよ！？{br}…って行っちまったし。{br}反省してるのか、あいつは？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:0949",
+   "jp": "あの…、アクジさん。{br}本当に５年間も禁止なんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:0982",
+   "jp": "いや、そんなに我慢できるやつじゃ{br}ないだろうし、それにこっちも疲れる。{br}まぁ禁止しても１週間くらいだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_020:09F5",
+   "jp": "優しいですね、アクジさん。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "source": "_Data/Script/Chapter01/00/01_0_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/01_0_003:0034",
+   "jp": "（ボールペンってこれだよな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/01_0_003:0057",
+   "jp": "（早く知らせて終わらせるか？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/01_0_003:007E",
+   "jp": "先生の胸になにかあるの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/01_0_003:00A2",
+   "jp": "（イブ先生、わざと言ってるよな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/01_0_003:00CD",
+   "jp": "先生に…お・し・え・て・ね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/01_0_003:00F9",
+   "jp": "西村クン、{br}先生のは…どこにあるの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/01_0_003:0129",
+   "jp": "（そろそろ教えてあげようか？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

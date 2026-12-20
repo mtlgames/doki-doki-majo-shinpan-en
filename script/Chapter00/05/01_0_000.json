@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter00/05/01_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/05/01_0_000:001B",
+   "jp": "……いないみたいだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/05/01_0_000:0047",
+   "jp": "おや？　朝っぱらから{br}下級生の教室に乗り込んで{br}どうしたんですか、シモベよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/05/01_0_000:0098",
+   "jp": "ああ、赤井まほがいればちょっと話でも{br}してみようかと思ったんだけれど、{br}さすがに朝早すぎたかな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/05/01_0_000:0103",
+   "jp": "ふむふむー。{br}まぁせっかく足を運んだことですし、{br}調べていくとするですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/05/01_0_000:0158",
+   "jp": "ほれ、シモベよ。{br}さっさとするがいいです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/05/01_0_000:0187",
+   "jp": "ったく…わかったよ。{br}（相変わらずえらそうだなぁ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

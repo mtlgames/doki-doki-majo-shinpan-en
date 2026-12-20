@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter03/10/02_2_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/10/02_2_004:000E",
+   "jp": "珍しく人がいない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/02_2_004:0025",
+   "jp": "（普段なら{br}　誰かしらいるのに珍しいな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/02_2_004:0056",
+   "jp": "特に人影は見当たらない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/02_2_004:0073",
+   "jp": "（静かだな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/02_2_004:008A",
+   "jp": "１階の廊下。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/02_2_004:009B",
+   "jp": "特に誰もいない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter05/00/08_2_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/08_2_003:0016",
+   "jp": "壁に貼られた紙には{br}この店の宣伝のようなものが{br}書かれていた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_003:0059",
+   "jp": "『マッサージサービス！{br}　開始するかも！？』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_003:008A",
+   "jp": "かも、なんだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_003:00A1",
+   "jp": "宣伝広告紙が貼られている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

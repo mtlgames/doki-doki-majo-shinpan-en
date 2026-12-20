@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter04/00/08_1_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/08_1_004:0034",
+   "jp": "渡り廊下だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/08_1_004:004D",
+   "jp": "渡り廊下は声の通りがいいので{br}演劇部が発声練習に{br}使用していたりする。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/08_1_004:0098",
+   "jp": "チア部も負けじと{br}大きな声で応援していたりする。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/08_1_004:00D3",
+   "jp": "声のよく通る渡り廊下だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/08_1_004:00F6",
+   "jp": "大声で叫んだら変人扱いされそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "source": "_Data/Script/Chapter06/32/01_3_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/32/01_3_000:004D",
+   "jp": "ここは体育倉庫ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_000:0085",
+   "jp": "おや？　こんなところで{br}何をするつもりなんでしょうかねー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_000:00DF",
+   "jp": "少しほこりっぽいですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_000:0119",
+   "jp": "ここに来たということは{br}記憶を取り戻したのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_000:0150",
+   "jp": "いや…、そういうことじゃ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_000:0177",
+   "jp": "しかし、ここに惹かれるものが{br}あったということですね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_000:021D",
+   "jp": "…で、どこへ行けばいいんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_000:024B",
+   "jp": "まあ、この時間に{br}いる場所がわかっているのは…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_000:0286",
+   "jp": "よし、次は{color2}巫女魔女{color1}でも{br}攻めてみましょうかねぇ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_000:02BF",
+   "jp": "巫女ってことはあやめか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_000:02E2",
+   "jp": "さあさあ、{br}思い出すまでは帰りませんよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_000:033E",
+   "jp": "ゆーまとの思い出の場所…か。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_000:036C",
+   "jp": "根性で思い出すのですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_000:038B",
+   "jp": "根性ってお前……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_000:03A8",
+   "jp": "さあさあ、{br}思い出すまでは帰れませんよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,249 @@
+{
+ "source": "_Data/Script/Chapter01/01/02_3_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/01/02_3_000:0036",
+   "jp": "いらっしゃい、いらっしゃい。{br}鉛筆、消しゴム、筆記用具以外なら{br}なんでも取り揃えてるアルよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_000:00AA",
+   "jp": "おおっ、この店は！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_000:00C1",
+   "jp": "ああ、この購買部。{br}まだ潰れてなかったんだな…。{br}まさか、儲かってるのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_000:011A",
+   "jp": "シモベよ、肉まんを{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_000:0135",
+   "jp": "だから、それは売ってねぇんだよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_000:0160",
+   "jp": "では、あんまんで我慢するですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_000:0185",
+   "jp": "どっちも、ねぇんだよっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_000:01B2",
+   "jp": "あ、お兄さん。また来たネ？{br}今日もナニか買ってくヨロシ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_000:01EF",
+   "jp": "お札なら、もういらねぇよ。{br}オカルトは趣味じゃないんだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_000:0232",
+   "jp": "まぁまぁ、筆記用具以外なら{br}色々揃えてるアルよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_000:026B",
+   "jp": "相変わらずワケの分からないもの{br}ばかり置いてあるな…ん？{br}何か落ちてるぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_000:02C0",
+   "jp": "お兄さん、どしたネ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_000:02D9",
+   "jp": "生徒手帳か。誰かの落し物だな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_000:0304",
+   "jp": "一冊１５００円アルよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_000:0323",
+   "jp": "これは売りもんじゃねぇだろうが！{br}しかも高いんだよっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_000:0364",
+   "jp": "短気は損気、{br}そんなに怒っては駄目アルよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_000:0393",
+   "jp": "それじゃ今日はお兄さんだけに{br}特別な物、お売りするネ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_000:03CE",
+   "jp": "特別だ？　なんなんだよ？？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_000:03F3",
+   "jp": "一家に一冊、{br}{color2}月刊ヌゥー増刊・魔法陣特集号{color1}アル！{br}どうネ？　安くしとくヨ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_000:044A",
+   "jp": "この表紙の写真{br}どこかで見たような気がするな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_000:0485",
+   "jp": "お？　興味津々みたいアルネ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_000:04AA",
+   "jp": "いらねーよ。{br}そういう趣味はないって言ってるだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_000:04E7",
+   "jp": "あいやー、おかしいネ？{br}喜んで買っていった娘もいるアルが…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_000:052C",
+   "jp": "こんなもん買ったヤツがいるのかよ？{br}…それで買ったのはどんな奴なんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_000:057D",
+   "jp": "まず、アナタ買う。ワタシ話す。{br}そこからネ♪",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_000:05CE",
+   "jp": "{color2}月刊ヌゥー増刊・魔法陣特集号{color1}を{br}手に入れた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_000:0623",
+   "jp": "本を買ったのは、またメガネの女子か。{br}しかし…こんなくそぶ厚い本、{br}一体どうしろっていうんだよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

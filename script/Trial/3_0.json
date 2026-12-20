@@ -1,0 +1,1536 @@
+{
+ "source": "_Data/Script/Trial/3_0.dat",
+ "kind": "trial",
+ "entries": [
+  {
+   "id": "Trial/3_0:0:0011",
+   "jp": "ん？　どうかしたのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:0:002E",
+   "jp": "キミは何をしてるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:1:0012",
+   "jp": "それでわかるのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:1:002B",
+   "jp": "印などないだろう？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:1:0044",
+   "jp": "まだ証拠は見つからないのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:2:000F",
+   "jp": "まだ調べるのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:2:0026",
+   "jp": "やめてくれないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:2:003F",
+   "jp": "何をしてるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:3:000F",
+   "jp": "は、早く終わらせてくれないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:3:0034",
+   "jp": "ま、まだ終わらないのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:3:0053",
+   "jp": "あたしは・・・別に・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:4:000F",
+   "jp": "んっ・・頼むからやめてくれ・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:4:0038",
+   "jp": "そこは・・・{br}やめてくれないか・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:4:0065",
+   "jp": "あっ・・あたしは{br}魔女なんかじゃ・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:5:0011",
+   "jp": "どうした？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:5:0022",
+   "jp": "何かわかったのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:6:000F",
+   "jp": "もう気が済んだか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:6:0028",
+   "jp": "キミは印を探す気があるのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:6:004B",
+   "jp": "いい加減にしてくれ・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:7:0012",
+   "jp": "・・・くっ・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:7:002B",
+   "jp": "やめないか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:7:003E",
+   "jp": "・・・もういいだろう？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:8:000F",
+   "jp": "キミは最低だ・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:8:002A",
+   "jp": "キミは卑怯なヤツだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:8:0047",
+   "jp": "くっ・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:9:000F",
+   "jp": "キミを見損なったぞ・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:9:002E",
+   "jp": "不快だ！　やめてくれ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:9:004B",
+   "jp": "そうか・・・キミには{br}こういう趣味があったのか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:10:000F",
+   "jp": "あまり触るんじゃない！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:10:002C",
+   "jp": "なにをする！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:10:0041",
+   "jp": "な、なれなれしいぞ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:11:0012",
+   "jp": "き、キミはなにをしてるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:11:0035",
+   "jp": "触るのをやめてくれ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:11:0050",
+   "jp": "何も隠してなんかいない！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:12:0012",
+   "jp": "た、頼むから・・{br}もう触らないでくれ・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:12:0045",
+   "jp": "これ以上はお願いだからやめてくれ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:12:006E",
+   "jp": "そっ、そこはダメだ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:13:000F",
+   "jp": "何もないと言っているのに・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:13:0036",
+   "jp": "あたしは魔女ではないと{br}言っているのに・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:13:006B",
+   "jp": "まだ終わらないのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:14:000F",
+   "jp": "どこを触っている！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:14:002A",
+   "jp": "不快だからやめてくれ・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:14:004D",
+   "jp": "気にするな。{br}ただ呆れているだけだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:15:0012",
+   "jp": "やめろ！！{br}それ以上触るんじゃない！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:15:003F",
+   "jp": "やめないのなら・・・{br}実力行使するまでだぞ・・？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:15:0076",
+   "jp": "呆れてものも言えないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:16:000F",
+   "jp": "くすぐったいのは苦手なんだ・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:16:0038",
+   "jp": "証拠なんて何もないじゃないか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:16:005D",
+   "jp": "くすぐったいのだが・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:17:000F",
+   "jp": "な、なでるな！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:17:0026",
+   "jp": "な、なにをする！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:17:003D",
+   "jp": "どこを触っている！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:18:000F",
+   "jp": "もっ！　もういいだろう？{br}そこはやめてくれないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:18:0048",
+   "jp": "あっ・・・そこはダメ・・だ・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:18:006F",
+   "jp": "あ、あまり・・・その・・・{br}そこはやめてくれないか・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:19:000F",
+   "jp": "いつまでやっている気だ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:19:002E",
+   "jp": "なんというか・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:19:0049",
+   "jp": "もういいだろう？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:20:000F",
+   "jp": "やめてくれ！{br}手付きがいやらしい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:20:0038",
+   "jp": "まだやる気なのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:20:0051",
+   "jp": "それ以上触れると怒るぞ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:21:000F",
+   "jp": "こんなことをして{br}よく飽きないな・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:21:003E",
+   "jp": "キミを見ていると{br}かわいそうな気分になる・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:21:0075",
+   "jp": "もういい加減{br}飽きたのではないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:22:000F",
+   "jp": "よく見ろ！{br}あたしは魔女ではない！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:22:0038",
+   "jp": "あたしは魔女なんかじゃないんだ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:22:005F",
+   "jp": "んっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:23:000F",
+   "jp": "な、なにを見つめている！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:23:002E",
+   "jp": "ど、どうしたんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:23:0047",
+   "jp": "っ！　な、なんでもない！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:24:000F",
+   "jp": "な！？{br}なにか見つけたとでもいうのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:24:003C",
+   "jp": "見られてると思うと{br}恥ずかしいものだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:24:006B",
+   "jp": "し、正直恥ずかしいのだが・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:25:000F",
+   "jp": "いつまで見ている気だ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:25:002C",
+   "jp": "見ないでくれ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:25:0041",
+   "jp": "いったいどうしたいんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:26:000F",
+   "jp": "見るのをやめてくれないか！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:26:0032",
+   "jp": "もう見ないでくれないか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:26:0051",
+   "jp": "見ないでくれ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:27:000F",
+   "jp": "変な目で見ないでくれ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:27:002E",
+   "jp": "こんなことをしてキミは{br}何が面白いんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:27:005D",
+   "jp": "それ以上は気分が悪い！{br}・・見ないでくれるか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:28:0012",
+   "jp": "何か見つかったのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:28:002D",
+   "jp": "特に何もないと思うのだが・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:28:0054",
+   "jp": "もういいんじゃないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:29:000F",
+   "jp": "いつまでやっているんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:29:002E",
+   "jp": "なっ、何だ？　どうした？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:29:004D",
+   "jp": "しっ、印など調べても出てこないぞ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:30:000F",
+   "jp": "く、くだらない！{br}まだ終わらないのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:30:003C",
+   "jp": "やめろと言っているのに・・{br}キミは聞いてくれないのか・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:30:007F",
+   "jp": "まだ・・・{br}終わらないのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:31:000F",
+   "jp": "無駄なことだとわからないのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:31:0034",
+   "jp": "そんなことをしても無駄だぞ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:31:0057",
+   "jp": "どうしてそんなことをしている？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:32:000F",
+   "jp": "何度調べても同じことだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:32:002E",
+   "jp": "調べても意味がないというのに・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:32:0057",
+   "jp": "同じところを何度も調べて{br}意味があるのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:33:000F",
+   "jp": "キミには失望した・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:33:002E",
+   "jp": "それ以上調べても無駄だぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:33:004F",
+   "jp": "あたしをあまり{br}怒らせないでくれないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:34:0011",
+   "jp": "くすぐったい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:34:0026",
+   "jp": "どうして息をかける？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:35:000F",
+   "jp": "い、息をかけることに{br}意味はあるのか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:35:003E",
+   "jp": "くすぐったいじゃないか・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:35:0063",
+   "jp": "ほ、他の方法で調べないのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:36:0013",
+   "jp": "や、やめてくれ！{br}くすぐったい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:36:003A",
+   "jp": "あっ・・！{br}ま、まだ終わらないのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:36:0065",
+   "jp": "息をかけるのはその・・{br}もうやめてくれないか・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:36:00A0",
+   "jp": "んんっ・・！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:37:000F",
+   "jp": "もうやめてくれ・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:37:002A",
+   "jp": "キミは何をしてるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:37:0047",
+   "jp": "いくらやっても無駄だぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:38:000F",
+   "jp": "興味本位でやっているのなら{br}やめることだ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:38:0040",
+   "jp": "不快だ！{br}もうやめてくれないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:38:0067",
+   "jp": "キミは何がしたいのだ・・？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:39:000F",
+   "jp": "キミは私を怒らせたいのか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:39:0030",
+   "jp": "キミは人を不快にさせるのが{br}余程得意なのだな・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:39:006B",
+   "jp": "しつこいと言っているだろう！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:40:000E",
+   "jp": "ふ・・不覚にもドキドキしてしまった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:40:0039",
+   "jp": "どうしたらいいのかわからない・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:41:0011",
+   "jp": "反応に困ることをしないでくれ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:41:0036",
+   "jp": "なっ、何だ？　どうかしたのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:42:000E",
+   "jp": "ん？　どうかしたのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:42:002B",
+   "jp": "そんな顔しても何もないぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:43:0011",
+   "jp": "なんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:43:0020",
+   "jp": "ん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:44:0011",
+   "jp": "早く終わらせてくれないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:44:0032",
+   "jp": "そろそろいいんじゃないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:45:000F",
+   "jp": "あたしの顔がめずらしいのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:45:0032",
+   "jp": "顔になにかついているか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:45:0051",
+   "jp": "顔を見られてもな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:46:000F",
+   "jp": "なにを見つめている？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:46:002A",
+   "jp": "見つめられてもな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:46:0043",
+   "jp": "いつまで見てる気だ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:47:000E",
+   "jp": "巫女服に興味があるのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:47:002D",
+   "jp": "服を見ているのか？{br}ただの巫女服だぞ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:48:000F",
+   "jp": "許さないぞ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:48:0022",
+   "jp": "あたしを怒らせるんじゃない！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:48:0045",
+   "jp": "あたしは怒っているんだ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:49:0012",
+   "jp": "ど、どうすれば・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:49:002F",
+   "jp": "べ、別になんでもない！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:49:004C",
+   "jp": "べ、別になにも・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:50:000F",
+   "jp": "・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:50:001E",
+   "jp": "・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:50:002D",
+   "jp": "・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:51:0010",
+   "jp": "そのおまもりは・・・{br}ふむ、キミが買っていったものか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:52:0010",
+   "jp": "それで・・{br}このおまもりがどうしたというのだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:53:0010",
+   "jp": "これではなんの証拠にもならないぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:54:0010",
+   "jp": "キミは・・なにがしたいのだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:55:000C",
+   "jp": "・・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:56:0010",
+   "jp": "これは！　なくしたと思っていたら・・{br}いつのまに盗ったんだ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:57:0010",
+   "jp": "中身・・？　それはただ・・{br}入れ忘れていただけだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:58:0010",
+   "jp": "ふんっ・・{br}これだけでは証拠にならないぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:59:0010",
+   "jp": "中身がないというだけで魔女か。{br}・・悪ふざけもいいところだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:60:000C",
+   "jp": "・・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:61:0010",
+   "jp": "なっ、なぜその写真を出す！？{br}か、返せっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:62:0010",
+   "jp": "く・・・・。{br}あ、あたしにどうしろと言うのだ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:63:0010",
+   "jp": "頼むから・・他の奴らには{br}言わないでくれ・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:64:0010",
+   "jp": "キミという男は・・く、卑怯だぞ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:65:000C",
+   "jp": "もういい・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:66:0014",
+   "jp": "そんなとこをさわるんじゃない！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:66:003B",
+   "jp": "！！{br}今度さわったらゆるさない・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:67:0014",
+   "jp": "えっ！！　やめてくれ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:67:0031",
+   "jp": "な、なにをする！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:68:0014",
+   "jp": "な、なにをする！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:68:002D",
+   "jp": "な、なにをする！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:69:0014",
+   "jp": "いい加減に！{br}さっさとその写真を置いて帰れ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:70:0014",
+   "jp": "くっ・・人が隠していたものを{br}キミは次から次へと・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:71:000B",
+   "jp": "（これが魔女の印・・か？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/3_0:72:000B",
+   "jp": "（息を吹きかけてる場合じゃないぞ。{br}　さっさとタッチしようぜ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

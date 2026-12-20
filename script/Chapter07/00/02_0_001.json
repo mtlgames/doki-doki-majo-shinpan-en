@@ -1,0 +1,69 @@
+{
+ "source": "_Data/Script/Chapter07/00/02_0_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/00/02_0_001:0034",
+   "jp": "西村クン…ちょっといいかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_001:006B",
+   "jp": "ご飯ライス大盛りでお願いしますよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_001:0094",
+   "jp": "ったく…、誰もいないのに{br}そんなの出てくるわけないだろ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_001:00E6",
+   "jp": "食堂の机はキレイに磨かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_001:010F",
+   "jp": "机と椅子に{br}おかしなところはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_001:013A",
+   "jp": "食堂の机はキレイに磨かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_001:0163",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

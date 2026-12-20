@@ -1,0 +1,258 @@
+{
+ "source": "_Data/Script/Chapter02/07/01_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/07/01_3_002:0025",
+   "jp": "ふ～む。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/07/01_3_002:003F",
+   "jp": "おお？　シモベよ！{br}何かわかったのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/07/01_3_002:006E",
+   "jp": "って、オレが分かるわけねぇだろが！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/07/01_3_002:00A3",
+   "jp": "（ここはまほに任せるか…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/07/01_3_002:00EF",
+   "jp": "アクジさん。{br}ロッカーには魔力を感じるものは{br}ありませんでした。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/07/01_3_002:0134",
+   "jp": "そうか、ロッカーはハズレだったか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/07/01_3_002:015D",
+   "jp": "一応ロッカーを調べるときに{br}他のものも調べては{br}みたんですけど………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/07/01_3_002:01A8",
+   "jp": "だめ、だったのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/07/01_3_002:01C5",
+   "jp": "はい、魔力を感じるものも{br}ありましたけど、弱すぎて{br}取り出せそうにありませんでした。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/07/01_3_002:021E",
+   "jp": "ということは、この場所自体が、{br}ハズレだったってことか……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/07/01_3_002:0269",
+   "jp": "あれ？　アクジさん…。{br}ルルさんはどこに…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/07/01_3_002:029A",
+   "jp": "ルルなら……{br}っていねぇ！{br}どこに行ったんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/07/01_3_002:02E4",
+   "jp": "うに。れんげどんは、{br}そこのロッカーのなかに{br}はいったところをもくげきしたのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/07/01_3_002:0345",
+   "jp": "ここのロッカーか……。{br}ん？　なにか声が聞こえるな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/07/01_3_002:0382",
+   "jp": "おお！　こんな物もあるとは……{br}ここはまさに宝の山ですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/07/01_3_002:03C3",
+   "jp": "………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/07/01_3_002:03E1",
+   "jp": "アクジさん、{br}どうかしましたか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/07/01_3_002:040A",
+   "jp": "いや、なんでもない。{br}それより、次の場所に移動しよう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/07/01_3_002:0449",
+   "jp": "でも、ルルさんが……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/07/01_3_002:0464",
+   "jp": "ルルなら、{br}ほっといても大丈夫だ。{br}早く行くぞ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/07/01_3_002:04A3",
+   "jp": "え？　ちょっとアクジさん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/07/01_3_002:04CB",
+   "jp": "……………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/07/01_3_002:04DC",
+   "jp": "ガチャ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/07/01_3_002:04F6",
+   "jp": "いやー、堪能したですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/07/01_3_002:0515",
+   "jp": "………………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/07/01_3_002:0532",
+   "jp": "おや？{br}シモベたちは何処へ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/07/01_3_002:0553",
+   "jp": "………………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/07/01_3_002:056C",
+   "jp": "置いていかれたですよ～！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

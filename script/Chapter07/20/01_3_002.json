@@ -1,0 +1,69 @@
+{
+ "source": "_Data/Script/Chapter07/20/01_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/20/01_3_002:0039",
+   "jp": "コルクボードですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/20/01_3_002:0058",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/20/01_3_002:006C",
+   "jp": "智の迷宮の影響なのか{br}プリントの文字がおかしくなっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/20/01_3_002:00AF",
+   "jp": "『朝に４、昼に２、夜に３』{br}と書いてあるが意味はわからない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/20/01_3_002:00F4",
+   "jp": "ミミズがのたうったような{br}奇妙な線が並んでいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/20/01_3_002:0129",
+   "jp": "…たしかマリアの持ってた本に{br}こんな文字があったな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/20/01_3_002:0168",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

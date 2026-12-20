@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter04/22/01_3_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/22/01_3_004:0025",
+   "jp": "うすい雲が、{br}隣との間隔を気にするように、{br}いくつも流れている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/22/01_3_004:006E",
+   "jp": "うすい雲が、{br}隣との間隔を気にするように、",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/22/01_3_004:009D",
+   "jp": "雲と雲の間に{br}雲が入り込めるような間を空けて、{br}ゆったりと流れている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/22/01_3_004:00E8",
+   "jp": "（車もあんな風に、{br}　スピードも間隔もゆったりなら、{br}　事故もおきにくいんだろうな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/22/01_3_004:0143",
+   "jp": "…………",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/22/01_3_004:0150",
+   "jp": "（でもなんでゆったりなら、{br}　事故がおきないんだろう？{br}　考えたこともないな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/22/01_3_004:01A5",
+   "jp": "（うーん……）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/22/01_3_004:01BA",
+   "jp": "わかんねぇなぁ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/22/01_3_004:01D3",
+   "jp": "ゆとりのある雲たちが、{br}空を走行中だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

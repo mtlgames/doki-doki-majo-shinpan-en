@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter03/06/01_2_008.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/06/01_2_008:000E",
+   "jp": "いたって普通の扉だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_008:0027",
+   "jp": "（いきなり扉が爆発したり{br}　なんかしたら大パニックだろうな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_008:0068",
+   "jp": "（って、オレは{br}　何を妄想してるんだっ！）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_008:009B",
+   "jp": "ハリセンが扉に立てかけてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_008:00C2",
+   "jp": "職員室の出入り口だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_008:00DB",
+   "jp": "特になにも変わった様子はない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

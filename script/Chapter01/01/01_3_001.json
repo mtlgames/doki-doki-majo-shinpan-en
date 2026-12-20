@@ -1,0 +1,105 @@
+{
+ "source": "_Data/Script/Chapter01/01/01_3_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/01/01_3_001:001A",
+   "jp": "ん！？{br}このお札、まほの机に{br}貼られてたやつに似てるな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_001:005F",
+   "jp": "お目が高いネー。{br}それは最近の人気商品{br}{color2}魔女診断のお札{color1}ネ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_001:00A2",
+   "jp": "人気商品？{br}こんなもん誰が買うんだよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_001:00D3",
+   "jp": "いつもメガネの娘が買っていくネ。{br}他には…う～ん……う～ん{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_001:011A",
+   "jp": "別にいいよ…{br}どうせ他には売れてないんだろ？{br}しかしメガネの女子か…まさかな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_001:0175",
+   "jp": "謝謝。お買い上げありがとうネ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_001:01B8",
+   "jp": "{color2}魔女診断のお札{color1}を手に入れた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_001:01F4",
+   "jp": "それにしても、魔女診断だ？{br}本当に効果あるのかよ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_001:0233",
+   "jp": "当たるも八卦、当たらぬも八卦、{br}信じる者は救われるネ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_001:0272",
+   "jp": "だから、そ{icon2}いうのを{br}インチキって言うんだよっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_001:02BC",
+   "jp": "たくさんのお札が{br}吊るされている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

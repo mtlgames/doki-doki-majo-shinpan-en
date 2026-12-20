@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter03/11/01_0_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/11/01_0_001:000E",
+   "jp": "そういえば、ここって{br}ホルマリン漬けとかないよな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_001:004B",
+   "jp": "なんの薬品かわからないから{br}むやみに触らない方が懸命だな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_001:008E",
+   "jp": "実験用の器具がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_001:00A7",
+   "jp": "（これって、{br}　どうやって使うんだったっけ…？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter00/07/01_1_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/07/01_1_007:003D",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/07/01_1_007:0051",
+   "jp": "（校門では時々、風紀委員が{br}　見張っているけれど{br}　オレは捕まったことがない）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/07/01_1_007:00A8",
+   "jp": "学園を囲む塀の上には{br}防犯センサーがあるらしい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/07/01_1_007:00E1",
+   "jp": "校門は基本的に{br}閉じられることはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/07/01_1_007:0110",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter06/19/01_3_051.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/19/01_3_051:05C5",
+   "jp": "（今日の天気は{speed8}………{speed2}{color2}晴れ{color1}か）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_051:05F6",
+   "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}すべりやすくなります{color1}？{br}　雨が降るのかな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_051:064D",
+   "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}抜けなくなるかもしれません{color1}？{br}　傘はしっかりたたもうか）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_051:06B2",
+   "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}ロウソクに注意{color1}？{br}　停電するのか…？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_051:0705",
+   "jp": "（今日の天気は{speed8}………{speed2}{color2}くもり{color1}か）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_051:0738",
+   "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}強い振動に気をつけて{color1}？{br}　じ、地震まで予報するのか）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_051:0799",
+   "jp": "（今日の天気は{speed8}………{speed2}{color2}雨{color1}か）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_051:07C8",
+   "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}顔にかかりやすいです{color1}？{br}　足じゃないんだな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

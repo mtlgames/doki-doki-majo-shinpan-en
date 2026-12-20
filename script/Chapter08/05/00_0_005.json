@@ -1,0 +1,303 @@
+{
+ "source": "_Data/Script/Chapter08/05/00_0_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter08/05/00_0_005:0006",
+   "jp": "大人しく見てるか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_005:003D",
+   "jp": "くすっ。サボり？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_005:0056",
+   "jp": "ああ、司書さんか。{br}サボりじゃないぞ！{br}ちゃんとした観戦だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_005:009D",
+   "jp": "それじゃあ女子生徒の水着を{br}堪能しているようにしか見えないわね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_005:00E6",
+   "jp": "おい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_005:00F7",
+   "jp": "冗談よ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_005:0104",
+   "jp": "そういう司書さんは{br}なにしてるんだよ？{br}サボりか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_005:0141",
+   "jp": "失礼ね。見学にきたのよ。{br}図書室には誰も来ないしね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_005:017A",
+   "jp": "ああ、なるほど。{br}サボりか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_005:019F",
+   "jp": "違うわ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_005:01AC",
+   "jp": "はいはい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_005:01C1",
+   "jp": "もう…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_005:01CE",
+   "jp": "ところで司書さんは泳げるのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_005:01F1",
+   "jp": "当然よ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_005:01FE",
+   "jp": "ち…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_005:020F",
+   "jp": "今、舌打ちが聞こえたんだけど？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_005:0232",
+   "jp": "カナヅチだったら{br}面白いだろうなって思ってな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_005:026B",
+   "jp": "失礼ね！{br}あなたよりは泳げるわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_005:0290",
+   "jp": "へぇ、じゃあ、今度勝負するか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_005:02BD",
+   "jp": "望むところよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_005:02D0",
+   "jp": "じゃあ、今度の休みここで勝負な。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_005:02F9",
+   "jp": "くすっ。二度とその口から偉そうなこと{br}言えないくらいに負かせてあげる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_005:0344",
+   "jp": "へぇ、それは楽しみだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_005:0365",
+   "jp": "それまでは腕を磨くことね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_005:0384",
+   "jp": "そうさせてもらうぜ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_005:039D",
+   "jp": "じゃあ、競技に出るとしようか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_005:03C6",
+   "jp": "くすっ。{br}あなたの実力見させてもらうわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_005:03F3",
+   "jp": "オレの実力に腰抜かすなよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_005:0412",
+   "jp": "どの口からそんな言葉が出るのよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_005:0437",
+   "jp": "これだけど？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_005:044E",
+   "jp": "わざわざ近づけなくていいわよ。{br}ほら、競技に出るんでしょ？{br}さっさと行きなさい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_005:04A7",
+   "jp": "はいはい。{br}それじゃあな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/05/00_0_005:04D0",
+   "jp": "くすっ、…私をガッカリさせないでよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  }
+ ]
+}

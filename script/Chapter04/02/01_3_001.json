@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter04/02/01_3_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/02/01_3_001:0034",
+   "jp": "３階へつづく階段だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/01_3_001:0055",
+   "jp": "３階へつづく階段だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/01_3_001:0074",
+   "jp": "３階へつづく階段だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/01_3_001:0093",
+   "jp": "メッセージ　Ａ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/01_3_001:00AA",
+   "jp": "メッセージ　Ｂ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/01_3_001:00D7",
+   "jp": "エラーなのですよー",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter04/00/13_1_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/13_1_006:0034",
+   "jp": "保健室の床だ。{br}キレイに掃除されている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/13_1_006:0069",
+   "jp": "チリひとつ落ちていない、{br}ピカピカに磨かれた床だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/13_1_006:00A6",
+   "jp": "汚したら怒られるだろうな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/13_1_006:00CB",
+   "jp": "特に何も落ちていないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

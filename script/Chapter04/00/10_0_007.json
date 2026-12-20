@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter04/00/10_0_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/10_0_007:0014",
+   "jp": "（けれど、ルルのヤツ{br}　最後リベンジとかって言ってたな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_007:0053",
+   "jp": "（…用心しておくか）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_007:0070",
+   "jp": "（あやめのやつ今何ていったんだ？{br}　よく聞き取れなかった）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

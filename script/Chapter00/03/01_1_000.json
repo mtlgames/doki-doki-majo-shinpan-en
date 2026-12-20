@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter00/03/01_1_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/03/01_1_000:001B",
+   "jp": "にしても…{br}部活は放課後からだしヒマだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/01_1_000:005B",
+   "jp": "アクジよ、時には待つことも{br}大事なのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/01_1_000:008C",
+   "jp": "おっ？　たまには{br}まともなこと言うじゃねぇか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/01_1_000:00C5",
+   "jp": "チアリーディング部と聞いては{br}ルル様も黙ってはおれません！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/01_1_000:010C",
+   "jp": "せいいっぱい{color2}ナマ足{color1}を{br}拝ませてもらうのですよー！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/01_1_000:0147",
+   "jp": "ったく…そういうことかよ…{br}少しでもまともだと思った{br}オレがバカだった…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

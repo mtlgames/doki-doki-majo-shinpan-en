@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter00/03/03_1_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/03/03_1_000:001E",
+   "jp": "そういえばルル、{br}お前の姿って{br}他のヤツには見えてないんだよな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_000:006D",
+   "jp": "この崇高なるルル様の御姿を{br}どこの馬の骨かもわからない下賎の民に{br}見せてやる必要はないのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_000:00D4",
+   "jp": "（というか、こんなヤツの姿は{br}　見えないほうが幸せだ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_000:010F",
+   "jp": "じゃあ声はどうなんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_000:0130",
+   "jp": "残念ながら姿が見えなければ{br}ルル様のエンゼルボイスも{br}聞くことはできないんですね～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_000:0189",
+   "jp": "ふぅん、それは残念だな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_000:01A6",
+   "jp": "（まぁ聞きたくねぇけどな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_000:01C5",
+   "jp": "要するに自分の存在を認識させよう{br}とした相手しかルルの姿は見えないし、{br}声も聞こえないということらしかった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

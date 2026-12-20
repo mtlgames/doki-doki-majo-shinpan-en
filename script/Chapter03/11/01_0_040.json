@@ -1,0 +1,168 @@
+{
+ "source": "_Data/Script/Chapter03/11/01_0_040.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/11/01_0_040:000B",
+   "jp": "じゃあ、まずは注意事項からね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_040:0034",
+   "jp": "第一には遭遇しても{br}慌てず冷静でいること。{br}これは何に対しても同じね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_040:007F",
+   "jp": "次に音を立てずに息を潜めること。{br}大きな音を立てると逃げ出しちゃうから{br}十分に注意するように。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_040:00E8",
+   "jp": "それでは作戦内容を伝えます。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_040:010F",
+   "jp": "２人１組の挟み撃ち作戦ね。{br}おとり役と捕獲役に分かれるの。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_040:014E",
+   "jp": "おとり役はつちのこの前でカメラを{br}構えて注意を引き、捕獲者が{br}その隙に後ろから捕まえる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_040:01B1",
+   "jp": "どう？　完璧な作戦でしょ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_040:01D0",
+   "jp": "なぁ、長々と説明してもらった後で{br}わりぃんだけれどさ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_040:0213",
+   "jp": "なによ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_040:0220",
+   "jp": "本気で捕まえに行く気か？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_040:0243",
+   "jp": "当たり前じゃない！{br}良く知れ渡っているとは言えまだ{br}その生態系は謎が隠されているのよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_040:029E",
+   "jp": "知的好奇心がうずかない！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_040:02BD",
+   "jp": "いや、そんなに気にならねぇけど？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_040:02E8",
+   "jp": "ちなみに捕獲すれば賞金が{br}出るって話もあるけど？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_040:031D",
+   "jp": "なっ！　いくらだ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_040:033C",
+   "jp": "えっと、百万円くらいだったかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_040:0363",
+   "jp": "よし、すぐに探しに行くぞ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_040:0388",
+   "jp": "現金なやつね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  }
+ ]
+}

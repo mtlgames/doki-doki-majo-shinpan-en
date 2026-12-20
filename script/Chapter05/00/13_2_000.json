@@ -1,0 +1,726 @@
+{
+ "source": "_Data/Script/Chapter05/00/13_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/13_2_000:0026",
+   "jp": "よくぞ集まった我が精鋭たちよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:004B",
+   "jp": "こいつの言う事は気にするな…。{br}昨日の話は、{br}マリアから聞いているだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:00B3",
+   "jp": "綿引さんを捕まえる…ですよね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:00DA",
+   "jp": "そうだ。考えていても始まらないし、{br}大体オレの性に合わない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0136",
+   "jp": "簡単そうに言うけれど、{br}どうやって捕まえる気？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:016D",
+   "jp": "あまりいい手は{br}思いつかなかったんだけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:01BB",
+   "jp": "…方法はあるのだな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:01D8",
+   "jp": "まぁな…簡単に言うと、{br}この手段にはポイントが２つある。{br}１つは、学校の外には逃がさないこと。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0252",
+   "jp": "もう１つはなんでしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0271",
+   "jp": "６人以上に分身できないことでも{br}祈っててくれ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:02BB",
+   "jp": "ようするに、手分けして{br}捕まえるだけってことね…？{br}期待して損したわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:031D",
+   "jp": "あれぇ？{br}どうしたんですかアクジさまぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0350",
+   "jp": "あっ！　もしかしてメリィ…{br}まちぶせされてましたぁ！？{br}これって出待ちってやつぅ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:03A9",
+   "jp": "ま、そんなところだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:03C6",
+   "jp": "かわいいメリィたんに{br}なにかご用ですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:03F5",
+   "jp": "今日は魔女としてのお前に{br}用があるんだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0428",
+   "jp": "魔女ぉ？{br}メリィはそんなこと知らないですぅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0470",
+   "jp": "ずぶとい神経した女ですねー。{br}ルル様も見習わなくては！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:04C2",
+   "jp": "…！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:04CD",
+   "jp": "ルル。お前は十分ずぶといぞ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:04F0",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:051A",
+   "jp": "あ、アクジさん！{br}メリーさんが逃げちゃいます！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:054D",
+   "jp": "追いかけるぞ。{br}ルル！　ナビを頼む！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0591",
+   "jp": "はいはーい。{br}目標は現在、{br}２階２年教室フロアでございまーす。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:05F4",
+   "jp": "メリーが１匹、メリーが２匹…{br}ルル様は眠くなってきたですよー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0637",
+   "jp": "アホか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:065B",
+   "jp": "ルルさん。こんなところで寝たら{br}風邪ひいちゃいますよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0696",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:06BC",
+   "jp": "え～。目標は２-Ａ、２-Ｂ、{br}さらに階段を上がり３階ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:06FD",
+   "jp": "マリア、あやめ、ゆーま。{br}２階は頼んだぞ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0747",
+   "jp": "はい！{br}分かりました西村さん！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0785",
+   "jp": "まかせておけ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:079E",
+   "jp": "あの、かわいい着ぐるみは{br}あたしが必ず…！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:07E8",
+   "jp": "ふふふふふ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:07FF",
+   "jp": "ついに積年の恨みを晴らす{br}チャンスがきたわ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0836",
+   "jp": "待ってなさい！{br}私の探究心が尽きるまで、{br}たっぷり調べさせてもらうんだから！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0893",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:08A2",
+   "jp": "まぁ、任せるしかないか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:08F1",
+   "jp": "まほ、れんげ！{br}オレたちも行くぞ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:093E",
+   "jp": "はい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0966",
+   "jp": "ちっちっち。{br}今のれんげどんの{br}ジョブは忍者なのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:09B8",
+   "jp": "腰布を地面につけぬこの速さ！{br}とくと見るのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0A19",
+   "jp": "シュタタタタタタ{icon1}{icon2}！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0A40",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0A64",
+   "jp": "…行っちゃいましたね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0A7F",
+   "jp": "まぁ、方向的には合ってるし、{br}オレたちもれんげの後に続こう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0AD5",
+   "jp": "分かりました！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0B2E",
+   "jp": "急がないと逃げられてしまいますよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0B57",
+   "jp": "ルル！　あいつはどこだ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0B8D",
+   "jp": "はいよ。{br}れんげさんはそのまま右に！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0BCD",
+   "jp": "うみゅ。まかされたのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0C03",
+   "jp": "シモベは１１時の方向に！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0C20",
+   "jp": "どこだよ！？　わかるように言えっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0C5E",
+   "jp": "簡単にいえば音楽室の方ですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0C83",
+   "jp": "行くぞ、まほ！{br}オレたちは音楽室だ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0CC3",
+   "jp": "はい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0CFC",
+   "jp": "もう逃げ場はありませんよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0D1D",
+   "jp": "そこまでだ、メリー。{br}本物かどうかも含めて{br}調べさせてもらうぞ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0D7D",
+   "jp": "ううう…えぐえぐ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0DAD",
+   "jp": "ここなら防音も完璧です。お嬢ちゃん？{br}叫んでも誰も助けにきちゃくれねえぜ。{br}ひゃっひゃっひゃ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0E10",
+   "jp": "…お前どんどん下品になってるな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0E41",
+   "jp": "きぐるみを調べても{br}つまらないんですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0E74",
+   "jp": "だったら気分だけでも{br}盛り上げなくちゃ{br}どーしよーもないじゃないですか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0EDE",
+   "jp": "あの…きぐるみを着たまま{br}調べて意味があるんでしょうか？{br}それとも……",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0F2F",
+   "jp": "……ひゃあ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0F40",
+   "jp": "う、確かに着てなかったりしたら、{br}かなり困るぞ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0F92",
+   "jp": "なるほど！？{br}考えてもみませんでした！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:0FC3",
+   "jp": "何も着ていない{br}可能性もあるのですね？{br}よし！　最悪それでいきましょう！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:1016",
+   "jp": "何が『よし！』だ、因業天使！！{br}…まぁ、そうは言っても{br}調べなくちゃならねーか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:1084",
+   "jp": "うう…アクジさまもぉ、{br}このちっこいのの{br}味方するんですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:10DE",
+   "jp": "メリーさん！{br}落ち着いてください！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:111C",
+   "jp": "…クソガキは黙ってろ…。{br}…外でケリつけてやんよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:1172",
+   "jp": "あの…ここ３階ですよね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:118F",
+   "jp": "飛び降りたぞ…？{br}とんでもないヤツだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:11D5",
+   "jp": "シモベよ逃がしてはなりません。{br}しっかりトドメをさすのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:1216",
+   "jp": "ささねえよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:1244",
+   "jp": "アクジさん！　とにかくまほたちも{br}グラウンドに行きましょう。{br}みなさんも向かってるはずです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:12C5",
+   "jp": "メリー。{br}もうやめようぜ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:12EA",
+   "jp": "いくらアクジさまでもぉ！{br}こうなったらメリィの力でぇっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/13_2_000:1329",
+   "jp": "仕方ないな…相手になるぜ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

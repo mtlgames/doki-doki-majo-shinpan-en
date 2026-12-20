@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter02/32/01_3_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/32/01_3_005:000F",
+   "jp": "音楽界の歴史に残った方々だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/32/01_3_005:0034",
+   "jp": "音楽界の歴史に残った方々の遺影だ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/32/01_3_005:005D",
+   "jp": "一応手を合わせておくか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/32/01_3_005:0080",
+   "jp": "目が動いた！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/32/01_3_005:0093",
+   "jp": "………気のせいか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/32/01_3_005:00BF",
+   "jp": "この並べられた写真…。{br}気持ち悪いのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

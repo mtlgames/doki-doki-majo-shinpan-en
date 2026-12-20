@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter00/50/01_0_013.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/50/01_0_013:0021",
+   "jp": "確かにそれは花瓶ですがー…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/50/01_0_013:0048",
+   "jp": "シモベが調べてどうするですかー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/50/01_0_013:006D",
+   "jp": "はやくＬボタンかＲボタンで{br}ルル様に切り替えるがいいです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/50/01_0_013:00C0",
+   "jp": "ふむふむ、これは一体{br}なんの花瓶なんでしょうかねぇ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/50/01_0_013:00F9",
+   "jp": "さぁな。{br}前から家にあったもんだし…{br}枯れないから造花だろうけれど。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/50/01_0_013:0148",
+   "jp": "ふむ。まぁ花瓶はよしとしましょう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/50/01_0_013:0175",
+   "jp": "では次にルル様に{br}話しかけるがいいです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/50/01_0_013:01A8",
+   "jp": "さっきと同じように今度は{br}このルル様の崇高なる顔を{br}調べるのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

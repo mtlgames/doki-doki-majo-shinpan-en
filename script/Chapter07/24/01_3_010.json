@@ -1,0 +1,141 @@
+{
+ "source": "_Data/Script/Chapter07/24/01_3_010.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/24/01_3_010:0045",
+   "jp": "出席簿ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_010:005E",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_010:0072",
+   "jp": "出席簿は出席簿ではなくなっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_010:009D",
+   "jp": "出席簿の中は{br}読めなくなっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_010:00C4",
+   "jp": "これ直るんだろうな？{br}オレの皆勤賞がぁ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_010:00F7",
+   "jp": "出席簿の中は{br}変な記号でいっぱいだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_010:0124",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_010:0137",
+   "jp": "これは出席簿。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_010:014A",
+   "jp": "オレの名前の横に{br}マルがずっと続いている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_010:0179",
+   "jp": "{icon1}{icon2}はずだったが{br}智の迷宮に違う文字、記号に{br}書き換えられてしまった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_010:01C4",
+   "jp": "オレの皆勤賞がぁ……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_010:01E3",
+   "jp": "これは出席簿。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_010:01F6",
+   "jp": "オレの名前の横に{br}バツはひとつとしてない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_010:0225",
+   "jp": "{icon1}{icon2}はずだったが{br}智の迷宮に違う文字、記号に{br}書き換えられてしまった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_010:0270",
+   "jp": "ホシはまだしも、ここだけ{br}バツになってるのが許せねぇ……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter03/15/01_1_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/15/01_1_001:0029",
+   "jp": "泣くなって･･･",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/15/01_1_001:003B",
+   "jp": "うみぃ･･･。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/15/01_1_001:0057",
+   "jp": "いいよなぁ、{br}カセットって･･･。{br}わかるよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/15/01_1_001:0087",
+   "jp": "だから泣くな！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/15/01_1_001:00B1",
+   "jp": "あーたんなら{br}わかってくれると{br}信じていたのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/15/01_1_001:00F4",
+   "jp": "あーたんなら{br}わかってくれると{br}信じていたのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  }
+ ]
+}

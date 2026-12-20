@@ -1,0 +1,161 @@
+{
+ "source": "_Data/Script/Chapter01/02/01_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/02/01_2_000:0022",
+   "jp": "あっ、アクジさん！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/02/01_2_000:003F",
+   "jp": "ん？　どうしたんだ、まほ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/02/01_2_000:0062",
+   "jp": "あの…じつは…。{br}まほの下着が盗まれちゃったんです…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/02/01_2_000:00B4",
+   "jp": "なんですとー！！{br}まほさんの下着を{br}盗むとは何ごとですかー！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/02/01_2_000:00FD",
+   "jp": "ちなみにまほさん、{br}その下着は使用済{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/02/01_2_000:013E",
+   "jp": "あいたたた…{br}い、いきなりなにするですかーー！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/02/01_2_000:0173",
+   "jp": "お前は黙ってろ！{br}まったく…で、まほ、{br}犯人の見当はついてるのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/02/01_2_000:01D1",
+   "jp": "いえ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/02/01_2_000:01DE",
+   "jp": "そうか…。{br}（人気者だし…やっぱり{br}　狙われたりするんだろうな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/02/01_2_000:0225",
+   "jp": "安心しろ、オレが捕まえてやる",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter01/02/01_2_000:0242",
+   "jp": "気の毒だったな…",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter01/02/01_2_000:0257",
+   "jp": "安心しろって。{br}犯人はオレが捕まえてやる！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/02/01_2_000:028C",
+   "jp": "アクジさん{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/02/01_2_000:02B6",
+   "jp": "ふふん、さては犯人から横取りして{br}あんなことやこんなことを{br}しようっていう寸法ですなぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/02/01_2_000:0313",
+   "jp": "誰がするかよっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/02/01_2_000:033F",
+   "jp": "まぁ、その…気の毒だったな…。{br}そんなに気を落とすなって！{br}人気者だからある程度は仕方ねぇよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/02/01_2_000:03A2",
+   "jp": "はい…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  }
+ ]
+}

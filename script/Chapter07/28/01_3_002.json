@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter07/28/01_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/28/01_3_002:0039",
+   "jp": "窓ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/28/01_3_002:004E",
+   "jp": "この窓は開けられない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/28/01_3_002:0074",
+   "jp": "外は未だに明るいままだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/28/01_3_002:0095",
+   "jp": "はめ込み型の窓は開けられない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/28/01_3_002:00B8",
+   "jp": "そりゃそうだよな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/28/01_3_002:00D3",
+   "jp": "窓はキレイに磨かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/28/01_3_002:00F2",
+   "jp": "あの指紋が気になるな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/28/01_3_002:0113",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

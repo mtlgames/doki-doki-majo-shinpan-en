@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter00/03/01_1_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/03/01_1_004:003D",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/01_1_004:0051",
+   "jp": "真っ昼間から{br}蛍光灯はつけっぱなしだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/01_1_004:007C",
+   "jp": "（節電とかいいのか？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/01_1_004:009B",
+   "jp": "（…天井のシミが{br}　濃くなったような…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/01_1_004:00CC",
+   "jp": "真っ昼間から{br}蛍光灯はつけっぱなしだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/01_1_004:00FB",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

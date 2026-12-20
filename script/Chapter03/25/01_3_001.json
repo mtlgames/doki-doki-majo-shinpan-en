@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter03/25/01_3_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/25/01_3_001:000E",
+   "jp": "学校を囲む塀がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/25/01_3_001:0027",
+   "jp": "この塀はグルッと{br}学校を一周しているので、{br}出入り口はここしかない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/25/01_3_001:0074",
+   "jp": "塀の前には植物が{br}植えられている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/25/01_3_001:009B",
+   "jp": "ここの植物は季節によって{br}植え替えられるそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/25/01_3_001:00D4",
+   "jp": "（この塀って目の前の花壇に{br}　足かければ登れちまうん{br}　じゃねぇのか？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/25/01_3_001:0121",
+   "jp": "（あんまり防犯には{br}　優れていなさそうだな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

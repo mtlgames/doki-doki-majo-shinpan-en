@@ -1,0 +1,186 @@
+{
+ "source": "_Data/Script/Chapter01/00/07_0_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/07_0_001:000C",
+   "jp": "違うですよー。{br}それは水虫に効く魔法陣です。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/07_0_001:003D",
+   "jp": "なんだそりゃ？{br}インチキくさい本だな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/07_0_001:0085",
+   "jp": "それじゃ…こっちでしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/07_0_001:00BD",
+   "jp": "そうそう、それですよ！{br}間違いありません！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/07_0_001:00F0",
+   "jp": "本当にこれなのか？{br}…なんか少し違うんじゃないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/07_0_001:012B",
+   "jp": "細かいことを{br}気にしてはいけませんですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/07_0_001:015A",
+   "jp": "形が似ていれば{br}効果も近いに違いありません。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/07_0_001:01A2",
+   "jp": "はぁ…そういうものなのでしょうか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/07_0_001:01C9",
+   "jp": "なになに…？　効果は…{br}相手の魔力を奪う…か。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/07_0_001:01FC",
+   "jp": "これって、{br}オレには関係ないんじゃないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/07_0_001:0242",
+   "jp": "たとえそうだとしても{br}魔法陣を使う以上はこれはもう{br}魔女の仕業に間違いないですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/07_0_001:0299",
+   "jp": "他には何かかいてないのか？{br}ええと{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/07_0_001:02C4",
+   "jp": "『○月×日{br}　今日も天使界からの指令は{br}　ありませんです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/07_0_001:0303",
+   "jp": "　いたいけなルル様は台所にあった{br}　フェーブ豆をつまみながら",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/07_0_001:0344",
+   "jp": "　人間界の情報を調べるために{br}　日課のテレビをはしご。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/07_0_001:037F",
+   "jp": "　しかし昼間っから{br}　こんな腹黒いドラマばかり、いったい{br}　誰が見てるんでしょうかねぇー？』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/07_0_001:03E0",
+   "jp": "………なんだこりゃ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/07_0_001:03F9",
+   "jp": "ああ、それはルル様の天使日報です。{br}天使界への近況報告というわけですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/07_0_001:044A",
+   "jp": "どう見ても小学生の日記以下だな…。{br}とりあえず家では毎日だらだら{br}過ごしてるってのはわかった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/07_0_001:04D0",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  }
+ ]
+}

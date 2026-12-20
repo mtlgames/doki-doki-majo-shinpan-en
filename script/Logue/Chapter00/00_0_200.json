@@ -1,0 +1,618 @@
+{
+ "source": "_Data/Script/Logue/Chapter00/00_0_200.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Logue/Chapter00/00_0_200:0019",
+   "jp": "{icon1}{icon2}と、いうわけなのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0038",
+   "jp": "まあ、天使もいることだし、{br}魔女がいるってこともわかった…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0079",
+   "jp": "で？　具体的に{br}オレは何をするんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:00A8",
+   "jp": "そうですねー。まずは魔女を{br}見つけなくてはいけないのですが{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:00F5",
+   "jp": "あれです、あれが{color2}魔女{color1}なのですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0142",
+   "jp": "ん？　どこだ？{br}杖や帽子に長い鼻の女なんて{br}みえねーけれど？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0183",
+   "jp": "このたわけがっ！{br}いつの時代の{color2}魔女{color1}ですか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:01B6",
+   "jp": "現代の魔女は、正体がわからないように{br}ひそかに人間界に住んでいるのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0203",
+   "jp": "ふうん。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:02B8",
+   "jp": "ふむふむふむふむふむふむふむふむ。{br}ピッタリですねぇ…{br}さすが大天使さま、ニヤーリ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:031D",
+   "jp": "きましたきましたー！{br}やはりあの娘が{br}最初のターゲットですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0381",
+   "jp": "名前は赤井まほ。年齢は１４才くらい、{br}他はなにもわかりません。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:03C4",
+   "jp": "いわゆる住所不定無職ってヤツですね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:03ED",
+   "jp": "あいつが魔女なのか？{br}全然そうは見えねーけれど？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0422",
+   "jp": "天使界からの情報なので{br}間違いないですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:046D",
+   "jp": "まあいいか。善人にはされたくねえし、{br}さっさと片付けようぜ…おーい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:04D8",
+   "jp": "いてぇ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:04E9",
+   "jp": "お待ちなさい！{br}この愚民！　うつけもの！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0516",
+   "jp": "あいててて！{br}なんなんだよ、このアホ天使！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:054B",
+   "jp": "愚かな民アクジ、略して愚民アクジよ。{br}いきなり行っても{br}逃げられるだけなのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:05A6",
+   "jp": "ちゃんと証拠をつかんで{br}じわじわと追い詰めるのが{br}スジなのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:05ED",
+   "jp": "げっ、面倒くせぇな…。{br}そもそもなんでオレが{br}こんな目にあわなきゃならねーんだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0642",
+   "jp": "やってられねーよ！{br}善人にでもなんでもしろっての！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:067F",
+   "jp": "アクジよ、これを見るのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:06BF",
+   "jp": "誰だ？　このおっさんは…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:06DE",
+   "jp": "３２年前に大天使さまによって{br}{color2}善人{color1}にされた{br}{color2}山田喜一郎（仮名：４８）{color1}さんです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0755",
+   "jp": "一日の始まりは天使界の神である{br}プルマージュさまに向かって{br}３時間礼拝です。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:07A6",
+   "jp": "つーか道のど真ん中でやるな！{br}あぶねぇだろうが！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:07F9",
+   "jp": "家は誰でも入れるように開けっ放し、{br}財産は全て寄付して{br}しまったのでゼロです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:084C",
+   "jp": "これじゃ逆に{br}ドロボウも入りづらいだろうな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:089B",
+   "jp": "今日は{color2}大天界宇宙平和振興協会{color1}の{br}会合があるので{br}会社をサボって参加です。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:08EC",
+   "jp": "そんなんでよくクビにならねぇな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:092F",
+   "jp": "それが終わったらまた３時間礼拝を{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0958",
+   "jp": "だから道の真ん中はあぶねえっての！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:09B7",
+   "jp": "おや？　どうやらその山田さんから{br}メッセージが届いてるようですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0A00",
+   "jp": "はぁ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0A2F",
+   "jp": "やぁ、君が西村アクジ君だね？{br}話は聞いているよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "山田喜一郎",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0A64",
+   "jp": "ははは、なに、怖がることはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "山田喜一郎",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0A89",
+   "jp": "（このおっさん…妙にさわやかだな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0AB2",
+   "jp": "魔女探し…だったかね？{br}そんなものはすぐに{br}放棄してしまいなさい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "山田喜一郎",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0AF9",
+   "jp": "私のような善良な人間になれば{br}本当に、本当に幸福に{br}満ち満ちた毎日が待っているのだから。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "山田喜一郎",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0B56",
+   "jp": "ははは、まぁそうだね。{br}私の自慢をしても仕方ないな。{br}話を戻そう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "山田喜一郎",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0B9D",
+   "jp": "君は選ばれし勇者だ。{br}そう、私と同じようにね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "山田喜一郎",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0BD0",
+   "jp": "だから君には心から{br}エールを贈ろうと思う。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "山田喜一郎",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0BFF",
+   "jp": "例え魔女探しを無事に{br}終えることが出来ても善人になる道を{br}選んでくれると私は信じているよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "山田喜一郎",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0C5E",
+   "jp": "（誰がなるかよ！）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0C75",
+   "jp": "はは、喋りすぎてしまったね。{br}時間が来てしまったようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "山田喜一郎",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0CB2",
+   "jp": "…では、また会える日を{br}楽しみにしているよ、西村アクジ君！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "山田喜一郎",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0D0B",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0D29",
+   "jp": "と、こんな素晴らしい{br}善人になれるのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0D5C",
+   "jp": "わー！　わかったわかった！{br}やるやる、やらせていただきます！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0D9D",
+   "jp": "つーかそれは{color2}善人{color1}ですらねえよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0DCE",
+   "jp": "いひひひ、{br}わかればいいのですよ、アクジ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0E03",
+   "jp": "それでこの魔女{color2}赤井まほ{color1}のことですが{br}このエンゼルペーパーによると…",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0E4E",
+   "jp": "なんだよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0E63",
+   "jp": "チアリーディング部所属で{br}部活をしている生徒には{br}有名なようですねぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0EAE",
+   "jp": "その筋から情報を集めてみると{br}いいかもしれません。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0EEB",
+   "jp": "そしてきちんと証拠を揃えたら{br}容疑を認めさせるために{br}チェックを行いますよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0F3E",
+   "jp": "チェック？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0F57",
+   "jp": "魔女は大抵ずるがしこいので、{br}そう簡単に自分が魔女だとは{br}認めないのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0FB0",
+   "jp": "…まあ、その時が近づいてきたら{br}このルル様が説明してやります。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:0FF3",
+   "jp": "（えらそうなやつだなあ…）{br}とにかくあいつが魔女だということを{br}証明すればいいんだな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:1054",
+   "jp": "そうですよー、さあ！{br}平和のために頑張りましょう～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:108D",
+   "jp": "赤井まほ…か{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:10C1",
+   "jp": "…って、話してるうちに{br}見失っちまったぞ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:10F2",
+   "jp": "ありゃ、本当ですねぇ。{br}まー学園内を探せば{br}いつでも会えますよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:113D",
+   "jp": "いひひひひ。{br}このルル様からは逃げられませんよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter00/00_0_200:1174",
+   "jp": "（…うさんくさい天使だなぁ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

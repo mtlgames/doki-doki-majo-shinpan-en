@@ -1,0 +1,384 @@
+{
+ "source": "_Data/Script/Chapter02/00/01_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/00/01_0_000:002F",
+   "jp": "あの子、まだ来てないみたいよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:0052",
+   "jp": "小田れんげ…どんなヤツなんだろうな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:007B",
+   "jp": "結局この前は人違いだったし…。{br}っていうか、{br}本当にまほと同じクラスなのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:00E3",
+   "jp": "ええっと…そういえば……",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:010A",
+   "jp": "あっ！{br}かすかに思い出してきました！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:016F",
+   "jp": "あの、落ちましたよ、ハンカチ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:01A9",
+   "jp": "………どうも……ありが…とう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:01EC",
+   "jp": "ぼたん…かわいそうに…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:0224",
+   "jp": "どのボタンですかに！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:025A",
+   "jp": "ひゃあっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:0286",
+   "jp": "…ごめんですよー。{br}ゲームの話かと思ったのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:02C1",
+   "jp": "…枯れそうなお花ですか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:02E0",
+   "jp": "いのちなんてバッテリーバックアップの{br}電池のようにいつかきえてしまう{br}はかないものなのですねぇ{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:035E",
+   "jp": "…………？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:0385",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:0394",
+   "jp": "で、思い出したか、まほ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:03BB",
+   "jp": "……や、やっぱり、{br}よくわかりませんでした…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:0401",
+   "jp": "しょうがねぇ、そろそろ教室に戻るか。{br}オレはかまわねぇけど{br}お前は授業ちゃんと出るんだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:046D",
+   "jp": "あたりまえでしょ？{br}っていうかアクジ、またサボる気？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:04A6",
+   "jp": "今日はサボらねぇって。{br}まほ、ルル、{br}{color2}小田れんげ{color1}を捕まえてやろうぜ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:050E",
+   "jp": "はいっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:0536",
+   "jp": "何か策があるみたいですねぇー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:0578",
+   "jp": "じゃじゃーん！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:058F",
+   "jp": "あ、これ！　昨日の！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:05A8",
+   "jp": "そう、れんげが{br}だーい好きな{color2}レアゲー{color1}さ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:05DD",
+   "jp": "どうしたのよ、それ。{br}レアってくらいだから高いんでしょ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:061A",
+   "jp": "昨日あのゲームショップのオッサンと{br}取引して借りたんだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:0657",
+   "jp": "ルルの{color2}○○○{color1}がこんなところで{br}役に立つとは思わなかったぜ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:06B9",
+   "jp": "え、あ、お、な…{br}な、なにを渡したんですか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:06EC",
+   "jp": "オッサンって、{br}あんなもんが好きなんだなあ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:0738",
+   "jp": "え……まさか…○○○って、ひゃあ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:077A",
+   "jp": "ヘ…ヘンタイッ！！！{br}近寄らないでよっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:07AD",
+   "jp": "おい！　第一印象で決めるな！！{br}○○○ってお前らこれが読めるのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:07FA",
+   "jp": "…そ、そういえば…{br}ただの{color2}まるまるまる{color1}ね…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:084A",
+   "jp": "ま、まほったらつい勝手な想像を…{br}アクジさんごめんなさい……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:08A4",
+   "jp": "あーもーめんどくさいのです。{br}とりあえずこのレアゲーで{br}おびき出してつかまえるですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:0901",
+   "jp": "察しがいいな、ルル。{br}体育倉庫の前にこれを置いて{br}おびき出すぞ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:0970",
+   "jp": "なんでまた体育倉庫なのよ！{br}変なこと考えてんじゃないでしょうね？{br}このヘンタイッ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:09C9",
+   "jp": "変態言うな！{br}人目につく場所だと{br}なにかとまずいだろーが！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:0A0C",
+   "jp": "それよりも…{br}こんな原始的なワナに{br}引っかかるんでしょうか…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:0A4F",
+   "jp": "常識で考えて{br}引っかかるワケないわね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_000:0A7C",
+   "jp": "こんなので、{br}本当に大丈夫なのかしら…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  }
+ ]
+}

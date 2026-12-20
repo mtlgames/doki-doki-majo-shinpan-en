@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter04/00/03_0_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/03_0_005:0043",
+   "jp": "廊下と教室を区切っている壁だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_005:006E",
+   "jp": "所々だけれど汚れている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_005:008B",
+   "jp": "そういや廊下の壁って{br}あんまり掃除しねぇよな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_005:00C6",
+   "jp": "所々、汚れている壁だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_005:00E9",
+   "jp": "物がぶつかったんだろうか{br}ちょっとだけ凹んでいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_005:017D",
+   "jp": "うーん…特に{br}おかしいところはないです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_005:01C9",
+   "jp": "ひゃあ！{br}ひ、人の顔が…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_005:01E8",
+   "jp": "ん？{br}まほ、き、気のせいだって。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_005:022C",
+   "jp": "き、気のせいだといいんですけど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_005:0272",
+   "jp": "あ、あまり気にしても{br}仕方ないですよね…！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter04/00/12_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/12_2_000:0030",
+   "jp": "昨日は暗くて{br}よくわからなかったからな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_000:006E",
+   "jp": "なるほど、なるほど。{br}現場百遍、犯人は{br}現場に戻るというやつですねー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_000:00D4",
+   "jp": "…はっ！　…ま、まさか{br}このシモベ愚民アクジが犯人！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_000:0113",
+   "jp": "お前なぁ…はっ！　まさか{br}この幼女駄天使ルルが犯人っ！？{br}とか言ってほしいのかよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_000:0181",
+   "jp": "オバカですねぇ、あなたは。{br}このルル様が犯人なわけないじゃ{br}ありませんかー。バカバカしい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_000:01E4",
+   "jp": "時間が惜しいわ。{br}ったく、さっさと調べて帰ろうぜ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

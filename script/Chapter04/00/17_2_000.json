@@ -1,0 +1,168 @@
+{
+ "source": "_Data/Script/Chapter04/00/17_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/17_2_000:0014",
+   "jp": "とりあえず、勝負あり！　だな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/17_2_000:0048",
+   "jp": "そうですね…はぁはぁ…。{br}ボクの負けです。{br}…想像以上でした。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/17_2_000:008B",
+   "jp": "それで話っていうのは{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/17_2_000:00C1",
+   "jp": "ちょーっと待つのですよ！{br}物事には順番というものがあります！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/17_2_000:011F",
+   "jp": "…ふむ、一理あるな。{br}順番に片付けなくては{br}立ち行かないものもある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/17_2_000:0183",
+   "jp": "うに！{br}そのとーり、順番は大切なのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/17_2_000:01B0",
+   "jp": "ソフトを入れる前に電源を入れても{br}ゲームは動かんのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/17_2_000:0206",
+   "jp": "この場合ならまず、{br}魔女だと白状させることが先決ですね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/17_2_000:025A",
+   "jp": "ああ、それなら違いますよ。{br}ボクは魔女じゃありません。{br}断言できます。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/17_2_000:02BC",
+   "jp": "もしかして、またハズレってこと？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/17_2_000:02E1",
+   "jp": "いや、でも…{br}ゆーまのヤツには耳があるし…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/17_2_000:032D",
+   "jp": "はい。尻尾だってあります。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/17_2_000:0363",
+   "jp": "そうです。{br}だからボクは魔女じゃなくて、おお{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/17_2_000:03AE",
+   "jp": "あー！！{br}まったく往生際が悪い男ですねー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/17_2_000:03DD",
+   "jp": "こうなったら実力行使ですよー。{br}シモベ！　{color2}魔女神判{color1}の準備を！！{br}さっさと腕輪をつけるのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/17_2_000:0448",
+   "jp": "お、おう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/17_2_000:046E",
+   "jp": "だ、だからボクは{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/17_2_000:049D",
+   "jp": "黙らっしゃい！{br}調べれば全てわかるのですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter07/00/05_0_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/00/05_0_003:003D",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/05_0_003:0051",
+   "jp": "（ルルも元気でたみたいだし{br}　よしとするか）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/05_0_003:0086",
+   "jp": "ベッドが２つ並んでいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/05_0_003:00A7",
+   "jp": "曰く、{br}シーツは毎日洗っているそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/05_0_003:00D6",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

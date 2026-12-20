@@ -1,0 +1,251 @@
+{
+ "source": "_Data/Script/Chapter01/01/01_3_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/01/01_3_006:0043",
+   "jp": "棚がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_006:0056",
+   "jp": "棚だ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_006:0063",
+   "jp": "この店の感じからして、{br}怪しいものが入っていることは{br}間違いなさそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_006:00C5",
+   "jp": "シモベ、シモベよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_006:00DE",
+   "jp": "どうした？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_006:00ED",
+   "jp": "ルル様のエンゼルセンサーが{br}この棚から生体反応を感知したですよ。{br}中を調べなさい！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_006:0148",
+   "jp": "調べる",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter01/01/01_3_006:014F",
+   "jp": "調べない",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter01/01/01_3_006:015C",
+   "jp": "……まぁ、かまわないぞ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_006:0183",
+   "jp": "さすがシモベ！！{br}さぁ、とっとと中を調べるですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_006:01BE",
+   "jp": "ハァ……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_006:01CD",
+   "jp": "ガタガタッ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_006:01E3",
+   "jp": "……カギがかかってるみたいだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_006:020E",
+   "jp": "そ、そんな……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_006:0227",
+   "jp": "うぅ、中が気になってしょうが{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_006:0251",
+   "jp": "カタッ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_006:0260",
+   "jp": "あれ？　今なにか音が……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_006:0283",
+   "jp": "ガタガタガタガタガタガタ{br}ガタガタガタガタガタガタッ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_006:02C7",
+   "jp": "……………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "ｱｸｼﾞ&ﾙﾙ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_006:02ED",
+   "jp": "開けてはならない棚がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_006:0314",
+   "jp": "そのくらい、自分でやれよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_006:0339",
+   "jp": "なっ！{br}シモベよ！　ルル様の言うことが{br}聞けないのですかっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_006:037C",
+   "jp": "ルル様はこの中が気になって{br}しょうがないのですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_006:03B9",
+   "jp": "じゃあ、なんで自分で調べないんだよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_006:03EC",
+   "jp": "そんなこと、中にいるなにかが{br}危険なものだった場合ルル様が{br}危ないからに決まっているですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_006:0453",
+   "jp": "お前、オレが危険な目に遭うのは{br}いいのかよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_006:04A9",
+   "jp": "うぅ、棚の中が気になるの{br}ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

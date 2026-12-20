@@ -1,0 +1,357 @@
+{
+ "source": "_Data/Script/Chapter03/00/04_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/04_2_000:0056",
+   "jp": "本人に接触しないことには{br}話が進まない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:0083",
+   "jp": "そう思ったオレたちは{br}御堂あやめの家である{br}神社にやってきた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:00D3",
+   "jp": "まだ学校でさえ、{br}なんの収穫もありませんからねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:010A",
+   "jp": "いいですか？{br}中がダメなら、外で励むのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:013D",
+   "jp": "だからって、また神社かよ。{br}お年寄りじゃあるまいし…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:017E",
+   "jp": "いたいたいましたよー。{br}{color2}巫女魔女{color1}発見です。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:01B1",
+   "jp": "おまえ、巫女魔女って…{br}もう魔女扱いかよ？{br}まだ何もわかってないのにさ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:0215",
+   "jp": "そうですね。あやめさんとはまだ{br}ちゃんとお話できてないです。{br}アクジさん、がんばりましょう！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:0276",
+   "jp": "しかし、どう話しかけたらいいんだ？{br}オレとあやめじゃ、{br}まるで会話にならないぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:02E2",
+   "jp": "会話の基本は共通点！　同じ趣味とか{br}仕事とかなにか共通点があれば{br}会話は自然と弾むものよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:0343",
+   "jp": "なるほど、さすがはマリア。{br}委員長やってるだけのことはあるな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:03A1",
+   "jp": "でも、あやめさんとまほたちとの{br}共通点って一体なんでしょうか…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:03FD",
+   "jp": "そうですねー。{br}まほさんとあの巫女の共通点というと、{br}{color2}魔女{color1}ということですかねー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:045C",
+   "jp": "ではその線で{br}話を進めてみてはどうでしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:048F",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:049E",
+   "jp": "ルル…お前アホだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:04BD",
+   "jp": "な、なんですかー！{br}アホ言うヤツがアホなんですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:0519",
+   "jp": "…なにしに来た？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:052E",
+   "jp": "朝と同じようにしばらく様子を{br}うかがうつもりだったのだけれど、{br}あっさりと見つかってしまった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:059B",
+   "jp": "（見つかっちゃったみたいですね…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:05C2",
+   "jp": "（どうするの？{br}　このメンバーじゃ信心深いなんて{br}　通用しないわよ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:060B",
+   "jp": "（う…マリア、{br}　お前ならうまくごまかせるだろ。{br}　なんとかしろよ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:0654",
+   "jp": "（ちょっ…ムチャ言わないでよね！{br}　あんたがやりなさいよ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:0693",
+   "jp": "（待て！　マリア、{br}　押すな…押すんじゃない）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:06D2",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:06E1",
+   "jp": "あ～、オレ結構近くに住んでるんだ。{br}だから、まぁたまには{br}お参りもいいかと思って…さ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:073C",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:074B",
+   "jp": "じ、じゃあお守りを一つくれ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:076C",
+   "jp": "じゃあ？{br}…まぁいい。一つでいいのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:0797",
+   "jp": "別に効果が{br}倍になるわけじゃないからな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:07C4",
+   "jp": "……………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:07D5",
+   "jp": "悪ぃ、…そうだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:0803",
+   "jp": "まほ、これお前にやるよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:0826",
+   "jp": "わっ、ありがとうございます。{br}アクジさん、大事にしますね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:087C",
+   "jp": "なによ。{br}私にはないワケ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:089B",
+   "jp": "お前は腐るほど持ってるだろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:08D3",
+   "jp": "そういえば…{br}学校でもちらほら見かけるが…{br}妹がいたのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:0912",
+   "jp": "まぁ、ちょっと違うんだけれどな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_000:093D",
+   "jp": "そうか…キミにも色々{br}事情があるのだろうな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  }
+ ]
+}

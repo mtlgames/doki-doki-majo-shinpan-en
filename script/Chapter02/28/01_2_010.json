@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter02/28/01_2_010.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/28/01_2_010:0025",
+   "jp": "{color2}ちよ{color1}と書かれたバッグがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/28/01_2_010:0052",
+   "jp": "ちよちゃんのバッグ、{br}いつも置いてある気がする…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/28/01_2_010:0089",
+   "jp": "それに、筆記用具だけで{br}教科書とか入ってないんだよな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/28/01_2_010:00C6",
+   "jp": "もしかしたら、{br}ちよちゃんは勉強が{br}苦手な方なのかもしれない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/28/01_2_010:0109",
+   "jp": "（いや、絶対苦手だな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/28/01_2_010:012E",
+   "jp": "筆記用具しか入っていない{br}ちよちゃんのバッグがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

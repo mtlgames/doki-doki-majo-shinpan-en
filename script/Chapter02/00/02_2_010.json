@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter02/00/02_2_010.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/00/02_2_010:000D",
+   "jp": "ライン引きだ。{br}この白い粉には気を付けよう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/02_2_010:0042",
+   "jp": "ライン引きは白く汚れている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter04/29/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/29/01_3_003:0025",
+   "jp": "壁には特に何もない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/29/01_3_003:0042",
+   "jp": "何かを必死に探しても、{br}見つかるモノといえば…",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/29/01_3_003:0075",
+   "jp": "（なんでこんなところに、{br}　足跡があるのだろう…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/29/01_3_003:00B0",
+   "jp": "階段を使わずに{br}階の移動を試みた先人たちの、{br}足跡がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/29/01_3_003:00EF",
+   "jp": "（失敗に終わったんだろうな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

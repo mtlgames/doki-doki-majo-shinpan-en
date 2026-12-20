@@ -1,0 +1,411 @@
+{
+ "source": "_Data/Script/Logue/Chapter03/00_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Logue/Chapter03/00_0_000:001C",
+   "jp": "ざっ…ざっ…ざっ…ざっ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:0052",
+   "jp": "わぁ…こんな朝早くからお掃除なんて{br}巫女さんってすごいです！{br}まほ、応援したくなってきましたっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:00CE",
+   "jp": "だめだめですよー！{br}ルル様たちは内緒で秘密の{br}特殊にんむちゅうなのですからー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:0121",
+   "jp": "今回ばかりは遠慮してもらいますよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:0165",
+   "jp": "うに～。れんげどんは{br}てつやつづきでねむいのですよ～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:01A4",
+   "jp": "こんな朝早くからどこに{br}連れてくるかと思えば神社かよ…{br}ルル、お前もとうとう神頼みか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:0216",
+   "jp": "あれ？{br}でもルルちゃんって天使じゃない。{br}神社ってのはおかしくない？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:0276",
+   "jp": "ごちゃごちゃと{br}うるさいシモベたちですねー。{br}これを見るがいいです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:02D6",
+   "jp": "ふっふっふ、どうですか。{br}昨夜送られてきた{br}最新のエンペなのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:031D",
+   "jp": "あー、いつもの指令書か。{br}どれどれ……？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:0367",
+   "jp": "{color2}巫女{color1}。おい、これだけかよっ！{br}さすがにこれは手抜きだろ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:03AA",
+   "jp": "ね、ね？　私にも見せてよ！{br}へぇ、これがねぇ。…でも、{br}なんだかベタベタしてるわよ、これ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:0426",
+   "jp": "それはですねぇ…{br}夜遅くに送られてきたものですから……{br}つい、その…（ゴニョゴニョ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:047F",
+   "jp": "まさか、オシッコ！？　うわっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:04B9",
+   "jp": "しっ、失礼な！！{br}ヨダレなのですよっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:04E6",
+   "jp": "どっちにしろ汚ねえっつーの！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:0522",
+   "jp": "夜中に送られてきたんですから{br}仕方ないじゃないですかっ！！{br}苦情は天使界にお願いします！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:059C",
+   "jp": "そんなことより、{br}ちゃんと巫女の監視を続けるですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:05EC",
+   "jp": "そうは言っても、{br}さっきから掃除しているだけよ？{br}ま、こんな広い境内じゃ仕方ないわね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:065E",
+   "jp": "他の巫女さんはいないみたいですけど、{br}いつも一人でお掃除して{br}いるんでしょうか？　大変ですね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:06DE",
+   "jp": "なるほど。{br}これはますます、好都合ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:0726",
+   "jp": "巫女が一人しかいないということは{br}つまり、容疑者は一人。{br}ちょろい仕事です。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:0777",
+   "jp": "でもよ、巫女なのに魔女なのか…？{br}なんか矛盾している気が{br}するんだけれど。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:07DD",
+   "jp": "世の中にはちょい悪とシモベを一緒に{br}やっている人間がいるくらいですから、{br}なんの不思議もありません。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:085D",
+   "jp": "うに。れんげどんも{br}学生にしてゲーム戦士なのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:08B1",
+   "jp": "あの、れんげさん…{br}忘れないでくださいね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:08E0",
+   "jp": "なんとか戦士の前に{br}魔女なんですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:0924",
+   "jp": "うみゅ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:0948",
+   "jp": "とにかく、このルル様の第六感が{br}そう告げているのです！{br}容疑者調べるべしなのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:09B8",
+   "jp": "うにに。れんげどんの第七感も{br}めざめはじめているのですよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:0A10",
+   "jp": "（それは関係ないでしょうに…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:0A33",
+   "jp": "いつも五感が寝ているようなヤツは{br}いいとして、ルル！{br}結局おまえも勘じゃねえか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:0A9F",
+   "jp": "でも、調べると言っても{br}どうすればいいんでしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:0AD8",
+   "jp": "確かにな。{br}学生と巫女さんとじゃ{br}接点なんてあるわけねぇし。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:0B19",
+   "jp": "面倒だけれど、{br}まず名前からでも調べるか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:0B5F",
+   "jp": "…{color2}御堂あやめ{color1}。この神社の一人娘よ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:0B8A",
+   "jp": "へぇ、さすがだなマリア。{br}そんなことまで知ってるのか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:0BDC",
+   "jp": "あのねぇアクジ…、{br}あんたもいい加減クラスメイトの{br}名前くらい覚えなさいよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:0C2D",
+   "jp": "オレのクラスに巫女なんていたか？{br}全然、記憶にないぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:0C7F",
+   "jp": "バカね、学校にまで巫女服{br}着てくると思ってるの？{br}そんな変人いるワケないでしょ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:0CD6",
+   "jp": "まぁ、さすがに{br}巫女姿だったら覚えてるわな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:0D20",
+   "jp": "うに？　ならばれんげどんが{br}巫女姿を披露するのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:0D76",
+   "jp": "れんげちんはちょぉっと黙ってよっか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:0DBA",
+   "jp": "に～。なんだか殺気を感じるのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/00_0_000:0DE1",
+   "jp": "それじゃ、適当に接触するか。{br}ま、同じクラスだしなんとかなるだろ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

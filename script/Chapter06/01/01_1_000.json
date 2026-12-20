@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter06/01/01_1_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/01/01_1_000:0019",
+   "jp": "（ん？　あいつらなに話してるんだ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/01/01_1_000:004F",
+   "jp": "もう…なんで、覚えてないのよ…。{br}あんなに一緒だったのに…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/01/01_1_000:00A7",
+   "jp": "そう気を落とすな。{br}今は皆で記憶を戻す方法を考えよう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/01/01_1_000:00F9",
+   "jp": "そうね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/01/01_1_000:0112",
+   "jp": "（一体みんなして魔女や天使やら…。{br}　そんなものが流行ってるのか…？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

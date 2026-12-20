@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter04/19/01_0_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/19/01_0_001:000E",
+   "jp": "ベッドがおいてある。{br}シーツにはシワがひとつもない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/19/01_0_001:0047",
+   "jp": "（一度でいいから{br}　あのベッドで寝てみたいぜ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/19/01_0_001:007E",
+   "jp": "（意外と寝心地よさそうだよな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/19/01_0_001:00A5",
+   "jp": "フカフカしてそうなベッドだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

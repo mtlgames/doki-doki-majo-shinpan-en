@@ -1,0 +1,249 @@
+{
+ "source": "_Data/Script/Chapter00/00/08_3_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/00/08_3_000:0019",
+   "jp": "そういうこと…なのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/08_3_000:0045",
+   "jp": "おや？　シモベよ、{br}なにかわかったんですかー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/08_3_000:0078",
+   "jp": "ルル、魔女っていうのは{br}変身したりも出来るのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/08_3_000:00B3",
+   "jp": "そりゃあ魔女ですからねー。{br}それぞれいろいろな能力を{br}持っているはずですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/08_3_000:0106",
+   "jp": "ですから変身できても{br}おかしくはないですね～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/08_3_000:0156",
+   "jp": "例えば、商店街で見かけたこの子なら{br}この窓から外に出ることができる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/08_3_000:019F",
+   "jp": "カギは付いていないから{br}出入り口が塞がれる心配もない。{br}大きさとしても問題ないはずだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/08_3_000:01FA",
+   "jp": "そしてこの窓の先は学園の外。{br}学園内でしか赤井まほの姿は{br}目撃されていない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/08_3_000:024B",
+   "jp": "誰も家の場所すら知らない。{br}この子供が学園の中では赤井まほに{br}変身しているとしたら、どうだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/08_3_000:02C9",
+   "jp": "なるほどー。{br}それなら納得がいきますねぇ。{br}人間にしては勘がいいです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/08_3_000:0314",
+   "jp": "いや、これは後で考えた理由で{br}同一人物だと思ったきっかけじゃない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/08_3_000:0361",
+   "jp": "んー？{br}では、どうして感づいたのですかー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/08_3_000:0390",
+   "jp": "（あんな優しい目…{br}　長いこと見てなかったな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/08_3_000:03CB",
+   "jp": "どうしました、シモベよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/08_3_000:03EC",
+   "jp": "…い、いや、なんでもない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/08_3_000:0411",
+   "jp": "でもどうして大きく変身してまで{br}学校に通っているのでしょうかね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/08_3_000:0456",
+   "jp": "魔女だと知られちゃいけないってのは{br}わかるけれど、それにしちゃ{br}チアリーダーで目立った存在だしな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/08_3_000:04C3",
+   "jp": "子供姿はもろに{br}{color2}魔女{color1}っぽいですしねぇ～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/08_3_000:04F8",
+   "jp": "矛盾してるよな…。{br}まるで誰かに自分の姿を{br}見てもらいたいみたいだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/08_3_000:0547",
+   "jp": "まーとりあえず、{br}{color2}正体暴き{color1}ですね、やりますよアクジ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/08_3_000:0584",
+   "jp": "うーん、気は進まないが…。{br}善人にはされたくないし、{br}やるしかねぇか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/08_3_000:05D7",
+   "jp": "でもどうするつもりですか？{br}今の話をしたって本人にとぼけられれば{br}話は解決しませんよー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/08_3_000:0634",
+   "jp": "変身する瞬間を押さえる。{br}それで十分だろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/08_3_000:0669",
+   "jp": "おお、人間にしては妙案ですねぇー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/08_3_000:0690",
+   "jp": "おそらく登下校時に赤井まほは{br}ここを通路に、{br}ここで変身しているはずだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/08_3_000:06DD",
+   "jp": "明日の朝一で{br}ここに忍び込んで待ち伏せしよう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/08_3_000:0716",
+   "jp": "はいはいさー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

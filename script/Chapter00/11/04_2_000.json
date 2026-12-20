@@ -1,0 +1,186 @@
+{
+ "source": "_Data/Script/Chapter00/11/04_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/11/04_2_000:001B",
+   "jp": "『５人揃ってマギーレンジャー！』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/04_2_000:004D",
+   "jp": "マギーレッド、ふ・ぁ・い・と・ぉ・！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "少女",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/04_2_000:0076",
+   "jp": "…なんだ、この戦隊モノは…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/04_2_000:00B2",
+   "jp": "これは{br}奇術戦隊マギーレンジャーですねぇ～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/04_2_000:00E3",
+   "jp": "いや、見ればわかるけれど…{br}これ面白いのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/04_2_000:011A",
+   "jp": "面白いですよ～内容が深いのですよ～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/04_2_000:0143",
+   "jp": "へぇ、お前でもわかるのか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/04_2_000:0168",
+   "jp": "失礼ですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/04_2_000:017B",
+   "jp": "アクジもいっそのこと善人になって、{br}『魔女探し戦隊ハッケンジャー』とか{br}やれば良いんじゃないですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/04_2_000:01E4",
+   "jp": "そんなダッサイものやってられっか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/04_2_000:022A",
+   "jp": "ひゃ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "少女",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/04_2_000:024E",
+   "jp": "ほら～、アクジが{br}ダッサイなんていうから{br}驚いちゃったじゃないですかー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/04_2_000:029B",
+   "jp": "あ！　す、すまん！{br}悪気があったわけじゃないんだ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/04_2_000:02EF",
+   "jp": "あの…お兄さんは{br}マギーレンジャー嫌いなんですか…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "少女",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/04_2_000:0328",
+   "jp": "い、いや！　オレだって子供の頃は{br}戦隊モノ好きだったし…{br}い、今も大好きだ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/04_2_000:0390",
+   "jp": "おぉ～う、ついに愛の告白ですかー。{br}やっぱりアクジは幼女趣{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/04_2_000:03D3",
+   "jp": "違うって言ってんだろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/04_2_000:0409",
+   "jp": "よかったぁ…。{br}お兄さんも戦隊モノ好きなんですね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "少女",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/04_2_000:0440",
+   "jp": "あ、ああ。じゃあ、邪魔しちゃ{br}悪いから帰るぜ。じゃあな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/04_2_000:047D",
+   "jp": "またね、お兄さん。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "少女",
+   "status": "untranslated"
+  }
+ ]
+}

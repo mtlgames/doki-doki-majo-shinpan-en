@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter02/00/02_2_009.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/00/02_2_009:000E",
+   "jp": "バスケットボールがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/02_2_009:002F",
+   "jp": "空気の入っていない{br}バスケットボールが{br}いくつか入っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/02_2_009:0074",
+   "jp": "バスケットボールの他に{br}なぜかラグビーのボールが入っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

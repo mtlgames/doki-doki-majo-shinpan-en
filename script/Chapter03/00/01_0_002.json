@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter03/00/01_0_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/01_0_002:000E",
+   "jp": "特に何も書かれていない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_002:002F",
+   "jp": "チョーク入れなどもキレイで、{br}手入れが行き届いている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_002:006E",
+   "jp": "黒板はキレイにされている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

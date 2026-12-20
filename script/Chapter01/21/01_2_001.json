@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter01/21/01_2_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/21/01_2_001:000F",
+   "jp": "バケツが置かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/21/01_2_001:002A",
+   "jp": "そういえば、{br}昔テレビで『バケツでプリン』という{br}企画モノがあったな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/21/01_2_001:007B",
+   "jp": "バケツだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/21/01_2_001:008A",
+   "jp": "昔は、生徒を廊下に立たせるときに{br}使っていたらしい…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/21/01_2_001:00C9",
+   "jp": "バケツだ。{br}特に変わったところはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/21/01_2_001:00F8",
+   "jp": "このバケツ…、{br}けっこう高い位置にあるな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

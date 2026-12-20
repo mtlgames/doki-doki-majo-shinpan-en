@@ -1,0 +1,330 @@
+{
+ "source": "_Data/Script/Chapter03/01/03_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/01/03_2_000:000E",
+   "jp": "さて…試しにもう１度{br}来てみたけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_000:0048",
+   "jp": "シモベよ、{br}そんなに決闘がしたいんですかー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_000:0083",
+   "jp": "ちょい悪のオレには{br}避けて通れない道なのさ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_000:00BF",
+   "jp": "アクジ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_000:00DD",
+   "jp": "マリア？{br}お前、なにして{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_000:0106",
+   "jp": "遅いじゃない！！{br}何してたのよっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_000:012F",
+   "jp": "遅いって…。{br}お前と約束かなにかしてたか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_000:0164",
+   "jp": "昨日手紙いれておいたでしょ？{br}まさか見てないとは言わせないわよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_000:01A9",
+   "jp": "あ！　あれはお前かよっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_000:01CE",
+   "jp": "そうよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_000:01DB",
+   "jp": "だったら名前くらい書けっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_000:0200",
+   "jp": "いちいちうるさいわね。{br}細かいこと気にするのは{br}男じゃないわっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_000:0245",
+   "jp": "く…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_000:0256",
+   "jp": "いい？　今回呼んだのはね、{br}手伝って欲しいことがあるのよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_000:0295",
+   "jp": "なんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_000:02A8",
+   "jp": "ここに小学生くらいの{br}女の子が現れるっていう{br}目撃情報があって調べにきたのよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_000:02FB",
+   "jp": "へぇ。頑張れよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_000:0316",
+   "jp": "なに言ってるの？{br}あんたも手伝うの！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_000:033F",
+   "jp": "え？　お、オレも！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_000:035E",
+   "jp": "そうよ。{br}オカ研の部員なら当然じゃない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_000:038B",
+   "jp": "部員じゃねぇ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_000:03A4",
+   "jp": "つべこべ言わず手伝いなさい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_000:03C5",
+   "jp": "はぁ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_000:03F2",
+   "jp": "誰もいないわね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_000:0409",
+   "jp": "気のせいだって。{br}ほら、もういいだろ？{br}オレだってこう見えて{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_000:0458",
+   "jp": "体育倉庫には現れない、っと…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_000:0481",
+   "jp": "これは終了ね。{br}じゃあ、次は…あれね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_000:04B6",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_000:04C5",
+   "jp": "なぁマリア、聞いてるのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_000:04F1",
+   "jp": "アクジ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_000:04FE",
+   "jp": "な、なんだ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_000:0517",
+   "jp": "まだ手伝って{br}欲しいことがあるのよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_000:0540",
+   "jp": "だからオレだって忙し{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_000:0563",
+   "jp": "明日の放課後、理科室に来なさい？{br}絶対よ！！　いいわね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_000:05BB",
+   "jp": "手紙の主はマリアさんとは…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_000:05DC",
+   "jp": "ああ…。{br}それ以上もう何も言うな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

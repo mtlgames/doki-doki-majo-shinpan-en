@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter06/00/06_1_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/00/06_1_007:003D",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/06_1_007:0051",
+   "jp": "あーたん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/06_1_007:0064",
+   "jp": "床には何も落ちていない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/06_1_007:0085",
+   "jp": "床には何も落ちていな{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/06_1_007:00A2",
+   "jp": "（米粒！？　まさか食いながら？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/06_1_007:00CB",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

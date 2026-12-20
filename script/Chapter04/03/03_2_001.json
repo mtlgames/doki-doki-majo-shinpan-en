@@ -1,0 +1,177 @@
+{
+ "source": "_Data/Script/Chapter04/03/03_2_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/03/03_2_001:0034",
+   "jp": "だいたい席の数は３０くらいある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_001:005D",
+   "jp": "（ほんとに３０席くらいあるのか？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_001:0084",
+   "jp": "（１、２、３、４、………………）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_001:00B6",
+   "jp": "シモベよ。何をしてるんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_001:00D9",
+   "jp": "……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_001:00EA",
+   "jp": "シモベの分際でルル様を無視するとは！{br}こうなったら無理やり{br}気づかせてやるのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_001:0153",
+   "jp": "てりゃー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_001:0173",
+   "jp": "バコッ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_001:0180",
+   "jp": "イテッ！　なにすんだよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_001:01A5",
+   "jp": "シモベの分際でルル様を{br}無視するから制裁を{br}与えたまでですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_001:01EA",
+   "jp": "くそ！　せっかく数えてたのに{br}どこまで数えたか忘れたじゃねぇか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_001:0235",
+   "jp": "そんなつまらんことで{br}ルル様を無視したですかー！{br}ここはもう一度制裁を加えなくては！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_001:028E",
+   "jp": "わかった！　わかったから！{br}やめてくれ！　",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_001:02C3",
+   "jp": "わかればいいのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_001:02E0",
+   "jp": "（…ほんとにひどい目にあったな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_001:0313",
+   "jp": "もう席の数を数える気にはなれない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_001:033E",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_001:0351",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_001:0364",
+   "jp": "何もありませんよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

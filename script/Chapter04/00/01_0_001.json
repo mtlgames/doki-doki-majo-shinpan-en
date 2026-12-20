@@ -1,0 +1,213 @@
+{
+ "source": "_Data/Script/Chapter04/00/01_0_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/01_0_001:0034",
+   "jp": "いくつかの掲示がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/01_0_001:0053",
+   "jp": "いくつかの掲示物の中に{br}イタズラ書きらしきものがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/01_0_001:008E",
+   "jp": "「天使は存在するのですよー」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/01_0_001:00AF",
+   "jp": "なんだこのイタズラ書きは…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/01_0_001:00D0",
+   "jp": "「だから下賎の民どもは{br}　シモベとなるがいいですー」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/01_0_001:010D",
+   "jp": "…ルルのしわざか。{br}よくはがされないな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/01_0_001:0140",
+   "jp": "他に気になる掲示はなさそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/01_0_001:0169",
+   "jp": "お、新聞部が作った新聞が{br}貼ってあるじゃねぇか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/01_0_001:019E",
+   "jp": "どれどれ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/01_0_001:01B6",
+   "jp": "『イブ先生のバストサイズが判明！』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/01_0_001:01DD",
+   "jp": "なに！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/01_0_001:01EA",
+   "jp": "詳細は{br}新聞部入部希望者のみに教えます。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/01_0_001:021B",
+   "jp": "くそ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/01_0_001:0228",
+   "jp": "（まぁ、サイズが例え未知数でも{br}　あの大きさは意味を成している）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/01_0_001:0271",
+   "jp": "『突撃部活インタビュー！{br}　今回はオカルト研究会を直撃！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/01_0_001:02AE",
+   "jp": "　オカ研会長の安倍マリア氏によると{br}　ＵＭＡやＵＦＯは実在し{icon1}{icon0}{icon2}』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/01_0_001:02F7",
+   "jp": "マリアのヤツ、{br}相変わらず飛ばしてるな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/01_0_001:0326",
+   "jp": "『なるほど、{br}　詳しくは西村アクジさんを{br}　尋ねればいいんですねっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/01_0_001:036F",
+   "jp": "　ありがとうございました！』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/01_0_001:0394",
+   "jp": "なんでそこでオレにふるんだよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/01_0_001:03BB",
+   "jp": "『熱愛発覚！』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/01_0_001:03CE",
+   "jp": "…………………………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/01_0_001:03E9",
+   "jp": "なんだよ…知らねぇヤツかよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

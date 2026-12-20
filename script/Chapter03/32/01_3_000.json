@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter03/32/01_3_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/32/01_3_000:0044",
+   "jp": "あれ？{br}アクジさん、どうしたんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_000:006F",
+   "jp": "いや、散歩して{br}この教室に寄っただけだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_000:00A2",
+   "jp": "そうなんですか。{br}ゆっくりしてって下さい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,285 @@
+{
+ "source": "_Data/Script/Chapter04/00/15_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/15_0_000:0026",
+   "jp": "どうしたのだ、西村は？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/15_0_000:0058",
+   "jp": "それが…{br}昨日からずっとあの調子なんですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/15_0_000:0089",
+   "jp": "アクジさんには、{br}いつもみたいに{br}元気出して欲しいです…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/15_0_000:00C8",
+   "jp": "あの感じは間違いねーんだけれど…{br}さて、どうしたもんかな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/15_0_000:0120",
+   "jp": "シモベよ何をマジメぶっているですか？{br}ふふふ、見切りましたよー、{br}ルル様の目はフシアナではありません！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/15_0_000:018B",
+   "jp": "断言しましょー、{br}そんなポーズだけで{br}オナゴにもてるのは無理なのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/15_0_000:01D7",
+   "jp": "ほっとけ！{br}（フシアナだよ、バカ天使…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/15_0_000:022A",
+   "jp": "ふふふふふ、{br}ついにＵＭＡの正体がわかったわよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/15_0_000:025F",
+   "jp": "！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/15_0_000:0268",
+   "jp": "正体はこれよっ！　ジャーン！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/15_0_000:02AF",
+   "jp": "ええと、なんですか…これ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/15_0_000:02D2",
+   "jp": "フライング・ヒューマノイド！{br}皮膚はこげ茶色、大きな真っ黒い目玉を{br}持っている謎の生き物。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/15_0_000:0331",
+   "jp": "一説では真っ黒いドレスと{br}マントのようなものを身に着けていて、{br}魔女のような姿だとも言われているの！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/15_0_000:039A",
+   "jp": "ふふふ、まさに全てに一致するわ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/15_0_000:03E8",
+   "jp": "そうなのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/15_0_000:03F9",
+   "jp": "全然、一致しねえよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/15_0_000:042B",
+   "jp": "まほもなにか違う気がします…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/15_0_000:0465",
+   "jp": "えー！？{br}丸２日も考えて出した結論なのよ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/15_0_000:049C",
+   "jp": "だったら、{br}他に該当するものなんてないじゃない…{br}ブツブツ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/15_0_000:04FA",
+   "jp": "あーたん、あーたん？{br}れんげどんも{br}ＵＭＡちんかいてきたですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/15_0_000:053F",
+   "jp": "わかった、わかった。{br}見てやるから出してみろ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/15_0_000:05C3",
+   "jp": "か、かわいいっ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/15_0_000:05F1",
+   "jp": "しかし、どこかで会った人物のような{br}気がしますねー。かれこれ４２０年{br}くらい昔のことだと思いますがー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/15_0_000:065C",
+   "jp": "うめぇ…っていうかこれ、{br}ゆーまじゃねーか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/15_0_000:06A8",
+   "jp": "うに？　そうですよ。{br}この前れんげどんが見たＵＭＡちん、{br}謎の生き物ちん、狼男ちんなのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/15_0_000:0709",
+   "jp": "あまり聞きたく{br}ないんだけれど、れんげ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/15_0_000:0736",
+   "jp": "もしかしてお前さ、{br}この前のアレ…ハッキリ見えてたのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/15_0_000:077D",
+   "jp": "うにに。{br}ネオポケの画面は暗すぎて、{br}見えんかったとですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/15_0_000:07BE",
+   "jp": "そっちの話じゃねーよっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/15_0_000:07EB",
+   "jp": "なんだか、れんげさんには{br}ちゃんと見えていたみたいです…ね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/15_0_000:082C",
+   "jp": "だったら、もっと早く言ってくれよ…。{br}けど、これでなんとか{br}ケリが着くかも知れねーな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

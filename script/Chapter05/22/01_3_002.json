@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter05/22/01_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/22/01_3_002:003A",
+   "jp": "屋上には誰もいない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/22/01_3_002:0053",
+   "jp": "朝早いしな、こんなとこに{br}来るのはオレくらいなもんか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/22/01_3_002:0094",
+   "jp": "昼休みになると{br}屋上の利用者が増える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/22/01_3_002:00BF",
+   "jp": "弁当を食いに来るヤツとか{br}たそがれに来るヤツとか{br}飛び降りようとするヤツとか{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/22/01_3_002:0116",
+   "jp": "そこのお前はやまるなぁーー！！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/22/01_3_002:0141",
+   "jp": "放課後になると{br}ここには誰も来なくなる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/22/01_3_002:016E",
+   "jp": "まぁ、遅くなると{br}鍵閉められちまうからな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/22/01_3_002:019D",
+   "jp": "って、それオレもヤバいだろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/22/01_3_002:01C4",
+   "jp": "正面にはプールが、{br}左側は屋上の出入り口がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/22/01_3_002:01F9",
+   "jp": "オレ、結構出入りしてるよな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

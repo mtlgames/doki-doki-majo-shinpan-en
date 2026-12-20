@@ -1,0 +1,573 @@
+{
+ "source": "_Data/Script/Logue/Chapter03/10_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Logue/Chapter03/10_0_000:0021",
+   "jp": "これで決まりだ。{br}もう言い逃れはできないぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0052",
+   "jp": "…まったく…キミたちは。{br}せっかく人が隠していたものを{br}暴いてしまうんだからな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:00A7",
+   "jp": "悪いとは思うけれど、{br}こっちも魔女探しが仕事なんでな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:00E2",
+   "jp": "…もう抵抗する気はない。{br}何でも好きにすればいい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0130",
+   "jp": "ではでは、まずは契約なのですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0184",
+   "jp": "ふぅ……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0193",
+   "jp": "契約はしたけど、別にお前のことを{br}どうこうするつもりはないぜ？{br}なぁ、ルル？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:01FB",
+   "jp": "ルル様の役目は魔女を{br}天使界の監視下に置くだけです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:023B",
+   "jp": "他は、ぶっちゃけ{br}知ったこっちゃないのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0292",
+   "jp": "本当に…魔女だと{br}暴きたかっただけだというのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:02DE",
+   "jp": "ね、ね？{br}じゃあ私が色々聞いてもいいかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0315",
+   "jp": "こんな機会滅多にないもの！{br}それじゃまずは、{br}魔女社会の成り立ちから{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0362",
+   "jp": "どこから聞いてるんだよ！{br}そうだな…{br}あやめがこっちの世界に来た理由かな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:03B1",
+   "jp": "契約しちまったし、{br}聞いておいた方がいいんじゃないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0403",
+   "jp": "…移民だ。{br}一族の魔力と記憶を封印しての…な。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:044D",
+   "jp": "えー！！{br}なんで封印なんかしたのよ。{br}もったいないじゃない！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:04A7",
+   "jp": "…そうか？{br}平穏な生活をするには{br}一番の方法だろう？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:04F7",
+   "jp": "わかります！{br}だから魔女とは縁のなさそうな{br}神社を選んだんですね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:053E",
+   "jp": "ちょっと待て！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0551",
+   "jp": "それじゃまるで神社に住んだら{br}巫力が使えるようになるみたいな{br}言い方じゃないか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:05A6",
+   "jp": "そんなこと言ったら、{br}マリアみたいなのが押しかけるぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:05F8",
+   "jp": "あんた、人のことなんだと思ってんの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0627",
+   "jp": "…コホン。{br}それで実際のところ、どうなのよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:066F",
+   "jp": "ムリですねー。人間とは資質の{br}差もありますし、そんなことされたら{br}天使の商売あがったりですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:06E9",
+   "jp": "でも、そうするとあやめさんは{br}２つの力が使えるんですか？{br}すごいですっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0751",
+   "jp": "みゅ？{br}わかりやすくいうと{color2}賢者{color1}とか{br}{color2}ビショップ{color1}とか{color2}赤{color1}なのですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:07A4",
+   "jp": "れんげ…わかりにくくしてどうする…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:07E4",
+   "jp": "いや…{br}魔力は使えなくなってしまったよ。{br}根源は一緒でも正反対の力だからな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:084C",
+   "jp": "はいはいはい、無駄話はそこまで！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0877",
+   "jp": "それではあやめさんには今後、{br}シモベたち同様に魔女探しに{br}協力してもらいますですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:08D6",
+   "jp": "どんなに巫力が強くても、{br}所詮ルル様の部下の部下ですからねー。{br}くひひひひ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:092B",
+   "jp": "お前も根に持つなよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:095D",
+   "jp": "それは構わないが…頼みがある！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0980",
+   "jp": "うん？　何だ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0999",
+   "jp": "…家族のことは、{br}そっとしておいてくれないだろうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:09E9",
+   "jp": "ああ、{br}それはめんどーなのでいいですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0A16",
+   "jp": "魔力のない魔女を捕まえても{br}ポイントになりませんからねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0A5B",
+   "jp": "この際、なかったことにしましょう。{br}いっそ消{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0A90",
+   "jp": "なに物騒なこと、言ってるんだよ！{br}その、なんだ…とにかく、{br}そっちはこいつの管轄外だそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0B08",
+   "jp": "…そういうものなのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0B23",
+   "jp": "そういうもんだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0B3E",
+   "jp": "わかった。{br}それなら、キミたちに協力するよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0B73",
+   "jp": "よろしくな、あやめ。{br}他人行儀もなんだ…{br}名前は適当に呼んでくれていいぞ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0BDD",
+   "jp": "みゅ？{br}それではこんどこそ{br}ねおぽけくんに改名するのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0C1E",
+   "jp": "お前には言ってねえよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0C50",
+   "jp": "それじゃ、ア……アク……",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0C6D",
+   "jp": "？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0C7A",
+   "jp": "い、いや、キミ！{br}よろしく頼む。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0C9F",
+   "jp": "ま、趣味の広いヤツだし、{br}色々と頼らせてもらうぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0CE0",
+   "jp": "…………？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0CEF",
+   "jp": "だってお前、{br}学生で巫女で魔女でメイ{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0D3C",
+   "jp": "いってぇ…な、殴るこたないだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0D61",
+   "jp": "その話はするな！{br}二度目はないと言ったはずだ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0D94",
+   "jp": "聞いてねぇよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0DA7",
+   "jp": "言ってもいないが、それは感じろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0DCC",
+   "jp": "お前それ、無茶苦茶だぞ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0E02",
+   "jp": "アクジさんとあやめさん、{br}仲良くなれたみたいですし{br}ホントによかったです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0E68",
+   "jp": "そうね。{br}まほちゃん以外は{br}ゲーオタしかいなかったし…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0EAB",
+   "jp": "ようやく私の魔女ライフも{br}充実してきたってところかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0EFF",
+   "jp": "…罰だ。{br}バイトのある日は休ませてもらうぞ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0F34",
+   "jp": "ちょ、待てコラ！{br}魔女探しにはオレの{br}人生かかってるんだぞ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0F77",
+   "jp": "なんでお前のバイトより{br}格下なんだよっ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter03/10_0_000:0FAC",
+   "jp": "…それはキミの人生だ。{br}あたしには関係ないだろう？{br}…ふふっ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  }
+ ]
+}

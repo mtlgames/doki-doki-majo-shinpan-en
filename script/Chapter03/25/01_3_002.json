@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/Chapter03/25/01_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/25/01_3_002:003A",
+   "jp": "時計塔が立っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/25/01_3_002:0053",
+   "jp": "時刻を見ると、現在８時００分。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/25/01_3_002:0076",
+   "jp": "あと少しで{br}朝のホームルームが始まる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/25/01_3_002:00A5",
+   "jp": "時計塔が立っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/25/01_3_002:00BE",
+   "jp": "時刻を見ると、現在１２時４０分。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/25/01_3_002:00E3",
+   "jp": "昼休みは始まったばかりだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/25/01_3_002:0106",
+   "jp": "時計塔が立っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/25/01_3_002:011F",
+   "jp": "時刻を見ると、現在１６時３０分。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/25/01_3_002:0144",
+   "jp": "もう放課後だ。{br}一日の流れってのは早いものだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/25/01_3_002:017B",
+   "jp": "あの下には確か花壇と{br}芝生があったはず。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/25/01_3_002:01A8",
+   "jp": "（あそこで寝ると{br}　気持ちいいんだよな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/25/01_3_002:01DB",
+   "jp": "時計塔の周りには人一人いない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/25/01_3_002:01FE",
+   "jp": "（授業中なんだから当たり前か…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

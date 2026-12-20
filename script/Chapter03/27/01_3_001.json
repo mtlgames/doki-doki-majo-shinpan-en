@@ -1,0 +1,69 @@
+{
+ "source": "_Data/Script/Chapter03/27/01_3_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/27/01_3_001:000E",
+   "jp": "窓を少し叩いてみる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/27/01_3_001:0027",
+   "jp": "ゴン、ゴン、ゴン。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/27/01_3_001:003E",
+   "jp": "普通の窓より厚みがある。{br}防音対策なんだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/27/01_3_001:0075",
+   "jp": "厚みは普通の窓よりあるのに{br}開けたときは普通の窓と{br}そんなに変わらない重さだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/27/01_3_001:00C8",
+   "jp": "いったいどういう仕組みに{br}なっているのだろうか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/27/01_3_001:0101",
+   "jp": "ま、窓の外に手形が！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/27/01_3_001:011C",
+   "jp": "これはいったい何なんだ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

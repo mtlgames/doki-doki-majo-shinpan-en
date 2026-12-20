@@ -1,0 +1,339 @@
+{
+ "source": "_Data/Script/Chapter05/05/04_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/05/04_2_000:001D",
+   "jp": "さて、そろそろ帰るかな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/04_2_000:003B",
+   "jp": "っと、思ったらまほが{br}すごい勢いで教室に入ってきた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/04_2_000:0080",
+   "jp": "アクジさん！！{br}た、たたた大変ですっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/04_2_000:00AD",
+   "jp": "どうした！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/04_2_000:00C4",
+   "jp": "猫ちゃんたちがいないんです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/04_2_000:00E5",
+   "jp": "なに！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/04_2_000:00F2",
+   "jp": "ど、どうしましょう、アクジさん…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/04_2_000:0119",
+   "jp": "よし、探すぞ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/04_2_000:0132",
+   "jp": "ど、どこを探しましょう！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/04_2_000:0151",
+   "jp": "とりあえず体育倉庫辺りだな。{br}いつもはそこにいるんだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/04_2_000:0194",
+   "jp": "は、はい…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/04_2_000:01C2",
+   "jp": "…いないな…。{br}どっか遠くへ行っちまったのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/04_2_000:0202",
+   "jp": "猫ちゃん……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/04_2_000:0215",
+   "jp": "ニャー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "こねこ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/04_2_000:0222",
+   "jp": "ん？　まほ！{br}今鳴き声が聞こえなかったか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/04_2_000:0259",
+   "jp": "えっ！？{br}本当ですか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/04_2_000:0276",
+   "jp": "ああ、確かに猫の{br}鳴き声がしたぞ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/04_2_000:029D",
+   "jp": "ちょっと耳をすませてみようぜ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/04_2_000:02C6",
+   "jp": "は、はい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/04_2_000:02DB",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/04_2_000:02EA",
+   "jp": "ニャーン。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "こねこ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/04_2_000:02FF",
+   "jp": "聞こえましたっ！{br}あそこからです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/04_2_000:0326",
+   "jp": "屋根の上か！？{br}昇ったはいいけれど{br}怖くて降りれないってヤツか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/04_2_000:036D",
+   "jp": "…よし、まほ、待ってろ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/04_2_000:0390",
+   "jp": "あ、アクジさん、気をつけてください！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/04_2_000:03B9",
+   "jp": "まかせとけって。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/04_2_000:03E7",
+   "jp": "これでもう大丈夫だ。{br}こいつ、なんかタオルをくわえてたぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/04_2_000:042C",
+   "jp": "あっ！　それ、まほのタオルです！{br}この前の練習のときに{br}風に飛ばされて…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/04_2_000:0481",
+   "jp": "取ってきてくれたんだね！{br}えらいぞっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/04_2_000:04AC",
+   "jp": "ははは、よかったな、まほ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/04_2_000:04CB",
+   "jp": "もしかしたら{br}まほにかまって欲しかったのかもな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/04_2_000:0506",
+   "jp": "え…？{br}そ、そうなの…猫ちゃん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/04_2_000:052B",
+   "jp": "ニャー…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "こねこ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/04_2_000:053A",
+   "jp": "最近、まほ忙しかったろ？{br}だからあんまり{br}遊んでやれてないんじゃないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/04_2_000:058D",
+   "jp": "ごめんね…寂しい思いさせて…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/04_2_000:05B0",
+   "jp": "でも、こいつらもまほのこと大好きだし{br}まほも大好きなんだろ？{br}そういう気持ち、大切だと思うぜ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/04_2_000:0619",
+   "jp": "はい！　アクジさん、{br}見つけてくれて{br}ありがとうございます！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter05/05/03_1_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/05/03_1_005:000C",
+   "jp": "向こうの屋上から{br}雄たけびが聞こえてくる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/03_1_005:003B",
+   "jp": "いったい向こうで誰が何を{br}やっているのだろうか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/03_1_005:0074",
+   "jp": "向こうの屋上から{br}プールに落ちた音と水しぶきが{br}あがっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/03_1_005:00B7",
+   "jp": "誰か落ちたのだろうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/03_1_005:00D6",
+   "jp": "向こうの屋上に耳をすませてみる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/03_1_005:00FB",
+   "jp": "フィーシュ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/03_1_005:010E",
+   "jp": "って誰だ！！{br}ワニなんか放流したのは！？{br}うわぁ、うわぁ、うわああぁー！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/05/03_1_005:015D",
+   "jp": "（な、何が起こったんだ！？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

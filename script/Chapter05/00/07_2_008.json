@@ -1,0 +1,231 @@
+{
+ "source": "_Data/Script/Chapter05/00/07_2_008.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/07_2_008:0043",
+   "jp": "黒板には何やら文字が書かれている。{br}何かのレポートのようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_008:0084",
+   "jp": "何なに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_008:0091",
+   "jp": "{color2}魔女{color1}とは、悪魔と契約を{br}交わした女性のことである。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_008:00CC",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_008:00DB",
+   "jp": "ここ、理科室だよな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_008:00F8",
+   "jp": "{color2}魔女{color1}のイメージとして{br}一般的なのは、ホウキにまたがり{br}空を駆ける者と想像されているが",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_008:0155",
+   "jp": "最近の私の研究によると{br}そういうものばかりではない{br}と思われる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_008:019A",
+   "jp": "魔女狩りの時代を乗り越えた魔女たちは{br}普通の人間の姿をし、現世に身を{br}隠している可能性が極めて高い。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_008:0203",
+   "jp": "だとしたら、私たちが生きている{br}この世界に本物の魔女が{br}存在してるのかもしれない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_008:025A",
+   "jp": "この可能性は私の知的好奇心を{br}くすぐる大きな原動力になる。{br}早速街中を調査しに行ってみよう！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_008:02BB",
+   "jp": "秘技、黒板消し二刀流。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_008:02E7",
+   "jp": "ちょっと！{br}なに私の貴重なレポート{br}無断で消してるのよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_008:0324",
+   "jp": "どう考えてもまほと出会った{br}あとで書いたやつだろこれ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_008:035F",
+   "jp": "だいたいこういう秘密事項を{br}堂々と公共器物に書き込むな！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_008:03A2",
+   "jp": "ぐっ……、仕方ないわ。{br}今回は見逃してあげる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_008:03D5",
+   "jp": "いや、今後も書くなって。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_008:0400",
+   "jp": "黒板には何も書かれていない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_008:044B",
+   "jp": "（ここをこうして…こう描いて…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_008:0476",
+   "jp": "（よし、可愛くできたな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_008:0497",
+   "jp": "あやめ、何してんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_008:0509",
+   "jp": "何か用か？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_008:0518",
+   "jp": "今なにか消さなかったか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_008:053B",
+   "jp": "気のせいだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_008:055A",
+   "jp": "そ、そうか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_008:057E",
+   "jp": "（今は人目につくから止めておこう…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "source": "_Data/Script/Chapter00/09/03_0_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/09/03_0_001:0045",
+   "jp": "そういえば最近晴れてばかりですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/03_0_001:006E",
+   "jp": "別にいいんじゃないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/03_0_001:0089",
+   "jp": "いえいえー。こう晴れが続くと{br}干からびてしまいますよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/03_0_001:00C6",
+   "jp": "（いっそ干からびてしまえば{br}　楽になるんだけれどな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/03_0_001:0107",
+   "jp": "ん？　言いたいことがあるなら{br}ハッキリ言ったらどうですか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/03_0_001:0146",
+   "jp": "いや、なにもないぞ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/03_0_001:016D",
+   "jp": "今日は暑くなりそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/03_0_001:0193",
+   "jp": "ソラ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/03_0_001:01A0",
+   "jp": "ソラ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/03_0_001:01AD",
+   "jp": "ソラ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/03_0_001:01BA",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

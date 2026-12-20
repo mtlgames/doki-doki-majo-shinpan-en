@@ -1,0 +1,105 @@
+{
+ "source": "_Data/Script/Chapter03/20/01_3_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/20/01_3_006:000F",
+   "jp": "天井には蛍光灯がつけられている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_006:0034",
+   "jp": "朝に点けたためしはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_006:0060",
+   "jp": "昼間ＭＳＧ１",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_006:0075",
+   "jp": "昼間ＭＳＧ２",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_006:008A",
+   "jp": "昼間ＭＳＧ３",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_006:00A6",
+   "jp": "夜ＭＳＧ１",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_006:00B9",
+   "jp": "夜ＭＳＧ２",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_006:00CC",
+   "jp": "夜ＭＳＧ３",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_006:00E5",
+   "jp": "天井には黒い点が見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_006:0102",
+   "jp": "あれは何の模様だ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_006:011D",
+   "jp": "蛍光灯が切れかかった時は{br}事務の人が放課後に{br}取り替えてくれるそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

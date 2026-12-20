@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter02/32/01_3_008.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/32/01_3_008:000E",
+   "jp": "扉がある。{br}授業で使う器材が{br}保管されているのだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/32/01_3_008:004D",
+   "jp": "隣の部屋にはギターなどの{br}楽器が保管されている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/32/01_3_008:0086",
+   "jp": "ガチャガチャ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/32/01_3_008:00B1",
+   "jp": "カギがかかっているのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

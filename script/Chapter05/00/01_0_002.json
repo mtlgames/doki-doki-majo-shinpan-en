@@ -1,0 +1,69 @@
+{
+ "source": "_Data/Script/Chapter05/00/01_0_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/01_0_002:0016",
+   "jp": "アスファルト製のプールサイド{br}というのは熱をためやすい性質で{br}放熱はあまりしない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_002:006D",
+   "jp": "なので、この時季の太陽に{br}さらされればプールサイドは{br}歩けたものじゃないんだけれど……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_002:00CA",
+   "jp": "今や遮熱塗装やらなんやらで{br}この学園のプールサイドは快適で{br}自由に飛び回ることができる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_002:0127",
+   "jp": "うにー！　ビクトリー国の王女！{br}アテナ再び{icon1}{icon0}{icon2}うに？！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_002:016F",
+   "jp": "れんげさん！　大丈夫ですか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_002:0192",
+   "jp": "しかし、走れば危険で{br}あることには変わらない。{br}みんなも注意しよう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_002:01EE",
+   "jp": "遮熱塗装されたプールサイドだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

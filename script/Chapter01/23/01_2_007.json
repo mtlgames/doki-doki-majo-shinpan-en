@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter01/23/01_2_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/23/01_2_007:000E",
+   "jp": "黒板には、{br}連絡事項がいくつか{br}書いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/23/01_2_007:0043",
+   "jp": "黒板には、{br}ルルが書いたと思われる{br}落書きがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/23/01_2_007:007A",
+   "jp": "ったく、あいつは…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/23/01_2_007:00A4",
+   "jp": "さてと、ルル様が下々に{br}芸術というものを{br}教えてやるとするですかねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/23/01_2_007:00EF",
+   "jp": "（また描く気か…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter03/11/01_0_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/11/01_0_003:000E",
+   "jp": "紙に相合傘が書いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_003:002B",
+   "jp": "（お、どれどれ…。{br}　マサル…と誰だ…？{br}　かすれてて読めねぇよ！）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_003:0078",
+   "jp": "人体実験被験者募集中。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_003:0093",
+   "jp": "おい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_003:00A2",
+   "jp": "コルクボードだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_003:00B7",
+   "jp": "何か貼ってあるな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

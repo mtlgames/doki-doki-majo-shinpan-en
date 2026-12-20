@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter03/00/01_0_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/01_0_003:000E",
+   "jp": "ボランティア活動の参加募集{br}などの紙がはってある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_003:0049",
+   "jp": "新入部員の募集が結構ある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_003:0068",
+   "jp": "バレーボール部。{br}野球部。{br}サッカー部。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_003:0095",
+   "jp": "テニス部。{br}卓球部。{br}バドミントン部。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_003:00C0",
+   "jp": "囲碁部。{br}将棋部。{br}演劇部。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_003:00E1",
+   "jp": "クリケット部。{br}カバディ部。{br}金魚すくい部。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_003:0112",
+   "jp": "なんか多種多様にあるけれど、{br}最後の部活なのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_003:014B",
+   "jp": "掲示板には学園行事のことや{br}掃除の当番表などが貼られている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_003:018C",
+   "jp": "どちらもオレにとっては{br}関係のない話だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_003:01B9",
+   "jp": "そう！　これぞちょい悪の特権！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

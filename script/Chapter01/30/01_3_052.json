@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter01/30/01_3_052.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/30/01_3_052:05C5",
+   "jp": "（{color2}お茶漬け{color1}か。{br}　具の作り方まで書いてある）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/30/01_3_052:05FE",
+   "jp": "（{color2}冷奴{color1}か。{br}　簡単につくれて美味いから嬉しい）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/30/01_3_052:0639",
+   "jp": "（{color2}卯の花の卵とじ{color1}か。{br}　卯の花を作る要領で{br}　最期に卵を入れるみたいだな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/30/01_3_052:0690",
+   "jp": "（{color2}おでん{color1}か。{br}　具に{color2}うめやき{color1}ってあるけど…{br}　うめやきってなんだ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/30/01_3_052:06E5",
+   "jp": "（{color2}目玉焼き{color1}か。{br}　ターンオーバーを覚える為に{br}　三日間食べ続けた時があったな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/30/01_3_052:0742",
+   "jp": "（{color2}かす汁{color1}か。{br}　旬の時期以外でも食べたくなるよな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/30/01_3_052:0781",
+   "jp": "（{color2}きんぴらひじき{color1}か。{br}　少量で色々な具を摂取できるな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/30/01_3_052:07C4",
+   "jp": "（{color2}いわしの甘露煮{color1}か。{br}　一度作ったら長く食べれそうだ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

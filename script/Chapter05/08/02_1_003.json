@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter05/08/02_1_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/08/02_1_003:000D",
+   "jp": "屋上にしてはけっこうキレイだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/02_1_003:0041",
+   "jp": "今はルル様たちの{br}プチ貸切状態ですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/02_1_003:006E",
+   "jp": "確かに誰もいないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/02_1_003:008D",
+   "jp": "では、これを記念に{br}さっそく床に芸術的アートを{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/02_1_003:00C7",
+   "jp": "{icon1}{icon2}描くなっての！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

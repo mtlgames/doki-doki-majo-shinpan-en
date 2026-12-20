@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter06/06/02_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/06/02_2_000:0026",
+   "jp": "うみゅ…。{br}ここ…い………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/06/02_2_000:0047",
+   "jp": "ん？　あいつ、なにしてるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/06/02_2_000:0074",
+   "jp": "は………に……も…る…！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/06/02_2_000:009D",
+   "jp": "相変わらず{br}よくわからねぇヤツだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

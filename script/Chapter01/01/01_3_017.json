@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter01/01/01_3_017.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/01/01_3_017:000F",
+   "jp": "{color2}人を騙す手順{color1}という本がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_017:0038",
+   "jp": "{color2}通信販売のカタログ{color1}がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_017:005F",
+   "jp": "{color2}月刊ヌゥー増刊・魔法陣特集号{color1}がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

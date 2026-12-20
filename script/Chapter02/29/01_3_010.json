@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter02/29/01_3_010.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/29/01_3_010:000D",
+   "jp": "理科室用の机だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/29/01_3_010:0022",
+   "jp": "よく見ると液体がこぼれている。{br}触らないでおこう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/29/01_3_010:005D",
+   "jp": "蛇口付きの机だ。{br}実験器具をいつでも{br}洗えるようになっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

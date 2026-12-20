@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter05/31/01_3_010.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/31/01_3_010:0014",
+   "jp": "どこを叩いても音が鳴る…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/31/01_3_010:0033",
+   "jp": "なるほど、文字通り{br}サウンドルームってわけか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/31/01_3_010:006F",
+   "jp": "うるさいし、もう叩くのはやめよう…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

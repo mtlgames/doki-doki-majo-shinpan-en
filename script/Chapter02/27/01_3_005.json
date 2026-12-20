@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter02/27/01_3_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/27/01_3_005:000D",
+   "jp": "非常ベルがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/27/01_3_005:0022",
+   "jp": "これを押したら、{br}シャレにならない事態になるだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/27/01_3_005:005F",
+   "jp": "消火栓だ。{br}火災の時にお世話になろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

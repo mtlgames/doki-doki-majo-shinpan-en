@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter06/38/01_3_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/38/01_3_006:0016",
+   "jp": "青空がひろがっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/38/01_3_006:0031",
+   "jp": "（神社自体に目を奪われがちだけれど{br}　ここから見る空も中々いいんだよな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/38/01_3_006:008A",
+   "jp": "気のせいかなにか神々しい雰囲気だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/38/01_3_006:00B1",
+   "jp": "（空自体は{br}　神社と関係ないはずなのにな…。{br}　不思議だ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/38/01_3_006:00F4",
+   "jp": "心地いい風が吹いている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/38/01_3_006:0111",
+   "jp": "（自分で風を吹くより、{br}　風に吹かれてるほうが気持ちいい）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/38/01_3_006:015B",
+   "jp": "水色のお札が空に舞っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/38/01_3_006:0180",
+   "jp": "赤色のお札が空に舞っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/38/01_3_006:01A5",
+   "jp": "黄色のお札が空に舞っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/38/01_3_006:01CA",
+   "jp": "（…アレって飛んでていいのか？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "source": "_Data/Script/Chapter00/10/02_2_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/10/02_2_003:0060",
+   "jp": "机の裏に何か書いてあったり…",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/02_2_003:0087",
+   "jp": "しませんよねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/02_2_003:00A0",
+   "jp": "いや。何か書いてあるぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/02_2_003:00C3",
+   "jp": "本当ですか？{br}な、なんと書いてあるのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/02_2_003:00FE",
+   "jp": "えっと…{br}これを見つけた志を同じくする者に{br}この言葉を残す{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/02_2_003:0152",
+   "jp": "それでそれで！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/02_2_003:016F",
+   "jp": "そろそろ首痛くない？{br}{icon1}{icon2}だと。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/02_2_003:01A1",
+   "jp": "暗号かなにかですかね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/02_2_003:01BC",
+   "jp": "ただの感想だと思うぞ？{br}…うぅ～、首痛てぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/02_2_003:01F3",
+   "jp": "なんですかそれは！{br}次、行きますよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/02_2_003:0241",
+   "jp": "ここはもういいですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/02_2_003:026C",
+   "jp": "机の裏には{br}変な文章がかかれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/02_2_003:0299",
+   "jp": "机自体におかしなところはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/02_2_003:02C0",
+   "jp": "ツクエ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/02_2_003:02CF",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "source": "_Data/Script/Chapter03/09/04_1_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/09/04_1_000:001C",
+   "jp": "イブ先生！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/04_1_000:0035",
+   "jp": "あら、西村クン、どうしたの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/04_1_000:005A",
+   "jp": "あ、いや…。{br}せ、先生が何してるのかなぁと…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/04_1_000:0093",
+   "jp": "ふふ…先生は今ね、{br}若い子って何が好みなのかしら？{br}って思って調べているのよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/04_1_000:00EC",
+   "jp": "保健医として、{br}バランスがとれてない食事を{br}すすめるのはダメでしょう？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/04_1_000:0137",
+   "jp": "あ、ああ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/04_1_000:014E",
+   "jp": "だから色々と{br}聞いてまわっていたの。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/04_1_000:0177",
+   "jp": "………。{br}（そうだったのか…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/04_1_000:01B5",
+   "jp": "うけけけ。{br}妄想が打ち砕かれた{br}愚民の姿はケッサクですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/04_1_000:01F6",
+   "jp": "（う、うるさい！！）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/04_1_000:0226",
+   "jp": "あら…？{br}もしかして{br}期待させちゃったかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/04_1_000:0259",
+   "jp": "あ、いや、そのっ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/04_1_000:0278",
+   "jp": "ふふ…じゃあ特別に今度{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/04_1_000:0297",
+   "jp": "い、いやなんでもない！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/04_1_000:02BE",
+   "jp": "あら、そう…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/04_1_000:02D1",
+   "jp": "あ、ああ！{br}まぁそんな感じでじゃあな！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/04_1_000:0308",
+   "jp": "うふふっ、もう少し先生に{br}甘えてくれても良いのに…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  }
+ ]
+}

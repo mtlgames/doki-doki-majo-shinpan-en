@@ -1,0 +1,357 @@
+{
+ "source": "_Data/Script/Chapter08/01/00_0_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter08/01/00_0_003:000A",
+   "jp": "マリア！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:002F",
+   "jp": "なに？{br}私は忙しいのよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:0050",
+   "jp": "ん？　忙しいってどうかしたのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:007B",
+   "jp": "どうって…、文化祭よ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:009A",
+   "jp": "ああ、文化祭だな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:00B7",
+   "jp": "マイペース過ぎよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:00CE",
+   "jp": "そうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:00E1",
+   "jp": "そうよ。{br}っと、急がないと…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:0104",
+   "jp": "おお、そうだ。{br}マリア何かあるのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:0137",
+   "jp": "ふふ！{br}今年のオカ研の出し物は凄いわよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:0164",
+   "jp": "ああ、オカ研な。{br}だから忙しいのか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:0193",
+   "jp": "そうよ！　さて…急がなくっちゃ！{br}あとで顔出しなさいよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:01D2",
+   "jp": "へいへい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:01EB",
+   "jp": "（マリアのヤツ、活き活きとしてんな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:0214",
+   "jp": "（折角だしオカ研でものぞきに行くか）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:0257",
+   "jp": "へぇ。{br}普通に教室使わせてもらえてるのか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:028C",
+   "jp": "あたりまえじゃない。{br}この日のために{br}私がどんだけの苦労を{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:02D8",
+   "jp": "うお！？{br}は、背後に立つなよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:0303",
+   "jp": "えらい驚きようね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:031A",
+   "jp": "いきなりだったからな。{br}ところで…。{br}オカ研では何を出してるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:036B",
+   "jp": "ふふふふふ…。{br}それはね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:0392",
+   "jp": "{color2}魔女の生態について{color1}よ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:03B1",
+   "jp": "{speed9}……………{speed3}おい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:03D4",
+   "jp": "なによ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:03E1",
+   "jp": "大丈夫なのか？{br}そんなもんだして…。{br}まほとかれんげとかさ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:042A",
+   "jp": "そこは大丈夫よ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:043F",
+   "jp": "どうしてだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:0456",
+   "jp": "ほら、このチラシ、見えない？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:0481",
+   "jp": "んー…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:048E",
+   "jp": "そのチラシに書かれていたのは{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:04B3",
+   "jp": "{color2}魔女の生態について{color1}{br}もし、魔女が近くに潜んでいたら…。{br}あなたはどうする！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:0508",
+   "jp": "（ま、まぁ…。{br}　これだけ胡散臭ければ大丈夫か）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:054A",
+   "jp": "これだけやれば、{br}誰も信じないでしょ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:0575",
+   "jp": "おいおい…。{br}信じないって…いいのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:05A6",
+   "jp": "今回の目的は{br}魔女はこの人！　じゃなくて、{br}魔女が存在している！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:05F3",
+   "jp": "ってことを認識させるためなのよ。{br}だから問題ないわ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:062C",
+   "jp": "ははは…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:0641",
+   "jp": "それじゃあ、{br}ゆっくり見ていってね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_003:067B",
+   "jp": "マリアが気合いれてたもんな…。{br}しっかり見てやらなくちゃ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

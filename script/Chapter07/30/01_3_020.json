@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter07/30/01_3_020.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/30/01_3_020:0005",
+   "jp": "逆パンダがピアノを弾いている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/30/01_3_020:0028",
+   "jp": "（弾いてるって言っても{br}　鍵盤押してるだけだけれどな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/30/01_3_020:0068",
+   "jp": "　{br}　　　逆パンダをつかまえた！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

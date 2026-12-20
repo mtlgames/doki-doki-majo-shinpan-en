@@ -1,0 +1,255 @@
+{
+ "source": "_Data/Script/Chapter04/23/01_2_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/23/01_2_007:0007",
+   "jp": "黒板には、{br}連絡事項がいくつか書いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_007:0036",
+   "jp": "どれどれ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_007:004E",
+   "jp": "知りませんか？",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter04/23/01_2_007:005D",
+   "jp": "満場一致",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter04/23/01_2_007:0066",
+   "jp": "限定、３名様",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter04/23/01_2_007:0077",
+   "jp": "『私の辞表、知りませんか？』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_007:009C",
+   "jp": "連絡しちゃダメだろそれは…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_007:00C1",
+   "jp": "『満場一致で、{br}　今年のミス・タカガミは{br}　聖夜先生に決まりました！！』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_007:0112",
+   "jp": "……先生同士で決めていいのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_007:0139",
+   "jp": "『限定、３名様のみ！{br}　新しい椅子が届きました』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_007:016E",
+   "jp": "先生達も大変なんだな…",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_007:0190",
+   "jp": "知りませんか？",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter04/23/01_2_007:019F",
+   "jp": "あのさぁ",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter04/23/01_2_007:01A8",
+   "jp": "安全なサイトでしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter04/23/01_2_007:01C5",
+   "jp": "『私の青春、知りませんか？』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_007:01E6",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_007:01F5",
+   "jp": "……………………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_007:020C",
+   "jp": "（何も言えない）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_007:0225",
+   "jp": "『あのさぁ…』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_007:0238",
+   "jp": "（……なんだよ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_007:024D",
+   "jp": "『あのさぁ…』で文章は終わっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_007:0276",
+   "jp": "（……なんなんだよ、{br}　これぐらいで気になるほど、{br}　オレはお人よしじゃないぞ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_007:02D1",
+   "jp": "『～安全なサイトでしょうか？～{br}　お疲れ様です、{br}　ネットワーク担当です。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_007:0320",
+   "jp": "　最近、{br}　学園のネットワーク上で、{br}　ウィルスの報告がでております。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_007:036B",
+   "jp": "　対策の一環として、{br}　まず、閲覧しているサイトが、{br}　本当に信頼に値する物かどうか、",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_007:03C6",
+   "jp": "　チェックする癖をつけましょう。{br}　調べる方法は以下の通り…』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_007:0409",
+   "jp": "（なんか、この連絡のタイトル自体、{br}　信頼できない雰囲気なんだけれど…{br}　そもそも、ウィルスってなんだ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

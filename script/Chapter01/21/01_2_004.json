@@ -1,0 +1,258 @@
+{
+ "source": "_Data/Script/Chapter01/21/01_2_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/21/01_2_004:0043",
+   "jp": "ロッカーだ。{br}中には、見てはいけないものが{br}たくさんありそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/21/01_2_004:008F",
+   "jp": "ロッカーを開けた時点で、{br}オレは{color2}ルルサイド{color1}に落ちるだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/21/01_2_004:00D9",
+   "jp": "………開けるか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/21/01_2_004:00EE",
+   "jp": "でも、ロッカーを開けた瞬間に{br}誰かが入ってきたら、{br}オレは終わりだぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/21/01_2_004:0140",
+   "jp": "……まぁ、モノを盗ったり{br}しなければ大丈夫だよな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/21/01_2_004:0177",
+   "jp": "適当に調べてみるか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/21/01_2_004:01A3",
+   "jp": "飲みかけのペットボトルがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/21/01_2_004:01C6",
+   "jp": "この場にルルがいなくてよかった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/21/01_2_004:01EF",
+   "jp": "チア部のコスチュームが入っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/21/01_2_004:0216",
+   "jp": "サイズが大きめだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/21/01_2_004:0235",
+   "jp": "ロッカーの中に張り紙が貼ってある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/21/01_2_004:025C",
+   "jp": "『{color2}目指せひゃあ！！{color1}』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/21/01_2_004:0279",
+   "jp": "まほを目指すってことだよな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/21/01_2_004:029E",
+   "jp": "ロッカーの中に張り紙が貼ってある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/21/01_2_004:02C5",
+   "jp": "『{color2}目指せＷ５センチ減！！{color1}』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/21/01_2_004:02E8",
+   "jp": "なんか切実だな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/21/01_2_004:0303",
+   "jp": "木製バットとゴルフクラブが{br}入っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/21/01_2_004:0330",
+   "jp": "（薄っすらと赤いシミが{br}　付いているのは、{br}　オレの気のせいか？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/21/01_2_004:037B",
+   "jp": "ピンク色の下着が入っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/21/01_2_004:039C",
+   "jp": "………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/21/01_2_004:03AC",
+   "jp": "{color2}ピンク色の下着{color1}を手に入れた",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/21/01_2_004:03D5",
+   "jp": "って、持って帰んねぇよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/21/01_2_004:03F8",
+   "jp": "ロッカーの中に張り紙が貼ってある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/21/01_2_004:041F",
+   "jp": "『{color2}打倒ひゃあ！！{color1}』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/21/01_2_004:043A",
+   "jp": "{speed8}………{speed2}これは、まほを{br}ライバル視するってことだよな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/21/01_2_004:047F",
+   "jp": "ロッカーの中に張り紙が貼ってある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/21/01_2_004:04A6",
+   "jp": "『{color2}目指せＢ２０センチ増！！{color1}』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/21/01_2_004:04CB",
+   "jp": "２０センチ……可能なのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

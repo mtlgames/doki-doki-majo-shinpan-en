@@ -1,0 +1,15 @@
+{
+ "source": "_Data/Script/Chapter01/02/01_3_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/02/01_3_000:001B",
+   "jp": "時間が進むのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

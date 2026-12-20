@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter05/31/01_3_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/31/01_3_004:0025",
+   "jp": "天井をそこら辺にあった{br}長い棒でつついてみる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/31/01_3_004:0058",
+   "jp": "ゴンゴンゴン。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/31/01_3_004:006B",
+   "jp": "別に何ともない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/31/01_3_004:0087",
+   "jp": "もう一度天井をつついてみる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/31/01_3_004:00A8",
+   "jp": "ゴンゴンゴン。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/31/01_3_004:00C2",
+   "jp": "…水音が…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/31/01_3_004:00EA",
+   "jp": "天井には蛍光灯が設置されている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/31/01_3_004:010F",
+   "jp": "今は点ける必要がないので{br}点いていないけれど。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

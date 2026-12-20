@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter03/00/07_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/07_2_000:001C",
+   "jp": "そろそろ帰ろうかと思い、{br}靴を履き替えるために{br}昇降口に着いた途端{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_000:006A",
+   "jp": "オレを待っていたかのように{br}れんげがてこてこと歩み寄ってきた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_000:00BA",
+   "jp": "あーたんあーたん、{br}れんげどんのくつばこが{br}あかんのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_000:00FF",
+   "jp": "いきなりなんなんだよ、お前は。{br}オレは今から帰るんだ。{br}そういう苦情は先生にでも言ってくれ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_000:0166",
+   "jp": "うにに、見ればわかるのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_000:018F",
+   "jp": "おいこらっ、服をひっぱるな！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_000:0227",
+   "jp": "と、れんげに連れられ{br}彼女のくつ箱にまで案内された。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_000:0260",
+   "jp": "お前のくつ箱がどうしたって？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_000:028E",
+   "jp": "うにー、とにかく{br}れんげどんのくつばこを{br}みてほしいのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_000:02D1",
+   "jp": "はぁ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "source": "_Data/Script/Chapter04/00/13_1_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/13_1_004:0034",
+   "jp": "イブ先生が使っているデスクだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/13_1_004:0064",
+   "jp": "先生が使っているデスクが{br}そんなに気になるの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/13_1_004:0097",
+   "jp": "西村クンが気になるのはわかるけど{br}ここには先生の秘密があるから{br}勝手にあけるのはダ・メよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/13_1_004:0108",
+   "jp": "秘密ってなんだろう…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/13_1_004:0123",
+   "jp": "まぁいいか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/13_1_004:013A",
+   "jp": "ヘタに調べて{br}怒られるのもイヤだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/13_1_004:016B",
+   "jp": "調べるのはやめておこう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

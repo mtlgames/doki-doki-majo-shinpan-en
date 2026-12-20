@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter05/31/01_3_009.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/31/01_3_009:0025",
+   "jp": "楽譜をつついてみる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/31/01_3_009:003E",
+   "jp": "チョンチョンチョン。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/31/01_3_009:0057",
+   "jp": "別に何ともない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/31/01_3_009:0073",
+   "jp": "もう一度楽譜をつついてみる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/31/01_3_009:0094",
+   "jp": "チョンチョンチョン。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/31/01_3_009:00B4",
+   "jp": "何で爆発音が！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/31/01_3_009:00E0",
+   "jp": "楽譜をペラペラとめくっていくが、{br}何も書かれていない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/31/01_3_009:011B",
+   "jp": "これから追加していくのだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

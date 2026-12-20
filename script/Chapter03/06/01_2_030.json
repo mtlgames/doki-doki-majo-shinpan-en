@@ -1,0 +1,159 @@
+{
+ "source": "_Data/Script/Chapter03/06/01_2_030.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/06/01_2_030:0020",
+   "jp": "ふぅ。{br}これで７ヶ所全部ね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_030:0047",
+   "jp": "ありがとうアクジ、助かったわ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_030:006A",
+   "jp": "まっ、どういたしましてってヤツだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_030:0097",
+   "jp": "この調査結果をもとに{br}オカ研の全勢力を投入して{br}さらに詳しく調べてみせるわ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_030:00E8",
+   "jp": "あとで本にまとめるから。{br}あっ！　もちろん{br}あんたの名前も載せるわよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_030:0133",
+   "jp": "載せなくていいっつーの！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_030:0156",
+   "jp": "じゃあね、アクジ！{br}本当に感謝してるから！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_030:018F",
+   "jp": "…はぁ、やっと一仕事終わったぜ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_030:01DD",
+   "jp": "マリア、もうそろそろ{br}遅くなってきたし、{br}今日はこの辺までにしないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_030:022E",
+   "jp": "そうね、次の場所は{br}また明日にしましょう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_030:025D",
+   "jp": "え！？{br}明日もやんの！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_030:0280",
+   "jp": "当然でしょ？{br}学園七不思議はまだ{br}解明されていないんだから。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_030:02C1",
+   "jp": "はぁ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_030:02D8",
+   "jp": "アクジ。{br}また明日もよろしくね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_030:02FD",
+   "jp": "しょうがねぇな。{br}分かったよ。{br}付き合わせていただきますよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_030:0358",
+   "jp": "さっ、次に行くわよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_030:0371",
+   "jp": "まだやんのかよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

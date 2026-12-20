@@ -1,0 +1,105 @@
+{
+ "source": "_Data/Script/Chapter02/26/01_3_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/26/01_3_004:000F",
+   "jp": "黒板がある。{br}端の方に女の子の絵が{br}かかれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/26/01_3_004:0046",
+   "jp": "よく見ると、れんげに似ている{br}ような気がする。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/26/01_3_004:007D",
+   "jp": "黒板をよく見ると爪で{br}ひっかいたような痕がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/26/01_3_004:00B2",
+   "jp": "（あの超音波攻撃を{br}　誰かが実行したみたいだな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/26/01_3_004:00ED",
+   "jp": "チョークが不自然に割れている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/26/01_3_004:0110",
+   "jp": "歯型に見えるのはオレの気のせいか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/26/01_3_004:013B",
+   "jp": "チョークが独りでに動き出し{br}なにかを書き始めた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/26/01_3_004:0170",
+   "jp": "{speed8}………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/26/01_3_004:0181",
+   "jp": "ガシッ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/26/01_3_004:0199",
+   "jp": "ば、ばれてしまいましたか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/26/01_3_004:01BA",
+   "jp": "なにやってんだよ…ったく。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

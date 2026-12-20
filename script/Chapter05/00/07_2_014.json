@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter05/00/07_2_014.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/07_2_014:000E",
+   "jp": "いつもと変わらない天井と壁だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_014:0031",
+   "jp": "特に気になるものはない…{br}と、思う…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_014:0060",
+   "jp": "天井や壁には{br}小さな魔法陣らしきものが{br}いくつか描かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_014:00A3",
+   "jp": "またあいつは何の実験をしてんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_014:00CC",
+   "jp": "マリアが居着いた当初は{br}理科室が異次元空間に思えたけれど、{br}今ではすっかり慣れてしまった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_014:012B",
+   "jp": "人間慣れ始めたときが一番{br}油断してしまうときなので、{br}オレも細心の注意は払っておこう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter03/01/03_2_020.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/01/03_2_020:002B",
+   "jp": "おや？　アクジよ。{br}決闘をしなくてもよいのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_020:0062",
+   "jp": "いや、あれ出したの{br}マリアだったから別に{br}そんな気も起こらないし。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_020:00AF",
+   "jp": "しかしふつうに決闘しても{br}シモベが勝つ確率は半分以下だと{br}ルル様はふんでいるですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_020:0110",
+   "jp": "おそらくアクジは{br}こんがりに焼けてしまうか、",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_020:0141",
+   "jp": "跡形もなく溶けてしまうと{br}思うのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_020:0170",
+   "jp": "（あながち間違ってない分{br}　おそろしいな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_020:01AE",
+   "jp": "ルル様はマリアさんが勝つに{br}５０エンゼをかけてみるですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_020:01EF",
+   "jp": "天使が賭けごとすんなよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_020:0221",
+   "jp": "ほれ、アクジよ。{br}こんな湿っぽいところ{br}さっさと出るのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_020:0264",
+   "jp": "そうだな、別に用もないし。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

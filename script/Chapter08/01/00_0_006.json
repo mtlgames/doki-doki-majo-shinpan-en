@@ -1,0 +1,276 @@
+{
+ "source": "_Data/Script/Chapter08/01/00_0_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter08/01/00_0_006:0006",
+   "jp": "何かあったのか…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_006:002C",
+   "jp": "や、やめてくださいっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_006:004B",
+   "jp": "お、ゆーま！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_006:0069",
+   "jp": "西村さんっ！{br}助けてくださいっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_006:0092",
+   "jp": "ん…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_006:00BF",
+   "jp": "ねぇーちょっとくらい良いじゃない～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "狩枝えりか",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_006:00E8",
+   "jp": "そうそう。{br}お願いだからこれつけてよ～～？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "浪丘オミナ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_006:0117",
+   "jp": "あ、あれは！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_006:013E",
+   "jp": "オレは女子生徒の手に握られている{br}ネコ耳と尻尾を見てしまった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_006:018E",
+   "jp": "西村さんっ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_006:01A1",
+   "jp": "ゆーま…。{br}オレもつけて欲しいと思うぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_006:01D4",
+   "jp": "西村さん、冗談言わないでくださいよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_006:01FD",
+   "jp": "わりぃ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_006:0212",
+   "jp": "それじゃ、ボクはもう行きますから…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_006:025D",
+   "jp": "ええ～～～…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "女子生徒",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_006:0291",
+   "jp": "西村さん、行きましょう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_006:02DF",
+   "jp": "おい、ゆーま…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_006:02FA",
+   "jp": "みんな楽しそうでいいですね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_006:031B",
+   "jp": "あ、ああ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_006:0332",
+   "jp": "この平和をボクは守っていかないと。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_006:0359",
+   "jp": "そうだな。ところで…、{br}なんでゆーまはあんな状況に？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_006:0398",
+   "jp": "あ、あれは…。{br}ボクたちのクラスは{br}アニマル喫茶をやるとかで…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_006:03DD",
+   "jp": "そうか…。{br}大変だったな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_006:0402",
+   "jp": "はい。{br}でも、大変なのはこれからです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_006:042D",
+   "jp": "これから？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_006:0442",
+   "jp": "みんながずっと平和で{br}暮らしていけるようにしないと…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_006:047D",
+   "jp": "あまり気を張り詰めるなよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_006:04A2",
+   "jp": "西村さんたちがいてくれるから、{br}きっと大丈夫ですっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_006:04DB",
+   "jp": "なにかあれば頼れよな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_006:0500",
+   "jp": "はいっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter02/25/01_3_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/25/01_3_007:000F",
+   "jp": "壁だ。{br}よく見るとあちこち{br}汚れている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/25/01_3_007:0040",
+   "jp": "壁には駄天使が書いた落書きがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/25/01_3_007:0078",
+   "jp": "ムムッ！{br}ここの壁は少々汚いですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/25/01_3_007:00BE",
+   "jp": "おお、ルル様の作品が{br}残っているのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

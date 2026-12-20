@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter02/30/01_3_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/30/01_3_004:000F",
+   "jp": "今日もいい天気だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/30/01_3_004:002A",
+   "jp": "空は今日も青い。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/30/01_3_004:0043",
+   "jp": "月が薄っすらと見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/30/01_3_004:0062",
+   "jp": "今日は涼しい風が吹いて気持ちがいい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

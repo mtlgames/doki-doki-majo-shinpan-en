@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter03/02/01_2_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/02/01_2_004:0023",
+   "jp": "プリントが２枚貼ってある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/02/01_2_004:0042",
+   "jp": "一つは男性が立っている{br}絵が描かれていた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/02/01_2_004:0071",
+   "jp": "タイトルを読むと{br}『姿勢と体の体調』{br}と、書かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter02/00/02_2_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/00/02_2_002:000D",
+   "jp": "天井に変わったところはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/02_2_002:0032",
+   "jp": "蛍光灯が倉庫内を照らしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

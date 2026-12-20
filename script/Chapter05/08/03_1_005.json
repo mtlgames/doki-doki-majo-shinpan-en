@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter05/08/03_1_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/08/03_1_005:000D",
+   "jp": "ここからでも{br}２階の廊下が見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/03_1_005:0038",
+   "jp": "２階の廊下には談笑している{br}生徒たちが見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/03_1_005:006B",
+   "jp": "にぎやかなことこの上ない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

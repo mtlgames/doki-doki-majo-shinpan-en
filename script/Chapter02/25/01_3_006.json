@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter02/25/01_3_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/25/01_3_006:000E",
+   "jp": "天井に変わったところはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/25/01_3_006:002F",
+   "jp": "駄天使の書いた落書きが{br}あることを除けばな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/25/01_3_006:0066",
+   "jp": "光が弱くなった蛍光灯がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/25/01_3_006:0087",
+   "jp": "（蛍光灯くらい新しくしろよ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/25/01_3_006:00BB",
+   "jp": "ルル様が、{br}天井に虹を書いてやるですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/25/01_3_006:00EA",
+   "jp": "バカッ、やめろ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

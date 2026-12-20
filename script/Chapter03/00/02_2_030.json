@@ -1,0 +1,105 @@
+{
+ "source": "_Data/Script/Chapter03/00/02_2_030.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/02_2_030:001F",
+   "jp": "話しかけてみたのは{br}いいものの、いったい何を{br}話せばいいか分からないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_030:006C",
+   "jp": "なんか興味とか引けるものが{br}あれば楽なんだけれどな。{br}まほ、何か思いつかないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_030:00C7",
+   "jp": "えっと、まほにも{br}ちょっと分かりません。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_030:00F4",
+   "jp": "うーん、なんとなくスポーツ系っぽい{br}気もするんだけれどな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_030:0139",
+   "jp": "意外とああいう方は{br}かわいい物が好きだったり{br}すると思いますよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_030:0184",
+   "jp": "きっとお部屋には{br}たくさんのぬいぐるみさんが{br}置いてあるんです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_030:01C9",
+   "jp": "（あやめとぬいぐるみ…{br}　いまいちイメージがつかない）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_030:020A",
+   "jp": "アクジさんがあやめさんに{br}ぬいぐるみさんをプレゼント{br}すれば大丈夫です。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_030:0257",
+   "jp": "（オレとぬいぐるみ…{br}　まったくイメージできない）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_030:028E",
+   "jp": "いったい何に{br}興味あるんだろうな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_030:02BC",
+   "jp": "とりあえず、{br}ぬいぐるみの件は置いておこう…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

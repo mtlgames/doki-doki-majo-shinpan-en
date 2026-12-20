@@ -1,0 +1,150 @@
+{
+ "source": "_Data/Script/Chapter03/01/01_1_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/01/01_1_000:0014",
+   "jp": "ふあぁぁ…。{br}眠ぃな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/01_1_000:0035",
+   "jp": "ん？　なんだ？{br}オレのくつ箱に何かはさまってる…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/01_1_000:0079",
+   "jp": "な、なな、なんですか！？{br}恋文ですかっ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/01_1_000:00AC",
+   "jp": "恋文って…。{br}お前はいつの時代の人間だよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/01_1_000:00DB",
+   "jp": "それにこれは{br}どうみても挑戦状だろっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/01_1_000:0110",
+   "jp": "おぉ！？{br}決闘ですかっ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/01_1_000:0133",
+   "jp": "ああ…。きっとこれは{br}ちょい悪のオレに対するものだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/01_1_000:0178",
+   "jp": "なにをうぬぼれてるんですか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/01_1_000:0199",
+   "jp": "ちょい悪なんてやってると{br}たまに狙われるんだよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/01_1_000:01D6",
+   "jp": "シモベアクジ！{br}妄想はどうでもいいので{br}さっさと読むのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/01_1_000:021F",
+   "jp": "うるせぇな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/01_1_000:023C",
+   "jp": "なになに？{br}『放課後、体育館裏に来られたし！』{br}…か。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/01_1_000:0277",
+   "jp": "差出人は{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/01_1_000:0288",
+   "jp": "不明かよっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/01_1_000:029B",
+   "jp": "なるほどな…。{br}差出人不明とはやるぜ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/01_1_000:02C8",
+   "jp": "ちょい悪のオレには{br}相応しいイベントだ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

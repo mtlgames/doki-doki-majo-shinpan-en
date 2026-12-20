@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter05/27/01_2_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/27/01_2_006:000D",
+   "jp": "神社からながめる空ってのも{br}何かいい感じだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/27/01_2_006:0042",
+   "jp": "ここなら星空も{br}はっきりと見えそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

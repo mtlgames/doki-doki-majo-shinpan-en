@@ -1,0 +1,105 @@
+{
+ "source": "_Data/Script/Chapter04/02/02_0_009.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/02/02_0_009:0034",
+   "jp": "蛍光色のラクガキが、{br}天井に一直線に書かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_009:006B",
+   "jp": "蛍光にこだわりでもあったのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_009:0092",
+   "jp": "蛍光色のラクガキを、{br}読んでいってみる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_009:00BF",
+   "jp": "『{color2}あまのがわあまのがわあまのがわ{br}　あまのがわあまのがわあまのがわ{br}　あまのがわあまのがわあまの{icon1}{icon0}{color1}』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_009:012E",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_009:013D",
+   "jp": "確かに{color2}点々{color1}よりは、{br}{color2}天の川{color1}としてみれるけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_009:017E",
+   "jp": "『{color2}あまのがわあまのがわあ{color1}まのがわ{br}　あまのがわあまのがわあまの{icon1}{icon2}』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_009:01CB",
+   "jp": "インク無くなるまで描くなよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_009:01F2",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_009:0205",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_009:0218",
+   "jp": "何もありませんよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

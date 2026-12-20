@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter03/00/08_1_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/08_1_005:0020",
+   "jp": "あやめの荷物が{br}置き去りにされている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_005:004B",
+   "jp": "調べるのなら今のうちか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_005:006C",
+   "jp": "芝生と花壇がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_005:0083",
+   "jp": "ここで寝転がったら{br}気持ちよさそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_005:00B2",
+   "jp": "天気もいいし、たまにはここで{br}何も考えず一日寝ているの{br}いいかもしれない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_005:0105",
+   "jp": "とりあえず{br}今はやるべきことをやろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_005:015A",
+   "jp": "早くターゲットの荷物を{br}調べてしまうのですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_005:018F",
+   "jp": "分かった分かった…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_005:01C7",
+   "jp": "なにぼんやりしてるのよ！？{br}時間もそんなにないんだからね！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_005:0208",
+   "jp": "ああ、そうだったな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

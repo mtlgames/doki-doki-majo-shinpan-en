@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter03/13/01_0_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/13/01_0_002:000E",
+   "jp": "（開けたらラブレターが！？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_002:002F",
+   "jp": "（なんてことはねぇよな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_002:0052",
+   "jp": "特になにもないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_002:0069",
+   "jp": "（オレはくつ箱に{br}　何を求めてるんだ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_002:009A",
+   "jp": "開閉式のくつ箱だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

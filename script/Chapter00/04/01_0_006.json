@@ -1,0 +1,69 @@
+{
+ "source": "_Data/Script/Chapter00/04/01_0_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/04/01_0_006:0039",
+   "jp": "シモベよ、なにか{br}言いたいことでもあるんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/04/01_0_006:0072",
+   "jp": "ルル様はいつだって{br}アクジのためを思って{br}行動しているのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/04/01_0_006:00BB",
+   "jp": "山田さん（仮名）を{br}見習って欲しいですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/04/01_0_006:00F0",
+   "jp": "落とし物はないようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/04/01_0_006:010F",
+   "jp": "床はまだキレイだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/04/01_0_006:012A",
+   "jp": "ユカ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/04/01_0_006:0137",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

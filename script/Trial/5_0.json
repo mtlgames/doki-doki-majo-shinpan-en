@@ -1,0 +1,2337 @@
+{
+ "source": "_Data/Script/Trial/5_0.dat",
+ "kind": "trial",
+ "entries": [
+  {
+   "id": "Trial/5_0:0:0010",
+   "jp": "きゃわ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:1:0013",
+   "jp": "ど、どうしたんですぅ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:1:0030",
+   "jp": "どうしたんですぅ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:1:004B",
+   "jp": "なにかあったんですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:1:006A",
+   "jp": "どうしたんですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:2:0012",
+   "jp": "な、なにするですぅ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:2:002F",
+   "jp": "ダメですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:2:0042",
+   "jp": "そこはダメですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:3:000E",
+   "jp": "メリィは魔女なんか知らないですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:3:0037",
+   "jp": "これ以上は乙女の秘密ですぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:4:0010",
+   "jp": "ドキドキするですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:5:000D",
+   "jp": "うー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:5:001A",
+   "jp": "う・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:6:0010",
+   "jp": "ほんとにメリィは{br}魔女なんかじゃないですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:6:0043",
+   "jp": "魔女じゃないですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:6:005E",
+   "jp": "信じてくださぁい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:6:0077",
+   "jp": "人違いじゃないですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:7:0011",
+   "jp": "メリィは魔女なんか知らないですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:7:003A",
+   "jp": "メリィはなにも知らないですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:7:005F",
+   "jp": "メリィの話をぉ信じてくださぁい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:7:0086",
+   "jp": "魔女なんてぇ、{br}知らないんですぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:7:00B1",
+   "jp": "メリィのことぉ、{br}キライなんですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:8:0014",
+   "jp": "ひどいですぅ・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:8:002D",
+   "jp": "ひどいですぅ、アクジさまぁ・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:8:0054",
+   "jp": "アクジさまのぉ、いじわる～～！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:8:007B",
+   "jp": "いじわるですぅ・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:8:0098",
+   "jp": "アクジさまはぁ・・{br}いじわるさんですぅ・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:9:000F",
+   "jp": "どうして・・こんなことするですぅ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:9:0038",
+   "jp": "やめて・・くださぁい・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:9:0059",
+   "jp": "いくらアクジさまでもぉ・・・{br}これはひどいですぅ・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:10:000F",
+   "jp": "アクジさまどうしたですぅ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:10:0030",
+   "jp": "あわわっ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:10:0041",
+   "jp": "きゃわぁ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:11:000F",
+   "jp": "！？{br}くすぐったいですぅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:11:0030",
+   "jp": "や、やめてくださいですぅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:11:0051",
+   "jp": "あわわっ！　メリィは・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:12:000F",
+   "jp": "きゃはっ！{br}あわわ！　大変ですぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:12:003A",
+   "jp": "きゃわぁ！　メリィ、{br}ドキドキしてきたですぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:12:0071",
+   "jp": "アクジさまぁ・・{br}そこはぁ・・・ダメですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:13:0011",
+   "jp": "やめてくださいですぅ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:13:0030",
+   "jp": "どうしたんですぅ、アクジさまぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:13:0057",
+   "jp": "アクジさまがぁ・・・おかしいですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:13:0082",
+   "jp": "やめてくださいですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:13:009F",
+   "jp": "いい加減にしてくださぁい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:14:0012",
+   "jp": "ううぅ・・・えぐえぐっ・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:14:0037",
+   "jp": "メリィ泣いちゃうですぅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:14:0056",
+   "jp": "悲しくなってきたですぅ・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:15:0010",
+   "jp": "うぅ～近付かないでくださいですぅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:15:0039",
+   "jp": "こっちくるなぁ！　ですぅ・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:15:005E",
+   "jp": "ひどいですぅ・・・！！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:15:007D",
+   "jp": "メリィ・・・{br}なにもしてないのにぃ・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:16:0012",
+   "jp": "やめてくださいですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:16:002F",
+   "jp": "そこはぁ、さわらないでくださぁい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:16:0058",
+   "jp": "そこはぁ、{br}さわっちゃぁ、ダメなんですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:17:000E",
+   "jp": "さ、さわらないでくださいですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:17:0035",
+   "jp": "ダメですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:18:0010",
+   "jp": "このままメリィを{br}さらっていってくださいですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:18:0047",
+   "jp": "アクジさまぁ、もっとぉ{br}さわってもいいんですよぉ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:18:0080",
+   "jp": "メリィ・・アクジさまに{br}さわられるならぁ・・・本望ですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:18:00C1",
+   "jp": "アクジさまのぉ、{br}手ぇ、暖かいんですねぇ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:19:000F",
+   "jp": "どうしたんですかぁ、アクジさまぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:19:0038",
+   "jp": "うきゃ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:19:0049",
+   "jp": "ひぇぇ～！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:20:000F",
+   "jp": "メリィは、なにも悪いこと{br}してないですぅ・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:20:0046",
+   "jp": "ふれちゃぁ、ダメなのですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:20:0069",
+   "jp": "乙女に無断で{br}さわらないでくださいですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:21:000F",
+   "jp": "いやらしい手でさわるなぁ！{br}・・ですぅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:21:003E",
+   "jp": "今、メリィになにしやがったですぅ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:21:0069",
+   "jp": "メリィ・・・{br}お嫁にいけないですぅ・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:22:000F",
+   "jp": "どこ見てるんですぅ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:22:002A",
+   "jp": "そ、そんなに見ないでくださぁい！{br}緊張しちゃいますぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:22:0069",
+   "jp": "アクジさまはぁ、{br}そういう趣味なんですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:23:0011",
+   "jp": "見ないでくださいですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:23:0030",
+   "jp": "見てもなにもないですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:23:004F",
+   "jp": "メリィは魔女じゃないですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:23:0072",
+   "jp": "あ・・・！{br}み、見ないでくださぁいですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:23:00A3",
+   "jp": "あわわ！{br}メリィ、恥ずかしいですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:24:0011",
+   "jp": "あ、あんまり見ないでくださぁい・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:24:003C",
+   "jp": "メリィ、恥ずかしいですぅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:24:005D",
+   "jp": "そんなところぉ、{br}見ないでくださぁい・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:24:0090",
+   "jp": "そこを見てもなにもないですぅ・・・！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:24:00BB",
+   "jp": "そこはぁ、{br}見なくていいんですぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:25:000F",
+   "jp": "いつまで、見てるんですぅ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:25:0030",
+   "jp": "まだ終わらないですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:25:004F",
+   "jp": "見つめられてもぉ{br}メリィ、困っちゃいますぅ・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:26:000F",
+   "jp": "アクジさまって・・・{br}こういう趣味があったんですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:26:004C",
+   "jp": "メリィを見つめないで{br}くださいですぅ・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:26:007F",
+   "jp": "メリィ・・・困っちゃうですぅ・・・！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:27:0010",
+   "jp": "アクジさまぁ・・・{br}見ないでくださぁい・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:27:0045",
+   "jp": "見てもなにもないですぅ！！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:27:0068",
+   "jp": "メリィを見つめてもぉ、{br}なにもないですよぉ・・・？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:27:00A1",
+   "jp": "いい加減、やめてくださぁい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:28:000E",
+   "jp": "ど、どこしらべてるですぅ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:28:002F",
+   "jp": "そ、そんなところ調べてもぉ・・・！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:29:000F",
+   "jp": "そんなとこになにかあるんですぅ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:29:0036",
+   "jp": "アクジさまぁ・・・？{br}そこはぁ、調べないでくださぁい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:29:0073",
+   "jp": "アクジさまぁ？{br}何か見つかったんですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:30:0013",
+   "jp": "きゃはっ！{br}もうゆるしてくださいですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:30:0042",
+   "jp": "そこにはなにもないですぅ！{br}やめてくださぁい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:30:0077",
+   "jp": "きゃは！{br}そこを調べてもなにもないですよぉ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:30:00AA",
+   "jp": "きゃは！{br}そこには何もないですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:31:0011",
+   "jp": "そんなとこには{br}なにもないですぅ・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:31:003E",
+   "jp": "そこを探してもぉ、ムダですぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:31:0065",
+   "jp": "そこを探してもぉ、無意味ですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:31:008C",
+   "jp": "やめた方がいいですよぉ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:31:00AB",
+   "jp": "そこを調べてもなにもないですよぉ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:32:0010",
+   "jp": "そ、そんなに{br}見ないでくださぁい・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:32:003F",
+   "jp": "そこには何もないですぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:32:0060",
+   "jp": "そ、そこはダメですぅ！{br}やめてくださいですぅ・・・！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:32:009B",
+   "jp": "何度もぉ、同じところを{br}調べないでくださぁい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:33:0011",
+   "jp": "あわわ！　アクジさまぁ・・・{br}あまりみつめないでくださいですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:33:0058",
+   "jp": "そ・・そこはダメですぅ！！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:33:007B",
+   "jp": "幻滅ですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:33:008E",
+   "jp": "最低ですぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:33:00A3",
+   "jp": "酷いですぅ！{br}女の敵ですぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:34:0014",
+   "jp": "！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:34:001F",
+   "jp": "きゃはっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:34:0030",
+   "jp": "うきゃ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:34:0041",
+   "jp": "きゃわ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:34:0052",
+   "jp": "きゃは！{br}それはぁダメですよぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:35:0010",
+   "jp": "ちょっとぉ！！{br}く、くすぐったいですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:35:003F",
+   "jp": "きゃは！{br}くすぐったいですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:35:0064",
+   "jp": "あわわ！{br}そ、そこはダメなのですぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:35:0091",
+   "jp": "アクジさまぁ・・・{br}ダメですよぉ・・・？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:36:0010",
+   "jp": "メリィたん、そこよわいんですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:36:0037",
+   "jp": "きゃわ！{br}そ、そこはぁ・・・！！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:36:0060",
+   "jp": "あ・・・！{br}そこはダメですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:36:0085",
+   "jp": "きゃわぁ！？{br}やめてくださぁい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:37:0010",
+   "jp": "アクジさまぁ、やめてくださいですぅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:37:003B",
+   "jp": "それは嫌ですぅ・・・！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:37:0058",
+   "jp": "気持ち悪いですぅ・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:37:0077",
+   "jp": "それはやめてくださぁい・・・！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:38:000F",
+   "jp": "アクジさまは{br}ヘンタイさんですぅ・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:38:003C",
+   "jp": "ヘンタイですぅ・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:38:0059",
+   "jp": "気持ち悪いので{br}やめてくださぁい・・・！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:39:000F",
+   "jp": "うぅ・・・{br}アクジさま、ひどいですぅ・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:39:0042",
+   "jp": "あうぅ、メリィ・・{br}嫌ですぅ・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:39:006D",
+   "jp": "あうぅ・・・{br}やめて・・・くださぁい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:40:000F",
+   "jp": "なんですかぁ？{br}ドキドキしますぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:40:0038",
+   "jp": "きゃわ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:40:0049",
+   "jp": "うきゃ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:41:000F",
+   "jp": "きゅうにどうしたんですぅ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:41:0030",
+   "jp": "なにがあったんですぅ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:41:004D",
+   "jp": "びっくりしたですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:42:000F",
+   "jp": "どうしたんですぅ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:42:0028",
+   "jp": "アクジさまぁ、{br}なにがあったんですぅ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:42:0055",
+   "jp": "なんで笑顔なんですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:43:000F",
+   "jp": "なんでぇ、ニヤニヤしてるんですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:43:003A",
+   "jp": "メリィたん、恥ずかしいですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:43:005F",
+   "jp": "なにかうれしいことでも{br}あったんですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:44:000C",
+   "jp": "・・・・？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:45:0011",
+   "jp": "メリィたんはそんなにかわいいですぅ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:45:003C",
+   "jp": "メリィたんの顔にぃ{br}なにかついてますかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:45:006D",
+   "jp": "どうしたんですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:45:0088",
+   "jp": "なにかついてますかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:45:00A5",
+   "jp": "顔がどうかしたですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:46:0011",
+   "jp": "みつめなでくださいですぅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:46:0032",
+   "jp": "情熱的な目ですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:46:004B",
+   "jp": "あわわ・・・！{br}この熱い視線は・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:46:0078",
+   "jp": "アクジさまぁ・・・{br}そんなに見つめられるとメリィ・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:46:00B7",
+   "jp": "どきどきしてきたですぅ・・・！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:47:0011",
+   "jp": "体操服がこのみですぅ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:47:002E",
+   "jp": "体操服・・・萌えってやつですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:47:0057",
+   "jp": "体操服・・・好きなんですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:47:007C",
+   "jp": "動きやすいですよぉ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:47:0097",
+   "jp": "そんなに体操服が{br}好きなんですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:48:0011",
+   "jp": "きゃはっ！　もしかしてぇ、{br}ブルマがすきなんですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:48:004E",
+   "jp": "アクジさまぁ・・・{br}そういう趣味なんですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:48:0083",
+   "jp": "そ・・そこはぁ・・・{br}やめてくださぁい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:48:00B2",
+   "jp": "きゃわ！？　メリィたん・・{br}恥ずかしいですぅ・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:48:00ED",
+   "jp": "そ、そこは・・{br}い、嫌ですぅ・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:49:0011",
+   "jp": "やめろぉ！　ですぅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:49:002C",
+   "jp": "ん・・・！{br}やめろぉ！　ですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:50:0012",
+   "jp": "ふんっ！　ですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:50:002B",
+   "jp": "ふん！　クズが！　ですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:50:004C",
+   "jp": "ふん！　カスが！　ですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:51:0012",
+   "jp": "さわるなぁ！　ですぅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:51:002F",
+   "jp": "ふれるなぁ！　ですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:51:004C",
+   "jp": "さわんじゃねぇ！　ですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:52:0011",
+   "jp": "こ、このー、さわるなぁ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:52:0030",
+   "jp": "ダメだっつてんだろうが！　ですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:53:0012",
+   "jp": "そろそろやめろ！　ですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:53:0033",
+   "jp": "おい、こら！　やめるですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:53:0056",
+   "jp": "いいかげん、やめるですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:54:0012",
+   "jp": "そ、そんなところ・・{br}やめろぉ！！　ですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:54:0045",
+   "jp": "なでるなぁ！　ですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:54:0062",
+   "jp": "そこは・・・！{br}ダメだっつてんだろ！　ですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:55:0011",
+   "jp": "どこ見てるですぅ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:55:002C",
+   "jp": "そこになにか見えるんですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:56:0011",
+   "jp": "見るなぁ！　ですぅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:56:002C",
+   "jp": "おい、こら！　見るなぁ！　ですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:57:0011",
+   "jp": "見つめるなぁ！　ですぅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:57:0030",
+   "jp": "いい加減にやめろ！　ですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:58:0011",
+   "jp": "じっと見つめてもなにもでねぇよ！{br}・・ですぅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:58:0046",
+   "jp": "そろそろ限界だっての！　ですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:59:0011",
+   "jp": "息をかけるなぁ！　ですぅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:59:0032",
+   "jp": "息をかけちゃ嫌ですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:60:0011",
+   "jp": "そ、そんなとこに息・・{br}やめろぉ！！　ですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:60:0046",
+   "jp": "そこは嫌だっつってんだろ！{br}・・ですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:61:0011",
+   "jp": "いい加減にしやがれ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:61:002C",
+   "jp": "やめろっつてんだ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:62:0011",
+   "jp": "・・・知らねぇっつってんだろうが！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:62:003A",
+   "jp": "てめぇ・・・潰すぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:63:0012",
+   "jp": "・・・さわんじゃねぇよ！{br}・・・カスが！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:63:0041",
+   "jp": "・・・いいかげんやめろや！　こら！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:63:006A",
+   "jp": "てめぇ・・・なにしてんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:64:0011",
+   "jp": "汚ねぇ手でさわるんじゃねぇよ・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:64:003A",
+   "jp": "手ぇ、潰すぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:65:0012",
+   "jp": "調子にのんじゃねぇよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:65:002F",
+   "jp": "いつまでやってんだ・・・オマエ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:65:0056",
+   "jp": "やめろっつってんだろうが・・・{br}このカスが・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:66:0010",
+   "jp": "このロリコン野郎…",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:67:0012",
+   "jp": "ああ？　こっち見てんじゃねぇよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:67:0039",
+   "jp": "目ぇ、腐ってんじゃねぇのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:67:005C",
+   "jp": "ああ？　潰すぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:68:0012",
+   "jp": "・・・いつまで・・・みてんだよ？{br}ストーカーかテメェはっ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:68:0055",
+   "jp": "カスが・・・{br}気持ち悪ぃんだよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:68:007C",
+   "jp": "見るんじゃねぇよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:69:0012",
+   "jp": "そんなにマジマジと見ても{br}なにも出ねぇよ・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:69:0047",
+   "jp": "目ん玉潰すぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:69:005C",
+   "jp": "気持ち悪ぃな・・・！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:70:0011",
+   "jp": "・・・潰すぞ・・・？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:70:002C",
+   "jp": "んなもんで喜ぶとでも思ってんのか？{br}あぁ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:71:0012",
+   "jp": "・・なにしてんねや・・！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:71:0031",
+   "jp": "・・・気持ちわるい息かけんな！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:71:0058",
+   "jp": "クソが！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:72:0012",
+   "jp": "あぁ・・ドブ臭ぇドブ臭ぇ・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:72:0037",
+   "jp": "・・気持ちわりぃんだよ、{br}このロリコン野郎・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:72:006E",
+   "jp": "・・臭ぇんだよ、{br}このロリコン野郎が・・！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:73:0012",
+   "jp": "ブルマばっかり見るなぁ！　ですぅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:73:003B",
+   "jp": "そこばっかり見るなぁ！　ですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:73:0062",
+   "jp": "いい加減にしやがれ！ですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:74:0011",
+   "jp": "てめぇは幼女趣味かっての！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:74:0032",
+   "jp": "このロリコン野郎！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:75:0011",
+   "jp": "あわわっ・・メリィ{br}見切れちゃってるですぅ・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:75:0048",
+   "jp": "あわわっ・・メリィ{br}見切れちゃってるですぅ・・！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:76:0010",
+   "jp": "どうせ撮るなら{br}ちゃんとするですぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:77:0010",
+   "jp": "そんな写真はいらないですぅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:78:0010",
+   "jp": "もうその写真はいいですぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:79:000C",
+   "jp": "・・・・。{br}もういいですぅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:80:0010",
+   "jp": "きゃはっ！{br}かわいい女の子ですねぇ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:81:0010",
+   "jp": "あわわっ、もしかして{br}この美少女はメリィですぅ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:82:0010",
+   "jp": "かわいいメリィたんですぅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:83:0010",
+   "jp": "もうその写真はいいですぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:84:000C",
+   "jp": "・・・・。{br}もういいですぅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:85:0010",
+   "jp": "あわわっ・・{br}かわいそうなメリィたんですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:86:0010",
+   "jp": "メリィたん・・{br}汁まみれですぅ・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:87:0010",
+   "jp": "そんな写真は{br}しまっててくださいですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:88:0010",
+   "jp": "もうその写真はいいですぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:89:000C",
+   "jp": "・・・・。{br}もういいですぅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:90:0015",
+   "jp": "こうすればいいんですぅ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:90:0034",
+   "jp": "アクジさまぁ・・{br}これでいいんですぅ・・？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:90:0065",
+   "jp": "これで満足ですぅ・・？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:91:0014",
+   "jp": "やめてくださいですぅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:91:0031",
+   "jp": "やめてくださいですぅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:92:0014",
+   "jp": "調子乗ってんじゃねぇぞ・・{br}・・カスが。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:93:0014",
+   "jp": "め、メリィはどうしたらいいんですぅ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:94:000B",
+   "jp": "（これが魔女の印・・か？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/5_0:95:000B",
+   "jp": "（息を吹きかけてる場合じゃないぞ。{br}　さっさとタッチしようぜ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

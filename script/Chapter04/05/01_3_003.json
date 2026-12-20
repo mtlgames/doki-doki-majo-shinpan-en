@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter04/05/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/05/01_3_003:000E",
+   "jp": "小さな葉っぱが落ちている。{br}風に飛ばされてきたのだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/01_3_003:004F",
+   "jp": "太陽に照らされ、{br}ほどよくあたたかくなっている床だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/01_3_003:0088",
+   "jp": "（あー…昼寝してぇぜ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/01_3_003:00A7",
+   "jp": "屋上にしては{br}けっこうキレイだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/01_3_003:00CC",
+   "jp": "（昼はここで弁当を{br}　広げる生徒がいるんだよな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

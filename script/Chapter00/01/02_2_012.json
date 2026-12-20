@@ -1,0 +1,105 @@
+{
+ "source": "_Data/Script/Chapter00/01/02_2_012.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/01/02_2_012:0034",
+   "jp": "教科書や参考書が{br}ブックスタンドに立てられている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/02_2_012:0077",
+   "jp": "特に興味をそそるものはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/02_2_012:00A9",
+   "jp": "アクジ、こんなものがありましたが{br}これはなんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/02_2_012:00E2",
+   "jp": "こ、これは…{br}『あゆむを探せ！』じゃないか！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/02_2_012:011B",
+   "jp": "なんですかそれは？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/02_2_012:0136",
+   "jp": "あゆむっていうボーダーシャツの男を{br}探すんだけれどな、{br}それにしても懐かしいな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/02_2_012:018B",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/02_2_012:01A0",
+   "jp": "アクジ？　どうしたのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/02_2_012:01C1",
+   "jp": "あゆむにマルがついてる…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/02_2_012:01EE",
+   "jp": "オレには縁のない{br}教科書や参考書ばかりがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/02_2_012:0228",
+   "jp": "何もありませんよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter01/00/01_0_017.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/01_0_017:000F",
+   "jp": "プリントが２枚貼ってある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/01_0_017:0032",
+   "jp": "体の部位の名称が書かれた{br}プリントが貼ってある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/01_0_017:006B",
+   "jp": "今月配られたプリントが貼ってある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

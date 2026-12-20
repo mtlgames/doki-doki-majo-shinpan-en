@@ -1,0 +1,69 @@
+{
+ "source": "_Data/Script/Chapter04/04/02_1_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/04/02_1_000:001D",
+   "jp": "おい、マリア。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/02_1_000:0041",
+   "jp": "な、何よ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/02_1_000:0050",
+   "jp": "そのメガネのこと{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/02_1_000:006F",
+   "jp": "あ、大変っ！{br}先生に呼ばれてたんだわ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/02_1_000:00A4",
+   "jp": "まだ何も言ってないんだけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/02_1_000:00DA",
+   "jp": "ええ。もう、いっそのこと強制捜査に{br}乗り出しましょうぜ、ダンナ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/02_1_000:011F",
+   "jp": "おいおい…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

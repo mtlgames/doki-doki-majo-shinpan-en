@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter00/00/01_0_009.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/00/01_0_009:0034",
+   "jp": "これはコルクボード。{br}学級新聞や配布プリントなどを、{br}貼り付けておく場所だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_009:0096",
+   "jp": "学級新聞が貼ってある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_009:00B1",
+   "jp": "『今月の学級目標{br}　友達を１００人作る』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_009:00DE",
+   "jp": "………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_009:00EF",
+   "jp": "『からだのふしぎ』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_009:0106",
+   "jp": "コルクボードに貼り付けてある、{br}保健だよりの見出しだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_009:0141",
+   "jp": "専門的過ぎて、{br}何を説明したいのか{br}さっぱりわからない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_009:0186",
+   "jp": "ほら、聞きなさいよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  }
+ ]
+}

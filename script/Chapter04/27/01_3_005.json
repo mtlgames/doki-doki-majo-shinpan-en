@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter04/27/01_3_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/27/01_3_005:000E",
+   "jp": "闘いのゴングがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/27/01_3_005:0027",
+   "jp": "（オレが先生と{br}　闘うことになるんだけれど）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/27/01_3_005:005C",
+   "jp": "一家に一台は欲しい、{br}非常ベルが設置されている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/27/01_3_005:0091",
+   "jp": "（確かに、{br}　備えあれば憂いなしだけれど…ん？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/27/01_3_005:00C6",
+   "jp": "『{color2}非常ベルダッシュ{color1}{br}　するな！』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/27/01_3_005:00EF",
+   "jp": "…わかりました。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/27/01_3_005:0108",
+   "jp": "非常ベルがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/27/01_3_005:011D",
+   "jp": "一度も先生から、{br}使い方を教わったことはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/27/01_3_005:0150",
+   "jp": "（…オレは使い方を知ってるけど、{br}　みんなが知ってないと意味ないよな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,258 @@
+{
+ "source": "_Data/Script/Chapter00/09/02_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/09/02_0_000:0026",
+   "jp": "…失礼しました。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/02_0_000:0056",
+   "jp": "あれはメガネっ娘ですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/02_0_000:0075",
+   "jp": "よ！　委員長さまは仕事熱心だな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/02_0_000:00B1",
+   "jp": "西村じゃない。{br}いいタイミングね！{br}ちょっといい？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/02_0_000:00EE",
+   "jp": "野球部のユニフォームが{br}ラクガキされてたらしいんだけど{br}あんたなんか知らない？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/02_0_000:0141",
+   "jp": "野球部の…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/02_0_000:016D",
+   "jp": "いひひひひ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/02_0_000:017E",
+   "jp": "…ああ、それなら{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/02_0_000:019D",
+   "jp": "シモベよ、そんなに{br}善人になりたいのですかー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/02_0_000:01D0",
+   "jp": "…オレは何も知らねぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/02_0_000:0202",
+   "jp": "…？　なにか知ってそうだけど？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/02_0_000:0225",
+   "jp": "知らないっての。大体、{br}オレが野球部と縁があると思うか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/02_0_000:0268",
+   "jp": "…ないわね。まったく…。{br}誰がこんなイタズラしたのかしら…{br}困ったわね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/02_0_000:02B5",
+   "jp": "そ、そうだな。{br}早く犯人が見つかるといいよな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/02_0_000:02EE",
+   "jp": "もちろんよ。{br}あんたも何かあったら教えなさいよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/02_0_000:0331",
+   "jp": "…おい、ルル。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/02_0_000:0351",
+   "jp": "な、なんですか！{br}その犯人を見るような目は！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/02_0_000:0382",
+   "jp": "犯人を見るようなじゃなくて犯人だろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/02_0_000:03B5",
+   "jp": "バレちゃあ、仕方ないのです。{br}そうです、ルル様がやってやったです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/02_0_000:03FC",
+   "jp": "あれか…この前ボールが{br}当たったからその腹いせか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/02_0_000:0439",
+   "jp": "腹いせとは失礼ですねー。{br}ルル様は制裁を加えてきただけですよ。{br}いわゆる正当防衛です。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/02_0_000:0494",
+   "jp": "それを腹いせっていうんだよ！{br}それに正当防衛じゃねぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/02_0_000:04D5",
+   "jp": "ルル様は崇高な天使ですから{br}悪いことはしないのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/02_0_000:0512",
+   "jp": "ラクガキは立派な犯罪だぞ？{br}お前は仮にも天使なんだから{br}その力でラクガキ消してこいよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/02_0_000:0577",
+   "jp": "嫌なのです。{br}誰がするかなのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/02_0_000:059E",
+   "jp": "そうか。しばらく飯抜きでいいんだな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/02_0_000:05CD",
+   "jp": "…誰がやらないと言ったですかー！{br}やるのです！　ルル様が直々に{br}今すぐ消してきてやるのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/09/02_0_000:063C",
+   "jp": "…現金なヤツだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

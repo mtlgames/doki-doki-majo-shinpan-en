@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter05/29/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/29/01_3_003:000D",
+   "jp": "壁には垂直跳びの計測器が{br}置かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/29/01_3_003:003A",
+   "jp": "ただその計測器の最低ラインが{br}３メートル以上に設定されているのは{br}いったいどういうことだろう…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/29/01_3_003:00A3",
+   "jp": "何かで斬りつけたような切り傷が{br}壁に刻まれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/29/01_3_003:00DA",
+   "jp": "何の傷跡なのだろうか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

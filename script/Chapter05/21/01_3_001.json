@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter05/21/01_3_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/21/01_3_001:000D",
+   "jp": "学園窓口には{br}事務の人たちが仕事をしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/21/01_3_001:003E",
+   "jp": "仕事は主に見学者の案内や{br}学園にかかる費用の経理を{br}したりしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/21/01_3_001:008B",
+   "jp": "実は事務の人たちの仕事は{br}思っていたほどより色々と{br}あるらしい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/21/01_3_001:00D0",
+   "jp": "例えば、体育倉庫の草むしりや{br}時計塔の芝の手入れや、校門の{br}水撒きとか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/21/01_3_001:011D",
+   "jp": "今はいないみたいだけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

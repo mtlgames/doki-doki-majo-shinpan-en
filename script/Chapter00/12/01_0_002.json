@@ -1,0 +1,114 @@
+{
+ "source": "_Data/Script/Chapter00/12/01_0_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/12/01_0_002:0041",
+   "jp": "魔女情報は書いてないですかねぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/12/01_0_002:006A",
+   "jp": "そんなものあるわけないだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/12/01_0_002:0091",
+   "jp": "いえいえ。ほら、この記事など{br}魔女のことではないですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/12/01_0_002:00CE",
+   "jp": "ん？　なになに？{br}『屋上でなぞの爆発！？』…か。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/12/01_0_002:0103",
+   "jp": "マリアがやったんじゃねえのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/12/01_0_002:012C",
+   "jp": "あやしいですねー。{br}メガネっ娘も魔女かも知れませんよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/12/01_0_002:0169",
+   "jp": "それはないって。{br}あいつの場合は{br}いいとこ魔女もどきだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/12/01_0_002:01B6",
+   "jp": "これといって{br}興味をそそる記事はなさそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/12/01_0_002:01F2",
+   "jp": "ボード",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/12/01_0_002:0201",
+   "jp": "ボード",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/12/01_0_002:0210",
+   "jp": "ボード",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/12/01_0_002:021F",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,249 @@
+{
+ "source": "_Data/Script/Chapter01/00/06_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/06_2_000:0025",
+   "jp": "おお？　メガネっ娘もいることですし{br}シモベよ。今こそルル様の{br}荷物を返して貰うのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/06_2_000:0082",
+   "jp": "そうだな。あの時は{br}話にもならなかったけれど、さすがに{br}マリアの機嫌も少しは直ったろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/06_2_000:00F8",
+   "jp": "？？{br}ルルさんの荷物とか…何の話ですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/06_2_000:0125",
+   "jp": "ああ、ルルの荷物って{br}わけじゃないんだけれど…{br}ちょっとな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/06_2_000:018C",
+   "jp": "来たわね、ヘンタイ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/06_2_000:01AB",
+   "jp": "あなた赤井さんだったわね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/06_2_000:01CA",
+   "jp": "忠告しておくけど、{br}あんまりそいつに{br}近づかない方がいいわよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/06_2_000:0224",
+   "jp": "はい？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/06_2_000:0233",
+   "jp": "いきなり失礼なヤツだな。{br}マリア…お前、{br}この前からなんか変だぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/06_2_000:027A",
+   "jp": "何を誤解しているのか知らないが、{br}バッグはちゃんと返せよな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/06_2_000:02D2",
+   "jp": "分かってるわよ！{br}ほら…バッグは返すわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/06_2_000:02FF",
+   "jp": "バッグだけか。中身はどうした？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/06_2_000:032C",
+   "jp": "な…中身！？{br}やっぱりヘンタイじゃない！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/06_2_000:0378",
+   "jp": "……？{br}行っちゃいましたね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/06_2_000:039B",
+   "jp": "うーん。{br}さっぱり、わけがわからん。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/06_2_000:03C4",
+   "jp": "うわ、また来た！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/06_2_000:03F0",
+   "jp": "これ！{br}この本もあんたのでしょ？{br}…返しておくわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/06_2_000:0452",
+   "jp": "それはルル様の{br}大切な魔術書ではないですか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/06_2_000:0483",
+   "jp": "まったく油断のならない女ですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/06_2_000:04AA",
+   "jp": "…で、ルルよ。{br}お前はそのぶ厚い本を{br}オレのバッグに入れてたわけか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/06_2_000:04FF",
+   "jp": "別にいいじゃないですか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/06_2_000:051C",
+   "jp": "こんな重いもの、いちいち{br}持ち歩いてられないのですよ～。{br}…減るものでもあるまいし。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/06_2_000:0579",
+   "jp": "体力が減るんだよっ！{br}自慢じゃないが、オレは教科書だって{br}持ち歩きたくない人間だぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/06_2_000:05ED",
+   "jp": "あの…{br}それは本当に自慢になりませんよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/06_2_000:0631",
+   "jp": "しかたないですねー。{br}…では、魔術書は{br}アクジの机に入れておくですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/06_2_000:067C",
+   "jp": "だから、それは持って帰れっての！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/06_2_000:06C4",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  }
+ ]
+}

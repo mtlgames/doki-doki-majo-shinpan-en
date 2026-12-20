@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter01/00/10_2_011.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/10_2_011:0016",
+   "jp": "担任のブックスタンドだ。{br}マリアのことを調べられそうな物は{br}なさそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/10_2_011:006A",
+   "jp": "机のほうを探そう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

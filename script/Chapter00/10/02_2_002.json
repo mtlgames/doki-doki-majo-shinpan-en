@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter00/10/02_2_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/10/02_2_002:0060",
+   "jp": "なんと！　バケツの中に{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/02_2_002:007F",
+   "jp": "何もないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/02_2_002:0096",
+   "jp": "次！　次ですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/02_2_002:00D0",
+   "jp": "こんなものに用はないのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/02_2_002:00FF",
+   "jp": "ただのバケツがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/02_2_002:011C",
+   "jp": "掃除とかに使うバケツだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/02_2_002:013D",
+   "jp": "バケツ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/02_2_002:014C",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

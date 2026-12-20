@@ -1,0 +1,168 @@
+{
+ "source": "_Data/Script/Chapter00/11/03_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/11/03_2_000:001E",
+   "jp": "あの子、いつもいるな…{br}もしかしてテレビがないのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/03_2_000:006E",
+   "jp": "何ニヤニヤしながら見てるんですか。{br}アクジは幼女趣味ですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/03_2_000:00AF",
+   "jp": "違うっての！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/03_2_000:00CA",
+   "jp": "くんかくんか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/03_2_000:00E3",
+   "jp": "…ふむ。犯罪のニオイがしますねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/03_2_000:010A",
+   "jp": "違うっていってるだろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/03_2_000:013C",
+   "jp": "あ、お兄さん…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "少女",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/03_2_000:0151",
+   "jp": "ん？　ああ、{br}今日もテレビ見てるんだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/03_2_000:0184",
+   "jp": "はい。うちには…{br}こんな高価なものなくて…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "少女",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/03_2_000:01B5",
+   "jp": "そりゃあ、こんな大画面のテレビなんて{br}そうそう普通の家にはないよな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/03_2_000:0208",
+   "jp": "えと…その、あの……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "少女",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/03_2_000:0223",
+   "jp": "……？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/03_2_000:0234",
+   "jp": "な、なんて言おうとしてたか{br}忘れちゃいました！{br}きょ、今日はもう帰りますねっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "少女",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/03_2_000:0297",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/03_2_000:02B3",
+   "jp": "ふられちゃいましたねぇ～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/03_2_000:02D2",
+   "jp": "だから幼女趣味じゃないって{br}言ってるだろっ！{br}そんなこというヤツには枝豆抜きだぞ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/03_2_000:0333",
+   "jp": "はっ！？　ま、まぁ、アクジは{br}幼女趣味じゃないってことが{br}わかったのでよしとするです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/03_2_000:0394",
+   "jp": "さぁ！　シモベよ！{br}フェーブ豆を買って、{br}家に帰るとしましょうか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

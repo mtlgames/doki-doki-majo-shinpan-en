@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter01/25/01_2_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/25/01_2_007:000D",
+   "jp": "ダンボールがいくつか置かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/25/01_2_007:0034",
+   "jp": "（もしかして、予備か？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/25/01_2_007:0055",
+   "jp": "このダンボール、{br}どこから持ってきたんだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/25/01_2_007:0088",
+   "jp": "やっぱ、商店街かな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

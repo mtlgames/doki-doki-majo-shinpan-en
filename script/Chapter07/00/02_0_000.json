@@ -1,0 +1,1179 @@
+{
+ "source": "_Data/Script/Chapter07/00/02_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/00/02_0_000:001D",
+   "jp": "ぶにー…あぁだん…{br}でだでないのでずよぉ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:004E",
+   "jp": "これまた…ぶっさいくなのがいるな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:007B",
+   "jp": "きゃはっ！　アクジさまぁ！{br}新手の動物園みたいですぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:00BC",
+   "jp": "きっと、新種の未確認生物か何かね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:00E7",
+   "jp": "ぶにー…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:0126",
+   "jp": "泣くとよりいっそう{br}珍妙な顔になりますねー。{br}保健所でも呼びましょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:018E",
+   "jp": "アクジさんもマリアさんも、{br}あんまりいじめたらかわいそうですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:01D3",
+   "jp": "ま、冗談はこれくらいにして、{br}そろそろ出してやるとするか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:0229",
+   "jp": "あン待って…。{br}ダメよ…西村クン？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:0292",
+   "jp": "つ…！？　はじかれた！？{br}…くそっ！　もう１度だ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:02DA",
+   "jp": "待って！　その前に西村クンの手、{br}先生に診せてもらえないかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:031F",
+   "jp": "必要ねーよ。{br}それより、危ないからどいてくれ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:0369",
+   "jp": "あ…てめ、この年増！{br}アクジさまに近寄ってんじゃ{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:03BA",
+   "jp": "こら！{br}あんたは余計な口挟まないの！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:03FA",
+   "jp": "ほら。ちゃんと見せて？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:0415",
+   "jp": "…わかったよ。{br}（不思議と逆らう気に{br}　ならないんだよな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:045C",
+   "jp": "人の話はちゃんと聞くこと。{br}それと、あまり無茶をしちゃダメよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:04A9",
+   "jp": "うふふふ。でも我慢できるなんて、{br}西村クンも立派な男の子に{br}成長したってことかしら…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:0504",
+   "jp": "……？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:052F",
+   "jp": "（この感じ…どこかで…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:0559",
+   "jp": "はい、おしまい。もういいわよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:0597",
+   "jp": "アクジさん…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:05C1",
+   "jp": "それで、手の方は大丈夫？{br}もう、なんともないの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:05F6",
+   "jp": "心配するなって。{br}ちょっと痺れただけだし、{br}もうなんともねぇよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:0652",
+   "jp": "ふぇぇ、よかったですぅ！{br}メリィもホッとしたですぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:068D",
+   "jp": "それじゃ今度は、{br}れんげのヤツを出してやらないとな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:06D2",
+   "jp": "あーだん…ぼのは相談なのでずが、{br}もうちこっとだけでも{br}穴を開げられないのでずがにぃ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:073E",
+   "jp": "アクジさまに頼ってねぇで、{br}とっとと自力で出てきやがれですぅ！！{br}てめえは一体何様ですぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:0843",
+   "jp": "ぶに～…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:0860",
+   "jp": "あ…あのっ、もしかして穴が開いたら、{br}れんげさんの方で{br}どうにかできるんでしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:08C3",
+   "jp": "うんにゃ。どうせ出だでないなら、{br}ぜめで外にあるネオボケを{br}渡じて欲しいのでずよぉ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:092F",
+   "jp": "…調子乗ってんじゃねぇよテメェ…、{br}オラオラオラッ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:0A0E",
+   "jp": "ぶに～…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:0A2B",
+   "jp": "自業自得ね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:0A3E",
+   "jp": "お前も少しくらいは、{br}出るための努力をしろって…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:0A7F",
+   "jp": "ぶに？　れんげどんがどうにも{br}だらないどきは、きっとあーだんが{br}なんどかじてぐれるのでずよぉ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:0AF1",
+   "jp": "アクジさん。れんげさんも、{br}ちゃんと信じてくれてるんですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:0B32",
+   "jp": "…ったく、仕方ねえな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:0B6A",
+   "jp": "それより、これってどういうこと？{br}ちゃんと斬れたじゃない！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:0BC2",
+   "jp": "あら、マリアちゃんには{br}言ってなかったかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:0BFB",
+   "jp": "このマユは、受けた力を学習して{br}耐性を作ってしまうの。{br}…本のように記述されていくわけね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:0C75",
+   "jp": "…それで今度は、剣じゃ{br}斬れなかったってワケね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:0CAC",
+   "jp": "でも、ちょっと変じゃないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:0CE4",
+   "jp": "そうですね…。{br}さっきの反応は、れんげさんの{br}魔法防御にそっくりでした。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:0D48",
+   "jp": "多分それは、れんげちゃんを{br}捕まえるときに魔力を学習して{br}しまったせいじゃないかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:0DBE",
+   "jp": "つまり、この状況はアクジと{br}ゲーオタのせいというわけですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:0E18",
+   "jp": "意外だわ…敵に回すと{br}こんなにやっかいだったなんて…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:0E6A",
+   "jp": "…揃いも揃って、使えねぇクズが…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:0EA8",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:0ED2",
+   "jp": "…こっち見てんじゃねえよ！{br}この部外者がっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:0F1C",
+   "jp": "と・に・か・く、{br}今は西村クンの攻撃…{color2}斬る{color1}と、",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:0F53",
+   "jp": "れんげちゃんの攻撃…かしら？{br}{color2}魔法{color1}への耐性を持った状態ね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:0F96",
+   "jp": "早い話が、一度使った攻撃は{br}通じないってことだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:0FD7",
+   "jp": "ぶに！？{br}ぞれは女神を守る聖なる闘士みだいで{br}カッゴイイのでずぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:1022",
+   "jp": "まぁ…それはいいとして、{br}別の方法を探さないといけないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:106E",
+   "jp": "剣と魔法…それ以外の方法ですか…？{br}それなら、なんとか{br}なるかも知れませんね。アクジさん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:10D7",
+   "jp": "そうだな。じゃあ{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:10F3",
+   "jp": "オレがなんとかしなきゃな！",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:110E",
+   "jp": "仕方ない…ルルに頼むか",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:1125",
+   "jp": "ここはマリアの出番か…",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:1140",
+   "jp": "しょうがないな…、{br}オレも本気を出すか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:117A",
+   "jp": "はぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:119C",
+   "jp": "アクジ…さまぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:11BB",
+   "jp": "すぅううう、{br}はぁああああああ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:11E0",
+   "jp": "奥義！　{color2}飛翔双龍脚{color1}！！！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:1229",
+   "jp": "……ドロップキック？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:1259",
+   "jp": "いってぇええええええええええええ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:128F",
+   "jp": "だ、大丈夫ですか、アクジさん！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:12CF",
+   "jp": "もう！　無茶は{br}ダメって言ったでしょう？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:1313",
+   "jp": "奥義をもってしても無傷とは…{br}敵もなかなかやりますねぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:1367",
+   "jp": "まさかとは思うけど{br}打撃なら何とかなると思ったワケ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:13A0",
+   "jp": "……いや、だってまだ{br}使ってなかったしさぁ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:13D9",
+   "jp": "はぁ…、そこまでバカだったとはね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:1400",
+   "jp": "なんだよっ！　じゃあ、{br}お前は何とかできるのかよ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:1451",
+   "jp": "そうですぅ。{br}やってみろですぅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:149A",
+   "jp": "ふん！　マリア様を{br}甘く見てもらっちゃこまるわ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:14D3",
+   "jp": "ルル、頼むぞ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:14F3",
+   "jp": "むぅ…。{br}仕方ないですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:152F",
+   "jp": "ルルさん、ふぁいとです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:1563",
+   "jp": "…けっ！　ムダだっつぅの…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:159B",
+   "jp": "では、行きますですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:15BE",
+   "jp": "汝、…全てを穿つ、破邪の槍…{br}神槍！　グングニール！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:163B",
+   "jp": "おや？　槍が砕けてしまいましたねぇ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:167B",
+   "jp": "え…ええっ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:16A3",
+   "jp": "…だからムダだっつったろうが…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:16C8",
+   "jp": "って、神槍だろ！？{br}何で砕けるんだよっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:170E",
+   "jp": "う～む、やはり５００エンゼの{br}安物ではダメでしたかー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:1764",
+   "jp": "あらあら、安物はだめよ？{br}ちゃんとした物を使わないと。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:17B6",
+   "jp": "しかしですねぇ。{br}今の安月給ではとてもとても…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:17EC",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:181F",
+   "jp": "ふぅ…、仕方ないわね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:1840",
+   "jp": "ここはマリア様に任せなさい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:1866",
+   "jp": "マリア。お前なら、{br}なんとかできるんじゃないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:18B8",
+   "jp": "ふふふっ。仕方ないわね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:18DF",
+   "jp": "剣もダメ、魔法もダメ。{br}それなら、化学の出番よね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:192D",
+   "jp": "マリアさん、ふぁいとです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:1967",
+   "jp": "もう。{br}応援される程のことじゃないわよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:1994",
+   "jp": "こんなの、ちょっとした{br}薬品を使うだけだもの。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:19DE",
+   "jp": "そおですよぉ！　そんなのはぁ{br}ぜんっぜん！　えらくないですぅ！{br}ねぇアクジさまぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:1A4C",
+   "jp": "…むっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:1A70",
+   "jp": "あわわ！　で、でも{br}それで安全に解決できるんですから、{br}やっぱりすごいですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:1ADA",
+   "jp": "そ、そうかな？　…えへへ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:1B03",
+   "jp": "ほら、あんたからは{br}なにか言うこと、ないワケ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:1B36",
+   "jp": "はいはい。ま、実際マリアにしか{br}出来ないことだもんな。{br}大したもんだよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:1B83",
+   "jp": "ふふん。{br}ちゃんとわかってるじゃない！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:1BC5",
+   "jp": "あ…アクジさまぁ！？{br}メリィもぉお役にたちたいですぅ！{br}なにをすればいいですぅ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:1C1C",
+   "jp": "別に気を使わなくたってかまわねぇよ。{br}みんなそろって無事に帰る。{br}それで十分だろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:1C73",
+   "jp": "…みんなで…帰るぅ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:1CA5",
+   "jp": "それじゃ始めるわね！{br}危ないから、離れてた方がいいわよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:1CE2",
+   "jp": "それと先に言っておくけど、{br}もし肌にかかったりした場合には{br}すぐに洗い流すこと！　いいわね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:1D5A",
+   "jp": "え、え！？{br}危ないってどういうことですか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:1DA2",
+   "jp": "いくわよっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:1DB5",
+   "jp": "ち、ちょっと待て！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:1DFF",
+   "jp": "…マリア。そういう薬は{br}中のことを考えて使えよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:1E45",
+   "jp": "それくらい考えないと思ってるの？{br}この程度の薬、溶けたとしても{br}髪の毛くらいじゃない！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:1EC6",
+   "jp": "うに！　無事に助かれば、{br}その辺はなんでもいいのですよ。{br}マリアたんもありがとさんなのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:1F2D",
+   "jp": "ふ～。これでようやく{br}ネオポケをプレイできるのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:1F68",
+   "jp": "大雑把というか…{br}ホント、お前は大物だよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:1F99",
+   "jp": "みゅ！　今できることを{br}せいいっぱいするのが大切なのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:1FF3",
+   "jp": "ゲーオタにしては、{br}なかなか立派なことをいいますねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:2045",
+   "jp": "でも結局、やってるのはゲームでしょ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:206E",
+   "jp": "言ってることは立派でも{br}行動がまるで伴わないのよね。{br}周りを見てないっていうか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:20DC",
+   "jp": "そんなことはないのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:20FB",
+   "jp": "１／６０フレームの攻防においては、{br}常に状況を見て、最善の技を{br}繰り出さねば勝利は掴めんのです！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:2168",
+   "jp": "これを実践するのが、れんげどんの{br}ゲーム戦士としての度量と{br}いうわけなのですよ！！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:21D8",
+   "jp": "やっぱり、まほには{br}よくわかりません…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:2205",
+   "jp": "オレだって全然わかんねぇよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:223F",
+   "jp": "…………。{br}（コクリ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:2275",
+   "jp": "うふふ。それでも、ちゃんと{br}話を聞いてあげるっていうのは、{br}とても大切なことだと思うわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_000:22D2",
+   "jp": "うるせーな。{br}そ、そんなことはどうでもいいんだよ！{br}さっさと他の連中を探しに行こうぜ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

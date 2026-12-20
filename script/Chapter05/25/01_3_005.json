@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter05/25/01_3_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/25/01_3_005:000D",
+   "jp": "食堂の蛍光灯だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/25/01_3_005:0022",
+   "jp": "光は強すぎず、{br}やんわりとした光を放っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/25/01_3_005:0059",
+   "jp": "一番向こうの蛍光灯が{br}切れかかっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/25/01_3_005:0086",
+   "jp": "チカチカしていて少し気になるな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

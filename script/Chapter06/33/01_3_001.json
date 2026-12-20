@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter06/33/01_3_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/33/01_3_001:0016",
+   "jp": "階段はキレイに掃除されている。{br}お皿代わりに使えそうなくらいだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/33/01_3_001:005B",
+   "jp": "（踏まれると危険だから、{br}　オレはやめておこう）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/33/01_3_001:009B",
+   "jp": "女子生徒が、{br}スカートの後ろを押さえながら{br}階段を上がっていく。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/33/01_3_001:00E0",
+   "jp": "（階段の下にずっといると、{br}　覗きと間違われそうだな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/33/01_3_001:0121",
+   "jp": "階段をどれだけ上っても、{br}次の階にはいけない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/33/01_3_001:0154",
+   "jp": "（そのトリックのタネは、{br}　実は階段ではなくジャバラ状の{br}　床だってオチだ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/33/01_3_001:01A9",
+   "jp": "運動部と思われる生徒が、{br}ここで良くトレーニングをしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/33/01_3_001:01EA",
+   "jp": "タイヤをひきずりながら上り下り、{br}肩車しながらうさぎ跳びで上り下り、{br}逆立ちしながら上り下りなどだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/33/01_3_001:0253",
+   "jp": "（…いつも思うが、{br}　ウチの部活はなんであんなに{br}　気合が入ってるんだ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

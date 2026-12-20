@@ -1,0 +1,888 @@
+{
+ "source": "_Data/Script/Chapter08/04/00_0_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter08/04/00_0_001:0005",
+   "jp": "そうだ！　ルルだ。{br}いつの間にか七夕のこと{br}知ったんだよなぁ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:004A",
+   "jp": "待たせるとうるさいからな。{br}さっさと帰るか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0096",
+   "jp": "ただい{icon1}{icon0}{icon0}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:00B6",
+   "jp": "ぐぇっ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:00DD",
+   "jp": "遅いのですっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:00F8",
+   "jp": "痛ってぇな！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0113",
+   "jp": "シモベが遅いからなのです。{br}ルル様を待たせるなんて{br}最低の愚民なのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0160",
+   "jp": "じゃあ今日はマサルん家{br}泊まってくるわ。{br}…じゃあな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:01A5",
+   "jp": "うぅ…！{br}ルル様が悪かったのですー、シモベー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:01DC",
+   "jp": "ったく…。ほら、{br}笹買ってきてやったぞ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0213",
+   "jp": "おぉ！{br}これこそ逆じゃないパンダの好物！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0242",
+   "jp": "おいおい…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:025D",
+   "jp": "では、飾りつけをするのですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0282",
+   "jp": "はいよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0295",
+   "jp": "……………………………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:02B2",
+   "jp": "……………………………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:02CF",
+   "jp": "……………………………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:02EC",
+   "jp": "……………………………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0313",
+   "jp": "あ、アクジよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:032C",
+   "jp": "なんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:033F",
+   "jp": "どうやって飾りを作るのです？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0364",
+   "jp": "知らねぇのかよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0383",
+   "jp": "ルル様に教えるという大役を{br}シモベは担ってるんですよ？{br}さっさと教えるがいいです！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:03E0",
+   "jp": "ムチャクチャだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0403",
+   "jp": "つべこべ言わず、教えやがれです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0428",
+   "jp": "オレも昔ちょっとやっただけだから{br}これであってるかわかんねぇけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0473",
+   "jp": "えーと、ここがこうなって…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:049A",
+   "jp": "ふむふむ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:04A9",
+   "jp": "これがこうだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:04C4",
+   "jp": "なるほどー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:04D5",
+   "jp": "ほら、できたぞ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:04F4",
+   "jp": "おぉ！　愚民ながら{br}なかなかの出来映え！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0527",
+   "jp": "愚民は余計だろっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0548",
+   "jp": "さっそく作るのですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0565",
+   "jp": "はいはい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:057E",
+   "jp": "ところでシモベよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:059B",
+   "jp": "なんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:05AE",
+   "jp": "最初はどうやるのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:05D3",
+   "jp": "覚えてねぇのかよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:05F0",
+   "jp": "そんな一度見ただけで{br}覚えられるわけないじゃないですかー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:062F",
+   "jp": "おいおい…。{br}ったく、…じゃあ{br}短冊に願いごとでも書いとくか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0678",
+   "jp": "短冊？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0683",
+   "jp": "お前…{br}テレビで七夕の何を見たんだよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:06BA",
+   "jp": "年に１回さえない男が絶世の美女と{br}逢える日だと聞いたのですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:06FF",
+   "jp": "おいおい…。{br}（遠からず、近からず…{br}　まぁ間違ってはないのか…？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0748",
+   "jp": "まぁいいや。{br}ルル、この紙に願いごとを書くんだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0783",
+   "jp": "こんな小さな紙に書くんですか？{br}それよりも書いてどうなるんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:07CA",
+   "jp": "願いが叶うんだってさ。{br}まぁ、よくあるだろ？　そういうの。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:080F",
+   "jp": "…………………………………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0830",
+   "jp": "アクジ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:083F",
+   "jp": "ああ、１枚だけだぞ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:085E",
+   "jp": "ちっ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:086B",
+   "jp": "お前の考えなんてお見通しだっての！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0896",
+   "jp": "ふんっ、下民にルル様の{br}崇高な思考が読めるはずもないです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:08D5",
+   "jp": "ルル様はなんて{br}考えていたというんですかねぇ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0908",
+   "jp": "どうせ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0917",
+   "jp": "イブローニュとフェ{icon2}ブ豆１年分とか、{br}金髪美女のメイドさんとか、{br}オレを格好良くしろとかだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0980",
+   "jp": "なにを言ってるんですかー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:09A3",
+   "jp": "違うのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:09B8",
+   "jp": "まったく、違いますよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:09D3",
+   "jp": "どこがだよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:09EA",
+   "jp": "確かに最初の２つは{br}あってるとしましょう。{br}しかし、最後は違うのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0A39",
+   "jp": "オレかっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0A4E",
+   "jp": "そうなのです！{br}ルル様ならシモベを絶世の美女に{br}変えてくれと願いますよぉ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0A9D",
+   "jp": "そっちかよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0AB8",
+   "jp": "そうなのです！{br}でも、シモベじゃ、元が元なので{br}美女になるのは無理なのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0B0F",
+   "jp": "く…。{br}（言いたい放題いいやがって…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0B40",
+   "jp": "ところで、{br}シモベはなんと書くのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0B71",
+   "jp": "ああ、オレか…。{br}そうだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0B9E",
+   "jp": "毎日美女をはべらして、{br}仕事もせずにダラダラと至福のときを{br}過ごしたいとかですかー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0BF7",
+   "jp": "なんともダメ人間ですねー。{br}そんなんじゃまほさんが怒りますよぉ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0C40",
+   "jp": "おい！{br}まだ何も言ってねぇだろっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0C6D",
+   "jp": "オレはな『ちょい悪道を極める』だ！{br}どうだ？　オレらしいだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0CB6",
+   "jp": "普通ですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0CCD",
+   "jp": "ったく、そういうお前はどうするんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0CFC",
+   "jp": "そうですねー。{br}ここはいっちょ世界征服とでも{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0D31",
+   "jp": "…おいおい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0D4C",
+   "jp": "うけけけ。冗談ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0D69",
+   "jp": "（こいつが言うと{br}　本気に聞こえるのだけれど…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0DA4",
+   "jp": "そうですねぇ…{br}ルル様はイブローニュ１年分で{br}折り合いをつけるとしましょう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0DF5",
+   "jp": "へぇ、案外、普通だな。{br}じゃあ飾るぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0E2A",
+   "jp": "一番上はルル様が頂くですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0E4D",
+   "jp": "はいはい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0E74",
+   "jp": "　　　　　　～１時間後～　　　　　　",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0EB2",
+   "jp": "やっと、終わったな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0ECF",
+   "jp": "ルル様は疲れたのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0EEE",
+   "jp": "ピンポーン！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0F03",
+   "jp": "ん？　なんだ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0F1E",
+   "jp": "ふー…。{br}こういう一仕事したあとは{br}イブローニュが飲みたくなりますねぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0F6F",
+   "jp": "おい、ルルー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0F86",
+   "jp": "なんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0F97",
+   "jp": "お前の願いごと…叶ったぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0FB6",
+   "jp": "な、なんですとっ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:0FCF",
+   "jp": "この前、懸賞に送ったヤツが{br}当たったみたいだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:100C",
+   "jp": "おぉ！{br}それはまさしくイブローニュ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:1037",
+   "jp": "一年分じゃねぇけど、よかったな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:1060",
+   "jp": "ぐふふふふ…イブローニュですよぉ！{br}これさえあれば{br}ルル様は幸せですよ～！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/04/00_0_001:10B5",
+   "jp": "ったく…、聞いちゃいねぇか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "source": "_Data/Script/Chapter05/14/01_1_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/14/01_1_001:0024",
+   "jp": "おい、一体なにが{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_001:004C",
+   "jp": "あの子よ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_001:005B",
+   "jp": "あの子？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_001:0090",
+   "jp": "れんげ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_001:009F",
+   "jp": "あの子…ずっとゲームやってるのよ。{br}いくら注意しても{br}聞かないから困ってるの…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_001:00F4",
+   "jp": "ったく、筋金入りのゲーム好きだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_001:0145",
+   "jp": "確か、あなたの知り合いでしょ？{br}だからどうにかして。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_001:017E",
+   "jp": "どうにかって言われてもなぁ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_001:01A4",
+   "jp": "オレにも無理だ！",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter05/14/01_1_001:01B5",
+   "jp": "なんとかする",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter05/14/01_1_001:01C2",
+   "jp": "逃げ出す",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter05/14/01_1_001:01CF",
+   "jp": "オレにも無理だ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_001:01EA",
+   "jp": "なにいきなり無理とか言ってるのよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_001:0218",
+   "jp": "仕方ねぇ…策はねぇが…やってみるか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_001:0247",
+   "jp": "なんだか不安の残る言い方ね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_001:0268",
+   "jp": "なんせ相手はれんげだからな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_001:028F",
+   "jp": "どういう意味？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_001:02A9",
+   "jp": "…すまん！　司書さん！{br}オレにもあいつは止められねぇ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/14/01_1_001:02EA",
+   "jp": "ちょ、ちょっと！{br}逃げるなんて卑怯よ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  }
+ ]
+}

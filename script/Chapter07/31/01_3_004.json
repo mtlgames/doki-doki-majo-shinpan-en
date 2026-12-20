@@ -1,0 +1,224 @@
+{
+ "source": "_Data/Script/Chapter07/31/01_3_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/31/01_3_004:0047",
+   "jp": "ロッカーですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/31/01_3_004:0062",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/31/01_3_004:0076",
+   "jp": "ロッカーに変わったところはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/31/01_3_004:009F",
+   "jp": "ロッカーに変わったところはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/31/01_3_004:00C4",
+   "jp": "っていっても{br}中身まではわかんねぇな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/31/01_3_004:00F5",
+   "jp": "ロッカーには{br}何が入っているかわからない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/31/01_3_004:0124",
+   "jp": "あけるには相当な勇気が要るな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/31/01_3_004:014B",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/31/01_3_004:015E",
+   "jp": "それじゃあ{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/31/01_3_004:0173",
+   "jp": "開ける",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter07/31/01_3_004:017A",
+   "jp": "開けない",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter07/31/01_3_004:018F",
+   "jp": "……からっぽ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/31/01_3_004:01A6",
+   "jp": "ちょっぴり背伸びパンツを見つけた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/31/01_3_004:01CD",
+   "jp": "お前にはまだ早いぜ。{br}って、だれに言ってんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/31/01_3_004:0204",
+   "jp": "トラップ発動。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/31/01_3_004:0235",
+   "jp": "くっ…やるな！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/31/01_3_004:024C",
+   "jp": "おはよう靴下を見つけた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/31/01_3_004:0269",
+   "jp": "ちなみにおはよう靴下とは{br}穴があいて指が見える靴下のことだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/31/01_3_004:02AA",
+   "jp": "買い換えるか縫っておけよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/31/01_3_004:02CF",
+   "jp": "べつにいいか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/31/01_3_004:02F5",
+   "jp": "まあ、開けてみ{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/31/01_3_004:030D",
+   "jp": "ボーイもまさか我が入ってるとは{br}思ってもみないはずザマス…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "マッドマン",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/31/01_3_004:034E",
+   "jp": "開けた瞬間の驚く顔が{br}目に浮かぶザマスよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "マッドマン",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/31/01_3_004:037D",
+   "jp": "（粗大ゴミは{br}　どうすればいいんだったっけ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter01/00/09_0_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/09_0_005:000E",
+   "jp": "壁に変わったところはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_005:0031",
+   "jp": "この壁に魔法陣は{br}描かれていないみたいだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_005:0066",
+   "jp": "壁はかなりキレイにされている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_005:0089",
+   "jp": "落書き一つないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

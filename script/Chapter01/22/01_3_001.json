@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter01/22/01_3_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/22/01_3_001:0007",
+   "jp": "これは、カンニング用か？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/22/01_3_001:002C",
+   "jp": "豊臣が刀狩をした。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/22/01_3_001:0043",
+   "jp": "豊臣って…。{br}せめて、秀吉って書けよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/22/01_3_001:0070",
+   "jp": "…秀吉で合ってたよな…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/22/01_3_001:0091",
+   "jp": "確立の公式{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/22/01_3_001:00A4",
+   "jp": "…こんなのやったか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/22/01_3_001:00C1",
+   "jp": "関東大震災が起こった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/22/01_3_001:00DC",
+   "jp": "いつ起こったかを書かなきゃ{br}意味ないんじゃないのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/22/01_3_001:0119",
+   "jp": "九九がびっしり書かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/22/01_3_001:013A",
+   "jp": "まさか、九九がわからないのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

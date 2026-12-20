@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter06/38/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/38/01_3_003:0016",
+   "jp": "行列のできるお店だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/38/01_3_003:002F",
+   "jp": "（別にウソはついていない）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/38/01_3_003:0059",
+   "jp": "売店の中には、{br}小さいターンテーブルが置いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/38/01_3_003:0090",
+   "jp": "（あれって、{br}　ＤＪがキュッキュやるやつだよな…。{br}　こんなトコで演奏するのか？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/38/01_3_003:00E7",
+   "jp": "…それにしても、{br}あんなに小さかったら{br}ＣＤしか乗らないような気が…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/38/01_3_003:0136",
+   "jp": "売店の奥には、{br}色つきのスポットライトが、{br}照明機材と並んでいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/38/01_3_003:017D",
+   "jp": "（あんな光、どこに当てるんだ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/38/01_3_003:01A6",
+   "jp": "売店の奥には、{br}カクテルサーバーが置いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/38/01_3_003:01D9",
+   "jp": "（…あれもお神酒の一種か？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

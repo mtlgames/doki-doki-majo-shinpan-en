@@ -1,0 +1,195 @@
+{
+ "source": "_Data/Script/Chapter05/24/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/24/01_3_003:003C",
+   "jp": "掲示板に貼られている{br}プリントを見てみる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/24/01_3_003:006B",
+   "jp": "『何故あなたは{br}　この世に生を受けたのか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/24/01_3_003:009A",
+   "jp": "　何故あなたは苦しみながら{br}　今も生き続けるのか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/24/01_3_003:00D1",
+   "jp": "　あなたはそれを{br}　１０文字以内で説明できますか？』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/24/01_3_003:010A",
+   "jp": "なりゆき。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/24/01_3_003:0123",
+   "jp": "掲示板に貼られている{br}プリントを見てみる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/24/01_3_003:0152",
+   "jp": "『あ～、アンパン食べたいなぁ』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/24/01_3_003:0175",
+   "jp": "いちいち書くな！{br}そして貼るな！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/24/01_3_003:01A0",
+   "jp": "『フカヒレ饅頭パンが食べたい』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/24/01_3_003:01C3",
+   "jp": "美味いのか、それ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/24/01_3_003:01E6",
+   "jp": "『オカ研の今月の目標！！{br}　宇宙人と地底人と魔女に会うこと！』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/24/01_3_003:0229",
+   "jp": "良かったな、マリア。{br}目標一つクリアだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/24/01_3_003:025A",
+   "jp": "『オカ研の今週の目標！！{br}　魔女の解剖！！』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/24/01_3_003:028B",
+   "jp": "おいっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/24/01_3_003:02A5",
+   "jp": "掲示板には色々な{br}プリントが貼られている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/24/01_3_003:02D4",
+   "jp": "また関係ないのがたくさん{br}貼られてるんだよなこれが。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/24/01_3_003:0311",
+   "jp": "何でどこの掲示板も{br}まともなものがないんだろうな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/24/01_3_003:034E",
+   "jp": "理科関係のプリントの中に{br}別の紙を見つけた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/24/01_3_003:037F",
+   "jp": "文字は赤く殴り書きのように{br}書かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/24/01_3_003:03AE",
+   "jp": "『あ、あいつが…！{br}　あいつが来た！！{br}　あ、あ、ぎゃああぁぁ！！！』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/24/01_3_003:03F9",
+   "jp": "な、何があったんだ…！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

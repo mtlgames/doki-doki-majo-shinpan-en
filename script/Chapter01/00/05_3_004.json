@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter01/00/05_3_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/05_3_004:000D",
+   "jp": "理科準備室へと続く扉だ。{br}中には、薬ビンなどをしまった{br}棚などがあるのだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_004:0064",
+   "jp": "この扉の先には{br}解剖されたカエルなどが{br}保管されている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

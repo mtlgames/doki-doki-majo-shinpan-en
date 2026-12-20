@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter07/00/02_0_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/00/02_0_002:0034",
+   "jp": "西村クン…ちょっといいかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_002:006E",
+   "jp": "この窓は開けられない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_002:008D",
+   "jp": "窓に変わったところはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_002:00B0",
+   "jp": "この窓は開けられない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_002:00CF",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

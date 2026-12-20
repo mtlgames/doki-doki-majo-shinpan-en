@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter01/20/01_3_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/20/01_3_006:0024",
+   "jp": "天井には顔の形をしたシミがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_006:004D",
+   "jp": "光が弱くなった蛍光灯がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_006:0072",
+   "jp": "（天井って、あまり掃除とかしないから{br}　汚いんだろうな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_006:00C0",
+   "jp": "シモベ！！{br}天井裏も調べるのです！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_006:00E9",
+   "jp": "ムリ言うなよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_006:011D",
+   "jp": "うぅ、蛍光灯を間近で見てたら{br}目がチカチカしてきたのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

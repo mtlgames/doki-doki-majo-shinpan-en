@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter04/00/13_1_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/13_1_003:0034",
+   "jp": "人体の図が書かれたものが{br}掲示されている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/13_1_003:006B",
+   "jp": "医学関係のものが掲示されている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/13_1_003:0096",
+   "jp": "健康関係のことが書かれている。{br}難しくて理解できないな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/13_1_003:00EC",
+   "jp": "特にこれといって{br}気になるものは見当たらない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

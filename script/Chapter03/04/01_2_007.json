@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter03/04/01_2_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/04/01_2_007:000E",
+   "jp": "こっちのくつ箱じゃない気がする…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/04/01_2_007:0039",
+   "jp": "ちょっと違うな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/04/01_2_007:0054",
+   "jp": "もうちょっとな気はするんだけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

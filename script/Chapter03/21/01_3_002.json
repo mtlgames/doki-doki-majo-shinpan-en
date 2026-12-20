@@ -1,0 +1,69 @@
+{
+ "source": "_Data/Script/Chapter03/21/01_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/21/01_3_002:000E",
+   "jp": "この屋上は変わった作りで、{br}普通教室校舎に出入り口があって{br}Ｔの字型になっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/21/01_3_002:0065",
+   "jp": "だから左側には屋上の出入り口。{br}正面には体育館の{br}屋上プールが見えている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/21/01_3_002:00B4",
+   "jp": "まぁ、広いんだから{br}どうでもいいけれどな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/21/01_3_002:00F8",
+   "jp": "ぐへへへへ。{br}見るですよシモベ！{br}あのセミロングな娘のナマ足を！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/21/01_3_002:013D",
+   "jp": "何しに来てんだお前は！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/21/01_3_002:0168",
+   "jp": "屋上の出入り口を見る。{br}誰かが入ってくる様子はない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/21/01_3_002:01A1",
+   "jp": "（この時間にここにいるのは{br}　ちょい悪のオレだけのようだ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

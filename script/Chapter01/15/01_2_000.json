@@ -1,0 +1,195 @@
+{
+ "source": "_Data/Script/Chapter01/15/01_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/15/01_2_000:002A",
+   "jp": "あふぅぅぅぅ…{br}あ、あのドキュッチョどもめぇ……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "柾楽マサル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/15/01_2_000:0061",
+   "jp": "ボクちんの…頭を何度も何度も～…{br}あうぅぅぅぅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "柾楽マサル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/15/01_2_000:0096",
+   "jp": "おっ、マサルじゃないか。{br}その…どうしたんだ一体？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/15/01_2_000:00CD",
+   "jp": "ドキュッチョ…ふ、不良どもが…{br}ボクちんの頭を叩いたんだよ～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "柾楽マサル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/15/01_2_000:0110",
+   "jp": "『ニワトリみたいな頭してるな』{br}これのなにが悪いんだ…？{br}軽いギャグじゃないか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "柾楽マサル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/15/01_2_000:0167",
+   "jp": "うう…気が遠くなってきた…{br}フラフラする～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "柾楽マサル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/15/01_2_000:0198",
+   "jp": "今にもあっちの世界に行きそうだな…。{br}早くイブ先生のとこへ{br}行ったほうがいいぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/15/01_2_000:0204",
+   "jp": "口は災いの元といいますからねえ～。{br}ルル様が一番気をつけてることですが。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/15/01_2_000:0251",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/15/01_2_000:0277",
+   "jp": "あふ…………{br}…………これは夢なのかな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "柾楽マサル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/15/01_2_000:02A4",
+   "jp": "ボクちんの目の前に{br}ミルキーな幼天使が～！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "柾楽マサル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/15/01_2_000:02EC",
+   "jp": "ぎょえっ！{br}こ、この男、人間なのに{br}ルル様が見えるのですかー！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/15/01_2_000:0331",
+   "jp": "た、たぶん、死にかけて{br}天界の住人に{br}なりかけたからじゃないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/15/01_2_000:038D",
+   "jp": "あふ、あふ！{br}ボクちんの理想の女の子だぁ～！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "柾楽マサル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/15/01_2_000:03BE",
+   "jp": "夢でもいいから{br}お人形さんごっこしたいなぁ～！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "柾楽マサル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/15/01_2_000:0408",
+   "jp": "ひっ！{br}ルル様はキケンを感じましたので{br}消えさせていただきますですよぉ～！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/15/01_2_000:046F",
+   "jp": "あっ！　幼天使が…消えた！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "柾楽マサル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/15/01_2_000:048E",
+   "jp": "消えたんじゃなくて{br}初めからいなかったんじゃねぇか？{br}幻覚でも見たんだろ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/15/01_2_000:04DD",
+   "jp": "あふ、おかしいなぁ…{br}たしかにいたんだけどなあ…{br}ブツブツ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "柾楽マサル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/15/01_2_000:052A",
+   "jp": "ちゃんと治しとけよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/15/01_2_000:0543",
+   "jp": "ふぅ、あぶなかったな…{br}オレがあんな変な天使の知り合いだと{br}思われたら恥だからな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

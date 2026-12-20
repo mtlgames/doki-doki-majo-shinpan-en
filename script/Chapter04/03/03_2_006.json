@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter04/03/03_2_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/03/03_2_006:0034",
+   "jp": "上の方から机を動かしている音が{br}聞こえてくる。上のクラスは机を{br}移動させているのだろうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_006:0097",
+   "jp": "天井に足跡がついている。スリッパを{br}飛ばしてまで足跡をつけたがる気持ちが{br}よくわからない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_006:00FA",
+   "jp": "上の方から机の音はしなくなった。{br}席の移動は終わったようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_006:013F",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_006:0152",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_006:0165",
+   "jp": "何もありませんよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

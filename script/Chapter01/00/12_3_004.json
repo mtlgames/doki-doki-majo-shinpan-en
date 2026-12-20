@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter01/00/12_3_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/12_3_004:000D",
+   "jp": "天井に変わったところはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/12_3_004:0032",
+   "jp": "蛍光灯が部屋全体を照らしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

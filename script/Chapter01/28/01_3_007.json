@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter01/28/01_3_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/28/01_3_007:000E",
+   "jp": "宙吊りになっている{br}テレビがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_007:0039",
+   "jp": "このテレビの下には座りたくないな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_007:0073",
+   "jp": "ふぅ、ルル様はこのテレビの上で{br}一休みするのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_007:00AE",
+   "jp": "お前、一人で楽してんじゃねぇよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

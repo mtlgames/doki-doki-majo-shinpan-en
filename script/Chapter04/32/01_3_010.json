@@ -1,0 +1,186 @@
+{
+ "source": "_Data/Script/Chapter04/32/01_3_010.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/32/01_3_010:0044",
+   "jp": "棚からふんどしがハミ出てしまった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_010:006F",
+   "jp": "こんなモノトーンなふんどしはねぇよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_010:00B5",
+   "jp": "この{color2}ホワイトキングチェスト{color1}には、{br}タオルやハンカチ、{br}あと少しだけ衣料品も入っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_010:0114",
+   "jp": "{color2}ホワイトキングチェスト{color1}…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_010:0137",
+   "jp": "自分が小さい時に、{br}この棚や向かいの棚に付けた{br}あだ名らしい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_010:017A",
+   "jp": "（愛着のあるあだ名だけれど、{br}　センスは皆無だと思う）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_010:01B5",
+   "jp": "…あと少し青っぽいしな、コレ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_010:01E3",
+   "jp": "{color2}ホワイトキングチェスト{color1}などという、{br}センスゼロなあだ名の棚だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_010:022A",
+   "jp": "名前をつけたヤツの気が知れない。{br}正直、赤ん坊でもまともな愛称を{br}つけることだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_010:0283",
+   "jp": "しかも青いし。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_010:0296",
+   "jp": "（{speed8}………{speed2}自分で考えてて、{br}　なんかムカついてきた）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_010:02D5",
+   "jp": "英語なんて知らなかったんだよ！{br}…今も知らないんだけれどな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_010:031A",
+   "jp": "特に何かを取り出す用はない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_010:033B",
+   "jp": "手持ちのハンカチもキレイだしな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_010:0373",
+   "jp": "（少し整理しようか…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_010:038E",
+   "jp": "下着類が雑になっているので、{br}軽く整理しようか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_010:03C3",
+   "jp": "{speed8}………………{speed2}こんなもんかな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_010:03EC",
+   "jp": "（にしても、{br}　このふんどしはいつ使うんだろう。{br}　一度くらいは縁があるのか？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_010:0445",
+   "jp": "ふんどし類もキレイにかたづいた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_010:046E",
+   "jp": "って、そんな趣味はねぇよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

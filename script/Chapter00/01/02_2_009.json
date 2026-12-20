@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter00/01/02_2_009.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/01/02_2_009:0034",
+   "jp": "ふつうの壁だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/02_2_009:0057",
+   "jp": "壁に変わったところは見られない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/02_2_009:0080",
+   "jp": "何の変哲もない壁だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/01/02_2_009:00A0",
+   "jp": "何もありませんよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

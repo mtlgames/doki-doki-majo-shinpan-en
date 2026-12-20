@@ -1,0 +1,294 @@
+{
+ "source": "_Data/Script/Chapter05/00/09_4_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/09_4_000:001D",
+   "jp": "今日の報告を聞く前に…{br}ルル。おまえ一体どこにいたんだよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/09_4_000:006D",
+   "jp": "聞いて驚くがいいですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/09_4_000:008A",
+   "jp": "偉大なルル様は情報を得るために{br}この部屋ですやすやと{br}天使界通信をですねー…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/09_4_000:00E1",
+   "jp": "…エアコンがあるのは、{br}この部屋だけだからな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/09_4_000:011A",
+   "jp": "ええ、お陰でルル様は{br}ぐっすりにゃんこ…いえいえ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/09_4_000:0155",
+   "jp": "…口元にヨダレが付いてるぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/09_4_000:0180",
+   "jp": "はっ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/09_4_000:018D",
+   "jp": "そんなことより、結果報告だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/09_4_000:01C9",
+   "jp": "あの…まほは話を聞いただけなので、{br}あまり役に立てないかもしれません…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/09_4_000:0216",
+   "jp": "気にするなよ。{br}こっちも収穫なしだからさ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/09_4_000:024B",
+   "jp": "ええと…やっぱり、{br}メリーさんは対応に{br}裏表がある人みたいです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/09_4_000:0294",
+   "jp": "ああ。大人しかったり暴力的だったり、{br}周りも大変だよな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/09_4_000:02D1",
+   "jp": "そう思います。{br}クラスメートの中にも、{br}すごく怯えている人がいましたから…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/09_4_000:0322",
+   "jp": "相当痛い目を見せられたってわけか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/09_4_000:0351",
+   "jp": "でも、まほはおかしいと思うんです。{br}いくらメリーさんが暴れたといっても、{br}そこまで怖がるものでしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/09_4_000:03BE",
+   "jp": "言われてみれば{br}怖がり方としては異常かもな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/09_4_000:0406",
+   "jp": "きぐるみは存在自体が{br}すでに異常なので、{br}それは気にもしませんでしたねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/09_4_000:046C",
+   "jp": "そう思って、{br}詳しく話を聞いて来たんですけど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/09_4_000:04A1",
+   "jp": "その怯えていたヤツらにだな？{br}それで…なにかわかったのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/09_4_000:04EA",
+   "jp": "はい。全員がメリーさんの{br}きぐるみを調べようと{br}つけ回した人だったんです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/09_4_000:0539",
+   "jp": "なるほど。{br}それにしてもよく気がついたな、まほ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/09_4_000:0578",
+   "jp": "えへへへ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/09_4_000:059E",
+   "jp": "そうなると{br}怖がっている理由も知りたいですねー。{br}全員が臆病だったとかですかー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/09_4_000:05F3",
+   "jp": "そんなヤツは、{br}人をつけ回したりしねえよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/09_4_000:0622",
+   "jp": "よほど怖い目に合わされたか、{br}怖いものを見たか…{br}そんなところだろうな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/09_4_000:068A",
+   "jp": "でも、どうしてそんなに{br}つけ回されるんでしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/09_4_000:06C1",
+   "jp": "あの格好が気になるのは、{br}まほにもわかりますけど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/09_4_000:0711",
+   "jp": "ああいう手合いは、{br}つけ回すのが人情と言うものですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/09_4_000:074E",
+   "jp": "…まぁな。興味本位ってのも{br}あるんだろうけれど、あいつが{br}孤立してるのにも問題があるよな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/09_4_000:07AD",
+   "jp": "かばってやるような仲間がいれば、{br}ちょっとはマシなんだろうけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/09_4_000:07FC",
+   "jp": "一言いっておきますが、{br}ルル様たちにはこれ以上、{br}一般人を抱え込む余裕はないですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/09_4_000:085B",
+   "jp": "わかってるって！{br}でも、魔女なら問題ないわけか…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter01/23/01_2_010.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/23/01_2_010:000E",
+   "jp": "この棚には{br}ファイルしか入っていないようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/23/01_2_010:0043",
+   "jp": "中はファイルが{br}やけにみっちりと押し込まれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/23/01_2_010:007A",
+   "jp": "これじゃ取れねぇだろ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/23/01_2_010:009B",
+   "jp": "真っ黒なファイルが入っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/23/01_2_010:00BE",
+   "jp": "なんのファイルだ？　これ。{br}ちょっと恐いな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

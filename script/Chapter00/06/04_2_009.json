@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter00/06/04_2_009.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/06/04_2_009:003D",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/06/04_2_009:0051",
+   "jp": "そんなもの見てないで{br}こっち見なさい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/06/04_2_009:0080",
+   "jp": "逆らえない運命なのか{br}学級新聞に写っている{br}顔写真にはヒゲが描かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/06/04_2_009:00D3",
+   "jp": "学園長の長い演説の内容が{br}学級新聞では一行にまとめられている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/06/04_2_009:011A",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

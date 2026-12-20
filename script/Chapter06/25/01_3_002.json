@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter06/25/01_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/25/01_3_002:0016",
+   "jp": "次々と生徒を地獄におとしめた、{br}恐ろしいくつ箱がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/25/01_3_002:0051",
+   "jp": "（学園に危険が訪れても、{br}　ここのニオイで何とかなるかもな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/25/01_3_002:009F",
+   "jp": "いくつもの箱が積み重ねられている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/25/01_3_002:00C6",
+   "jp": "（かと言って、{br}　合体して１つの箱にはならない）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/25/01_3_002:00FF",
+   "jp": "ゲタバコがあらわれた！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/25/01_3_002:011A",
+   "jp": "（くつを履き替えるぐらいしか、{br}　選択肢はないわけだけれど）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/25/01_3_002:015F",
+   "jp": "今感じている異臭は、{br}ここから発生していると思う…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/25/01_3_002:0198",
+   "jp": "場所は特定できねぇな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

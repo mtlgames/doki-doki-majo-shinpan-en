@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter07/36/01_3_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/36/01_3_000:0061",
+   "jp": "ここはプール。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/36/01_3_000:0074",
+   "jp": "波ひとつない水面は{br}静寂と共に恐怖をまとっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/36/01_3_000:00AF",
+   "jp": "……誰もいないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

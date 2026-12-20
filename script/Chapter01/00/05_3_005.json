@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter01/00/05_3_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/05_3_005:0025",
+   "jp": "コルクボードには{br}プリントが貼ってある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_005:005A",
+   "jp": "なになに…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_005:006B",
+   "jp": "次回のテストの範囲は{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_005:0088",
+   "jp": "………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_005:0095",
+   "jp": "フッ、ちょい悪に勉強は{br}似合わないぜ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_005:00CA",
+   "jp": "ちょい悪に勉強は{br}似合わないぜ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "source": "_Data/Script/Chapter03/00/04_2_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/04_2_001:0025",
+   "jp": "（あやめがいる内は{br}　あやめに話しかけてみよう）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_001:006D",
+   "jp": "志望校合格！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_001:007E",
+   "jp": "就職内定！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_001:008D",
+   "jp": "世界征服！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_001:009C",
+   "jp": "などと書かれている{br}願掛けがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_001:00C3",
+   "jp": "世界征服ってなんだよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_001:00E4",
+   "jp": "占いとか、おみくじとか{br}神頼み的なことはあまり{br}やらないほうだけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_001:0131",
+   "jp": "（たまにはこういうのを{br}　やってみるのもいいかもな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_001:0175",
+   "jp": "あやめ、願掛けの絵馬一つくれないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_001:019E",
+   "jp": "ああ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_001:01B3",
+   "jp": "（さてと、なにを書こうか…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_001:01E5",
+   "jp": "アクジよ、お願いごとでも{br}するのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_001:0212",
+   "jp": "…まぁな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_001:0227",
+   "jp": "ならばその願い{br}この大天使ルル様が{br}叶えてあげるですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_001:0264",
+   "jp": "ホントか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_001:027D",
+   "jp": "シモベ一人の願いなど{br}このルル様にかかれば{br}お茶の子さいさいなのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_001:02CA",
+   "jp": "じゃあ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_001:02D9",
+   "jp": "サラサラサラッ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_001:02EC",
+   "jp": "ほら、叶えてくれ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_001:0309",
+   "jp": "どれどれですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_001:0328",
+   "jp": "ルルがフェーブ豆を断食する。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_001:0354",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "ｱｸｼﾞ&ﾙﾙ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_001:0363",
+   "jp": "さぁ、叶えてくれよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_001:0382",
+   "jp": "アクジよ、願いというものは{br}自分の力で手に入れなければ{br}まったく無価値なのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_001:03D9",
+   "jp": "自己欲に勝てない天使だな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_001:0408",
+   "jp": "色々な願いが書かれている{br}願掛けがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

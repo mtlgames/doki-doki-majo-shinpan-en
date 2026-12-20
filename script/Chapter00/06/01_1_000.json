@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter00/06/01_1_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/06/01_1_000:0017",
+   "jp": "ちょっと…話があるのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/06/01_1_000:0038",
+   "jp": "どうしたんだルル？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/06/01_1_000:0055",
+   "jp": "シモベ…いや、アクジよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/06/01_1_000:0072",
+   "jp": "どうしたんだよ？{br}なんか雰囲気が違うぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/06/01_1_000:00A5",
+   "jp": "魔女探しですが…{br}辞めたければ辞めてもいいのですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/06/01_1_000:00DE",
+   "jp": "本当か？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/06/01_1_000:0100",
+   "jp": "ただーし！！{br}究極の善人になってもらいますですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/06/01_1_000:0137",
+   "jp": "結局それかよ！！{br}そんなもんにされてたまるか！{br}意地でも魔女を探し出してやるッ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

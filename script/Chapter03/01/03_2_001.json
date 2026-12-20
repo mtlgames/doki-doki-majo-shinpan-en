@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter03/01/03_2_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/01/03_2_001:0034",
+   "jp": "（マリアのやつ、この中で{br}　何を探してたんだ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_001:0070",
+   "jp": "（別に普通の体育器具しかないように{br}　見えるんだけれど…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_001:00B6",
+   "jp": "（小学生ぐらいの女の子って…{br}　まさかな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/03_2_001:00EE",
+   "jp": "（とりあえず、ここにいても{br}　しかたないから出るか）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

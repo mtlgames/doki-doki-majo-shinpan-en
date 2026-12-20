@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter07/26/01_3_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/26/01_3_000:008E",
+   "jp": "ここは保健室。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/26/01_3_000:00A1",
+   "jp": "イブ先生の職場だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/26/01_3_000:00BC",
+   "jp": "……誰もいないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

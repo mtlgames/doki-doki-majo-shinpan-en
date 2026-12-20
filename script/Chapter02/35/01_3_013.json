@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter02/35/01_3_013.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/35/01_3_013:001C",
+   "jp": "壁や床と同じ色の天井だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/35/01_3_013:0039",
+   "jp": "（たまにホコリをはらう位で、{br}　天井自体を深く考えたことはないな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/35/01_3_013:0080",
+   "jp": "それが普通なのかもしれない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/35/01_3_013:00A5",
+   "jp": "壁や床と同じ色の天井だ。{br}蛍光灯を暗くしているので{br}違う色にも見えなくない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/35/01_3_013:00F6",
+   "jp": "（たまにホコリをはらう位で、{br}　天井自体を深く考えたことはないな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/35/01_3_013:013D",
+   "jp": "それが普通なのだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/35/01_3_013:016B",
+   "jp": "特に天井に異常はない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/35/01_3_013:0186",
+   "jp": "（それが一番だ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/35/01_3_013:019F",
+   "jp": "特に天井に異常はない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/35/01_3_013:01BA",
+   "jp": "（灯りを暗くしてるから、{br}　よくわかんねぇけどな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

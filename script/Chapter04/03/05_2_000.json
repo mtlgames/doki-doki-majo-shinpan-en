@@ -1,0 +1,159 @@
+{
+ "source": "_Data/Script/Chapter04/03/05_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/03/05_2_000:0026",
+   "jp": "あと１枚か…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/05_2_000:003D",
+   "jp": "あやめ、何してるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/05_2_000:0062",
+   "jp": "キ、キミか…。{br}ポ、ポイントシールを…。{br}集めているんだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/05_2_000:00A1",
+   "jp": "もしかして、{br}最近集めていたのってこれか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/05_2_000:00D6",
+   "jp": "そ、そうだっ！{br}何か悪いかっ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/05_2_000:00FF",
+   "jp": "いや、なにも。{br}で、何がもらえるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/05_2_000:0130",
+   "jp": "…ミ、ミルクックマ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/05_2_000:0149",
+   "jp": "ミルクックマ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/05_2_000:0162",
+   "jp": "そ、そうだ。{br}牛乳パンについているシールを{br}集めると貰えるんだっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/05_2_000:01AB",
+   "jp": "そ、そうか…。{br}そのシールどっかで…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/05_2_000:01DA",
+   "jp": "お、あったあった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/05_2_000:01F7",
+   "jp": "それは…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/05_2_000:0206",
+   "jp": "このシールやるよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/05_2_000:0223",
+   "jp": "い、良いのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/05_2_000:023A",
+   "jp": "ああ。{br}どうせオレは溜めてないしな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/05_2_000:0269",
+   "jp": "これであの…か、可愛い{icon1}{icon0}{br}ミルクックマがもらえる…！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/05_2_000:02AE",
+   "jp": "（嬉しそうだな）{br}…って、行っちまったぞ、あいつ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

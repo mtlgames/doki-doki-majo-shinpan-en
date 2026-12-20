@@ -1,0 +1,422 @@
+{
+ "source": "_Data/Script/Chapter02/17/01_3_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/17/01_3_000:0026",
+   "jp": "ん…、まさか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:0042",
+   "jp": "誰だよ、カギをかけたのは！{br}ったく、閉じ込められちまった…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:0090",
+   "jp": "あ、でも、まほなら{br}変身を解けば外に出られます！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:00C5",
+   "jp": "ああ、でも…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:00DE",
+   "jp": "…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:00E7",
+   "jp": "窓の外にタイヤみたいなの見えねぇか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:011A",
+   "jp": "あっ！　…車がぴったり{br}止められてて出られそうにないです…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:015B",
+   "jp": "ったく、こういう時に限って、{br}あのオヤジ天使はいないし…。{br}誰かが助けにくるのを待つか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:01C4",
+   "jp": "アクジさん、{br}これくらいなら、{br}まほの魔法で開けられます！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:0205",
+   "jp": "その手があったな！",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:0218",
+   "jp": "ダメだ",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:0223",
+   "jp": "その手があったな！{br}じゃあ、頼むぜ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:0256",
+   "jp": "はい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:0294",
+   "jp": "アクジさん！{br}扉、開きましたよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:02B9",
+   "jp": "さすがだな！{br}よし、出るぞ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:02DE",
+   "jp": "いい考えだけれど…{br}出たとこに人がいたら危険だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:031D",
+   "jp": "でも…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:032A",
+   "jp": "ここはオレに任せておけって。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:0355",
+   "jp": "はいっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:036E",
+   "jp": "アクジさん、何をしてるんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:0393",
+   "jp": "ああ、ピッキングだよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:03AE",
+   "jp": "ピッキング？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:03BF",
+   "jp": "普通ならこうして色々やると{br}カギが開くんだけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:03F8",
+   "jp": "壊れてるみたいだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:0419",
+   "jp": "アクジさん…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:042C",
+   "jp": "なんだ？{br}トイレでも行きたくなったか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:045D",
+   "jp": "違います！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:0472",
+   "jp": "こうしてると、アクジさんと{br}出会ったことを思い出すなぁって…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:04B9",
+   "jp": "ん？　ああ、そういえばそうだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:04E4",
+   "jp": "まほ、アクジさんと{br}出会えてよかったですっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:051B",
+   "jp": "まほはいつでも{br}アクジさんのことを応援してます！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:0550",
+   "jp": "まほ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:0579",
+   "jp": "シモベアクジ！{br}こんなところにいたですかー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:05AA",
+   "jp": "ルル！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:05BF",
+   "jp": "お、おやおやー？{br}こんな暗くて狭い密室に男女が二人…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:05FA",
+   "jp": "しかもまほさんは{br}息を切らしてるではありませんか！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:0633",
+   "jp": "な！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:0644",
+   "jp": "アクジ！{br}何をしてたんですか！{br}正直に話すのです！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:067D",
+   "jp": "な、何もしてねぇよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:06A0",
+   "jp": "ほおほお…しかし{br}ルル様の目はごまかせませんよぉ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:06F0",
+   "jp": "あの、ルルさん…。{br}本当に閉じ込められてた{br}だけですから…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:074C",
+   "jp": "ふん、つまんないですねー。{br}ほら、さっさと出るがいいです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:0799",
+   "jp": "ったく…。{br}ルルのヤツには困ったもんだぜ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:07D7",
+   "jp": "アクジさん…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:07EA",
+   "jp": "ん？　なんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/17/01_3_000:0803",
+   "jp": "これからもよろしくお願いしますね。{br}アクジさんっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  }
+ ]
+}

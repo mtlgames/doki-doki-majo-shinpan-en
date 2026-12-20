@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter06/29/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/29/01_3_003:000E",
+   "jp": "天井の出っ張り部分が、{br}図書室の貴重なスペースをムダにする。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_003:004F",
+   "jp": "（そこまでジャマなわけでは、{br}　ないのだろうが…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_003:008A",
+   "jp": "小さなフックがついてる…。{br}何かをつるすのだろうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_003:00C3",
+   "jp": "（場所が場所だけに、{br}　{color2}ブック{color1}でもつるすのか？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_003:00FC",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_003:010B",
+   "jp": "（口に出さなかった自分を、{br}　ここぞとばかりに褒め称えたい）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_003:0150",
+   "jp": "本を痛ませないように、{br}空調設備が天井に{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_003:0181",
+   "jp": "（…ついてないな。{br}　床に設置してるのかな？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

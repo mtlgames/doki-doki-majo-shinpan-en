@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter04/00/05_0_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/05_0_003:0034",
+   "jp": "今日はとてもいい天気だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_003:0059",
+   "jp": "雲がゆっくり流れていく。{br}雲を見てるとなごむな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_003:0098",
+   "jp": "空は今日も青い…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_003:00B7",
+   "jp": "遠くに空を自由に飛ぶ鳥が見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

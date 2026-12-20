@@ -1,0 +1,132 @@
+{
+ "source": "_Data/Script/Chapter00/00/02_2_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/00/02_2_005:0034",
+   "jp": "校舎だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_005:0041",
+   "jp": "ちらほらと窓からグラウンドを{br}…というかチアリーディング部を{br}眺めているヤツがいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_005:00A4",
+   "jp": "校舎には{br}ちらほらとチアリーディング部を{br}眺めているヤツがいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_005:00F1",
+   "jp": "{icon1}{icon2}ん？{br}あれは…マリア？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_005:0110",
+   "jp": "安倍マリアが校舎の窓から{br}チアリーディング部を{icon1}{icon0}{br}赤井まほを見ている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_005:016A",
+   "jp": "あやしいですね～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_005:0185",
+   "jp": "おわっ！　急になんだよ。{br}…確かに赤井まほを{br}気にしてるようだったけれど。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_005:01DE",
+   "jp": "アクジは{color2}オトメゴコロ{color1}が{br}わかっていませんね～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_005:0215",
+   "jp": "きっと好きな男が{br}気になっているという女の子…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_005:0250",
+   "jp": "つまりまほさんを{br}偵察しているのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_005:027D",
+   "jp": "あいつが？{br}マリアに限ってそれはないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_005:02B8",
+   "jp": "{icon1}{icon2}ん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_005:02C5",
+   "jp": "マリアがいたような気がしたが…{br}気のせいか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_005:02FA",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

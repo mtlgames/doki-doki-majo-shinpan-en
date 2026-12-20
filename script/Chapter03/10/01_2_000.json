@@ -1,0 +1,159 @@
+{
+ "source": "_Data/Script/Chapter03/10/01_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/10/01_2_000:0019",
+   "jp": "お、もうこんな時間か。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/01_2_000:0041",
+   "jp": "ルル様は早く帰って風呂あがりの{br}一杯をやりたいのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/01_2_000:0080",
+   "jp": "いや、もう少し待とうぜ？{br}まほの部活もそろそろ{br}終わる頃だろうし…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/01_2_000:00CF",
+   "jp": "それもそうですねー。{br}こんな暑苦しい愚民と帰るよりも{br}オナゴが一緒の方がいいですからねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/01_2_000:0132",
+   "jp": "おい、暑苦しいってオレのことか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/01_2_000:0161",
+   "jp": "他に誰がいるんですか～？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/01_2_000:017E",
+   "jp": "オレは暑苦しくなんてないぞ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/01_2_000:01A5",
+   "jp": "はいはい。{br}ちょい悪暑苦アクジですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/01_2_000:01D2",
+   "jp": "略すな！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/01_2_000:01FA",
+   "jp": "あ、アクジさんっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/01_2_000:021A",
+   "jp": "お、まほ！{br}今日、一緒に帰れるか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/01_2_000:0247",
+   "jp": "えっ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/01_2_000:025E",
+   "jp": "ご、ごめんなさい…。{br}まだ部活終わらないんです…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/01_2_000:0295",
+   "jp": "そうか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/01_2_000:02AA",
+   "jp": "だから先に帰っててください。{br}待たせるのも…悪いですし…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/01_2_000:02ED",
+   "jp": "ああ、わかった。{br}じゃあ、頑張れよ、まほ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/01_2_000:0326",
+   "jp": "はいっ、がんばります！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  }
+ ]
+}

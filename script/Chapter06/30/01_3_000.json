@@ -1,0 +1,168 @@
+{
+ "source": "_Data/Script/Chapter06/30/01_3_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/30/01_3_000:004C",
+   "jp": "ここは音楽室ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/30/01_3_000:0082",
+   "jp": "おや？　こんなところに{br}ルル様を誘い出して{br}一体どうするつもりなのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/30/01_3_000:00D1",
+   "jp": "…ったく、お前ってヤツは……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/30/01_3_000:0102",
+   "jp": "ここは音楽室。{br}防音処理がされているので{br}女子を連れ込んで{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/30/01_3_000:0145",
+   "jp": "それはお前の願望だろがっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/30/01_3_000:0173",
+   "jp": "シモベアクジは{br}ノリが悪いですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/30/01_3_000:01B7",
+   "jp": "アクジはちょい悪ですから、{br}ピアノの向きを{br}変えるくらいはしませんとね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/30/01_3_000:0204",
+   "jp": "…ちょい悪は{br}そんなせこいことはしないんだよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/30/01_3_000:023D",
+   "jp": "では、いっそのこと{br}ピアノを持ち帰るとしましょうか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/30/01_3_000:02E1",
+   "jp": "…で、どこへ行けばいいんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/30/01_3_000:030F",
+   "jp": "まあ、この時間に{br}いる場所がわかっているのは…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/30/01_3_000:034A",
+   "jp": "よし、次は{color2}巫女魔女{color1}でも{br}攻めてみましょうかねぇ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/30/01_3_000:0383",
+   "jp": "巫女ってことはあやめか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/30/01_3_000:03A6",
+   "jp": "さあさあ、{br}思い出すまでは帰りませんよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/30/01_3_000:0402",
+   "jp": "ゆーまとの思い出の場所…か。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/30/01_3_000:0430",
+   "jp": "根性で思い出すのですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/30/01_3_000:044F",
+   "jp": "根性ってお前……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/30/01_3_000:046C",
+   "jp": "さあさあ、{br}思い出すまでは帰れませんよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

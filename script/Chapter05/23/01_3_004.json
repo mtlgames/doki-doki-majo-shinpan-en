@@ -1,0 +1,105 @@
+{
+ "source": "_Data/Script/Chapter05/23/01_3_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/23/01_3_004:003C",
+   "jp": "朝は委員の人が足りないのか、{br}本棚の整頓はしない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/23/01_3_004:0073",
+   "jp": "朝早く起きるのって{br}辛いからなぁ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/23/01_3_004:00A0",
+   "jp": "昼休みになるとやっぱり{br}図書室を利用する{br}生徒でいっぱいになる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/23/01_3_004:00E5",
+   "jp": "ひゃ、百科事典を{br}読んでるヤツがいる…。{br}面白いのか？　あれって…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/23/01_3_004:0134",
+   "jp": "図書室は、一日貸し出し{br}していた本を整頓するため、{br}６時ぐらいで閉まってしまう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/23/01_3_004:0189",
+   "jp": "大変そうだな。{br}そっから残って整理するって{br}結構時間がかかるんじゃないのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/23/01_3_004:01E4",
+   "jp": "本棚は分野別に分かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/23/01_3_004:0205",
+   "jp": "一つの本棚でも再分別しているため{br}いったいこの図書室には何種類の{br}本があるのやら…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/23/01_3_004:0262",
+   "jp": "一つの本を取り出してみる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/23/01_3_004:0281",
+   "jp": "『＊の＊＊う＊＊＊＊』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/23/01_3_004:029C",
+   "jp": "な、何か恐怖を感じるので元に戻す。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

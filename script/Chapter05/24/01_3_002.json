@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter05/24/01_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/24/01_3_002:0011",
+   "jp": "扉の向こうは理科準備室であり、{br}マリアの根城だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/24/01_3_002:0046",
+   "jp": "あの扉の向こうにいったいどんな{br}ダンジョンが待ち受けているのか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/24/01_3_002:008F",
+   "jp": "たまに理科の先生が薬品が足りないと{br}言っているときがあるけれど、{br}もしかして、あいつのせいでは？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

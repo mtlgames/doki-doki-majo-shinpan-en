@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter04/00/09_2_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/09_2_004:0034",
+   "jp": "この辺に落ちたように{br}見えたんだけれど。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_004:006E",
+   "jp": "どこにいったんでしょう？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_004:008B",
+   "jp": "見間違えじゃないからこの周辺に{br}いるとは思うんだけれどな。{br}消えちまったのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_004:00DE",
+   "jp": "き、消えたってことはＵＭＡさんは{br}ユウレイさんなのでしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_004:0121",
+   "jp": "それはないだろ。{br}…たぶん。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_004:0154",
+   "jp": "あたりを見回すが、誰もいない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_004:0177",
+   "jp": "いったいあの影は{br}どこへ行ったのだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_004:01AA",
+   "jp": "駐車場に停まっている車はない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_004:01CD",
+   "jp": "あたりを見渡せて{br}探すのにちょうどいいな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_004:0202",
+   "jp": "周辺を見回しても{br}特に気になるものはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

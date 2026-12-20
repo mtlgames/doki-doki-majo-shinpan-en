@@ -1,0 +1,150 @@
+{
+ "source": "_Data/Script/Chapter05/00/07_2_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/07_2_007:0053",
+   "jp": "ああ…、このカーテンの肌触り…。{br}とてもいいものを使ってます。{br}今すぐ持ち帰りたいぐらいです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_007:00B6",
+   "jp": "ま、まほ…。{br}今はオレん家の布団で寝てるんだから{br}わざわざカーテンを使わなくても…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_007:012A",
+   "jp": "そうでしたね。{br}まほにはもう必要のないものでした。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_007:0161",
+   "jp": "ああ。{br}お前の帰る場所はオレん家だから、{br}そんなものに包まる必要ないぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_007:01B4",
+   "jp": "はい！{br}ありがとうございます！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_007:01F7",
+   "jp": "ああ…、このカーテンの肌触り…。{br}とてもいいものを使ってます。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_007:0240",
+   "jp": "今すぐ持って帰りましょう！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_007:0263",
+   "jp": "{speed6}ジョキジョキジョキジョキ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_007:028B",
+   "jp": "どわあぁ！！{br}どっからハサミを出したんだまほ！？{br}てか切るな切るな！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_007:02F1",
+   "jp": "すごく肌触りが良かったんですよ？{br}アクジさん…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_007:0326",
+   "jp": "そんな残念そうな顔をしても{br}ダメなものはダメ。{br}器物破損は良くない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_007:0384",
+   "jp": "あまりカーテンを閉めている{br}ところを見たことがない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_007:03BD",
+   "jp": "光を使う実験時には{br}よく閉めるのだけれど、{br}それ以外はほとんどない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_007:040A",
+   "jp": "よく見るとシミとかで汚れてる。{br}結構使ってんのか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_007:0445",
+   "jp": "長年使われたカーテンがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_007:0466",
+   "jp": "一体いつから{br}使われているのだろうか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

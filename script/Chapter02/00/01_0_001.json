@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter02/00/01_0_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/00/01_0_001:0034",
+   "jp": "本当に引っかかるのかしら。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_001:005D",
+   "jp": "ちょっと、そろそろ教室に行かないと{br}遅刻になるわよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/01_0_001:00A2",
+   "jp": "もう！　早く教室に行くわよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/Chapter05/00/06_1_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/06_1_002:0041",
+   "jp": "黙々ときつねうどんを{br}食べているメリーがいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_002:0074",
+   "jp": "今は話し掛けないでおこう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_002:00AE",
+   "jp": "キラキラした目で{br}油揚げを見つめている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_002:00DB",
+   "jp": "そんなに油揚げが好きなのだろうか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_002:0110",
+   "jp": "なぁ、メリー。{br}さっき誰に対して怒ってたんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_002:0150",
+   "jp": "それはぁ、メリィの{br}可愛さをねたんで転ばせた{br}周りの人たちですぅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_002:0197",
+   "jp": "何にもないとこで{br}コケたように見えたけれどな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_002:01D0",
+   "jp": "そんなことないですよぉ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_002:01F3",
+   "jp": "その証拠として、あそこに{br}割りばしがおちてますぅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_002:022A",
+   "jp": "あれでメリィを{br}転ばせたんですねぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_002:0253",
+   "jp": "なるほど、割りばしで…ね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_002:0272",
+   "jp": "（それは器用なコケ方だな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_002:02A1",
+   "jp": "（これ以上聞くのはやめておこう）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

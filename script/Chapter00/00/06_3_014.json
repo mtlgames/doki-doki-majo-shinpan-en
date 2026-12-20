@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter00/00/06_3_014.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/00/06_3_014:0034",
+   "jp": "ダンボール箱が置いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/06_3_014:0067",
+   "jp": "ダンボール箱には{br}道具がしまってあるようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/06_3_014:009C",
+   "jp": "ダンボール箱が置いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/06_3_014:00BB",
+   "jp": "中身は…{br}ダンボール箱？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/06_3_014:00DC",
+   "jp": "『ワレモノ注意』と書かれている…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/06_3_014:0107",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

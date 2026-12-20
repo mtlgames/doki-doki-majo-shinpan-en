@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter03/30/01_3_009.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/30/01_3_009:0005",
+   "jp": "いくつもの仮面が並べられている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/30/01_3_009:002A",
+   "jp": "まともなものが１つもなく{br}どれもこれも{br}不気味なものばかりだ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter01/01/02_3_009.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/01/02_3_009:000D",
+   "jp": "でかい面が{br}恐ろしい顔でこちらを見ている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_009:003C",
+   "jp": "……気がする。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_009:0053",
+   "jp": "でかい面だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_009:0064",
+   "jp": "正直、呪われているとしか{br}思えない…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

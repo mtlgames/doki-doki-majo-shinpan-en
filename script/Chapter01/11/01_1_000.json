@@ -1,0 +1,270 @@
+{
+ "source": "_Data/Script/Chapter01/11/01_1_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/11/01_1_000:002A",
+   "jp": "アクジさんっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/11/01_1_000:003D",
+   "jp": "お、まほ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/11/01_1_000:004C",
+   "jp": "アクジさんっ！{br}調理実習でこんなものを作ったんです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/11/01_1_000:0085",
+   "jp": "へぇ、クッキーか。{br}うまそうだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/11/01_1_000:00B2",
+   "jp": "アクジさんに{br}食べてもらいたくて、{br}持ってきちゃいました。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/11/01_1_000:00F1",
+   "jp": "どれどれ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/11/01_1_000:011B",
+   "jp": "ルル様にも食べさせるです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/11/01_1_000:013E",
+   "jp": "おい！　落ち着け！{br}ったく…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/11/01_1_000:016E",
+   "jp": "う、うまい！",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter01/11/01_1_000:017B",
+   "jp": "あ、甘すぎる！",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter01/11/01_1_000:018A",
+   "jp": "う、うーん…",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter01/11/01_1_000:019B",
+   "jp": "う、うまい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/11/01_1_000:01B9",
+   "jp": "アクジさんのために{br}頑張っちゃいましたっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/11/01_1_000:01E8",
+   "jp": "まほ…ありがとな。{br}普通に店で売ってるヤツよりうまいぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/11/01_1_000:022F",
+   "jp": "えへへ…そんなに{br}ほめてもなにも出ないですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/11/01_1_000:0268",
+   "jp": "今度はまほが一人で{br}アクジさんのために作りますねっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/11/01_1_000:02A8",
+   "jp": "あ、甘すぎる！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/11/01_1_000:02C8",
+   "jp": "そうですか？{br}まほにはちょうど{br}よかったんですけど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/11/01_1_000:0303",
+   "jp": "で、でも、うまいぞ？{br}こういうのも新鮮だしな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/11/01_1_000:033C",
+   "jp": "じゃあ次は甘さひかえめで{br}作ってきますね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/11/01_1_000:036B",
+   "jp": "お、おう！　頼んだぞ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/11/01_1_000:038A",
+   "jp": "う、うーん…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/11/01_1_000:03AE",
+   "jp": "お、お口に合いませんでしたか…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/11/01_1_000:03D3",
+   "jp": "あ！　いや、そこそこうまいぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/11/01_1_000:03FC",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/11/01_1_000:0426",
+   "jp": "けっ、ダメですねーこの男は。{br}女心をわかってないです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/11/01_1_000:0478",
+   "jp": "アクジさん、おいしくないなら{br}はっきり言ってくださいっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/11/01_1_000:04B5",
+   "jp": "まほ、おいしくできるまで{br}作り直しますからっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/11/01_1_000:04F2",
+   "jp": "まほ……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

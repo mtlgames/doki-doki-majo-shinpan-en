@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter00/50/01_0_010.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/50/01_0_010:0030",
+   "jp": "そうですそうです。{br}物によってはこうやって取ることも{br}できるので覚えておくがいいですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/50/01_0_010:008F",
+   "jp": "では最後にソファーの上の{br}妙な物体をアレコレしてみるですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/50/01_0_010:00F9",
+   "jp": "なにルル様に取らせてるですかー！{br}アクジが取るんですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

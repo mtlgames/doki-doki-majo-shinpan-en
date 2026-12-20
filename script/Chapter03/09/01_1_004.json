@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter03/09/01_1_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/09/01_1_004:000E",
+   "jp": "（ここ…冷暖房は{br}　どうしてるんだっけ…？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_004:0043",
+   "jp": "この高さは…３メートルくらいか…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_004:006A",
+   "jp": "くそっ！　ジャンプしても届かねぇ！{br}って、当たり前か…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_004:00AB",
+   "jp": "天井には蛍光灯がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_004:00C6",
+   "jp": "違う種類の蛍光灯同士が{br}使用されているようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

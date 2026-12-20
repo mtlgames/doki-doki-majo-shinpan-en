@@ -1,0 +1,195 @@
+{
+ "source": "_Data/Script/Chapter02/04/01_3_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/04/01_3_004:0014",
+   "jp": "（呪いの仮面だ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_004:005A",
+   "jp": "このお面は…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_004:0073",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_004:0088",
+   "jp": "魔力は感じますけど、{br}少ししかないですね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_004:00D8",
+   "jp": "このお面に、魔力の{br}結晶はないみたいです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_004:0118",
+   "jp": "ええっと、ここは…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_004:0137",
+   "jp": "おっと、約束の{br}回数を超えたネ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_004:015C",
+   "jp": "そのへんまでに{br}してほしいアルよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_004:0183",
+   "jp": "あ、そうですね。{br}ありがとうございました！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_004:01B2",
+   "jp": "またのご利用{br}お待ちしているアル。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_004:01D9",
+   "jp": "はい！　改めて、{br}ありがとうございました！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_004:021D",
+   "jp": "まほ、どうだった？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_004:023A",
+   "jp": "はい、購買部の店員さんは{br}とてもいい人でした。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_004:026D",
+   "jp": "（オレには危険人物第１位に{br}　なるやつだと思うけどな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_004:02AA",
+   "jp": "そっちじゃなくて、{br}魔力の結晶の方はあったか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_004:02E3",
+   "jp": "えっと、少し魔力を{br}感じるものもありましたけど、",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_004:0318",
+   "jp": "魔力の結晶ができるほどの{br}ものはありませんでした。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_004:034F",
+   "jp": "そっか、ここはもう{br}探さなくても大丈夫だな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_004:0386",
+   "jp": "特に気になるところも{br}ないので大丈夫です。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_004:03B5",
+   "jp": "じゃあ、次に行くか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/04/01_3_004:03D4",
+   "jp": "はい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  }
+ ]
+}

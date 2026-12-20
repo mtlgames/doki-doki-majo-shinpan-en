@@ -1,0 +1,231 @@
+{
+ "source": "_Data/Script/Chapter03/31/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/31/01_3_003:007F",
+   "jp": "グラウンドでは{br}野球とサッカーの試合が{br}行われている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_003:00C1",
+   "jp": "野球の試合を見てみる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_003:00DC",
+   "jp": "現在４{icon2}３の６回裏、{br}２アウト２・３塁という{br}状況みたいだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_003:011D",
+   "jp": "今後どう転ぶか分からない{br}均衡した試合だな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_003:0155",
+   "jp": "サッカーの試合を見てみる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_003:0174",
+   "jp": "なんだありゃ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_003:0189",
+   "jp": "サッカーの試合は凄いことに{br}なっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_003:01B6",
+   "jp": "２{icon2}８６。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_003:01C5",
+   "jp": "オレに見えているのはサッカー{br}みたいで、実はバスケの試合とか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_003:020F",
+   "jp": "なんかサッカーの試合は{br}ひどいことになってるな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_003:0253",
+   "jp": "仕方ないわよ。{br}向こうのチーム全員{br}サッカー部なんだから。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_003:0292",
+   "jp": "なんでそんな組み合わせに{br}なってんのかすげぇ疑問だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_003:02CB",
+   "jp": "今こそチア部の応援が{br}必要な時なんじゃないのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_003:0306",
+   "jp": "私たちの声でも{br}もう届かないぐらい{br}茫然自失になっているわよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_003:0349",
+   "jp": "確かに動く屍って感じだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_003:037B",
+   "jp": "見ているのも辛いから{br}とりあえず場所を変えるか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_003:03C3",
+   "jp": "西村クンが助っ人として入ったら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_003:03E8",
+   "jp": "メンドい…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_003:03FF",
+   "jp": "予想通りの反応ね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_003:042D",
+   "jp": "昼間ＭＳＧ１",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_003:0442",
+   "jp": "昼間ＭＳＧ２",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_003:0457",
+   "jp": "昼間ＭＳＧ３",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_003:0473",
+   "jp": "夜ＭＳＧ１",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_003:0486",
+   "jp": "夜ＭＳＧ２",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_003:0499",
+   "jp": "夜ＭＳＧ３",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

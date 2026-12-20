@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter05/25/01_3_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/25/01_3_001:000D",
+   "jp": "パイプ式の椅子だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/25/01_3_001:0024",
+   "jp": "けれど、折畳式ではない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/25/01_3_001:0045",
+   "jp": "座り部分と背もたれは{br}木製でできている。{br}座り心地はなかなかいい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

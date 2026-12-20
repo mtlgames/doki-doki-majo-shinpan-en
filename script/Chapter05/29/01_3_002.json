@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter05/29/01_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/29/01_3_002:000D",
+   "jp": "天井には色々なものが{br}突き刺さっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/29/01_3_002:003A",
+   "jp": "例えば、竹刀とかバドミントン{br}ラケットとか剣とか槍とか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/29/01_3_002:0077",
+   "jp": "何でそんなもんがあんだよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/29/01_3_002:009C",
+   "jp": "それにしても体育館の{br}天井はやたらと高い。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/29/01_3_002:00CB",
+   "jp": "ボールを投げて届く距離なのだろうか。{br}少し試してみる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/29/01_3_002:010A",
+   "jp": "ライトニングシューッツ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/29/01_3_002:012D",
+   "jp": "バスケットボールはあと少しで{br}天井に届きそうで届かない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/29/01_3_002:016A",
+   "jp": "惜しいな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

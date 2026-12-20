@@ -1,0 +1,105 @@
+{
+ "source": "_Data/Script/Chapter00/05/01_0_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/05/01_0_003:0034",
+   "jp": "逆パンダのような絵が描かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/05/01_0_003:005F",
+   "jp": "これって逆パンダか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/05/01_0_003:0085",
+   "jp": "逆パンダ…なんでしょうかねー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/05/01_0_003:00A8",
+   "jp": "…そうか！　白黒が逆なんだ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/05/01_0_003:00C9",
+   "jp": "じゃあ、{br}普通のパンダですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/05/01_0_003:00FC",
+   "jp": "パンダの絵が描かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/05/01_0_003:0128",
+   "jp": "アクジ、そんなことより{br}まほさんの秘密を探すのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/05/01_0_003:0173",
+   "jp": "コクバン",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/05/01_0_003:0184",
+   "jp": "コクバン",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/05/01_0_003:0195",
+   "jp": "コクバン",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/05/01_0_003:01A6",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

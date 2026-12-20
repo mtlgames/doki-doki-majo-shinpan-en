@@ -1,0 +1,132 @@
+{
+ "source": "_Data/Script/Chapter01/00/14_3_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/14_3_000:0016",
+   "jp": "はぁはぁ…あんたたちの勝ちね。{br}はぁ…さ、早く認めなさいよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/14_3_000:0072",
+   "jp": "変ですねー。{br}魔女らしい力を{br}使わなかったようですがー…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/14_3_000:00B5",
+   "jp": "だから何度も言ってるだろ？{br}こいつは魔女じゃねえって。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/14_3_000:0101",
+   "jp": "何を言うのですか！　シモベよ、{br}さっさと{color2}魔女神判{color1}を行うのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/14_3_000:0148",
+   "jp": "この魔女を調べ上げて{br}印を見つけ出しやがれですっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/14_3_000:0196",
+   "jp": "そうよ！{br}その天使が言うように私は魔女よ。{br}正真正銘魔女なの！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/14_3_000:01D9",
+   "jp": "私を調べればはっきりするんでしょ？{br}ほら、早く調べなさいよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/14_3_000:021E",
+   "jp": "調べて欲しがる魔女が{br}いるわけないだろうが！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/14_3_000:024F",
+   "jp": "大体どうしてお前らが{br}結託してるんだよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/14_3_000:0288",
+   "jp": "なによ？　調べないつもりなの！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/14_3_000:02C8",
+   "jp": "アクジさん。あんまり放っておくと{br}マリアさんがかわいそうです。{br}調べてあげましょうよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/14_3_000:0323",
+   "jp": "…わかったよ。{br}ったく、しょうがねーな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/14_3_000:036D",
+   "jp": "シモベよ、例によって{br}この腕輪をつけるがいいです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/14_3_000:03A4",
+   "jp": "あってもなくても{br}変わらないと思うんだけれど…。{br}それじゃ、一応調べさせてもらうぞ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

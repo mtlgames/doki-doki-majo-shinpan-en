@@ -1,0 +1,141 @@
+{
+ "source": "_Data/Script/Chapter04/05/02_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/05/02_2_000:0014",
+   "jp": "さて…来てみたのはいいけれど…。{br}司書さんはどこだ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/02_2_000:005C",
+   "jp": "はい、どうぞ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/02_2_000:0086",
+   "jp": "あ、ありがとうございます。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "浪丘オミナ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/02_2_000:00BC",
+   "jp": "また何かわからなかったら{br}聞いてください。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/02_2_000:00EF",
+   "jp": "よう、司書さん。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/02_2_000:010A",
+   "jp": "あら、ここに来たってことは{br}興味があるってことなのね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/02_2_000:0145",
+   "jp": "まぁな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/02_2_000:0158",
+   "jp": "くすっ。じゃあ良いわ。{br}こっちに来なさい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/02_2_000:018B",
+   "jp": "ああ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/02_2_000:01AD",
+   "jp": "司書さ～～ん！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/02_2_000:01D9",
+   "jp": "あら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/02_2_000:01FB",
+   "jp": "この前借りた本ってどこに{br}いったか知らないですかぁ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/02_2_000:024D",
+   "jp": "この前…？　ああ、あれね。{br}ちょっと、待ってなさい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/02_2_000:028C",
+   "jp": "くすっ。{br}そういうわけだから{br}また今度来てくれるかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/02_2_000:02CD",
+   "jp": "あ、ああ、仕方ねぇな。{br}わかったよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

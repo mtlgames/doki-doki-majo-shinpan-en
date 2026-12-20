@@ -1,0 +1,69 @@
+{
+ "source": "_Data/Script/Chapter00/03/03_1_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/03/03_1_005:0039",
+   "jp": "（そういえば天使って{br}　どんな能力があるんだろうな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_005:0076",
+   "jp": "（まさかルルの能力が{br}　これだけって事はないよな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_005:00B3",
+   "jp": "（人前ではルルはムシしないとな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_005:00DC",
+   "jp": "屋上は開放されているはずだけれど{br}人影は見えない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_005:0117",
+   "jp": "お昼時もあってか{br}専門教室に人はいないようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_005:014E",
+   "jp": "コウシャ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_005:015F",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

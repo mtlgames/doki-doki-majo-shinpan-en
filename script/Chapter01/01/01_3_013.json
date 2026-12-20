@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter01/01/01_3_013.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/01/01_3_013:000D",
+   "jp": "トーテムポールだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_013:0024",
+   "jp": "やっぱ、{br}こいつも売り物…なんだよな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_013:0055",
+   "jp": "このトーテムポール…{br}呪われてそうだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

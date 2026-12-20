@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter00/03/03_1_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/03/03_1_002:0034",
+   "jp": "アクジにはいまいち{br}ルル様のすごさが{br}わかってないみたいですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_002:0085",
+   "jp": "（こんなとこ誰かに見られたら{br}　オレのイメージがちょい悪から{br}　不思議少年になっちまうな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_002:00EA",
+   "jp": "アクジ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_002:00FB",
+   "jp": "聞いてますかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_002:0114",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

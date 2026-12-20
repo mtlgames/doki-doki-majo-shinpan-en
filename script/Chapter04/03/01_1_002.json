@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter04/03/01_1_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/03/01_1_002:0034",
+   "jp": "開閉式のくつ箱だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/01_1_002:004F",
+   "jp": "上ばき、外ばき、体育館シューズ{br}などがはいっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/01_1_002:008C",
+   "jp": "（オレのくつ箱は、くつじゃない{br}　ものまでまざってたりする）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/01_1_002:00D1",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/01_1_002:00E4",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/01_1_002:00F7",
+   "jp": "何もありませんよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "source": "_Data/Script/Chapter03/08/01_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/08/01_2_000:0026",
+   "jp": "ここの階段ね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/08/01_2_000:0039",
+   "jp": "確かに…１２段しかないよな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/08/01_2_000:0060",
+   "jp": "そうよ。そして…{br}１３段目を踏んだときには何かが…{br}きゃー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/08/01_2_000:00A1",
+   "jp": "どうせ数え間違いとか思い込みだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/08/01_2_000:00CE",
+   "jp": "そんなことないわよ！{br}これはオカ研のみなみちんが{br}実際に体験した現象なんだから！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/08/01_2_000:0123",
+   "jp": "実際に？{br}で、なにが起こったんだよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/08/01_2_000:0152",
+   "jp": "１３段目を踏んだ瞬間{br}急に目の前が真っ暗になって{br}そのまま意識を失った…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/08/01_2_000:01A1",
+   "jp": "その後１週間に渡り{br}生死をさまよったとか…いないとか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/08/01_2_000:01DC",
+   "jp": "その話は信用できるのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/08/01_2_000:01FF",
+   "jp": "もちろんよ！{br}みなみちんはオカ研の良心の前に、{br}私の親友よ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/08/01_2_000:0240",
+   "jp": "（だからこそ{br}　信用できないんだけれど…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/08/01_2_000:026F",
+   "jp": "まぁいいや。{br}それが本当だとして現象も{br}わかってるんなら…、",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/08/01_2_000:02B0",
+   "jp": "わざわざ危険をおかしてまで{br}調べにこなくても{br}よかったんじゃないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/08/01_2_000:02FF",
+   "jp": "あっ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/08/01_2_000:030C",
+   "jp": "よし、じゃあここは{br}これで終了ってことで。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/08/01_2_000:0341",
+   "jp": "そ、そうね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  }
+ ]
+}

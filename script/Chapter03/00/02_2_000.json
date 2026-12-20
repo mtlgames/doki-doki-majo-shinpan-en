@@ -1,0 +1,168 @@
+{
+ "source": "_Data/Script/Chapter03/00/02_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/02_2_000:0019",
+   "jp": "（今度こそ…見てろよ！）{br}よ、よう！　あやめ、今帰りか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_000:0067",
+   "jp": "…また、キミか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_000:007C",
+   "jp": "聞きたいことがあるんだけれど、{br}今からちょっと話せないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_000:00C1",
+   "jp": "それは…急ぎの用か？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_000:00DA",
+   "jp": "いや、そういうわけでも{br}ないんだけれどな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_000:010F",
+   "jp": "なら…明日にでもしてくれないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_000:0134",
+   "jp": "あ、ああ。悪かったな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_000:0151",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_000:0178",
+   "jp": "…行っちまった。{br}今回もダメだったか。{br}それにしても話しにくいヤツだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_000:01D2",
+   "jp": "アクジさん…やっぱり、{br}あんまりお話できませんでしたね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_000:022C",
+   "jp": "おお～！　これが俗に言う{br}{color2}汚名挽回{color1}というやつですね？{br}ルル様、はじめて見ましたですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_000:028B",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_000:02B1",
+   "jp": "まぁ、当然の結果ね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_000:02CA",
+   "jp": "御堂さんってあまり{br}他の子とも話さない方だし、{br}付き合いも薄いのよね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_000:0330",
+   "jp": "なるほど！{br}今回はシモベの尊い犠牲をもって{br}それが立証されたわけですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_000:0383",
+   "jp": "お前ら、そういうことは先に教えろよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_000:03C7",
+   "jp": "アクジさん、ふぁいとです！{br}元気出してください。{br}今度はまほもお供しますから！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/02_2_000:041A",
+   "jp": "頼むわ…{br}２人なら会話も少しはもつだろ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

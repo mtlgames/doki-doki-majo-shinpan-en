@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter05/06/01_2_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/06/01_2_003:0005",
+   "jp": "くつ箱がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/06/01_2_003:0018",
+   "jp": "こちら側も特に{br}気になることはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

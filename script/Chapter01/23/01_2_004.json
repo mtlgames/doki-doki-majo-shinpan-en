@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter01/23/01_2_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/23/01_2_004:000F",
+   "jp": "壁には特に気になるところはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/23/01_2_004:0034",
+   "jp": "まぁ、それが普通なんだけれどな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/23/01_2_004:005F",
+   "jp": "壁に落書きなどは見当たらない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/23/01_2_004:0097",
+   "jp": "おや、シモベよ。{br}壁に引っかき傷がありますよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/23/01_2_004:00CA",
+   "jp": "本当だな…。{br}なんでこんなところに…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/23/01_2_004:0110",
+   "jp": "し、シモベ！{br}壁に血がついてるですよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/23/01_2_004:013D",
+   "jp": "なに！　本当か！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/23/01_2_004:015A",
+   "jp": "ウソですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/23/01_2_004:016B",
+   "jp": "………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

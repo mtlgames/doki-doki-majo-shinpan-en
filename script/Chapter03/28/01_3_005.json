@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter03/28/01_3_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/28/01_3_005:000D",
+   "jp": "木製で出来た理科室用の椅子だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/28/01_3_005:0030",
+   "jp": "木製にする意味は{br}何かあるのだろうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/28/01_3_005:005F",
+   "jp": "座る部分が壊れかけている{br}椅子がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/28/01_3_005:008A",
+   "jp": "取り替えないと危ない気がする。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

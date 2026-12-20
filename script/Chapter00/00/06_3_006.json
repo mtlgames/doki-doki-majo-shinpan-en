@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter00/00/06_3_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/00/06_3_006:0034",
+   "jp": "地面に変わった様子はない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/06_3_006:0063",
+   "jp": "何もない…か。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/06_3_006:007A",
+   "jp": "手がかりなしか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/06_3_006:0093",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter00/50/01_0_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/50/01_0_004:000F",
+   "jp": "そうやって体を調べることも{br}できるのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/50/01_0_004:0042",
+   "jp": "しかし今はルル様と話すのが{br}目的なのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/50/01_0_004:0077",
+   "jp": "ルル様の顔を調べれば{br}話しかけることができるですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

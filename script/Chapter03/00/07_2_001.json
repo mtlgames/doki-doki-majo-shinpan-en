@@ -1,0 +1,330 @@
+{
+ "source": "_Data/Script/Chapter03/00/07_2_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/07_2_001:000A",
+   "jp": "これか？　お前のくつ箱。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_001:0038",
+   "jp": "そうなのです。{br}あーたんにあけて{br}ほしいんとですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_001:0071",
+   "jp": "どうしてだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_001:0082",
+   "jp": "れんげどんでは{br}うんともすんとも{br}いわないのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_001:00C3",
+   "jp": "たかがくつ箱がなんで{br}動かなくなるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_001:00F0",
+   "jp": "どれどれ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_001:0105",
+   "jp": "よっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_001:0114",
+   "jp": "？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_001:011F",
+   "jp": "せいっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_001:0130",
+   "jp": "？？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_001:013D",
+   "jp": "うりゃ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_001:0150",
+   "jp": "なんだこれ、{br}確かにびくともしねぇな…{br}どうなってるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_001:01A0",
+   "jp": "朝まではふつうに使えてたのですよ。{br}さっききたらこれなのです。{br}おしてもひいてもだめなのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_001:0205",
+   "jp": "それにしても、{br}お前のくつ箱以外やけにボロボロだな。{br}れんげ…お前、蹴ったろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_001:025E",
+   "jp": "うみゅ？{br}頭突きなのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_001:027F",
+   "jp": "まぁどっちでもいいけれど…。{br}それでお前のだけ無傷ってのも{br}確かに異常だよな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_001:02D2",
+   "jp": "やっぱり、魔女がらみなのか…？{br}いやいや、なんでも{br}魔女のせいってのはよくないぞ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_001:0340",
+   "jp": "くふふふふ。{br}シモベにもようやく{br}わかってきたようですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_001:0381",
+   "jp": "げ、出た！{br}お前が嬉しそうってことは、{br}やっぱり魔女がらみなのか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_001:03D0",
+   "jp": "う～ん。残念ながらこれは{color2}巫力{color1}ですね。{br}…ときにシモベよ、{br}この字はなんと読むのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_001:042F",
+   "jp": "巫力…フリョクか？{br}意味はよく分からないけれど。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_001:046A",
+   "jp": "それはこのルル様がお教えしましょう！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_001:0493",
+   "jp": "{color2}巫力とは…天使や神官、巫女など神様に{br}仕える者だけが使える力なのです{color1}です！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_001:04E6",
+   "jp": "読んでるだけじゃねえか！{br}いや、待てよ。{br}そうすると犯人は限られるわけだな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_001:053D",
+   "jp": "なぜにルル様を見るですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_001:055C",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_001:0571",
+   "jp": "なぜに目をそらすですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_001:05A5",
+   "jp": "にー。ようわからんですが、{br}あけられんとですか？　すると、{br}れんげどんは一生靴なしなのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_001:061F",
+   "jp": "ルル様にお任せなさい！{br}この程度の巫力かき消してみせます！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_001:065E",
+   "jp": "おおっ！{br}珍しく天使らしいこと言ってるな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_001:0693",
+   "jp": "それでは、行きますですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_001:06BE",
+   "jp": "ふんぬっ！{br}んぎぎぎぎぎぎ…ひ～だ～げ～！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_001:071A",
+   "jp": "おっ、開いた。{br}よかったな、れんげ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_001:0750",
+   "jp": "ルーたんありがとうなのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_001:0786",
+   "jp": "ぜぇはぁ…おやすい…ぜぇ、{br}ごよう…はぁ、ですよ…はぁはぁ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_001:07C7",
+   "jp": "（どうでもいいけれど{br}　これって巫力なのか…？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

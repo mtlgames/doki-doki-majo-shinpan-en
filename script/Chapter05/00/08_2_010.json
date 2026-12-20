@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter05/00/08_2_010.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/08_2_010:0016",
+   "jp": "この店の出入り口。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_010:002D",
+   "jp": "何度ここに来ても{br}慣れることはできない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_010:005A",
+   "jp": "早くあの扉をくぐり、{br}元の世界に帰らなければ…！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_010:0093",
+   "jp": "メイド喫茶の出入り口だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_010:00B0",
+   "jp": "外の扉にはメイドの絵が{br}描かれていたような気がする。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

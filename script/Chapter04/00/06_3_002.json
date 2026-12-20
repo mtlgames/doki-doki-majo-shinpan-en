@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter04/00/06_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/06_3_002:0034",
+   "jp": "色々と掲示されている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/06_3_002:0057",
+   "jp": "『チアリーディング部！{br}　部員募集中！』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/06_3_002:0084",
+   "jp": "大人気のチアリーディングを{br}一緒にやりませんか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/06_3_002:00B9",
+   "jp": "経験者、初心者、性別は{br}いっさい問いません！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/06_3_002:00EA",
+   "jp": "性別もかよ！？{br}男もＯＫってことか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/06_3_002:0115",
+   "jp": "とっても危険なニオイがする…。{br}今度まほに詳細を聞いてみよう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/06_3_002:015E",
+   "jp": "チア部の募集が強烈過ぎて{br}他に気になるような掲示は{br}オレの視界には入らない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/06_3_002:01B5",
+   "jp": "あれほど強烈なものはないな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

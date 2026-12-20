@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter00/00/02_2_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/00/02_2_003:0048",
+   "jp": "グラウンドは{br}校舎側より低くなっているので{br}降りるための階段がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_003:0095",
+   "jp": "段差の階段が面倒なときは{br}みんな飛び降りている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_003:00CE",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

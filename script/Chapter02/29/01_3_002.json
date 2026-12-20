@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter02/29/01_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/29/01_3_002:000E",
+   "jp": "この扉の先には、{br}実験で使われる薬品や{br}器具などが保管されている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/29/01_3_002:0065",
+   "jp": "カギがかかっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/29/01_3_002:0082",
+   "jp": "理科準備室への扉がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

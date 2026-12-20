@@ -1,0 +1,906 @@
+{
+ "source": "_Data/Script/Chapter06/00/07_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/00/07_2_000:0022",
+   "jp": "…キミたちか。{br}そろそろ来る頃だと思っていたよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0057",
+   "jp": "なんだよ、お見通しってわけか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0080",
+   "jp": "…赤井にも協力を頼まれていたからな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:00A9",
+   "jp": "まほに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:00CD",
+   "jp": "そういえば、{br}れんげどんのとこにも来たのですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0119",
+   "jp": "…キミが望んだときには、{br}力を貸して欲しいということだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0156",
+   "jp": "そうか…知らなかったな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0173",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:018C",
+   "jp": "それで…わざわざ来たということは{br}記憶を取り戻す気になったと{br}いうことなのだろう？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:01E3",
+   "jp": "まぁな。{br}悪いけど、力を貸して貰えないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0212",
+   "jp": "ああ、協力するよ。…それで、{br}あたしは何をすればよいのだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0268",
+   "jp": "思い出すきっかけを作るらしいですよ。{br}ぶっちゃけ、巫女魔女探しの{br}再現をするというわけですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:02E4",
+   "jp": "うみゅ。まかせるのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:030D",
+   "jp": "…うにに、れんげどんのくつ箱が{br}開かなくなって…メイド喫茶に行って…{br}むむむ、思い出してきたのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0378",
+   "jp": "お前が思い出しても、仕方ないんだよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:03B8",
+   "jp": "意外と嫌なことばかり{br}覚えてるものだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:03E7",
+   "jp": "あの時、あやめは本を読んでいたよな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0427",
+   "jp": "そうなのです。{br}れんげどんも、覚えているのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:045E",
+   "jp": "待て！　どうしていなかったヤツが{br}知ってるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:049D",
+   "jp": "みゅ？　ではしらんのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:04BC",
+   "jp": "どっちなんだよ…。{br}まぁいい、なんてタイトルだったかな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0510",
+   "jp": "そ、その話はするな！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0533",
+   "jp": "あやめの本のタイトルは確か{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:055B",
+   "jp": "さかながたべたいの",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:056E",
+   "jp": "ドエッジはよるがすき！",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0585",
+   "jp": "サクラ姫と８つの桃",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:059C",
+   "jp": "勝手に食べてろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:05BE",
+   "jp": "ど、どうした！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:05D3",
+   "jp": "い、いや、体が勝手につっこみを…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0608",
+   "jp": "{color2}ドエッジはよるがすき！{color1}だな！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:063C",
+   "jp": "いや、確かにその本も持っているが…{br}あのとき読んでいたのは違うぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0683",
+   "jp": "そ、そうか？{br}（持ってるのかよ！）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:06B8",
+   "jp": "サクラ姫と８つの桃だっ！！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:06E6",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:06F5",
+   "jp": "悪ぃ。オレも力説して{br}恥ずかしくなってきた…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0728",
+   "jp": "本の話はもうするな！　…それより、{br}そこでもっと重要な証拠を{br}見つけたのではなかったか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:078F",
+   "jp": "重要な証拠か…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:07AB",
+   "jp": "あやめは実は男だった！",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:07C2",
+   "jp": "あやめの○○○",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:07D1",
+   "jp": "中身のないおまもり",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:07E8",
+   "jp": "そう…あやめは実は男だったんだ…。{br}これが重要な証拠だ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0832",
+   "jp": "き、キミは何を言ってるんだ！？{br}あ、あたしはれっきとした女だぞ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0879",
+   "jp": "い、いや、そういう設定があった方が{br}熱いんじゃないかとも思っただけだ。{br}悪気はないんだ…反省してる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:08F0",
+   "jp": "あやめの○○○だ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0914",
+   "jp": "き、キミ！！{br}あたしのなにを…！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:093B",
+   "jp": "ち、ちょっと落ち着け！！{br}オレはなにも言ってねぇ…！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0982",
+   "jp": "中身のないおまもりだろ？{br}確か魔女はお守りを付けると、{br}まともに魔法が使えないんだよな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:09F0",
+   "jp": "ふむ…思い出してきたようだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0A13",
+   "jp": "そうそう！{br}ルルのヤツが無理矢理引きちぎったり、{br}バッグの中も調べようとしてたんだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0A72",
+   "jp": "…ほぅ？{br}それは後で詳しく聞かせてもらおうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0AC0",
+   "jp": "この愚民がー！！{br}ルル様に恨みでもあるですかー。{br}余計なこと思い出さないでくださいー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0B32",
+   "jp": "…その様子なら、{br}あたしの力のことも{br}思い出したのではないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0B75",
+   "jp": "なんとなくだけどな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0B98",
+   "jp": "あやめの能力はたしか{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0BBC",
+   "jp": "サイコパワー",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0BC9",
+   "jp": "アンブロジァ",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0BD6",
+   "jp": "巫力",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0BDF",
+   "jp": "そう、あのときサイコボールで{br}オレを救ってくれた…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0C25",
+   "jp": "キミは…なにを言ってるのだ？{br}あたしとれんげか何かを{br}勘違いしていないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0C74",
+   "jp": "おかしいな…{br}まだ記憶があいまいみたいだ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0CB3",
+   "jp": "暗黒神アンブロジァの力だったよな？{br}ほら、『ラキ、ラキキキ………』って。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0D0D",
+   "jp": "キミは何を言っているのだ？{br}確かにそんな力を使う者も{br}いるかもしれないが、あたしじゃない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0D6C",
+   "jp": "惜しいな…人違いか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0D97",
+   "jp": "じゃあ{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0DAA",
+   "jp": "確か{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0DBB",
+   "jp": "それじゃあ{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0DD2",
+   "jp": "巫力ってヤツだよな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0DF8",
+   "jp": "…どうやら、あたしのことは{br}思い出せたようだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0E2D",
+   "jp": "まぁ、前もって{br}あやめの写真も見ていたしな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0E64",
+   "jp": "あ、あたしの写真？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0E7B",
+   "jp": "ああ、あやめの巫女姿とかメイド{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0EA8",
+   "jp": "待て！　それ以上は口にするな！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0ED7",
+   "jp": "…そうか、あの写真。{br}キミは、まだ持っていたのか…ふふっ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0F16",
+   "jp": "ああ。ちょうど今、持ってるぞ。{br}これのことだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0F6C",
+   "jp": "おお！　あやめさんの{br}メイド姿ではないですか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:0FBA",
+   "jp": "これはこれは、よいものを{br}見せていただきましたですよー。{br}ぜひとも今度はナマで見たいものです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:1034",
+   "jp": "な…！　キミは！！{br}どうしてそれを人に見せるんだ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:107D",
+   "jp": "いたたた。いきなり殴るな！{br}また記憶喪失になったら{br}どうするんだよ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:10D5",
+   "jp": "永遠に忘れてしまえ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:1105",
+   "jp": "シモベよ。いつまでも遊んでいないで、{br}自分探しの旅を再開するがよいです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:1169",
+   "jp": "うにに。それではれんげどんは{br}そろそろ帰るのですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:11A6",
+   "jp": "ん…？　急にどうしたんだよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:11D1",
+   "jp": "うっかり忘れていたのですが、{br}なんと！　今日は某有名ＲＰＧの{br}発売日だったのですよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:1232",
+   "jp": "名残惜しいのですが、{br}あーたんとはこれにて{br}おさらばなのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:1275",
+   "jp": "気にするなって！{br}ゲームはお前の{br}燃料みたいなもんだからな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:12BC",
+   "jp": "あーたんはやっぱり{br}はなせるお人なのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:130C",
+   "jp": "役に立ったかは謎ですが、{br}帰してしまって良かったんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:134B",
+   "jp": "誰にでも優先順位ってものが{br}あるんだし、別にいいだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:139D",
+   "jp": "しかし、なにもこんな時にとは{br}思うのだが…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:13CE",
+   "jp": "お前ら、あいつが{br}ゲームの発売日を忘れたなんて{br}本気で思ってるのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:142E",
+   "jp": "まさか！？{br}あのゲーオタに限って{br}それは絶対にありえないですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:1475",
+   "jp": "要するにれんげも、あいつなりに{br}頑張ってくれたってことなんだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:14BA",
+   "jp": "…それに、これは元々{br}オレの問題だしな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:1504",
+   "jp": "ふぅ。やっぱりキミは、{br}嫌なところばかり見ている奴だな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:1549",
+   "jp": "キミこそ、まだ{br}本調子ではないのだろう？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:1576",
+   "jp": "その…あ、あたしが{br}ついて行ってもいいぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:15A5",
+   "jp": "頼めるならありがたいんだけれど…。{br}お前も忙しそうだしな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:15EA",
+   "jp": "い、いや、大丈夫だ！{br}待っていてくれ。急いで着替えてくる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/07_2_000:1637",
+   "jp": "（それじゃ、順当にいって{br}　次はゆーまか？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

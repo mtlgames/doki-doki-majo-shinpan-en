@@ -1,0 +1,36 @@
+{
+ "source": "_Data/ItemData/item_data04.dat",
+ "kind": "items",
+ "entries": [
+  {
+   "id": "ItemData/item_data04:000C",
+   "jp": "{color2}ＵＭＡの新聞記事{color1}{nl}新聞にごく小さく載っている記事。",
+   "en": "",
+   "max": 0,
+   "box": "item_desc",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "icon type 9"
+  },
+  {
+   "id": "ItemData/item_data04:0049",
+   "jp": "{color2}ゆーまの生徒手帳{color1}{nl}生徒手帳の写真でさえもパジャマか…。",
+   "en": "",
+   "max": 0,
+   "box": "item_desc",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "icon type 10"
+  },
+  {
+   "id": "ItemData/item_data04:008A",
+   "jp": "{color2}ボールペン{color1}{nl}イブ先生から抜き取ったボールペン。{nl}もう暖かくない。",
+   "en": "",
+   "max": 0,
+   "box": "item_desc",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "icon type 11"
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "source": "_Data/Script/Chapter06/38/01_3_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/38/01_3_004:0016",
+   "jp": "様々な絵馬が飾っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/38/01_3_004:0033",
+   "jp": "（何も書いてない絵馬もあるな。{br}　…雨で色が落ちたのか）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/38/01_3_004:007B",
+   "jp": "絵馬には{color2}世界制服{color1}と書かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/38/01_3_004:00A4",
+   "jp": "また危ないことを書くヤツが…ん？{br}{color2}世界制服{color1}？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/38/01_3_004:00D9",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/38/01_3_004:00E8",
+   "jp": "（それはそれで危険だ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/38/01_3_004:0107",
+   "jp": "おみくじが結んである。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/38/01_3_004:0122",
+   "jp": "（こんなとこに結んでいいのか？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/38/01_3_004:014B",
+   "jp": "絵馬には{color2}かわいい{color1}と書かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/38/01_3_004:0174",
+   "jp": "かわいい…？{br}って、まさか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/38/01_3_004:0197",
+   "jp": "猫がうとうと昼寝している絵が、{br}逆側に描かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/38/01_3_004:01D4",
+   "jp": "それはタダの感想だろ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

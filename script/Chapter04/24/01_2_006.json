@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter04/24/01_2_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/24/01_2_006:0010",
+   "jp": "（あまり外は見ないでおこう…{br}　見つかったら厄介だ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_006:004D",
+   "jp": "（ここから窓の外の明かりをみるのは、{br}　ちょい悪な気がしてたまらない）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_006:0098",
+   "jp": "（…見つかりたくはないけれど）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_006:00BF",
+   "jp": "窓がある、{br}これといって特徴はない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_006:00EC",
+   "jp": "（…ここは調べなくてもいい。{br}　外なんか見ても意味がないからな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_006:0135",
+   "jp": "窓のふちが少し汚れている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_006:0154",
+   "jp": "（毛が少し落ちてるな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_006:0171",
+   "jp": "（……………{br}　下手すれば、{br}　絵の具より色数がそろってるな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

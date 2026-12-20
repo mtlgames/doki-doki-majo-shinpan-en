@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter01/03/02_1_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/03/02_1_002:000B",
+   "jp": "扉がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/03/02_1_002:001A",
+   "jp": "別に壊れていたりしない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/03/02_1_002:003B",
+   "jp": "扉には黒板消しは{br}仕掛けられてないようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter00/06/04_2_008.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/06/04_2_008:003D",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/06/04_2_008:0051",
+   "jp": "遠い目をしてたそがれたって{br}かっこよくないわよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/06/04_2_008:008A",
+   "jp": "窓からは下校する生徒たちが見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/06/04_2_008:00B5",
+   "jp": "窓から見える飛行機雲は{br}すぐに消えていく…{br}明日も晴れるようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/06/04_2_008:00FE",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

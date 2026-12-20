@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter05/00/07_2_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/07_2_001:000E",
+   "jp": "木製の椅子だ。{br}理科室とよく合っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_001:003F",
+   "jp": "木製の椅子。{br}座り心地は良くも悪くもない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_001:0072",
+   "jp": "よく見たら壊れている物も{br}混ざっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/Chapter00/24/01_2_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/24/01_2_004:0084",
+   "jp": "重要なことは書いてないですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_004:00A7",
+   "jp": "ん～…、書いてないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_004:00D0",
+   "jp": "黒板には連絡事項が書いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_004:0104",
+   "jp": "よし、ルル様も書くとしましょうか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_004:012B",
+   "jp": "『よし』じゃねえだろ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_004:0163",
+   "jp": "なにも書いてないですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_004:0190",
+   "jp": "黒板には何も書いてない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_004:01BE",
+   "jp": "でぃす・いず・ぶらっくぼーど！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_004:01FC",
+   "jp": "おや？{br}もうすぐテストみたいですね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_004:0225",
+   "jp": "……そうみたいだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_004:024E",
+   "jp": "（抜き打ちテストの{br}　告知ってどういうことだ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_004:0287",
+   "jp": "…抜き打ちテストの予定が{br}書いてある…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_004:02B8",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

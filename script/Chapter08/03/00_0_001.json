@@ -1,0 +1,525 @@
+{
+ "source": "_Data/Script/Chapter08/03/00_0_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter08/03/00_0_001:0005",
+   "jp": "そうだ、ルルだ…。{br}今日出かけ際になんか言ってたな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:0040",
+   "jp": "待たせるのも悪いし、さっさと帰るか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:009F",
+   "jp": "シモベよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:00AE",
+   "jp": "お、おう。どうした？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:00C7",
+   "jp": "これを見るのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:00E2",
+   "jp": "なんだ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:00F7",
+   "jp": "ルル様の壮大な夏休み計画です！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:011A",
+   "jp": "へぇ、よくこんなもん作ったな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:0143",
+   "jp": "こんなもんとは失礼なのですよ！{br}これはルル様が崇高な天使として{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:018A",
+   "jp": "えーと、中身は…どれどれ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:01BA",
+   "jp": "最初の方を見る",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:01C9",
+   "jp": "中間くらいを見る",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:01DA",
+   "jp": "最後の方を見る",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:01ED",
+   "jp": "　{br}　　　『生活基準１・２・３！』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:0214",
+   "jp": "１、休日最高、貪れ惰眠！{br}２、夜はまだまだ遊びの時間！{br}３、昼の再放送を見逃すな！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:026B",
+   "jp": "……………………。{br}（こういうの…なんて言うんだっけ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:02AC",
+   "jp": "　{br}『水着のお姉様に癒されようツアー』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:02D7",
+   "jp": "場所、海かプール。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:02EE",
+   "jp": "………………………。{br}（なんだこのテキトーな内容は…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:032D",
+   "jp": "『夏休み終わり頃には{br}　ルル様はまた１歩オトナに近づき…",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:036A",
+   "jp": "　世の男共をさらに魅了すること{br}　間違いなしなのです！』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:03A7",
+   "jp": "…………………。{br}（ムリだろ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:03DA",
+   "jp": "勝手に見るななのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:03F5",
+   "jp": "これが崇高な天使さまのすることか…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:0428",
+   "jp": "そうなのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:043B",
+   "jp": "どうみてもダメ人間のすること{br}ばかりだと思うのはオレの気のせいか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:0488",
+   "jp": "間違いなく気のせいなのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:04A9",
+   "jp": "…………。{br}（言い切りやがった…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:04D6",
+   "jp": "シモベはなにか計画はないのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:04FD",
+   "jp": "そうだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:0513",
+   "jp": "海に行く",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:051C",
+   "jp": "山に行く",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:0525",
+   "jp": "どこへも行かない",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:053A",
+   "jp": "せっかくだし、{br}海には行こうかと思ってるぞ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:0575",
+   "jp": "げへへへ、シモベも好きモノですねぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:059E",
+   "jp": "なにがだよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:05B9",
+   "jp": "浜辺に咲く花を見に行くんですよねぇ？{br}あの光景は夏にしか{br}見られませんからねぇ…ぐへへ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:061A",
+   "jp": "は？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:0629",
+   "jp": "鈍いですねー。{br}青い海、白い砂浜とくれば水着の美女！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:0662",
+   "jp": "シモベは当然、{br}それを見に行くんですよねぇ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:0697",
+   "jp": "おい！{br}遊びに行くんだ。見にはいかん。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:06C8",
+   "jp": "へぇ、ほぉ、へぇ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:06E5",
+   "jp": "くそ…。{br}（こいつ完全に疑ってやがる！）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:0716",
+   "jp": "山に行こうかと思う。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:0735",
+   "jp": "山…ですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:074A",
+   "jp": "ああ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:075F",
+   "jp": "あんな虫だらけのところに行って{br}何が楽しいんですか！{br}しかも暑いだけなのですよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:07B6",
+   "jp": "少年の心に戻って{br}野山を駆けまわりたいんだよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:07EF",
+   "jp": "まったく…そんなことをして{br}なにが楽しいんですかねぇ…{br}ルル様には理解不能です。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:0848",
+   "jp": "そうだな…。{br}面倒だし、どこへも行かないと思うぞ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:0885",
+   "jp": "なに堂々と{br}引きこもり宣言してるんですか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:08B4",
+   "jp": "悪いか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:08C7",
+   "jp": "悪いのです！　せっかくオナゴが{br}無防備になる季節なのに{br}外に出ないでどうするんですか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:0926",
+   "jp": "…ったく、お前みたいな{br}オヤジ天使とは違うんだよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:0961",
+   "jp": "まぁ、オレがどうするかは{br}どうだっていいだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:099A",
+   "jp": "それもそうなのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_001:09B5",
+   "jp": "（なんだか嫌な予感がする夏休みだ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter03/00/07_2_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/07_2_002:0016",
+   "jp": "これは、れんげのくつ箱じゃないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_002:004E",
+   "jp": "あーたん。{br}れんげどんのくつばこは{br}Ｅ２なのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_002:0085",
+   "jp": "なんのパスワードだそれは！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_002:00A6",
+   "jp": "ぐたいてきにいいますと{br}右から２番目、上から２番目{br}なのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_002:00E9",
+   "jp": "最初からそう言ってくれ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

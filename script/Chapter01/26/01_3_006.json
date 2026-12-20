@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter01/26/01_3_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/26/01_3_006:000E",
+   "jp": "床は意外とキレイにされている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/26/01_3_006:0035",
+   "jp": "床にはなにも{br}落ちていない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/26/01_3_006:005A",
+   "jp": "ここには、ときどき{color2}黒い悪魔{color1}が{br}出るらしい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

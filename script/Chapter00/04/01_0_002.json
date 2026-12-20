@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter00/04/01_0_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/04/01_0_002:004B",
+   "jp": "どうかしましたか～？　アクジ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/04/01_0_002:0072",
+   "jp": "なんですか～？　アクジ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/04/01_0_002:0093",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

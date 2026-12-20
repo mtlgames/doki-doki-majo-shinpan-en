@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter01/01/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/01/01_3_003:000D",
+   "jp": "天井にプロペラがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_003:002C",
+   "jp": "変わった天井だ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

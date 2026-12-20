@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter01/23/01_2_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/23/01_2_006:0016",
+   "jp": "蛍光灯は全て白い光を放っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/23/01_2_006:003B",
+   "jp": "全部新品の蛍光灯かよ…。{br}なんか卑怯な感じがするのは{br}オレだけか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/23/01_2_006:0091",
+   "jp": "新品の蛍光灯が室内を照らしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/23/01_2_006:00BC",
+   "jp": "そういやここって、{br}常に新品の蛍光灯を使ってるよな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/23/01_2_006:00FB",
+   "jp": "天井に目立ったところはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

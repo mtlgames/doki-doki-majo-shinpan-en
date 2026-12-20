@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter01/21/01_2_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/21/01_2_007:000D",
+   "jp": "壁には少し落書きがされている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/21/01_2_007:0034",
+   "jp": "壁に気になるところはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

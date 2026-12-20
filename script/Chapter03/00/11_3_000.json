@@ -1,0 +1,89 @@
+{
+ "source": "_Data/Script/Chapter03/00/11_3_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/11_3_000:0019",
+   "jp": "さてと、神社まで来たのは{br}いいけれど、どうすっかな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/11_3_000:0056",
+   "jp": "張り込みをする",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter03/00/11_3_000:0065",
+   "jp": "他の場所に行く",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter03/00/11_3_000:00A5",
+   "jp": "あやめも{br}家を出ちまってるだろうし…{br}やっぱり張り込むなら放課後だろ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/11_3_000:00F0",
+   "jp": "とりあえず{br}オレも出席だけは取りに行くか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/11_3_000:0124",
+   "jp": "あやめが安心できる場所っていえば{br}やっぱりここだろうな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/11_3_000:0161",
+   "jp": "あやめはまだ学園だろうけれど…{br}今から張り込んでおくか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/11_3_000:01A3",
+   "jp": "んじゃ、早速張り込むとするか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/11_3_000:01CF",
+   "jp": "他の場所が気になるから{br}また後でいっか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -5,6 +5,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 ## Commands (run from repo root)
 - Build:    `python -X utf8 tools/build.py`        -> build/majo_en.nds (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
+- Extract:  `python -X utf8 tools/extract.py dump` / `roundtrip` (format: `docs/script-format.md`)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/majo_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/majo_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
 - States:   `python -X utf8 tools/debug/check_debug.py` (regenerates all 53 scene states + 3 edited saves via `scene_states.py regen` + verifies string viewer `tools/debug/strview.py`; save editor: `tools/debug/save.py`)

@@ -1,0 +1,534 @@
+{
+ "source": "_Data/Script/Chapter08/03/00_0_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter08/03/00_0_003:0005",
+   "jp": "そうだ、マリアに{br}呼ばれてたんだっけ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:0032",
+   "jp": "すっぽかすとうるさいからな…。{br}仕方ねぇ…いくか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:0092",
+   "jp": "おーい、マリアー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:00BA",
+   "jp": "待ってたわ。{br}さ、早く席に座って。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:00E5",
+   "jp": "お、おう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:00FA",
+   "jp": "早速だけど、あんたの夏休みの予定は{br}全部オカ研の活動を{br}入れさせてもらったわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:0151",
+   "jp": "は？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:0160",
+   "jp": "この夏休みで調べあげなきゃ{br}ならないことが山ほどあるのよ！{br}１日たりともムダには出来ないわ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:01C5",
+   "jp": "おい…って、オレの意見は無視かよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:01EE",
+   "jp": "無視よ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:01FF",
+   "jp": "くそっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:0216",
+   "jp": "わかったら大人しく従いなさい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:0239",
+   "jp": "一体なんの活動なんだ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:025C",
+   "jp": "あら、まだ反抗する力があったのね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:0283",
+   "jp": "どうせロクな活動じゃないんだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:02B2",
+   "jp": "失礼ね！{br}これを見なさい！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:02D3",
+   "jp": "オカ研部活動ノート？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:02F6",
+   "jp": "そうよ！　この私が作った{br}夏休みのスケジュールよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:032D",
+   "jp": "へぇ…どれどれ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:0349",
+   "jp": "最初の方を見る",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:0358",
+   "jp": "中間くらいを見る",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:0369",
+   "jp": "最後の方を見る",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:037C",
+   "jp": "　{br}　『新・学校の七不思議の解明！』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:03A5",
+   "jp": "（うわぁ…やりたくねぇ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:03C8",
+   "jp": "　{br}『天使界と魔女界の行き方について』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:03F3",
+   "jp": "（これはまほと{br}　ルルが実験台なの…か？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:0426",
+   "jp": "『オカ研は上記を実行することによって{br}　部員を現在の５倍にすることが{icon1}{icon2}』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:0475",
+   "jp": "（そんなんで出来るか！！）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:04A2",
+   "jp": "なによ、その変な顔は？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:04BD",
+   "jp": "え？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:04CC",
+   "jp": "顔・に・出・て・る・わ・よ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:04EF",
+   "jp": "くそ…バレたか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:050C",
+   "jp": "バレるもなにも正直すぎるわよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:052F",
+   "jp": "マリア…いいか？{br}オレはな…オレの貴重な時間をな…。{br}こんなことで使いたくないんだよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:0590",
+   "jp": "じゃあ、あんたはどんなことを{br}するつもりだったのよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:05CD",
+   "jp": "オレか？　オレは{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:05ED",
+   "jp": "ちょい悪道を極める",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:0600",
+   "jp": "趣味に力を注ぐ",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:060F",
+   "jp": "全力で引きこもる",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:0624",
+   "jp": "この夏にちょい悪道を極めてだな{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:0651",
+   "jp": "趣味にだな…力を注ごうと思ってな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:067A",
+   "jp": "あんたの趣味って？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:0691",
+   "jp": "そ、それは…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:06AA",
+   "jp": "それは？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:06B7",
+   "jp": "い、言えん…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:06D0",
+   "jp": "人様にいえない趣味だなんて{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:06F9",
+   "jp": "全力で家に引きこもって、{br}ダメ人間生活をエンジョイしたいぜ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:0748",
+   "jp": "へ、ヘンタイっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:0761",
+   "jp": "変態じゃねぇ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:0778",
+   "jp": "じゃあ、なによ？{br}変人？　奇人？　おかしな人？{br}それとも夏を逆行して春かしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:07CB",
+   "jp": "どれも嫌だな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:07E6",
+   "jp": "まぁ、いいわ！{br}私があんたのヘンタイ道をこれ以上{br}突き進まないように監視してあげる！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:083F",
+   "jp": "おい！{br}これ以上って、オレは変態じゃねぇ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:0874",
+   "jp": "わかったわ。{br}監視する意味もこめて{br}この夏はちゃんと部活に来るのよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:08C1",
+   "jp": "く…。{br}（相変わらず変態扱いされてる…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:08EE",
+   "jp": "わ、わかった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:090B",
+   "jp": "ふふ！{br}じゃあ、明日からよろしくね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/03/00_0_003:0938",
+   "jp": "おう！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

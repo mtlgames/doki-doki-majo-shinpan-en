@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter01/00/01_0_009.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/01_0_009:0029",
+   "jp": "先生…髪を触られるの好きなの…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/01_0_009:0059",
+   "jp": "ペン探してくれる気ないでしょ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/01_0_009:008D",
+   "jp": "髪には気を使ってるのよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/01_0_009:00AA",
+   "jp": "長いと手入れが大変だわ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/01_0_009:00D1",
+   "jp": "先生の髪…{br}気に入ってくれたの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  }
+ ]
+}

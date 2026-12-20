@@ -1,0 +1,150 @@
+{
+ "source": "_Data/Script/Chapter07/24/01_3_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/24/01_3_007:0045",
+   "jp": "ドアですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_007:005C",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_007:0070",
+   "jp": "智の迷宮の影響なのか{br}ドアは{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_007:0095",
+   "jp": "って、ここは開かないんだよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_007:00BA",
+   "jp": "もともと開かないドアだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_007:00DB",
+   "jp": "なんで開かないんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_007:00F8",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_007:010B",
+   "jp": "開かないドアだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_007:0127",
+   "jp": "そう…{br}このドアは自動ドアだったのだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_007:0152",
+   "jp": "そりゃあ、{br}コンセント刺さなきゃ{br}開くわけないよな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_007:018B",
+   "jp": "と、自分を納得させてみた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_007:01AE",
+   "jp": "このドアは二重構造で{br}ドアをひとつ開けるとまたドアがある。{br}それを開けることでやっと廊下に出る。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_007:0213",
+   "jp": "そして６時６６分には、{br}ドアとドアの間に{br}魔界への入り口が開かれる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_007:025C",
+   "jp": "というのが、オカ研の主張だが{br}根拠も証拠もありはしない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_007:029D",
+   "jp": "真実を知ることが{br}必ずしも幸せではない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_007:02CE",
+   "jp": "このドアが開かない理由を知った物は{br}よく交通事故に遭うらしい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "source": "_Data/Script/Chapter03/13/02_1_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/13/02_1_000:0026",
+   "jp": "あーたん、あーたん！{br}見てくれなのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/02_1_000:0057",
+   "jp": "ん、なんだ？　テレフォンカードか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/02_1_000:0088",
+   "jp": "ぜーんぜんちがうのですー！{br}けどそんなことはどうでもいいのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/02_1_000:00D3",
+   "jp": "れんげどんはいまこの、{br}ネオジオデータカードのすばらしさに{br}ついて語りたいのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/02_1_000:012E",
+   "jp": "ネオジオの話を聞いてやる",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter03/13/02_1_000:0147",
+   "jp": "オレは忙しいんだ",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter03/13/02_1_000:015C",
+   "jp": "仕方ねぇな…聞いてやるよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/02_1_000:0181",
+   "jp": "ネオジオのデータカードは{br}ゲームセンターで前回の続きがやれたり{br}得点をセーブできたり…",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/02_1_000:01E2",
+   "jp": "家庭用ネオジオとＭＶＳ{br}（業務用ネオジオ）をつなげる{br}橋渡し的な役割をしていたのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/02_1_000:023F",
+   "jp": "ふぅん、そうなのか。{br}たしかにカードを使ったゲームって{br}今ゲーセンによくあるよなー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/02_1_000:02A2",
+   "jp": "みゅ！　そうなのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/02_1_000:02BD",
+   "jp": "超好意的に解釈すればネオジオの{br}データカードはそのアイディアの元祖、{br}祖先様ともいえるものなのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/02_1_000:032F",
+   "jp": "オレは忙しいんだ。{br}今ゲーム話はどうでもいい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/02_1_000:0368",
+   "jp": "にゅーー！　ひどいのですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/02_1_000:0391",
+   "jp": "{speed8}…すごいゲームを、連れて帰ろう……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  }
+ ]
+}

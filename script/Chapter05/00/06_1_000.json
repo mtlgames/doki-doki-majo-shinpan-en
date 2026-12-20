@@ -1,0 +1,348 @@
+{
+ "source": "_Data/Script/Chapter05/00/06_1_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/06_1_000:001B",
+   "jp": "あれが替えのきぐるみか。{br}本当にいつもどおりなんだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:0065",
+   "jp": "シモベの格好も{br}いつもどおりですね…飽きないですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:009E",
+   "jp": "この格好はオレのポリシーなの！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:00D8",
+   "jp": "…きつねうどん。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:00ED",
+   "jp": "あいよ！　メリーちゃんの好きな、{br}お揚げさん２つ入れといてあげるわね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "おばちゃん",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:0138",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:0147",
+   "jp": "はい、おまちどうさま！{br}気をつけて持ってお行き！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "おばちゃん",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:017C",
+   "jp": "メリーは辺りを見回していたが、{br}空席を見つけたようで{br}てこてこと歩き始めた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:01DB",
+   "jp": "あわっ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:0215",
+   "jp": "な、なにするですぅ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:0230",
+   "jp": "メリーの問いかけに誰も答えない。{br}誰も助けようとしない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:0277",
+   "jp": "…な・に・し・や・が・る…って{br}言ってんだろ…？　この虫ケラがっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:02D5",
+   "jp": "とんでもない暴君ぶりですねー。{br}シモベよ。うるさいので、{br}行って止めるがいいです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:0330",
+   "jp": "どうしてオレが{br}止めなきゃならないんだよ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:0361",
+   "jp": "面白そ{icon1}{icon2}もとい、アクジに{br}なついているみたいだからですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:03AC",
+   "jp": "それに、ここで止めれば賞賛の嵐。{br}一般女生徒からの評価も{br}あがると思いますがねー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:0403",
+   "jp": "そ、そうか？　仕方ねぇなぁ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:042C",
+   "jp": "とっくに…みんな{br}逃げてしまってるんですけどねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:046D",
+   "jp": "綿引メリー。{br}その辺にしておけよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:04A5",
+   "jp": "調子に乗ってんじゃねぇぞこのク{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:04D5",
+   "jp": "あっ！{br}アクジさまじゃないですかぁ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:0500",
+   "jp": "（すごい変わりようだな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:051F",
+   "jp": "もぅ、メリィって呼んでくださいっ！{br}てゆってるのにぃ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:055E",
+   "jp": "それじゃ、メリー。{br}さっきはなんで暴れてたんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:0599",
+   "jp": "いやですぅ。アクジさまにぃ、{br}はずかしいところを{br}見られちゃいましたぁ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:05E6",
+   "jp": "（それは、今さらな気がするぞ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:0611",
+   "jp": "あのぉ、あのあのぉ、{br}メリィがきつねうどんを運んでたらぁ、{br}誰かがメリィを転ばせたんですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:0672",
+   "jp": "（なにもないところで{br}　転んだように見えたんだけれど…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:06AF",
+   "jp": "それでメリィもちょっとぉ、{br}ブチギ{icon1}{icon2}みんなに注意して{br}あげようって思ったんですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:0708",
+   "jp": "なるほど、注意をね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:0729",
+   "jp": "でも、アクジさまぁ？{br}いたいけなメリィはお昼ご飯、{br}どうしたらいいんですぅ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:077E",
+   "jp": "注文しようにも、食堂のおばちゃんも{br}逃げちまったからな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:07BD",
+   "jp": "メリィ、おなか空いたですぅ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:07E0",
+   "jp": "（ん？　逃げたヤツのきつねうどんか…{br}　手付かずだし、ちょうどいいか）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:082B",
+   "jp": "メリー、これ食べるか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:084C",
+   "jp": "アクジさまがメリィのためにぃ…{br}メリィ感激ですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:0883",
+   "jp": "まぁ、オレのじゃないんだけれど{br}…遠慮なく食べてくれ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_000:08C2",
+   "jp": "きゃはっ！{br}いただきますぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  }
+ ]
+}

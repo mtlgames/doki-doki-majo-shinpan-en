@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter05/00/02_1_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/02_1_005:000D",
+   "jp": "『３{icon2}Ａ』と書かれた{br}クラスの表札がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/02_1_005:0040",
+   "jp": "この表札は{br}永遠にこのままなのだろう…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/02_1_005:006D",
+   "jp": "なんて思ってみたり…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter04/00/06_3_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/06_3_006:000B",
+   "jp": "掲示板に貼りついているけれど{br}逆パンダだろうか…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/06_3_006:0046",
+   "jp": "やけに薄っぺらいけれど…{br}逆パンダだよな…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

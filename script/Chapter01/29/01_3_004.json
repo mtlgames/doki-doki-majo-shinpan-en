@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter01/29/01_3_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/29/01_3_004:000B",
+   "jp": "会計用の机のようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/29/01_3_004:0024",
+   "jp": "この机の向こう側に{br}店員が待ち構えている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/29/01_3_004:0057",
+   "jp": "机の上には色々な{br}商品が置いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/29/01_3_004:0080",
+   "jp": "が、普通の購買部とは違って{br}珍品ばかり並べられているのは{br}言うまでもない…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

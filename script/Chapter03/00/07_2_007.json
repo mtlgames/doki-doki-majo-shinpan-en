@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter03/00/07_2_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/07_2_007:000E",
+   "jp": "こちら側の昇降口も{br}なかなかキレイにされている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_007:0047",
+   "jp": "よく見ると床が少し{br}膨らんでいるようないないような…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_007:0082",
+   "jp": "気のせいだろうな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_007:009D",
+   "jp": "床に白テープで×印が{br}されているところがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_007:00D0",
+   "jp": "宝でも埋まっているのだろうか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

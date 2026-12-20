@@ -1,0 +1,105 @@
+{
+ "source": "_Data/Script/Chapter03/11/01_0_021.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/11/01_0_021:000B",
+   "jp": "天使の中でも最新鋭たる{br}ルル様に対して原始的とは{br}なんたる暴言か！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_021:0054",
+   "jp": "最新鋭の天使って何だよ…。{br}お前の場合、性格が原始的{br}ってことなんじゃないのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_021:00AF",
+   "jp": "シモベの分際でルル様を{br}侮辱するですか！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_021:00F5",
+   "jp": "まぁ落ち着いてルルちん。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_021:0118",
+   "jp": "原始的ということは、古くから{br}この世界に君臨しているということで、{br}最も知れ渡っていると言うことよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_021:0181",
+   "jp": "{color2}天使{color1}っていう単語を聞いてその姿を{br}想像できない人間はいないでしょ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_021:01CC",
+   "jp": "まぁ、確かにそうだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_021:01FE",
+   "jp": "なるほど～、つまりルル様の{br}存在は世界中が知っているという{br}ことなのですか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_021:0255",
+   "jp": "さぁシモベたちよ！{br}ルル様を崇めたてまつるが良いです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_021:029A",
+   "jp": "天使の存在は知ってても、{br}ルルの存在は知らなかったから{br}別に信仰も何もないだろうに。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_021:0300",
+   "jp": "私も天使にも色んな性格が{br}あるってのは今回初めて知ったわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  }
+ ]
+}

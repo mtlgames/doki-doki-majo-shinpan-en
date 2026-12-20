@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter05/25/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/25/01_3_003:000D",
+   "jp": "食堂の窓も日差しが弱らないほど{br}ピカピカに磨かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/25/01_3_003:004E",
+   "jp": "窓のサッシなどを見てみる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/25/01_3_003:006D",
+   "jp": "ちり一つない。{br}まさに職人技の掃除だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

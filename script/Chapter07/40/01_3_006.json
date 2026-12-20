@@ -1,0 +1,197 @@
+{
+ "source": "_Data/Script/Chapter07/40/01_3_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/40/01_3_006:0045",
+   "jp": "天井ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_006:005C",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_006:0070",
+   "jp": "天井に智の迷宮の影響は見られない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_006:009B",
+   "jp": "天井に智の迷宮の影響は見られない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_006:00C2",
+   "jp": "って言っても{br}毎日見てるわけじゃないし、{br}言い切れないんだけれどな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_006:0111",
+   "jp": "照明はつけっぱなしか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_006:0132",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_006:0145",
+   "jp": "天井には２年前に{br}ついたこげ跡がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_006:0170",
+   "jp": "たしか{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_006:0181",
+   "jp": "オレが…",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter07/40/01_3_006:018A",
+   "jp": "マリアが…",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter07/40/01_3_006:0199",
+   "jp": "そうそう。あの時、{br}マリアと同じ班で実験してて…",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_006:01CE",
+   "jp": "オレが大道芸人の真似して{br}火を噴いて{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_006:01FB",
+   "jp": "…違ったかな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_006:0212",
+   "jp": "そうそう。あの時、{br}マリアと同じ班で実験してて…",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_006:0247",
+   "jp": "アルコールランプの{br}火の勢いが弱かったから{br}マリアがガソリンを入れてそれで{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_006:029A",
+   "jp": "…違ったかな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_006:02B1",
+   "jp": "天井には数々の傷がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_006:02CE",
+   "jp": "その一つ一つが{br}壮絶な戦いを物語っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_006:02FD",
+   "jp": "しかし天井にできるのは{br}耐えることのみ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/40/01_3_006:032C",
+   "jp": "いい加減修理すればいいのに…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

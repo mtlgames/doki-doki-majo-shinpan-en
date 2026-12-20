@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter04/28/01_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/28/01_3_002:000E",
+   "jp": "天井と愉快なボールたちだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_002:002D",
+   "jp": "（いきなり{br}　落ちてきたりはしないだろうな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_002:0064",
+   "jp": "吹き抜けの天井だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_002:007B",
+   "jp": "（ジャンプしても、{br}　あの天井には届かなさそうだ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_002:00B2",
+   "jp": "吹き抜けの天井だ。{br}特別なシューズを使わないと、{br}ジャンプしても届かないであろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_002:010D",
+   "jp": "…たとえ届いたとしても、{br}その後が問題じゃないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_002:0148",
+   "jp": "体育館の天井だ。{br}残念ながら開いたりはしない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_002:017B",
+   "jp": "（でも魔女が実在するんじゃ、{br}　ロボットの１つや２つは、{br}　フシギじゃないよな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

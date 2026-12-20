@@ -1,0 +1,150 @@
+{
+ "source": "_Data/Script/Chapter00/00/01_0_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/00/01_0_004:003C",
+   "jp": "人の顔のシミ付きの天井だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_004:0077",
+   "jp": "あそこのシミが{br}人の顔になってますよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_004:00A2",
+   "jp": "ほんとだな…{br}ユウレイでも出るのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_004:00D1",
+   "jp": "何言ってるんですかアクジ、{br}そんなのいるわけないですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_004:0114",
+   "jp": "まさかアクジは{br}ユウレイを信じてるですか～？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_004:0145",
+   "jp": "…まぁ、天使がいることだし、{br}ユウレイくらいいるんじゃねぇか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_004:0192",
+   "jp": "{icon1}{icon2}そうなんですか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_004:01AB",
+   "jp": "た、大変ですよアクジ！{br}し、しお…塩をまくのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_004:01E2",
+   "jp": "塩なんて持ってねぇよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_004:020B",
+   "jp": "{icon1}{icon2}！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_004:0225",
+   "jp": "むむむ、どうかしましたかアクジ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_004:024A",
+   "jp": "え？　あ…、なんでもないって！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_004:0277",
+   "jp": "隠しごとはいけませんよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_004:0296",
+   "jp": "ほんとに何もないって！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_004:02BF",
+   "jp": "テンジョウ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_004:02D2",
+   "jp": "…聞いてるの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  }
+ ]
+}

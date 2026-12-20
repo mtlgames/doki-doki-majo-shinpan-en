@@ -1,0 +1,170 @@
+{
+ "source": "_Data/Script/Chapter00/04/01_0_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/04/01_0_001:0034",
+   "jp": "やったのはルル、お前だな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/04/01_0_001:005D",
+   "jp": "おやおや気付かれてしまいましたかー。{br}まぁ時間を遅らせて遅刻しなかっただけ{br}ありがたく思うがいいです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/04/01_0_001:00C8",
+   "jp": "ありがたくねぇよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/04/01_0_001:00EF",
+   "jp": "もう二度とやるんじゃないぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/04/01_0_001:0116",
+   "jp": "わかってますよ～。{br}同じ技は二度と通じないのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/04/01_0_001:014F",
+   "jp": "仕方ない、許してやるか",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter00/04/01_0_001:0166",
+   "jp": "許さない、強く言う",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter00/04/01_0_001:017D",
+   "jp": "でもリビングの時計を見て{br}出てきたはずなんだけれどな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/04/01_0_001:01C0",
+   "jp": "ふっふっふっ、{br}家中の時計をいじるのは{br}大変だったのですよ～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/04/01_0_001:0203",
+   "jp": "じゃあ、やるなよこんなイタズラ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/04/01_0_001:0234",
+   "jp": "ルル様は{br}どんなことにも全力なのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/04/01_0_001:0261",
+   "jp": "はいはい、オレは寝なおすから{br}静かにしてろよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/04/01_0_001:029A",
+   "jp": "むむむ、アクジめ…{br}一人で寝るつもりですね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/04/01_0_001:02CB",
+   "jp": "そうはいきません。ルル様も{br}早起きしたので眠るのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/04/01_0_001:0316",
+   "jp": "ったく…わかってるんだか{br}わかってないんだか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/04/01_0_001:035B",
+   "jp": "もうやるんじゃないぞ。{br}わ・か・っ・た・な・？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/04/01_0_001:0394",
+   "jp": "ふん。わかりましたですよぉ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/04/01_0_001:03C8",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

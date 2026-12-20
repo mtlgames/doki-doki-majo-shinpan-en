@@ -1,0 +1,168 @@
+{
+ "source": "_Data/Script/Chapter01/02/03_2_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/02/03_2_004:0011",
+   "jp": "これは…？　ま、まほの…か？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/02/03_2_004:0032",
+   "jp": "ニャーン♪",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "ねこ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/02/03_2_004:0045",
+   "jp": "ん？　こいつはまほが{br}エサをあげていた猫か？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/02/03_2_004:0076",
+   "jp": "猫は手に持っているまほの下着めがけて{br}じゃれついてくる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/02/03_2_004:00B3",
+   "jp": "そうか、まほの匂いがついてるから…{br}だからこいつが持ってったのか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/02/03_2_004:00FA",
+   "jp": "（まほに伝えてやらないとな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/02/03_2_004:014F",
+   "jp": "ほら、まほ。見つけてきたぜ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/02/03_2_004:017A",
+   "jp": "ひゃあ！！　アクジさん…あの、{br}こんなところで…そんな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/02/03_2_004:01B9",
+   "jp": "あっ、悪りぃ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/02/03_2_004:01D4",
+   "jp": "とりあえずしまっててください…ね？{br}それで、犯人は誰だったんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/02/03_2_004:021D",
+   "jp": "ああ、それなんだけれど、{br}まほが可愛がってるあの猫が{br}持ってってたみたいなんだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/02/03_2_004:0278",
+   "jp": "猫ちゃんが？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/02/03_2_004:0289",
+   "jp": "まほの匂いがついてるから{br}つい持ってっちゃったんだろうな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/02/03_2_004:02CC",
+   "jp": "えへへ…困った子たちですね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/02/03_2_004:02ED",
+   "jp": "まぁ、そんなわけだ。犯人が{br}変なヤツじゃなくてよかったな、まほ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/02/03_2_004:033C",
+   "jp": "はいっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/02/03_2_004:0349",
+   "jp": "まだ練習あるんだろ？　頑張れよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/02/03_2_004:0372",
+   "jp": "はいっ！{br}ありがとうございますっアクジさん！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  }
+ ]
+}

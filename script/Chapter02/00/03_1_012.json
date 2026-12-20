@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter02/00/03_1_012.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/00/03_1_012:0029",
+   "jp": "うにー、{br}ボスキャラが倒せないのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/03_1_012:0062",
+   "jp": "こうなったら、{br}チャレンジあるのみなのです！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/03_1_012:00A7",
+   "jp": "…………………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/03_1_012:00C0",
+   "jp": "うに！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/03_1_012:00CF",
+   "jp": "みゅっ！　みゅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/03_1_012:00EA",
+   "jp": "うに！　クリアなのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/03_1_012:010B",
+   "jp": "みゅみゅみゅっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/03_1_012:0126",
+   "jp": "みゅっ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/03_1_012:0139",
+   "jp": "うにに！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  }
+ ]
+}

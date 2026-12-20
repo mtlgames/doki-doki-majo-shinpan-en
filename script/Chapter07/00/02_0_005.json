@@ -1,0 +1,69 @@
+{
+ "source": "_Data/Script/Chapter07/00/02_0_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/00/02_0_005:0034",
+   "jp": "西村クン…ちょっといいかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_005:006B",
+   "jp": "マリアさん…{br}床が溶けているんですが…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_005:00AF",
+   "jp": "気のせいじゃない？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_005:00DB",
+   "jp": "細かなマユの破片が散らばっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_005:0106",
+   "jp": "床には溶けたあとがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_005:0127",
+   "jp": "床自体におかしなところはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/02_0_005:014E",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

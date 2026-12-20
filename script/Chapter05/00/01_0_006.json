@@ -1,0 +1,132 @@
+{
+ "source": "_Data/Script/Chapter05/00/01_0_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/01_0_006:0016",
+   "jp": "なぁ、マリア。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_006:0036",
+   "jp": "なに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_006:0041",
+   "jp": "向こうの屋上で望遠鏡や双眼鏡を{br}構えている怪しい集団は何だ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_006:0082",
+   "jp": "どうせ、まほちゃん目当てで{br}集まってきたんでしょう？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_006:00BB",
+   "jp": "ざっと見たところ５０人以上は{br}いる気がするけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_006:00F4",
+   "jp": "以前からまほちゃんを{br}遠巻きに見ていたところから{br}ファンクラブの連中かしら。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_006:0145",
+   "jp": "いつの間に{br}そんな集団ができてたんだ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_006:0178",
+   "jp": "ほら！　あんたたち！{br}ジロジロ見てないで{br}さっさと散りなさい！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_006:01C9",
+   "jp": "ああ…、お前のフラスコ{br}そんなに投げつけるなよ。{br}死人が出るだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_006:0210",
+   "jp": "てかどっから出したんだよ…。{br}まぁ、それはともかく。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_006:0254",
+   "jp": "あそこまで必死になって{br}見に来るとは…。{br}大人気だな、まほ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_006:0295",
+   "jp": "えっと…、{br}素直に喜べないんですけど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_006:02D0",
+   "jp": "屋上には屍の山が{br}築き上げられている…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/01_0_006:02FD",
+   "jp": "まさに死屍累々だな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

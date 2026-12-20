@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter03/00/07_2_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/07_2_006:0016",
+   "jp": "天井と壁はキレイだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_006:002F",
+   "jp": "…と、思ったら天井に{br}ヤツの犯行現場が{br}残されていた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_006:006A",
+   "jp": "あのラクガキ犯は{br}一体どれだけの罪を{br}重ねればいいのか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_006:00AD",
+   "jp": "さすがに天井では{br}消しようがない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_006:00D4",
+   "jp": "やはりここは犯人に{br}償ってもらうべきなのだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

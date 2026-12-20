@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter05/21/01_3_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/21/01_3_007:000D",
+   "jp": "顔みたいに見えるシミがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/21/01_3_007:002E",
+   "jp": "あまり直視しないでおこう…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/21/01_3_007:0053",
+   "jp": "『みんなでさわやかに白球を追おう！』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/21/01_3_007:007C",
+   "jp": "野球部の勧誘ポスターか？{br}あんなとこに貼って誰が見るんだよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/Chapter03/32/01_3_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/32/01_3_001:000F",
+   "jp": "机と椅子が並べられてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_001:002E",
+   "jp": "やっぱり机とかは他のクラスと{br}たいして変わらないんだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_001:006F",
+   "jp": "このクラスにも{br}ラクガキがされている{br}机がいくつかある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_001:00AC",
+   "jp": "学生の性分なんだろうか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_001:00CF",
+   "jp": "まほの机はどれなんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_001:00F7",
+   "jp": "これです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_001:0106",
+   "jp": "へぇ、すげぇキレイにしてんだな。{br}何か机が光って見えるぜ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_001:014B",
+   "jp": "はい！{br}毎日心を込めて磨いてますから！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_001:0176",
+   "jp": "さすがまほって感じだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_001:01A1",
+   "jp": "そういえば、他のクラスの{br}机の中ってどうなってるのか{br}ちょっと気になってたんだよな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_001:01FD",
+   "jp": "どれどれ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_001:021B",
+   "jp": "あっ！　アクジさん！{br}他の人の机を漁っちゃダメです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_001:0254",
+   "jp": "いや、何か無性に気になって…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

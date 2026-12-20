@@ -1,0 +1,626 @@
+{
+ "source": "_Data/Script/Chapter06/10/01_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/10/01_0_000:002A",
+   "jp": "あ～、アクジさまぁ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0045",
+   "jp": "おう、メリー。ちょうどいいや。{br}すこし話を聞きたかったんだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:008C",
+   "jp": "メリィはぁ、ほんとうに{br}魔女なのぉ！？　って話ですよねぇ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:00CF",
+   "jp": "いや、今のところ{br}魔女かどうかってのは{br}どうでもいいんだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:010E",
+   "jp": "それより、メリーのことを{br}もう少し知りたいと思ってさ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:014F",
+   "jp": "メリィのことぉ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0166",
+   "jp": "なぁ？　メリーはどうして{br}いつもきぐるみを着てるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:01AB",
+   "jp": "う゛～…もごもご…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:01C4",
+   "jp": "（なんだか言いたくなさそうだな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:01EB",
+   "jp": "無理して言わなくていい",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0202",
+   "jp": "もしかして…",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0213",
+   "jp": "いや、言いたくなければ{br}言わなくてもいいさ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:024E",
+   "jp": "そぉですかぁ？{br}…メリィも少しホッとしましたぁ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0289",
+   "jp": "でも、アクジさまのために{br}なにもできないんですねぇ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:02C4",
+   "jp": "気にするなよ。{br}とにかく、引き止めて悪かったな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:030E",
+   "jp": "もしかしてオレは{br}前にも聞いたことがあるのか…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0349",
+   "jp": "！？　メリィとのこと{br}覚えてるんですかぁ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0384",
+   "jp": "…わかりましたぁ！！{br}でもぉ、アクジさまとぉ、メリィだけの{br}ないしょのヒミツですよぉ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:03DF",
+   "jp": "まかせとけって。{br}誰にも言わねえよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:040E",
+   "jp": "…ママに言われたんですぅ。{br}特別な女の子にぃなりなさぁいってぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0453",
+   "jp": "そうすればぁ、王子様が{br}ちゃ～んと迎えに来てくれるよぉって！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0498",
+   "jp": "待てよ？　みんなが言うように{br}メリーが魔女なら{br}それだけで特別じゃないのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:04EF",
+   "jp": "そうなんですぅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0504",
+   "jp": "メリィは魔女だからぁ普通の人よりもぉ{br}うーんと特別な{br}思い切った服にしてみたんですぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0561",
+   "jp": "（思い切りすぎだろ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0583",
+   "jp": "な、なるほど…",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0592",
+   "jp": "ちょっと待て！",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:05A5",
+   "jp": "な、なるほどな…。{br}まぁ、なんとなくわかったよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:05DA",
+   "jp": "今すぐ直せるものでもないだろうし、{br}好きにさせるしかないか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0625",
+   "jp": "メリィ、似合ってないですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0648",
+   "jp": "ん？{br}ああ、まぁ別にいいんじゃないか？{br}引き止めて悪かったな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:06A0",
+   "jp": "ちょっと待て！{br}そうすると、お前がいつも{br}怒ってる理由は別にあるのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:06EB",
+   "jp": "メリーが怒ってばかりじゃ…その、{br}お、王子様も大変だろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:072E",
+   "jp": "それはぁ、ウソをつかないでぇ、{br}正直に生きなさぁいってぇ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0771",
+   "jp": "それも、ママに言われたってわけか。{br}（ほんと罪つくりな母親だな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:07B8",
+   "jp": "やっとわかったよ。{br}それでメリーは{br}そんな格好をしていたんだな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0807",
+   "jp": "はいですぅ。そしたらぁ、{br}本当に王子様に出会えたんですぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0848",
+   "jp": "王子様って{br}やっぱりオレのことだよな…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:087C",
+   "jp": "まぁ、いいか",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0889",
+   "jp": "ガラじゃない",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:089A",
+   "jp": "まぁ、いいさ。お前には、{br}お前なりの言い分があるんだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:08DD",
+   "jp": "メリィのことぉ、{br}子供っぽいって笑わないんですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:091A",
+   "jp": "なんでだよ？{br}笑うようなことじゃないだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0949",
+   "jp": "もっとヒドイ趣味の{br}連中だっているんだし…な。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0983",
+   "jp": "ぷぷっ…オレは王子様なんて{br}ガラじゃないだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:09C0",
+   "jp": "どうして笑うんですかぁ！{br}アクジさまはぁ、{br}メリィの王子様なんですぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0A0D",
+   "jp": "わかったよ。わかったから、{br}その王子様に対してあんまり怒るなよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0A58",
+   "jp": "…はぁい。メリィもぉ{br}わかってもらえればいいんですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0A98",
+   "jp": "さて、そろそろ行くとするか。{br}引き止めて悪かったな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0AD1",
+   "jp": "どっちにしても、またなにか{br}聞かせてもらうことになるんだろうな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0B20",
+   "jp": "それなら今度はぁ、{br}もっとも～っとメリィのこと、{br}教えてあげちゃうですぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0BAA",
+   "jp": "おや？　シモベよ。{br}一体どこに行っていたのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0BE1",
+   "jp": "ああ、メリーのヤツとちょっと…な。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0C08",
+   "jp": "あのきぐるみとねぇ…。{br}一体なにを話していたのですかー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0C47",
+   "jp": "答える",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0C4E",
+   "jp": "答えない",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0C5B",
+   "jp": "ああ、メリーが{br}きぐるみを着ている理由とかな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0C9A",
+   "jp": "建設的な話をしてるのかと思えば…{br}アホですか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0CCD",
+   "jp": "そんな話をしているヒマがあったら{br}さっさと記憶を戻しに行くですよー！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0D18",
+   "jp": "へいへい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0D2E",
+   "jp": "別になんだっていいだろ？{br}（人には言わない約束だからな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0D75",
+   "jp": "さては人には言えないような{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0D99",
+   "jp": "な、そんなんじゃねえよ！！{br}メリーがきぐるみを着ているわけとか、{br}そういう話だ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0DEE",
+   "jp": "どーだか。あやしいものですね～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0E17",
+   "jp": "本当だって！　あいつはあの格好で{br}いれば王子様が迎えに来てくれるって{br}信じてるんだよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0E78",
+   "jp": "王子…この大変な時に{br}そんなくだらない話をしているとはー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0EC1",
+   "jp": "ふん、まほさんたちに話して{br}叱ってもらうですよー！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/10/01_0_000:0F04",
+   "jp": "お、おい。待てよ！　こら！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter04/00/05_0_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/05_0_006:003A",
+   "jp": "アクジよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_006:0049",
+   "jp": "なんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_006:0056",
+   "jp": "（ルルがなにか言いたそうだな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_006:0081",
+   "jp": "（ここはあえて{br}　聞かないことにしよう）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_006:00B6",
+   "jp": "（こいつなら変なことを{br}　平気で言ってきそうだしな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_006:00F9",
+   "jp": "（聞くと絶対後悔するだろうな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

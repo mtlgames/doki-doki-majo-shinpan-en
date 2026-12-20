@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter03/30/01_3_020.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/30/01_3_020:000B",
+   "jp": "制服まで売ってるのかよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/30/01_3_020:002E",
+   "jp": "ってか、よく見ると{br}これ、うちの制服じゃないな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/30/01_3_020:0063",
+   "jp": "もしかして…、コスプレ用か？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

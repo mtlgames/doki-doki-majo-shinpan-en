@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter03/00/01_0_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/01_0_006:000E",
+   "jp": "毎日掃除されているだけあって、{br}床にはゴミ一つない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_006:005F",
+   "jp": "アクジよ、目が悪くなったのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_006:0086",
+   "jp": "なんでだよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_006:009D",
+   "jp": "それは床なのですよ？{br}あやめさんこっちです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_006:00CE",
+   "jp": "あやめを見てたつもりじゃねぇよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_006:0117",
+   "jp": "床に何か気になるものでもあるの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_006:013C",
+   "jp": "いや、別にこれといって{br}気になるものはないなぁ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_006:0177",
+   "jp": "なら早く御堂さんに{br}声をかけなさいよ。{br}どっか行っちゃうわよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_006:01BA",
+   "jp": "よし、いっちょ話しかけてみるか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

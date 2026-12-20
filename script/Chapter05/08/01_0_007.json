@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter05/08/01_0_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/08/01_0_007:000E",
+   "jp": "いつか見たラクガキが消されている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_007:0035",
+   "jp": "誰かがあのどうしようもない{br}ラクガキを消してくれたのだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_007:007A",
+   "jp": "この壁のキレイさがいつまでも{br}続けばいいんだけれどな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_007:00BB",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_007:00CA",
+   "jp": "壁は壁だろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

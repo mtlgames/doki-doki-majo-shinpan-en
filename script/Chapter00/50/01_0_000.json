@@ -1,0 +1,162 @@
+{
+ "source": "_Data/Script/Chapter00/50/01_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/50/01_0_000:0025",
+   "jp": "なにか忘れたと思って{br}戻ってきたんだけれど…{br}なんだったっけな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/50/01_0_000:0077",
+   "jp": "おやおや、そんなことも{br}忘れてしまったのですかー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/50/01_0_000:00B4",
+   "jp": "シモベが知りたいのは{br}ほら、よくあるじゃないですかー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/50/01_0_000:00EF",
+   "jp": "あんなことやこんなことの{br}そこら辺の詳しい説明です。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/50/01_0_000:012B",
+   "jp": "ぜひ説明を！",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter00/50/01_0_000:0138",
+   "jp": "説明なんていらない",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter00/50/01_0_000:014B",
+   "jp": "急がないと遅刻だ！",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter00/50/01_0_000:0162",
+   "jp": "それくらいは覚えてるって。{br}別に説明なんていらねぇよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/50/01_0_000:019D",
+   "jp": "って、そろそろ行かねぇと{br}さすがにやばいか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/50/01_0_000:01D2",
+   "jp": "急がねぇと遅刻しちまう！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/50/01_0_000:01F5",
+   "jp": "まったく…ちょい悪が{br}なにをいっておるのやらー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/50/01_0_000:022A",
+   "jp": "それとこれとは話が別だ！{br}行くぞ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/50/01_0_000:0255",
+   "jp": "ぜひ説明を頼む！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/50/01_0_000:0270",
+   "jp": "よい心がけです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/50/01_0_000:028B",
+   "jp": "アクジよ、ＬボタンかＲボタンで{br}探索するキャラクターを{br}ルル様に切り替えるのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/50/01_0_000:02E2",
+   "jp": "そしてテーブルの上の花瓶を{br}{color2}調べる{color1}がいいです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/50/01_0_000:031F",
+   "jp": "ちなみに調べたい箇所を{br}すばやく２回タッチすることで{br}{color2}調べる{color1}ことができるのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "source": "_Data/Script/Chapter00/22/01_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/22/01_3_002:0084",
+   "jp": "シモベよ、{br}ゴミ拾いでもしてはどうですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/22/01_3_002:00B3",
+   "jp": "ちょい悪のすることじゃねだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/22/01_3_002:00E4",
+   "jp": "別になにもないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/22/01_3_002:010C",
+   "jp": "財布とか落ちてないですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/22/01_3_002:012B",
+   "jp": "お前ってヤツは…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/22/01_3_002:015D",
+   "jp": "この下に金属反応！{br}シモベ、掘るがいいですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/22/01_3_002:0190",
+   "jp": "水道管とかじゃないのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/22/01_3_002:01BB",
+   "jp": "ふつうに舗装された地面だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/22/01_3_002:01DE",
+   "jp": "ここには{br}お宝が埋まっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/22/01_3_002:0201",
+   "jp": "{icon1}{icon2}という{br}うわさを流したことがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/22/01_3_002:023D",
+   "jp": "落とし穴に注意ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/22/01_3_002:025A",
+   "jp": "そんなもんはないだろ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/22/01_3_002:0285",
+   "jp": "アスファルトを突き破る{br}根性のある草はないようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/22/01_3_002:02CD",
+   "jp": "トラップはありませんか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/22/01_3_002:02F8",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

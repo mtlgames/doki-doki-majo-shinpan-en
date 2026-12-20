@@ -1,0 +1,348 @@
+{
+ "source": "_Data/Script/Chapter03/01/02_2_020.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/01/02_2_020:000B",
+   "jp": "ときに、シモベよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:0026",
+   "jp": "ん？　なんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:003F",
+   "jp": "シモベはどうやって{br}闘うつもりなのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:006E",
+   "jp": "どうやってって…、{br}そりゃ、男の決闘といえば{br}拳と拳のぶつかり合いだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:00C1",
+   "jp": "ははぁ、ま～ったくもって{br}時代錯誤で熱血的なことを{br}いうシモベですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:010E",
+   "jp": "ど、どういう意味だよそれ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:0135",
+   "jp": "それはシモベが思い描いている{br}決闘であって、相手も同じとは{br}限らないんじゃないんですかね～？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:0196",
+   "jp": "ぐっ…、{br}確かにそれは一理あるな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:01C5",
+   "jp": "そもそも、相手が男だという{br}確証はあるのですか～？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:01FC",
+   "jp": "ぐぐっ…、それは…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:0215",
+   "jp": "向こうが銃とかバズーカとか{br}カルマレーザーとか使ってきたら{br}アクジはどうするですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:026E",
+   "jp": "まさか、拳一つで{br}突撃するというのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:02A3",
+   "jp": "それは愚考以外の{br}なにものでもないですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:02D2",
+   "jp": "ぐぐぐっ…、{br}ルルにしては正論だ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:0301",
+   "jp": "そこで！　{br}アクジも万全を期して{br}戦闘態勢にのぞむがいいのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:0346",
+   "jp": "と、いうと？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:035D",
+   "jp": "何かしら武器を一つくらい{br}持っておいた方が{br}良いということです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:03A2",
+   "jp": "なるほどな、けれど{br}武器っつっても{br}この辺には何にもないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:03E3",
+   "jp": "あったとしても{br}野球のバットくらいな{br}もんだけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:0424",
+   "jp": "アクジよ、そんな俗物的な{br}物に頼らずとも、シモベには{br}聖なる武器があるでないですかー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:047F",
+   "jp": "もしかして、それって…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:04A2",
+   "jp": "そう、これですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:04CF",
+   "jp": "やっぱ天使剣かよ。{br}けれど、実際その剣{br}そんなにいい物なのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:0518",
+   "jp": "なにを言ってるのですか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:0535",
+   "jp": "数々のつわもの魔女を{br}切り伏せたこの剣以上に、優れた{br}武器があるというのですか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:058C",
+   "jp": "確かにそうだけれど…、{br}じゃあ、よけいに反則的で{br}ダメな気がするぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:05DB",
+   "jp": "まったく、これだから{br}シモベはダメなのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:0616",
+   "jp": "これはあくまでも切り札、{br}ピンチになった時に{br}使用するものですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:065F",
+   "jp": "その時が来るまでは{br}シモベが自由に闘えばよいのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:0698",
+   "jp": "なるほどな、{br}つまり保険ってわけか。{br}それなら納得だな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:06DB",
+   "jp": "ご利用は計画的にですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:06FA",
+   "jp": "……ってちょっと待て。{br}この剣、お前の意思ひとつで{br}消えるんじゃないのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:074F",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:075E",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:0773",
+   "jp": "…もう少しで、騙され散り逝く{br}シモベの姿が見れると{br}思ったですのに…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:07BE",
+   "jp": "お前もっともらしいこと言って{br}最初からオレをはめようと{br}してたのかよ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:080B",
+   "jp": "さぁ？{br}ルル様には何のことだか{br}分からないのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/02_2_020:084C",
+   "jp": "だったらオレの顔見ていえ！！{br}つーか飛び去ってんじゃねぇよ！！{br}戻ってこいコラァ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

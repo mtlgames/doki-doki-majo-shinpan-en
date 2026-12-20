@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter00/13/01_1_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/13/01_1_007:0034",
+   "jp": "２階ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_007:004B",
+   "jp": "",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_007:005B",
+   "jp": "ニカイ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_007:006A",
+   "jp": "ニカイ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_007:0079",
+   "jp": "ニカイ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/13/01_1_007:0088",
+   "jp": "エラー",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

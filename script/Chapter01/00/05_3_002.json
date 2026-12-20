@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter01/00/05_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/05_3_002:0025",
+   "jp": "（こいつが入れたものを{br}　チェックしておくべきだったか……）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_002:006A",
+   "jp": "（マリアの機嫌が{br}　早く直ることを祈ろう……）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_002:00A1",
+   "jp": "（ルルの言うとおりだ。{br}　そろそろ移動しよう）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

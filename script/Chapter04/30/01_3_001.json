@@ -1,0 +1,204 @@
+{
+ "source": "_Data/Script/Chapter04/30/01_3_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/30/01_3_001:0025",
+   "jp": "床は結構ちらかっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_001:0042",
+   "jp": "掃除サボってんのかな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_001:0061",
+   "jp": "紙切れが落ちている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_001:007A",
+   "jp": "どれどれ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_001:0092",
+   "jp": "『デリシャス　１０エンゼ{br}　合計　　　　１０エンゼ{br}　お預り金　　１０エンゼ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_001:00E3",
+   "jp": "　お釣り　　　０エンゼ{br}　{br}　{color2}お　お　あ　た　り　！　！{color1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_001:0124",
+   "jp": "　おめでとうございます！{br}　購入された商品は、{br}　{color2}全額払い戻し{color1}です！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_001:0171",
+   "jp": "　どれだけ商品を買われたとしても、{br}　{color2}全額払い戻し{color1}いたします！{br}　このレシートを",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_001:01CA",
+   "jp": "　レジへお持ちください！』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_001:01E9",
+   "jp": "レシートか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_001:01FC",
+   "jp": "（レジに持っていかなかったってことは{br}　よっぽど悔やしかったんだな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_001:024B",
+   "jp": "『Ｖサイン　　０エンゼ{br}　合計　　　　０エンゼ{br}　お預り金　　０エンゼ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_001:0296",
+   "jp": "　お釣り　　　０エンゼ』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_001:02B3",
+   "jp": "レシートか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_001:02C6",
+   "jp": "（これ、{br}　レシートいるのか…？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_001:02F1",
+   "jp": "『おにく　２００グラム{br}　じゃがいも　５個",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_001:0320",
+   "jp": "　にんじん　３本{br}　玉ねぎ　２個…』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_001:0349",
+   "jp": "（肉じゃがのレシピかな？{br}　買い物のメモかも知れない）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_001:0384",
+   "jp": "『カレー粉　ありったけ』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_001:03A1",
+   "jp": "（…カレーだったのか）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_001:03C0",
+   "jp": "ありったけ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_001:03D7",
+   "jp": "他に変わったモノは、{br}落ちていないようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

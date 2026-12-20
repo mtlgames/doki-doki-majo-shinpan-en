@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter05/26/01_2_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/26/01_2_006:000E",
+   "jp": "上には色とりどりな{br}旗がつるされている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/26/01_2_006:003F",
+   "jp": "祭りの時期になると{br}旗がちょうちんに変わる{br}という話を聞いたことがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/26/01_2_006:0090",
+   "jp": "よく見ると旗に混じって{br}一つだけペナントが{br}つるされている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

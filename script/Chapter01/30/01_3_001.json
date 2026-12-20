@@ -1,0 +1,172 @@
+{
+ "source": "_Data/Script/Chapter01/30/01_3_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/30/01_3_001:001D",
+   "jp": "日光と対抗するかのように、{br}蛍光灯が部屋を照らしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/30/01_3_001:005A",
+   "jp": "（外が結構明るいから、{br}　灯りは暗くしてもいいかな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/30/01_3_001:0095",
+   "jp": "暗くする",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter01/30/01_3_001:009E",
+   "jp": "そのままでいい",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter01/30/01_3_001:00B1",
+   "jp": "（暗くするか…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/30/01_3_001:00E6",
+   "jp": "外、明るいな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/30/01_3_001:0103",
+   "jp": "（別にそのままでいいか）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/30/01_3_001:0124",
+   "jp": "蛍光灯の灯りは暗い状態だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/30/01_3_001:0143",
+   "jp": "（外が明るいから、{br}　とくに点けなくてもいいな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/30/01_3_001:017A",
+   "jp": "でも明るくする",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter01/30/01_3_001:0189",
+   "jp": "そのままでいい",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter01/30/01_3_001:019C",
+   "jp": "（ま、明るくしようか）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/30/01_3_001:01D7",
+   "jp": "{speed8}………{speed2}全然変わんねぇな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/30/01_3_001:0204",
+   "jp": "（別にそのままでも大丈夫だろう）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/30/01_3_001:023C",
+   "jp": "平凡な蛍光灯だ。{br}その平凡さがリビングでの{br}くつろき感を演出している。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/30/01_3_001:0287",
+   "jp": "ま、人それぞれだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/30/01_3_001:02A4",
+   "jp": "平凡な蛍光灯だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/30/01_3_001:02B9",
+   "jp": "（明度は細かく調節できる。{br}　今は結構暗めの状態だ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter02/31/01_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/31/01_3_002:0007",
+   "jp": "この本棚には、{br}動物について書かれた本が{br}しまってあるようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/31/01_3_002:0051",
+   "jp": "『逆パンダの生態』という本がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/31/01_3_002:007C",
+   "jp": "『パンダと逆パンダの関係』{br}という本がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/31/01_3_002:00B1",
+   "jp": "『天の使い』という本がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/31/01_3_002:00D2",
+   "jp": "天使の話が書いてあるな{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/31/01_3_002:00F1",
+   "jp": "って、天使は動物じゃねぇだろ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter01/29/01_3_024.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/29/01_3_024:0011",
+   "jp": "ヒヒヒ、お兄さん。{br}それをいったい誰に着せて{br}楽しむつもりアルか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/29/01_3_024:0058",
+   "jp": "な！？{br}そんなつもりねぇよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/29/01_3_024:0079",
+   "jp": "では自分で着るアルか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/29/01_3_024:009A",
+   "jp": "んなわけあるか！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/29/01_3_024:00BB",
+   "jp": "それに、目をつけるとは{br}お兄さんなかなか{br}{color2}マニアック{color1}アルネー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/29/01_3_024:0102",
+   "jp": "どういう意味だよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/29/01_3_024:0119",
+   "jp": "隠す必要はないアル。{br}己の欲望に忠実に生きればヨロシ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/29/01_3_024:0154",
+   "jp": "これで何もしねぇし{br}勝手に決め付けんな！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

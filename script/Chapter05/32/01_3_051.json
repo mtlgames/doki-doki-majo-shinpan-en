@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter05/32/01_3_051.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/32/01_3_051:05C5",
+   "jp": "（今日の天気は{speed8}………{speed2}{color2}くもり{color1}か）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_051:05F8",
+   "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}むやみに鉄塔に近づかない{color1}！？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_051:0643",
+   "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}帽子の中に{br}　雑誌を入れておきましょう{color1}！？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_051:069C",
+   "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}移動は時速６０ｋｍ以上で{color1}！？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_051:06E7",
+   "jp": "（今日の天気は{speed8}………{speed2}{color2}雨{color1}か）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_051:0716",
+   "jp": "（今日の天気は{speed8}………{speed2}{color2}晴れ{color1}か）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_051:0747",
+   "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}ネズミには気をつけて{color1}！？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_051:078E",
+   "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}ロードローラーに注意{color1}！？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter02/31/01_3_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/31/01_3_006:0007",
+   "jp": "この本棚には、{br}小説がしまってあるようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/31/01_3_006:003D",
+   "jp": "『逆パンダの冒険』という本がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/31/01_3_006:0068",
+   "jp": "『貧乏少女の奮闘記』という本がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/31/01_3_006:0091",
+   "jp": "なんだかまほを連想させる{br}タイトルだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/31/01_3_006:00C2",
+   "jp": "『ミスター・マッド』という本がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/31/01_3_006:00EB",
+   "jp": "なんだよ、これ？{br}なんか気味が悪いな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

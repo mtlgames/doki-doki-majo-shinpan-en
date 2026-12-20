@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter03/06/01_2_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/06/01_2_001:000E",
+   "jp": "辞書や教科書やらが{br}たくさん棚に入っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_001:003F",
+   "jp": "（うえ…見てるだけで{br}　気分が悪くなってくるぜ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_001:0078",
+   "jp": "ご当地限定特選幕の内スペシャル弁当の{br}フタだけがおいてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_001:00B9",
+   "jp": "なんで駅弁のフタだけが{br}飾ってあるんだよっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_001:00F0",
+   "jp": "（こ、これはっ！？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_001:0109",
+   "jp": "（オレは見ては{br}　いけないものを見てしまった…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter07/29/01_3_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/29/01_3_000:0038",
+   "jp": "ここは図書室。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/29/01_3_000:004B",
+   "jp": "司書さん…いや、{br}大天使が管理していた場所だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/29/01_3_000:0082",
+   "jp": "……誰もいないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

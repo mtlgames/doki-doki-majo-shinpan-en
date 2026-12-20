@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter03/20/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/20/01_3_003:003A",
+   "jp": "窓の外に目をやると、{br}登校途中のたくさんの生徒が{br}校舎に向かって歩いていく。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_003:008B",
+   "jp": "そういえば、オレって朝は{br}遅刻したことはないんだよな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_003:00D4",
+   "jp": "外を見ると時計塔の花壇で{br}昼食を取っているやつとか{br}寝転んでいるやつがいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_003:0125",
+   "jp": "芝生は非常に気持ちよさそうだ。{br}オレも今度あそこで寝てみよう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_003:0174",
+   "jp": "下校していく生徒がたくさんいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_003:0199",
+   "jp": "今日も無事一日が終わった…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_003:01C4",
+   "jp": "指でこするとキュッキュッ{br}という音がなる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_003:01F3",
+   "jp": "洗剤でも使っているのだろうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_003:021A",
+   "jp": "そういえば、この学校でガラスが{br}割れたという話を聞かない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_003:0259",
+   "jp": "生徒の素行がいいのか{br}この分厚いガラスのおかげかは{br}分からないけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

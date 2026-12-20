@@ -1,0 +1,213 @@
+{
+ "source": "_Data/Script/Chapter03/09/01_1_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/09/01_1_000:001D",
+   "jp": "西村クン…、ちょっといいかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_000:0042",
+   "jp": "ん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_000:0056",
+   "jp": "呼び止められて振り返ると{br}イブ先生がいた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_000:0085",
+   "jp": "何か用かイブ先生？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_000:00A2",
+   "jp": "西村クンの…{br}好みを教えてくれないかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_000:00D1",
+   "jp": "えっ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_000:00E8",
+   "jp": "おぉ！？{br}こ、これはもしや…！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_000:0124",
+   "jp": "ええ、西村クンは{br}どっち好きなのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_000:0151",
+   "jp": "どっちって…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_000:016E",
+   "jp": "硬いのと柔らかいのと…どっち？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_000:0191",
+   "jp": "か、かたいの…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_000:01AC",
+   "jp": "ええ。{br}硬いご飯と柔らかいご飯…。{br}どちらが西村クンの好みかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_000:01F3",
+   "jp": "なんだ…ご飯か…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_000:0214",
+   "jp": "なにを残念がってるんですか。{br}この変態シモベはー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_000:024B",
+   "jp": "変態じゃねぇ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_000:0279",
+   "jp": "ふふ…さぁ、どっち？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_000:0292",
+   "jp": "お…オレは中間がいいな。{br}ふっくらしてるけれど、{br}いい感じに歯ごたえもあるっていう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_000:02F1",
+   "jp": "ハッキリしない男ですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_000:0310",
+   "jp": "べ、別にいいだろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_000:0342",
+   "jp": "中間…ね？{br}わかったわ、ありがと。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_000:0375",
+   "jp": "はぁ…。{br}イブ先生と話すと緊張するなぁ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_000:03B1",
+   "jp": "そりゃあ、あれだけのパツキン美女。{br}そうそうお目にかかれませんぜダンナ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_000:03FE",
+   "jp": "…ま、まぁそうだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

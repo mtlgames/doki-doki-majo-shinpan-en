@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter01/00/02_1_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/02_1_007:000F",
+   "jp": "みなさん、{br}友達の輪をオープンしましょう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_007:003E",
+   "jp": "なんで、英語なんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_007:005B",
+   "jp": "バスケ同好会発足！！{br}ただいま部員募集！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_007:008A",
+   "jp": "同好会なのに部員って言うのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_007:00B1",
+   "jp": "{color2}オカ研部員募集！！{color1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_007:00CC",
+   "jp": "プリントの空いてるところに{br}手書きかよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_007:00FF",
+   "jp": "女子更衣室の扉を壊した犯人を{br}探しています。心当たりがある生徒は{br}先生に教えてください。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_007:015C",
+   "jp": "なお、見つけたものには{br}{color2}金一封{color1}を与えます。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_007:018F",
+   "jp": "賞金がついてんのかよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

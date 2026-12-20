@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter02/00/03_1_010.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/00/03_1_010:0025",
+   "jp": "渡り廊下の窓だ。{br}謎のおっさんがいるので、{br}あまり近づかないようにしよう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/03_1_010:0078",
+   "jp": "ここの窓は、{br}教室の窓と同じもののようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

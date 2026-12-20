@@ -1,0 +1,114 @@
+{
+ "source": "_Data/Script/Chapter01/00/10_2_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/10_2_007:0034",
+   "jp": "黒板には連絡事項がいくつか{br}書いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/10_2_007:0072",
+   "jp": "ふぅ、おわった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/10_2_007:008B",
+   "jp": "何してるんだ、まほ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/10_2_007:00A4",
+   "jp": "ここの黒板、落書きされていたので{br}消してたんです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/10_2_007:00DB",
+   "jp": "そうか、自主的にやるなんて{br}まほは偉いな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/10_2_007:0114",
+   "jp": "えへへ、{br}ありがとうございます。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/10_2_007:014A",
+   "jp": "キレイにされた{br}黒板がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/10_2_007:019E",
+   "jp": "ムムッ！{br}以前きたときに書いておいた{br}ルル様の芸術が消えとりますねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/10_2_007:01E9",
+   "jp": "仕方ない、この寛大な心を{br}持つルル様が今一度描いてやる{br}とするですかねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/10_2_007:0256",
+   "jp": "{speed8}カ・ン・ペ・キ！{br}{speed2}なのですよ～！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/10_2_007:02A2",
+   "jp": "なっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/10_2_007:02BA",
+   "jp": "ルル様の芸術が{br}また消されとりますよ～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

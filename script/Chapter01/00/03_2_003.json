@@ -1,0 +1,114 @@
+{
+ "source": "_Data/Script/Chapter01/00/03_2_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/03_2_003:0043",
+   "jp": "陸上部がグラウンドで{br}マラソンをしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_003:007A",
+   "jp": "窓から顔を出していると、{br}誰かに見られるかもしれない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_003:00B5",
+   "jp": "すこし控えた方がよさそうだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_003:00DC",
+   "jp": "忌まわしい窓がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_003:010A",
+   "jp": "大変ですよー！！{br}ちょい悪がチア部室に{br}忍び込んでるですよー！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_003:0150",
+   "jp": "ルル！！{br}お前なに言ってんだよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_003:0181",
+   "jp": "ふふふ、{br}シモベはもう死んでいるですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_003:01B0",
+   "jp": "お、お前…なんてことを…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_003:01D9",
+   "jp": "ちょっとした{br}{color2}エンゼルジョーク{color1}ですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_003:0208",
+   "jp": "ちなみに、下々にはルル様の{br}{color2}エンゼルボイス{color1}は聞こえないので{br}安心するがいいですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_003:0269",
+   "jp": "まぁ、聞こえるようにすることも{br}できますけどねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_003:02A4",
+   "jp": "くっ、駄天使め…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

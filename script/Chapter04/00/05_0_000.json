@@ -1,0 +1,258 @@
+{
+ "source": "_Data/Script/Chapter04/00/05_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/05_0_000:002A",
+   "jp": "やや、あそこに見えるのは{br}あやめさんのようですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_000:0069",
+   "jp": "こんな朝早くから男待ちとは、{br}巫女ながらなかなか{br}スミに置けませんなぁ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_000:00B6",
+   "jp": "ルルよ、いいのか？{br}聞こえたら殺されるぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_000:00E9",
+   "jp": "よぅ！　あやめ。{br}どうしたんだ朝早く？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_000:012B",
+   "jp": "よかった。キミを待っていたんだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_000:016B",
+   "jp": "なんと禁断の待ち人はアクジであった。{br}今明かされる衝撃の事実！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_000:01C5",
+   "jp": "そこの天使、なんの話だ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_000:01E2",
+   "jp": "寝言みたいなもんだから、{br}気にしなくていいぞ。{br}それより、オレになにか用か？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_000:0237",
+   "jp": "うん、少し気になることがあってな。{br}転校生とＵＭＡは１学年の間で{br}ちょっとしたブームのようなのだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_000:029E",
+   "jp": "それにＵＭＡを見た事があるらしいぞ。{br}あの転校生は。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_000:02D7",
+   "jp": "転校生って、例のきぐるみ少女か？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_000:0313",
+   "jp": "綿引メリー。１年Ｂ組所属。{br}血液型はＯ型。好きなものはうなぎ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_000:0356",
+   "jp": "趣味は盆栽。{br}幼い頃から肌が弱いため、{br}常にきぐるみを着用。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_000:03AE",
+   "jp": "ほぅ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_000:03B9",
+   "jp": "…盆栽？　渋いな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_000:03E9",
+   "jp": "名前とクラス以外の情報がないので{br}てきとーに付け加えてみたですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_000:0436",
+   "jp": "ルル様の完全オリジナル、{br}使用料は売り上げの２０％{br}いただきますよー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_000:0481",
+   "jp": "ただのデタラメじゃねーか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_000:04B7",
+   "jp": "と、ともかく、{br}１年生の間では話題の中心らしいのだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_000:04F0",
+   "jp": "１年生から詳しい話が{br}聞けるかも知れないってわけか。{br}わざわざ悪かったな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_000:053F",
+   "jp": "気にするな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_000:0567",
+   "jp": "女の子の頼みとあっては{br}断れませんねー。{br}ここは一肌ぬぎましょうか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_000:05B0",
+   "jp": "お？　ルル、お前が調べてくれるのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_000:05DF",
+   "jp": "なにを言っているですか、{br}このたわけが！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_000:060C",
+   "jp": "調べるのはアクジの仕事！{br}ご飯を作るのもアクジの仕事！{br}食べるのがルル様の仕事なのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_000:066D",
+   "jp": "結局オレかよ。{br}あやめのやつにも面倒かけちまったし、{br}仕方ねーか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_000:06C0",
+   "jp": "アクジ、シモベ、どんまいっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_000:06E1",
+   "jp": "うるせーよっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

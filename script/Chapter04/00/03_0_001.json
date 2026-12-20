@@ -1,0 +1,258 @@
+{
+ "source": "_Data/Script/Chapter04/00/03_0_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/03_0_001:0043",
+   "jp": "ルル、どうしたんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_001:005C",
+   "jp": "よく考えたら{br}あのミイラ男……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_001:0081",
+   "jp": "あのミイラ男がなんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_001:00A2",
+   "jp": "美少年ですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_001:00B5",
+   "jp": "やはり生け捕りするべきですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_001:00DA",
+   "jp": "付きあってられん。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_001:0105",
+   "jp": "生け捕り～♪{br}生け捕り～♪",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_001:012E",
+   "jp": "（ルルのヤツ本気でやる気なのか？{br}　いや、でもやりかねないな…。{br}　その時は、全力で止めよう…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_001:019B",
+   "jp": "（どうやってルルをとめようか…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_001:01C8",
+   "jp": "（考えてもヤツは絶対変な手を{br}　使ってくるに違いないな…。{br}　その時、考えるとするか…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_001:0286",
+   "jp": "あの人は何であんなに{br}ケガをしてるのでしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_001:02CC",
+   "jp": "そんなの決まってるじゃないですかー。{br}病人コスプレをおこなうためですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_001:031B",
+   "jp": "世の中には、マニアな{br}コスプレイヤーがいるのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_001:0371",
+   "jp": "そうなんですか！{br}ルルさんって、ものしりなんですね。{br}勉強になりました。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_001:03BE",
+   "jp": "本気にするなよ、まほ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_001:041B",
+   "jp": "ルルさんもう一つ、しつもんです。{br}コスプレってなんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_001:046B",
+   "jp": "ホントに、まほさんはなにも{br}知らないんですねぇ。{br}それはですねー、ずばり！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_001:04BC",
+   "jp": "変なこと教えるなアホ天使！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_001:04FC",
+   "jp": "なにをいっているのですかシモベよ！{br}まほさんの今後のことを{br}考えてですねー…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_001:054F",
+   "jp": "どんな今後だよ！{br}いいから変なことおしえるなよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_001:058A",
+   "jp": "残念ですねぇ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_001:059F",
+   "jp": "まほも、このアホ天使に{br}変なこと聞くなよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_001:05E9",
+   "jp": "まほは変なしつもんを{br}してしまったんですか…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_001:061C",
+   "jp": "まぁ…気にするな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_001:0633",
+   "jp": "ん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_001:0664",
+   "jp": "残念ですね～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_001:0677",
+   "jp": "まだ言ってるのかよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_001:06A0",
+   "jp": "（ルルのヤツ…{br}　おかしなことを{br}　言わなきゃいいけど…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,348 @@
+{
+ "source": "_Data/Script/Chapter04/00/02_3_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/02_3_001:0047",
+   "jp": "ううー、文字ばかりで{br}目がチカチカしてきたのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:0080",
+   "jp": "シモベよ。{br}ここは邪悪ゆえ、{br}早々に立ち去るのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:00B9",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:00C8",
+   "jp": "ほほーぅ、新聞なんか読んで{br}アクジらしくもないですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:010B",
+   "jp": "ルル様としてはこっちの{br}スポーツ新聞の連載記事など{br}オススメですぜ。げへへへ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:015E",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:016D",
+   "jp": "む……？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:0180",
+   "jp": "エロに見向きもせずに{br}なにを読んでるのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:01D7",
+   "jp": "『{color2}大都会に野生生物！？{br}　研究者の間ではＵＭＡ説も！{color1}』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:0216",
+   "jp": "昨日の話のヤツだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:022D",
+   "jp": "どうにも胡散臭くて{br}嫌なんだけれど、仕方ねーだろ？{br}マリアの機嫌も悪いしな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:0280",
+   "jp": "ふむふむ、アクジにしては{br}やけにマジメだと思いましたが、{br}結局女がらみでしたかー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:02D7",
+   "jp": "やれやれ、感心して損しました。{br}ガッカリで幻滅で失望です。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:0316",
+   "jp": "まったく、お前と話してる方が{br}アタマ痛くなるぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:036D",
+   "jp": "{color2}ＵＭＡの新聞記事{color1}を手に入れた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:03E7",
+   "jp": "気になるタイトルの本を見つけた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:040C",
+   "jp": "何だこの本は…？{br}『萌え要素辞典』だと！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:043B",
+   "jp": "（だ、誰も見てないな…。{br}　ちょっとくらい{br}　中を見てみてもいいだろう）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:0488",
+   "jp": "萌え要素その１{br}幼馴染（おさななじみ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:04B3",
+   "jp": "朝、何かと世話をやいてくれる。{br}意外としっかりしてるように見えて{br}結構ドジだったりする。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:0510",
+   "jp": "パラパラパラ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:0525",
+   "jp": "萌え要素その２３{br}ツンデレ（つんでれ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:0550",
+   "jp": "最初は、何かとキツイことを{br}言ってくる。だが仲良くなると{br}とっても優しくなる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:05B0",
+   "jp": "ををっ！？{br}とうとうアクジも{br}目覚めたのですねー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:05E7",
+   "jp": "！？{br}（不覚にもルルに{br}　見つかってしまった…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:0622",
+   "jp": "それは、いい傾向なのですよー。{br}ちなみに、その辞典には{br}逆引きもあるのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:0675",
+   "jp": "いったい何を逆引きするんだ…！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:06BD",
+   "jp": "新聞記事も見つけたし、{br}今のところ他に{br}用はなさそうだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:0702",
+   "jp": "様々な本が置かれている。{br}蔵書の数では{br}他の学校に負けないだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:079A",
+   "jp": "う～～ん………。{br}面白そうな本が全然ないですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:07D1",
+   "jp": "ルルの好きな本ってなんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:0807",
+   "jp": "ルル様にそれを聞いてしまうのですか？{br}別にルル様はいいですがー。{br}げへへへへ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:085A",
+   "jp": "いやいいよ。予想つくし{br}ルルに聞いたオレがバカだった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:08AC",
+   "jp": "アクジもシモベとして{br}成長したのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:08DB",
+   "jp": "っていうかシモベじゃねぇよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:08FC",
+   "jp": "げへへへへ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:090F",
+   "jp": "既になにかの本に夢中になっている…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_001:0955",
+   "jp": "いひひひひ…。{br}たまりませんなぁ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

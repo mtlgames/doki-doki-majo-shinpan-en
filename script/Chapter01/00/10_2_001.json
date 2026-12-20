@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter01/00/10_2_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/10_2_001:0005",
+   "jp": "ここが、担任の机だな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/10_2_001:002D",
+   "jp": "さぁ、シモベよ！！{br}ここから安倍マリアの情報を{br}探し出すのです！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/10_2_001:0078",
+   "jp": "言われなくても{br}わかってるよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/10_2_001:00B6",
+   "jp": "よし、これだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/10_2_001:00CD",
+   "jp": "………………………………………………{br}………………………………………………{br}……………………………………………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/10_2_001:0142",
+   "jp": "まぁ、こんなもんだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/10_2_001:0170",
+   "jp": "ところで、アクジの担任とは{br}一体どんな人物なのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/10_2_001:01AF",
+   "jp": "ん～、そういえば{br}一度も会った記憶がないな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/10_2_001:01E2",
+   "jp": "まぁ、そのおかげで{br}オレは服装のチェックなんか{br}一度も受けたことがないというワケだ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/10_2_001:0256",
+   "jp": "あの…この学校……{br}大丈夫なんでしょうか……？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  }
+ ]
+}

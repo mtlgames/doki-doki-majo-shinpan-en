@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter03/33/01_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/33/01_3_002:000E",
+   "jp": "窓は隅々までキレイな状態だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/33/01_3_002:002F",
+   "jp": "当分は拭かなくても大丈夫だな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/33/01_3_002:0056",
+   "jp": "外から餅つきの音が聞こえる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/33/01_3_002:0077",
+   "jp": "（季節感なんてどこ吹く風だ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/33/01_3_002:00AB",
+   "jp": "風船が空に舞い上がっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/33/01_3_002:00CC",
+   "jp": "（…にしてもあの風船、{br}　なんであんなに{br}　縦横無尽な舞い方をしてるんだ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/33/01_3_002:011D",
+   "jp": "ゆうゆうと舞い上がっている風船に、{br}人がくくりつけられている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/33/01_3_002:0164",
+   "jp": "あ、危ねぇぞ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/33/01_3_002:017E",
+   "jp": "人がたった２つの風船で、{br}大空を舞っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/33/01_3_002:01AF",
+   "jp": "（よっぽど体重が軽いんだろうな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

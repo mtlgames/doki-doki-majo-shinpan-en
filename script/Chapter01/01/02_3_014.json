@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter01/01/02_3_014.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/01/02_3_014:0025",
+   "jp": "棚の上に水晶がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_014:004F",
+   "jp": "うーーん、{br}この水晶の反応は{br}５００トルカくらいですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_014:008E",
+   "jp": "なんだよ、トルカって？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_014:00AF",
+   "jp": "さぁ、ルル様はどこかで{br}聞いたことがあったので{br}適当に言ってみただけですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_014:0114",
+   "jp": "水晶がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_014:0125",
+   "jp": "マリアの水晶も{br}ここで買ったのかもしれない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_014:015A",
+   "jp": "ん？　今水晶が光ったような…",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_014:017B",
+   "jp": "{speed8}………{speed2}気のせいみたいだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

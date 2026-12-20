@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter00/10/03_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/10/03_3_003:0034",
+   "jp": "黒板ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_003:004B",
+   "jp": "",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_003:005B",
+   "jp": "コクバン",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_003:006C",
+   "jp": "コクバン",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_003:007D",
+   "jp": "コクバン",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/10/03_3_003:008E",
+   "jp": "エラー",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

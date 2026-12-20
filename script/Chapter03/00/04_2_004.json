@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter03/00/04_2_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/04_2_004:000E",
+   "jp": "神社の周りには{br}木がたくさん生えている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_004:003F",
+   "jp": "セミの鳴き声が聞こえる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_004:0060",
+   "jp": "木々が立ち並んでいて{br}林の向こうは真っ暗だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_004:0091",
+   "jp": "林を抜けた向こうはいったい{br}どこにつながっているのか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

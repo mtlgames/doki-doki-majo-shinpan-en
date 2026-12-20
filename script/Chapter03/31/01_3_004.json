@@ -1,0 +1,159 @@
+{
+ "source": "_Data/Script/Chapter03/31/01_3_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/31/01_3_004:0024",
+   "jp": "今日もいい天気だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_004:003F",
+   "jp": "この青い空の向こうにあいつが…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_004:0064",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_004:0073",
+   "jp": "変な妄想は止めておこう…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_004:00A3",
+   "jp": "空に何かあるの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_004:00B8",
+   "jp": "いや、オレは空を見ながら{br}時間を過ごすのが趣味なんだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_004:00F9",
+   "jp": "それボーっとしてるだけじゃないの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_004:0120",
+   "jp": "そうとも言うな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_004:0150",
+   "jp": "やっぱり空が晴れていると{br}練習しがいがあるわね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_004:0185",
+   "jp": "毎日大変だな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_004:0198",
+   "jp": "好きでやっていることだから{br}全然苦じゃないけどね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_004:01E4",
+   "jp": "昼間ＭＳＧ１",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_004:01F9",
+   "jp": "昼間ＭＳＧ２",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_004:020E",
+   "jp": "昼間ＭＳＧ３",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_004:022A",
+   "jp": "夜ＭＳＧ１",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_004:023D",
+   "jp": "夜ＭＳＧ２",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_004:0250",
+   "jp": "夜ＭＳＧ３",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

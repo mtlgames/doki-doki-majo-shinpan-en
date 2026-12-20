@@ -1,0 +1,105 @@
+{
+ "source": "_Data/Script/Chapter03/00/08_1_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/08_1_004:0020",
+   "jp": "色んな種類の花が咲いていて{br}よく手入れされている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_004:005B",
+   "jp": "たくさんの花が並んでいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_004:007A",
+   "jp": "仮にこれを一人で{br}世話することを想像する…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_004:00AB",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_004:00BA",
+   "jp": "考えただけでもダルくなる…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_004:00DF",
+   "jp": "そういえばここの花壇、{br}冬になったらどうなるんだっけ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_004:011E",
+   "jp": "とりあえず{br}今はやるべきことをやろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_004:0173",
+   "jp": "早くターゲットの荷物を{br}調べてしまうのですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_004:01A8",
+   "jp": "分かった分かった…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_004:01E0",
+   "jp": "なにぼんやりしてるのよ！？{br}時間もそんなにないんだからね！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_004:0221",
+   "jp": "ああ、そうだったな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

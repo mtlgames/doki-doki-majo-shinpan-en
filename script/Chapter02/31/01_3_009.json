@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter02/31/01_3_009.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/31/01_3_009:000D",
+   "jp": "図書室の床だ。{br}目に見えるゴミは{br}一つもない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/31/01_3_009:0044",
+   "jp": "床にはなにも落ちていない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter03/02/01_2_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/02/01_2_003:0023",
+   "jp": "棚の中には薬品のビンが{br}たくさん並んでいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/02/01_2_003:0054",
+   "jp": "その一つにドクロマークの{br}ラベルが貼られているやつを{br}発見してしまったけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/02/01_2_003:00A9",
+   "jp": "見なかったことにする…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

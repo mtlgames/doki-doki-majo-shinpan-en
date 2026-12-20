@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter04/00/04_1_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/04_1_001:000C",
+   "jp": "３{icon2}Ａ教室へと続く扉だ。{br}いつも少し開いているのは気のせいか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_001:0070",
+   "jp": "ん？　なにか気配がする…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_001:008F",
+   "jp": "恐らくは教室の中にいる{br}生徒の気配だろう。{br}気にしないでおこう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_001:00DA",
+   "jp": "学園ではおなじみの{br}スライド式の扉だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_001:0109",
+   "jp": "最近この扉の閉まりがわるい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

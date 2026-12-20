@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter01/00/12_3_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/12_3_005:0025",
+   "jp": "隣の部屋へとつながる扉がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/12_3_005:004C",
+   "jp": "この扉の向こうには、{br}スクリーンを操作する{br}デッキなどがあったはずだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/12_3_005:009B",
+   "jp": "ガチャガチャ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/12_3_005:00B9",
+   "jp": "カギがかかっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

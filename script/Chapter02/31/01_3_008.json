@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter02/31/01_3_008.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/31/01_3_008:000E",
+   "jp": "天井には特に気になるところはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/31/01_3_008:0039",
+   "jp": "蛍光灯が白い光を放っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/31/01_3_008:005A",
+   "jp": "どうやら、{br}新品の蛍光灯が使われているようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/31/01_3_008:0091",
+   "jp": "蛍光灯が部屋全体を照らしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

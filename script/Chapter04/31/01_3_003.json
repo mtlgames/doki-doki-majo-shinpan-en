@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/Chapter04/31/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/31/01_3_003:001D",
+   "jp": "くつ箱だ、{br}特に変わった点はない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/31/01_3_003:0048",
+   "jp": "なんか変な虫がひっついている…",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/31/01_3_003:006B",
+   "jp": "（…なんだ、サビか。{br}　いきなり言われたら{br}　わからないだろうな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/31/01_3_003:00B6",
+   "jp": "くつ箱が１つ空いている。{br}が、中身は何もない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/31/01_3_003:00F2",
+   "jp": "せい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/31/01_3_003:00FD",
+   "jp": "なんとなく閉めてみた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/31/01_3_003:011D",
+   "jp": "ん、{br}ここも閉めておこう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/31/01_3_003:0145",
+   "jp": "せい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/31/01_3_003:0155",
+   "jp": "まだ空いてる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/31/01_3_003:0171",
+   "jp": "せい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/31/01_3_003:0181",
+   "jp": "おかしいな{icon1}{icon0}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/31/01_3_003:019E",
+   "jp": "なんだ！？{br}くつ箱が勝手に開いてやがる！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/31/01_3_003:01D2",
+   "jp": "気味の悪いくつ箱だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

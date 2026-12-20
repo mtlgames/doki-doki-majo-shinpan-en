@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter06/33/01_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/33/01_3_002:0016",
+   "jp": "壁だ。{br}手すりは段差部分のみについている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/33/01_3_002:004F",
+   "jp": "赤色のペンで、{br}大きく花マルが描いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/33/01_3_002:007E",
+   "jp": "（一体何が良く出来たんだ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/33/01_3_002:009F",
+   "jp": "壁に対しての花マルだとしたら、{br}壁を作った人も{br}複雑な心境になるだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/33/01_3_002:00EC",
+   "jp": "（ラクガキされてるからな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/33/01_3_002:0115",
+   "jp": "メモのようなラクガキがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/33/01_3_002:0136",
+   "jp": "『{color2}ポロりんの簡単スウィーツ{color1}は{br}　{color2}右から２つめ{color1}ですわ』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/33/01_3_002:0195",
+   "jp": "（…なんだコレ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/33/01_3_002:01B0",
+   "jp": "（あの本のことだよな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

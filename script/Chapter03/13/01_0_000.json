@@ -1,0 +1,188 @@
+{
+ "source": "_Data/Script/Chapter03/13/01_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/13/01_0_000:0019",
+   "jp": "うーん、困ったな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_000:003F",
+   "jp": "あ、ねおぽ{icon1}{icon0}{br}あーたん、何してるですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_000:0072",
+   "jp": "携帯、家に忘れてきちまったんだよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_000:00A3",
+   "jp": "うにー、携帯ですか？{br}携帯ゲーム機なら{br}このネオジオポケットがあるですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_000:00F4",
+   "jp": "ネオジオポケットって何だ？",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter03/13/01_0_000:010F",
+   "jp": "携帯電話は持ってないのかよ",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter03/13/01_0_000:012E",
+   "jp": "ネオジオポケット？{br}ああ、いつも持ってるゲーム機か。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_000:0171",
+   "jp": "よくぞ聞いてくださいましたですよ！{br}これはＳＮＫが出した{br}究極の携帯ゲーム機なのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_000:01D4",
+   "jp": "あくまでれんげどん的にですが…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_000:01FF",
+   "jp": "『{color2}誰だって少年を捨てるときが来る{color1}』{br}とのキャッチコピーのように{br}大人のゲーム機なのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_000:0266",
+   "jp": "現実には誰も少年を捨てなかったので、{br}良質なゲームが多かったにも関わらず{br}販売は苦戦してしまったのですよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_000:02D7",
+   "jp": "残念だったな…。{br}（オレにはよくわからないけれど…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_000:0316",
+   "jp": "というわけで、れんげどんはこの{br}すばらしいゲーム機を普及するためにも{br}学園内で遊んでいるのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_000:0383",
+   "jp": "それはウソだろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_000:03A2",
+   "jp": "うにー、バレたのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_000:03C6",
+   "jp": "携帯電話は持ってないのかよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_000:03F1",
+   "jp": "当然、持ってるはずがないのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_000:041E",
+   "jp": "あれは操作が難しくて、れんげどん的に{br}ゲーム機じゃないのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_000:0467",
+   "jp": "初めからゲーム機じゃないんだよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_000:0498",
+   "jp": "うみゅー、しくしく…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  }
+ ]
+}

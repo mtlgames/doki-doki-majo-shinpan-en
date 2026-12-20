@@ -1,0 +1,195 @@
+{
+ "source": "_Data/Script/Chapter04/05/06_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/05/06_2_000:0014",
+   "jp": "さて…。{br}今日こそは聞けるかな…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/06_2_000:0048",
+   "jp": "くすっ。{br}来たわね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/06_2_000:0065",
+   "jp": "ああ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/06_2_000:0076",
+   "jp": "それじゃあ、説明を{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/06_2_000:00A8",
+   "jp": "でね、でね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "浪丘オミナ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/06_2_000:00C6",
+   "jp": "え～ウソ～！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "狩枝えりか",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/06_2_000:00FA",
+   "jp": "あなたたち！{br}静かにしなさい。{br}出来ないのなら退室願います。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/06_2_000:0152",
+   "jp": "はーい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "狩枝えりか",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/06_2_000:015F",
+   "jp": "大変だよな、司書って。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/06_2_000:0191",
+   "jp": "そうかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/06_2_000:01A6",
+   "jp": "ああ。{br}そういえば、{br}オレも何度か注意されたな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/06_2_000:01E3",
+   "jp": "くすっ。そうね。{br}何度も注意したわね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/06_2_000:020E",
+   "jp": "なんとなくだけど、{br}司書の仕事ってもんが{br}わかった気がするぜ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/06_2_000:0251",
+   "jp": "わかったのなら、{br}注意するの手伝いなさい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/06_2_000:0280",
+   "jp": "オレが{br}注意される立場になったりしてな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/06_2_000:02B3",
+   "jp": "ありえるわね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/06_2_000:02C6",
+   "jp": "冗談で言ったんだけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/06_2_000:02EB",
+   "jp": "くすっ。冗談よ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/06_2_000:0300",
+   "jp": "さて…オレはもう帰るぜ。{br}司書さん、ありがとな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/06_2_000:0335",
+   "jp": "何か本が必要な時はまた来なさい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/06_2_000:035E",
+   "jp": "ああ。{br}じゃあな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

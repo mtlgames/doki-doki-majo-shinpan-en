@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter01/25/01_2_015.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/25/01_2_015:000E",
+   "jp": "欠けた茶碗がある…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/25/01_2_015:0027",
+   "jp": "（なんだか切なくなってくるな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/25/01_2_015:0050",
+   "jp": "まほは、長い間この茶碗を{br}愛用していたみたいだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/25/01_2_015:009C",
+   "jp": "おや？　シモベよ。{br}ゴミが出しっぱなしになっていますよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/25/01_2_015:00DD",
+   "jp": "バカッ！　それはまほの茶碗だ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

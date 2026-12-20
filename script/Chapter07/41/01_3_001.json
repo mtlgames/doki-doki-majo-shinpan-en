@@ -1,0 +1,168 @@
+{
+ "source": "_Data/Script/Chapter07/41/01_3_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/41/01_3_001:0047",
+   "jp": "窓ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/41/01_3_001:005C",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/41/01_3_001:0070",
+   "jp": "ただの窓のようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/41/01_3_001:0087",
+   "jp": "この窓もいつもと同じみたいだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/41/01_3_001:00B0",
+   "jp": "窓は智の迷宮の影響を{br}受けていないようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/41/01_3_001:00E3",
+   "jp": "窓の外には校門が見下ろせるが{br}その先は白で塗りつぶされている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/41/01_3_001:0126",
+   "jp": "なんで白なんだ？{br}ビリジアンじゃ…やっぱダメか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/41/01_3_001:015F",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/41/01_3_001:0188",
+   "jp": "３階の窓の外には{br}巨人の頭が見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/41/01_3_001:01B1",
+   "jp": "そう！　あれこそは{br}この学園に隠された学園防衛兵器{br}『学園ロボ　３号改』だ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/41/01_3_001:0209",
+   "jp": "実は３号と言いつつも{br}１号２号は存在しない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/41/01_3_001:023A",
+   "jp": "そもそも３号もないけれどな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/41/01_3_001:025F",
+   "jp": "もちろんそんな物はない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/41/01_3_001:0280",
+   "jp": "動力はハムスター２００匹だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/41/01_3_001:02A1",
+   "jp": "って、そんな兵器あるかっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/41/01_3_001:02C6",
+   "jp": "窓の外にはもうひとりのオレがいる…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/41/01_3_001:02F5",
+   "jp": "ユ、ユウレイ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/41/01_3_001:030E",
+   "jp": "窓に映った自分の姿だった…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter03/06/01_2_011.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/06/01_2_011:000E",
+   "jp": "（そういえばオレって{br}　教科書どうしたっけ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_011:0045",
+   "jp": "成績表が置いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_011:005E",
+   "jp": "（気になるけど、{br}　ちょい悪のオレには{br}　成績なんて関係ないぜ！！）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/06/01_2_011:00AB",
+   "jp": "ここには先生たちが使う{br}教科書や辞書などが{br}並べられている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

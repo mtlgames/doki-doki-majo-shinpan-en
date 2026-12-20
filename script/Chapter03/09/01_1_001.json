@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter03/09/01_1_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/09/01_1_001:000F",
+   "jp": "楽しそうな笑い声が聞こえる。{br}何を話しているんだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_001:004E",
+   "jp": "大きな壁だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_001:005F",
+   "jp": "ルルのヤツがラクガキしそうだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_001:008A",
+   "jp": "イブ先生の姿は{br}もう見えない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_001:00AD",
+   "jp": "（先生は後ろ姿もキレイだよな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_001:00D6",
+   "jp": "（Ｔ字路だから{br}　ぶつからないように{br}　気をつけないとな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

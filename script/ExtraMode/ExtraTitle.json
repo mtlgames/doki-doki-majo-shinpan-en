@@ -1,0 +1,136 @@
+{
+ "source": "_Data/ExtraMode/Data/ExtraTitle.dat",
+ "kind": "extra_titles",
+ "entries": [
+  {
+   "id": "ExtraMode/ExtraTitle:0004",
+   "jp": "どきどき体育祭",
+   "en": "",
+   "max": 0,
+   "box": "extra_title",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "extra episode id 0"
+  },
+  {
+   "id": "ExtraMode/ExtraTitle:001A",
+   "jp": "どきどき七夕祭り",
+   "en": "",
+   "max": 0,
+   "box": "extra_title",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "extra episode id 4"
+  },
+  {
+   "id": "ExtraMode/ExtraTitle:0032",
+   "jp": "うきうき夏休み",
+   "en": "",
+   "max": 0,
+   "box": "extra_title",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "extra episode id 3"
+  },
+  {
+   "id": "ExtraMode/ExtraTitle:0048",
+   "jp": "どきどき水泳大会！",
+   "en": "",
+   "max": 0,
+   "box": "extra_title",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "extra episode id 5"
+  },
+  {
+   "id": "ExtraMode/ExtraTitle:0062",
+   "jp": "どきどき文化祭",
+   "en": "",
+   "max": 0,
+   "box": "extra_title",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "extra episode id 1"
+  },
+  {
+   "id": "ExtraMode/ExtraTitle:0078",
+   "jp": "ときめきクリスマス",
+   "en": "",
+   "max": 0,
+   "box": "extra_title",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "extra episode id 6"
+  },
+  {
+   "id": "ExtraMode/ExtraTitle:0092",
+   "jp": "どたばたバレンタイン",
+   "en": "",
+   "max": 0,
+   "box": "extra_title",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "extra episode id 2"
+  },
+  {
+   "id": "ExtraMode/ExtraTitle:00AE",
+   "jp": "ほわほわホワイトデー",
+   "en": "",
+   "max": 0,
+   "box": "extra_title",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "extra episode id 8"
+  },
+  {
+   "id": "ExtraMode/ExtraTitle:00CA",
+   "jp": "どたばた誕生日",
+   "en": "",
+   "max": 0,
+   "box": "extra_title",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "extra episode id 7"
+  },
+  {
+   "id": "ExtraMode/ExtraTitle:00E0",
+   "jp": "ルルの天使界自慢",
+   "en": "",
+   "max": 0,
+   "box": "extra_title",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "extra episode id 9"
+  },
+  {
+   "id": "ExtraMode/ExtraTitle:00F8",
+   "jp": "れんげの熱弁",
+   "en": "",
+   "max": 0,
+   "box": "extra_title",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "extra episode id 10"
+  },
+  {
+   "id": "ExtraMode/ExtraTitle:010C",
+   "jp": "いかりつうどごそけん",
+   "en": "",
+   "max": 0,
+   "box": "extra_title",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "extra episode id 11"
+  },
+  {
+   "id": "ExtraMode/ExtraTitle:0128",
+   "jp": "ラキラキ巫女祭壇？",
+   "en": "",
+   "max": 0,
+   "box": "extra_title",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "extra episode id 12"
+  }
+ ]
+}

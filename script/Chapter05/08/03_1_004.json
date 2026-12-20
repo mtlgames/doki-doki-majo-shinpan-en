@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter05/08/03_1_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/08/03_1_004:000D",
+   "jp": "１階の廊下だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/03_1_004:0020",
+   "jp": "今は昼休みなので廊下には{br}けっこう人がいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/03_1_004:0055",
+   "jp": "廊下はピカピカに光っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/03_1_004:0076",
+   "jp": "掃除が行き届いていていいことだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/03_1_004:009B",
+   "jp": "オレは掃除してないけどな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

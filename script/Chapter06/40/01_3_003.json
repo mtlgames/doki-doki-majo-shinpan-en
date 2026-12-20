@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter06/40/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/40/01_3_003:0025",
+   "jp": "理科室特有の{br}流し台のついた机がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_003:0050",
+   "jp": "（よって、料理も作ることができる。{br}　昔べっこう飴を作ったっけな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_003:009D",
+   "jp": "机にラクガキが書いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_003:00BC",
+   "jp": "（なになに…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_003:00CF",
+   "jp": "『クッキング爆弾のレシピ』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_003:00EE",
+   "jp": "ぶ、物騒な名前だな…。{br}ホントに食べれるのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_003:0125",
+   "jp": "『クッキング爆弾のレシピ{br}　教えてください。』{br}と机にラクガキされている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_003:0174",
+   "jp": "（それは理科じゃなくて、{br}　家庭科の分野じゃないのか…？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

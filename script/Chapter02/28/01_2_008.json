@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter02/28/01_2_008.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/28/01_2_008:000D",
+   "jp": "スカートが脱ぎ捨てられている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/28/01_2_008:0030",
+   "jp": "（ちょっと目のやり場に困るな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/28/01_2_008:0059",
+   "jp": "チア部員が脱ぎ捨てたスカートがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/28/01_2_008:0082",
+   "jp": "まさか、まほのじゃ…{br}って、まほはスカートを{br}持ってなかったか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

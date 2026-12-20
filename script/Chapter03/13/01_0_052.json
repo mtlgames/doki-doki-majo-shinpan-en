@@ -1,0 +1,195 @@
+{
+ "source": "_Data/Script/Chapter03/13/01_0_052.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/13/01_0_052:001A",
+   "jp": "いやしかしあーたん！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_052:0033",
+   "jp": "携帯電話のゲームはじだいが{br}すすむにつれふきゅうが{br}おおくなっているのですよ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_052:0088",
+   "jp": "まぁ、確かにそうだな。{br}手軽に遊べていい時間つぶし{br}にはなるからな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_052:00E5",
+   "jp": "そう！{br}問題はそこなのです！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_052:0108",
+   "jp": "うわぁ！{br}な、なんだよいきなり…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_052:0135",
+   "jp": "たしかに携帯電話のゲームはすぐに{br}あそべるのですが、やりこみをもとめる{br}れんげどんにはものたりんのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_052:01A2",
+   "jp": "くわえてそうさがしづらいので{br}けっこうむずかしいのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_052:01E5",
+   "jp": "いったい携帯電話で、どう{br}『{speed8}６３２１４６３２１４ＡＣ{speed2}』{br}コマンド入力すればいいのですかに！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_052:024C",
+   "jp": "知らねぇよ！！{br}つーかその金庫の番号みたいな{br}数値は何なんだよ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_052:0299",
+   "jp": "さすがのれんげどんも{br}両手を使わねばあのコマンドは{br}なかなかむずかしいのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_052:02EE",
+   "jp": "お前、携帯持ってないから{br}関係ないだろうが…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_052:0321",
+   "jp": "しかし、あの片手技を{br}会得できれば……ぶつぶつ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_052:0363",
+   "jp": "わかったのです、あーたん！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_052:0382",
+   "jp": "ん？　なにがだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_052:0397",
+   "jp": "あれはれんげどんをさらに{br}うえのレベルにあげるための{br}しれんなのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_052:03E4",
+   "jp": "あのなんだいなコマンド入力を{br}片手でこなせるようになれば、",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_052:0423",
+   "jp": "両手になったときに{br}すごい指さばきができるに{br}ちがいないのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_052:046E",
+   "jp": "れんげどんは、ちと修行の旅に{br}いってくるのです！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_052:04A5",
+   "jp": "まぁよく分かんねぇけれど、{br}とりあえず頑張れ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_052:04DE",
+   "jp": "うに！　つぎにあうときは背が{br}１５センチのびているので{br}楽しみにまっててほしいのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_052:0543",
+   "jp": "……何年後になるんだよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

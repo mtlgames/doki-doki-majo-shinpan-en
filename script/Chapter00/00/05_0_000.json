@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter00/00/05_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/00/05_0_000:001B",
+   "jp": "帰り道の尾行に失敗{icon1}{icon2}というか{br}学校を出ることなく消えてしまった。{br}赤井まほはどこから来ているのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/05_0_000:0084",
+   "jp": "それを知るために朝早くから{br}校門前で張り込むことにした。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/05_0_000:00C1",
+   "jp": "（確か登下校も{br}　部活の格好のままなんだよな…？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/05_0_000:00F8",
+   "jp": "まれに体操着で{br}登校してくる生徒は見かけるが…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/05_0_000:012D",
+   "jp": "赤井まほのように{br}目立つ服装の生徒はいない。{br}彼女を見逃すはずはないのだけれど。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/05_0_000:0182",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/05_0_000:018C",
+   "jp": "……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/05_0_000:0198",
+   "jp": "………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/05_0_000:01B3",
+   "jp": "来ないのかよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/05_0_000:01C8",
+   "jp": "仕方がない、教室へ戻ろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

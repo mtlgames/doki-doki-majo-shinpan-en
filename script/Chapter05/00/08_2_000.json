@@ -1,0 +1,528 @@
+{
+ "source": "_Data/Script/Chapter05/00/08_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/08_2_000:002A",
+   "jp": "む？　あーたん、どうしたのです？{br}さがしものですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:0069",
+   "jp": "そんなところだ。{br}落ち着ける場所っていうのが{br}なくてだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:00B4",
+   "jp": "れんげどんは、{br}念願のわにゅうどうと{br}サラリーマンを探しあてたのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:0101",
+   "jp": "人の話を聞かないヤツだな…。{br}お前はいいよな。携帯ゲームがあれば、{br}場所なんて関係ないんだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:016E",
+   "jp": "甘く見てもらっては困るのですよ、{br}あーたん。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:019F",
+   "jp": "携帯ゲームといえど、環境には人一倍気{br}を使うことをしらんのですね？液晶の画{br}面は明るすぎても、暗すぎても",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:020B",
+   "jp": "見づらいものなのですよ。ちなみに、{br}れんげどんはスコアアタックモードの{br}場合、持ち方、座り方やライティング",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:0279",
+   "jp": "にも気を使い、電池切れ防止の為の{br}ＡＣアダプター接続プレイは、{br}もはや常識と言える{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:02D3",
+   "jp": "分かった。分かった！{br}もういいから、お前は帰れ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:0314",
+   "jp": "みゅ？{br}落ち着ける場所は、いいのですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:0343",
+   "jp": "先にそれを言えよ。{br}オレはメリーを連れて来るから、{br}案内頼むぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:03F9",
+   "jp": "またメイド喫茶かよ…。{br}こいつを信じたオレがバカだった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:0447",
+   "jp": "あわわっアクジさまに{br}こんな趣味がっ…！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:0476",
+   "jp": "違うって！{br}メイド趣味はこいつ、{br}れんげの趣味なんだよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:04CE",
+   "jp": "むー。なんどいえばわかるのですか？{br}れんげどんにとってここは、{br}立派なゲームスポットなのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:0533",
+   "jp": "かなり不本意なんだけれど、{br}確かに学校より少しはマシか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:0576",
+   "jp": "うにに。{br}今日こそは真の敵{color2}Ｘ帝王{color1}を倒すのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:05C8",
+   "jp": "お帰りなさいませー。{br}ご主人さま、お嬢さま。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:05F9",
+   "jp": "よう！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:060A",
+   "jp": "…どうしてまた、キミが来たんだ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:0637",
+   "jp": "！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:0640",
+   "jp": "驚いたろ？{br}あやめは本当はこういうヤツなんだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:068A",
+   "jp": "…あたしは、理由を聞いている！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:06AD",
+   "jp": "心配するなって、今日は客だよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:06D6",
+   "jp": "じ、じゃあ客としての{br}対応をすればいいんだな？{br}…ご、ご注文は？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:071B",
+   "jp": "そうだな、じゃあ……水{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:0740",
+   "jp": "帰れっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:074F",
+   "jp": "怒るなよ。軽い冗談だって。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:076E",
+   "jp": "…はぁ…はぁ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:0783",
+   "jp": "それじゃ、メリー？{br}お前の好きなもの注文しろよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:07D3",
+   "jp": "いいんですかぁ！？{br}じゃあメリィはぁ…{br}この、おかえりなさいまセットでぇ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:0822",
+   "jp": "（こうしてる分には可愛いもんだな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:0862",
+   "jp": "おかえりなさいまセットですね、{br}お嬢さま。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:0891",
+   "jp": "なら、それを２つ頼む。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:08B2",
+   "jp": "…小田の分はいいのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:08CD",
+   "jp": "あいつのエサはゲームだろ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:08F8",
+   "jp": "かしこまりましたぁ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:0928",
+   "jp": "それでぇ、今日はメリィに{br}なんのおはなしなんですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:0967",
+   "jp": "メリーとは一度、ちゃんと{br}話をしてみたいと思ってたんだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:09A4",
+   "jp": "もしかしてぇ…{br}メリィに興味ありありって{br}感じですかぁ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:09E3",
+   "jp": "ま、まぁな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:09FE",
+   "jp": "きゃはっ！　これって告白ぅ！？{br}いきなりなんて{br}メリィ困っちゃいますぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:0A51",
+   "jp": "…それはいいんだけれど、{br}メリーはどうしていつも{br}そんな格好なんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:0AA0",
+   "jp": "どぉしてそんなこと聞くんですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:0AC7",
+   "jp": "プールでも着てたみたいだから…{br}気になるだろ？　防水なのか、とか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:0B18",
+   "jp": "それはぁ…乙女の秘密ですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:0B3D",
+   "jp": "でも、干してあったってことは{br}違うんだよな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:0B72",
+   "jp": "それはぁ…乙女の秘密ですぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:0B95",
+   "jp": "あのな、きぐるみ着てる理由だけでも{br}教えてくれないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:0BDA",
+   "jp": "あわわっ！　大変ですぅ！{br}もうこんな時間にぃ、メリィ{br}お稽古の時間なので失礼しまぁすっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:0C37",
+   "jp": "お、おい。ちょっと{icon1}{icon0}{br}　　　　　　　　　",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:0C80",
+   "jp": "おかえりなさいまセットを{br}お待ちのご主人さまぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:0CB5",
+   "jp": "そう言って、たらこのパスタ、レア{br}チーズケーキとオレンジジュースから{br}構成されたセットをそっと置いた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:0D26",
+   "jp": "…見事に逃げられたな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:0D45",
+   "jp": "結局なにもわからないままか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:0D6E",
+   "jp": "…残さず召し上がってくださいね？{br}ご主人さまっ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:0DA3",
+   "jp": "う…こんなに食えるかよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_000:0DDD",
+   "jp": "うみゅ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  }
+ ]
+}

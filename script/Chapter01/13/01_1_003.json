@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter01/13/01_1_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/13/01_1_003:000D",
+   "jp": "空は今日も晴れている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/13/01_1_003:002C",
+   "jp": "雲の流れが速い…",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/13/01_1_003:0041",
+   "jp": "気がする。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

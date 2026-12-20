@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter01/29/01_3_019.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/29/01_3_019:0034",
+   "jp": "アテナ２０周年記念！{br}アレンジアルバム発売中！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/29/01_3_019:006D",
+   "jp": "大安売り！{br}ＣＤ{icon2}Ｒ　１枚５０００円！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/29/01_3_019:009A",
+   "jp": "たけぇよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/29/01_3_019:00AF",
+   "jp": "ピンク色のＣＤには{br}なにやら女の子が描かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/29/01_3_019:00E6",
+   "jp": "タイトルを読み上げようとして止めた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/29/01_3_019:010F",
+   "jp": "これは、声に出せないな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

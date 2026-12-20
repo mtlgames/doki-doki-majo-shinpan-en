@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter02/26/01_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/26/01_3_002:0010",
+   "jp": "消しゴムのカスを{br}集めて丸めたものが落ちている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/26/01_3_002:0049",
+   "jp": "乾電池が落ちている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/26/01_3_002:0062",
+   "jp": "（なんでこんなところに…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/26/01_3_002:0085",
+   "jp": "床に携帯のストラップが落ちている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/26/01_3_002:00AC",
+   "jp": "うわ、埃で白っぽく{br}なっちゃってるよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/26/01_3_002:00EA",
+   "jp": "シモベ！！{br}落とし穴に気をつけるのです！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/26/01_3_002:0119",
+   "jp": "あるわけないだろ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/26/01_3_002:014D",
+   "jp": "この床、もう少しでスカートの中を{br}映し出す魔法の鏡になれそうですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

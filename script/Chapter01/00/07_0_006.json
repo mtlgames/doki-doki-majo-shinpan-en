@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter01/00/07_0_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/07_0_006:000D",
+   "jp": "コルクボードだ。{br}プリントが数枚貼られている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/07_0_006:0044",
+   "jp": "貼られたプリントは{br}白く塗りつぶされている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/07_0_006:0075",
+   "jp": "これじゃ読めねぇだろ……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

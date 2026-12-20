@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter01/01/01_3_018.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/01/01_3_018:0025",
+   "jp": "お兄さん、{br}なにかお探しあるか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_018:004A",
+   "jp": "ああ、さっき言ってたお札って{br}どこにあるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_018:007D",
+   "jp": "ああ、お札なら束にして{br}そこに吊るしてあるネ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_018:00B0",
+   "jp": "ただいまセール中につき{br}大変お買い得アルよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_018:00E5",
+   "jp": "さあ、ジャンジャン買っていくネ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_018:011D",
+   "jp": "お兄さん、実は{color2}世界のお札事典{color1}{br}というものがあるネ。{br}どうアルか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_018:0166",
+   "jp": "いや、いらない……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_018:0183",
+   "jp": "欲しくなったら言うアルよ。{br}いつでも売ってあげるネ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  }
+ ]
+}

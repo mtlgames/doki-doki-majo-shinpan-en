@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter05/00/03_1_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/03_1_005:000D",
+   "jp": "『１{icon2}Ｃ』と書かれた{br}クラスの表札がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_005:0040",
+   "jp": "１{icon2}Ｃ教室。{br}ここは確かゆーまの教室だよな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

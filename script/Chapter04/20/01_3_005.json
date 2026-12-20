@@ -1,0 +1,105 @@
+{
+ "source": "_Data/Script/Chapter04/20/01_3_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/20/01_3_005:0034",
+   "jp": "クラスのお知らせ掲示板。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/20/01_3_005:0055",
+   "jp": "（ん、天気予報が載っている）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/20/01_3_005:0076",
+   "jp": "『○日の天気：晴れ{br}　△日の天気：くもりのち雨{br}　□日の天気：晴れのちくもり』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/20/01_3_005:00C9",
+   "jp": "…………{br}これ全部、過去の天気じゃねえか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/20/01_3_005:00FC",
+   "jp": "あぁ、なるほどな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/20/01_3_005:0113",
+   "jp": "掲示板に、{br}天気観察の結果が書いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/20/01_3_005:0140",
+   "jp": "ウチの学年では、{br}天気観察が一大ブームなのだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/20/01_3_005:0173",
+   "jp": "（理科の授業で強制的に、{br}　なんだけれどな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/20/01_3_005:01A8",
+   "jp": "全世界でブームを起こしている{br}天気観察の結果がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/20/01_3_005:01E1",
+   "jp": "誇大広告で訴えられるぞ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/20/01_3_005:0202",
+   "jp": "何もありませんよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter05/28/01_3_100.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/28/01_3_100:001A",
+   "jp": "こんなところで油を売ってないで{br}早く屋上プールに向かうのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/28/01_3_100:0061",
+   "jp": "分かってるって。{br}ただ寄り道しただけだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

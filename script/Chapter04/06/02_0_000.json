@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter04/06/02_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/06/02_0_000:0014",
+   "jp": "またか…、ルル、隠れてろよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/06/02_0_000:0042",
+   "jp": "あふ、アクジ君、{br}今日は逃がさないよぉ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "柾楽マサル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/06/02_0_000:0077",
+   "jp": "今日はこの秘密兵器、{br}トンカチを持ってきたんだぁ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "柾楽マサル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/06/02_0_000:00B0",
+   "jp": "…………？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/06/02_0_000:00C5",
+   "jp": "これでフラフラになれば…{br}えいっ！　えいやっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "柾楽マサル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/06/02_0_000:00F8",
+   "jp": "ポカッ！　ポカッ！{br}ポカカッ！　ドサッ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/06/02_0_000:013D",
+   "jp": "…………………………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/06/02_0_000:0169",
+   "jp": "…………そのまま気絶しましたですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/06/02_0_000:0192",
+   "jp": "…放っておこう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

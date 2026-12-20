@@ -1,0 +1,469 @@
+{
+ "source": "_Data/Script/Chapter06/19/01_3_019.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/19/01_3_019:0042",
+   "jp": "あなたは悪いにんげんザマス？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "マッドマン",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:0065",
+   "jp": "はい",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:006A",
+   "jp": "いいえ",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:0075",
+   "jp": "あなたは良い人ザマス？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "マッドマン",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:0092",
+   "jp": "はい",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:0097",
+   "jp": "いいえ",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:00A2",
+   "jp": "オレはちょい悪だぜ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:00BB",
+   "jp": "{speed8}…………………{speed2}。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "マッドマン",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:00DC",
+   "jp": "ま、まぁ悪くはないんじゃないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:0101",
+   "jp": "そうザマスか。{br}確かにそんなニオイがするザマス。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "マッドマン",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:0136",
+   "jp": "（ホントかよ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:014F",
+   "jp": "コーヒー飲むザマス？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "マッドマン",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:0168",
+   "jp": "いや、遠慮しとく。{br}てかそれウチのだろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:0195",
+   "jp": "いい歳してナニ言ってるザマス。{br}コレは我がココのキッチンで{br}ドリップしたものザマス！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "マッドマン",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:01EE",
+   "jp": "そりゃすまなかった…{br}って結局ウチのじゃねえか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:0227",
+   "jp": "飲みにくいザマス。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "マッドマン",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:0242",
+   "jp": "外せよ、ソレ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:0259",
+   "jp": "くつろげるザマス。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "マッドマン",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:0270",
+   "jp": "（{speed8}………{speed2}喋れるのか）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:0295",
+   "jp": "って何勝手にいるんだよ！{br}そもそもドコから入ってきたんだ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:02D6",
+   "jp": "差し入れアリガトウザマス。{br}おかげでコーヒーが美味しいザマス。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "マッドマン",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:031D",
+   "jp": "話聞けよ！{br}…………差し入れ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:0340",
+   "jp": "母国以外にも{br}あんなにチョコレートのお菓子が{br}あるとはびっくりザマス！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "マッドマン",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:038B",
+   "jp": "な…！{br}あのチョコケーキ全部食べたのかよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:03BA",
+   "jp": "ここはとてもくつろげるザマス。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "マッドマン",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:03DD",
+   "jp": "それはさっき聞いたっての！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:03FC",
+   "jp": "（くっ…。{br}　商店街の抽選で当たった、{br}　チョコ専門店のケーキセットが…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:044F",
+   "jp": "名を名乗れ！{br}ケーキ泥棒め！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:0470",
+   "jp": "{speed8}………………{speed2}{color2}マッホマン{color1}。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "マッドマン",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:0499",
+   "jp": "…お前、今考えただろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:04B4",
+   "jp": "そんなことないザマス！{br}{color2}マッホマン{color1}！{br}{color2}マッホマン{color1}に清き一票ザマス！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "マッドマン",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:0503",
+   "jp": "（うさんくせえな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:051C",
+   "jp": "はいはい、{color2}マッホマン{color1}はわかった。{br}で、なんでウチで{br}堂々とくつろいでるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:0571",
+   "jp": "くつろいでるわけじゃないザマスよ。{br}ボーイを守るためです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "マッドマン",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:05B0",
+   "jp": "守る？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:05BB",
+   "jp": "西村アクジを守れとの、{br}大地神ファーファからのお声を{br}すなおに信じたザマス。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "マッドマン",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:060C",
+   "jp": "そ、そうか…。{br}（オレの回り、こんなのばっかか？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:0643",
+   "jp": "よろしくザマス。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "マッドマン",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:0658",
+   "jp": "ったく、勝手にしろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:0675",
+   "jp": "あんまり驚かないんザマスね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "マッドマン",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:0696",
+   "jp": "既に変なヤツが家にいるからな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:06B9",
+   "jp": "ああ、天使ザマスね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "マッドマン",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:06D2",
+   "jp": "！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:06DB",
+   "jp": "我は精霊戦士、{br}それ位はニオイでわかるザマス。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "マッドマン",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:070E",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:071D",
+   "jp": "…他に変わったニオイはするのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:0742",
+   "jp": "ゲーム屋さんのニオイがするザマス。{br}それぐらいザマス。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "マッドマン",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:077D",
+   "jp": "（…れんげが持ち込んだゲームの量は、{br}　既にゲーム屋のレベルなのか）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:07CA",
+   "jp": "ごしょーたーーい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "マッドマン",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:07FC",
+   "jp": "どこからともなく現れた{br}{color2}マッチョ{color1}な二人がオレの肩をつかみ、{br}上へと引っ張っていく。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_019:085F",
+   "jp": "ちょ、ちょっと待て！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

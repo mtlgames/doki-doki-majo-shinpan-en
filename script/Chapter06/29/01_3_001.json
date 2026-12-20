@@ -1,0 +1,411 @@
+{
+ "source": "_Data/Script/Chapter06/29/01_3_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/29/01_3_001:0036",
+   "jp": "机には、{br}何冊か本が揃えて置いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:0061",
+   "jp": "（棚の掃除中なのかな？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:00A4",
+   "jp": "真面目そうな本を手にとってみる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:00C9",
+   "jp": "（どれどれ…？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:00DE",
+   "jp": "『{color2}マルチ商法にご注意{color1}』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:00FD",
+   "jp": "（…すごく縁がなさそうだ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:0122",
+   "jp": "動物の絵が描いてある本を、{br}こっそり手にとってみる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:015B",
+   "jp": "（…別に恥ずかしいことじゃないぞ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:0182",
+   "jp": "『　　　{color2}動物大辞典{color1}{br}　～良い子の為の読み物～{br}　　対象年齢　五歳以下』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:01D1",
+   "jp": "（何でこんな幼稚な本が…{br}　ってそもそもこの対象年齢が、{br}　{color2}動物大辞典{color1}とか読めるのか？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:0254",
+   "jp": "『{color2}マルチ商法にご注意{color1}』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:0273",
+   "jp": "もしあなたに{br}マルチ商法を勧めてくる人がいたら、{br}こういう質問をしてみるとよい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:02C8",
+   "jp": "・マルチ商法って危ないんじゃないの？{br}・ねずみ講とは何が違うの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:030D",
+   "jp": "「なんで？　全然危なくないよ。」{br}「違うよ。　全然違うよ。」",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:034E",
+   "jp": "以上の答えが返ってきたら、{br}注意した方がいいだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:0387",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:0396",
+   "jp": "難しすぎてサッパリだ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:03B9",
+   "jp": "『{color2}動物大辞典{color1}』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:03D0",
+   "jp": "イヌ：{br}ワフワフ鳴きながら人に媚びる生き物。{br}吼えると怖い。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:0411",
+   "jp": "でもかわいい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:0424",
+   "jp": "ネコ：{br}人に媚びるか媚びないかの２パターン。{br}パンチは速い。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:0465",
+   "jp": "かわいい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:0474",
+   "jp": "トリ：{br}空を自由に飛ぶ。{br}基本覚えが悪い。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:04A3",
+   "jp": "種類によってはかわいい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:04C0",
+   "jp": "ネズミ：{br}小さくすばしっこい。{br}テレビのは黄色かったりする。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:0501",
+   "jp": "基本かわいい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:0514",
+   "jp": "サル：{br}大概バナナが好き。{br}頭がいい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:053F",
+   "jp": "人間に近いがウンコを投げる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:0560",
+   "jp": "パンダ：{br}白黒でモフモフしている。{br}笹ばっか食べる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:0599",
+   "jp": "超かわいい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:05AA",
+   "jp": "ライオン：{br}陸上生物の王様、子供を谷に落とす。{br}強い。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:05E5",
+   "jp": "カッコイイ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:05F6",
+   "jp": "ペンギン：{br}陸よりも水中でイキイキするヤツ。{br}ビンタされたら痛そう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:063F",
+   "jp": "でもかわいい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:0652",
+   "jp": "クマ：{br}日本国内なら強さはトップ、{br}あるところでは大人気。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:0691",
+   "jp": "子供はかわいい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:06A6",
+   "jp": "ニンゲン：{br}他の生物から嫌われている。{br}どうしようもない生き物。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:06EB",
+   "jp": "そう、あなたです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:0702",
+   "jp": "……………………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:0719",
+   "jp": "どうしようもないのはこの本だろ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:0762",
+   "jp": "もしあなたに{br}マルチ商法を勧めてくる人がいたら、{br}こういう質問をしてみるとよい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:07BB",
+   "jp": "違うよ。{br}全然違うだろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:07D8",
+   "jp": "（…違ったっけ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:07F5",
+   "jp": "ニンゲン：{br}他の生物から嫌われている。{br}どうしようもない生き物。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_001:083E",
+   "jp": "ちょい悪だからな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

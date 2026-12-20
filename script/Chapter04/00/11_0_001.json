@@ -1,0 +1,213 @@
+{
+ "source": "_Data/Script/Chapter04/00/11_0_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/11_0_001:0041",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_001:0050",
+   "jp": "どうしたまほ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_001:0069",
+   "jp": "非常ベルの音って何度聞いても{br}慣れなくて…、いつもビックリ{br}しちゃうんですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_001:00BC",
+   "jp": "確かにいきなりあの音を{br}鳴らされるのは心臓に悪いよな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_001:00F7",
+   "jp": "はい…、聞くたびに寿命がちぢま{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_001:0122",
+   "jp": "　{br}　　　ジリリリリリリリッ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_001:0163",
+   "jp": "え？　えぇ！？{br}きょ、今日って訓練の日でしたっけ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_001:019C",
+   "jp": "そ、そんな話は聞いてないぞ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_001:01BF",
+   "jp": "じゃあ、これは{br}本番ということでしょうか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_001:01F0",
+   "jp": "とにかく避難経路で{br}グラウンドに出るぞ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_001:0225",
+   "jp": "は、はい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_001:0242",
+   "jp": "ルル！　お前も早く来い！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_001:026C",
+   "jp": "　{br}　　　ジリリリリリリリッ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_001:028F",
+   "jp": "ってお前の声かよ！？{br}まぎらわしい、つーかなんで{br}そんな音みたいな声が出せんだ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_001:02EC",
+   "jp": "ふふふふ。{br}ルル様の七色エンゼルボイスに{br}かかればたやすいのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_001:034E",
+   "jp": "ルルさんの声、心臓に悪いですよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_001:0375",
+   "jp": "確かにルルの声は気分を害するな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_001:03B1",
+   "jp": "なんか妙に引っかかる言い方ですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_001:03DA",
+   "jp": "それではルル様の声がデビルボイス{br}と言っているように聞こえるですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_001:043E",
+   "jp": "では、今度は本物の音を{br}聞いてみるですか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_001:046D",
+   "jp": "もう聞きたくないから押すな！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_001:04A0",
+   "jp": "いたずらでこれを押すのは{br}他の人の迷惑になるだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_001:04DF",
+   "jp": "（オレも試してみたいけれど、{br}　さすがにそれは{br}　ちょい悪道に反するぜ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

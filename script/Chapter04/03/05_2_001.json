@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter04/03/05_2_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/03/05_2_001:0034",
+   "jp": "教科書は机の中に置いておく。{br}これがちょい悪ってやつだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/05_2_001:0075",
+   "jp": "隣の机は端に穴が作られている。{br}一度穴を作ったら、{br}もうやめれなかったのだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/05_2_001:00CA",
+   "jp": "（ハーモニカの穴より多い）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/05_2_001:00ED",
+   "jp": "まさかハーモニカ部のしわざか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/05_2_001:0114",
+   "jp": "その机には記号みたいなものも{br}彫ってある。{br}そうとう暇なんだったのだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/05_2_001:0163",
+   "jp": "音符が描いてあったら、{br}ハーモニカ部で決定だったんだけれど。{br}惜しいな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/05_2_001:01B0",
+   "jp": "（…にしても、{br}　次使う奴がちょっと可哀想だ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/05_2_001:01E7",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/05_2_001:01FA",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/05_2_001:020D",
+   "jp": "何もありませんよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

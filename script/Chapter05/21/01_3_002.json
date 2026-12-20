@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter05/21/01_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/21/01_3_002:000D",
+   "jp": "くつ箱の中を開けてみる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/21/01_3_002:002A",
+   "jp": "中は自分でも意外と{br}思うほどにキレイだった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/21/01_3_002:005F",
+   "jp": "隣のやつのくつ箱を見てみる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/21/01_3_002:0080",
+   "jp": "くつ箱には、{br}『二階堂紅丸』{br}と書かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/21/01_3_002:00B3",
+   "jp": "え？　雷光拳の人？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter01/29/01_3_017.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/29/01_3_017:000B",
+   "jp": "怪しげな札が{br}天井からいくつも吊るされていた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/29/01_3_017:003E",
+   "jp": "派手な札から{br}呪い系と思われる札まで{br}色々とある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/29/01_3_017:0079",
+   "jp": "この札って、{br}どこから入荷してるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

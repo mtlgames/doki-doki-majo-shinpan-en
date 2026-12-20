@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter00/00/06_3_022.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/00/06_3_022:0008",
+   "jp": "　{br}　　　逆パンダをつかまえた！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/06_3_022:0038",
+   "jp": "って、行っちまったけれど……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

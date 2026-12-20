@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter05/10/01_0_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/10/01_0_003:000E",
+   "jp": "くつ箱に書かれている{br}名札を見てみる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/01_0_003:0039",
+   "jp": "『{color2}轟欄　炎炮{color1}』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/01_0_003:0050",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/01_0_003:005F",
+   "jp": "…いや、深くは触れないで置こう…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/01_0_003:008A",
+   "jp": "くつ箱に書かれている{br}名札を見てみる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/01_0_003:00B5",
+   "jp": "『ビーフシチュー』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/01_0_003:00CC",
+   "jp": "名前なのかよこれ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/01_0_003:00E9",
+   "jp": "くつ箱に書かれている{br}名札を見てみる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/01_0_003:0114",
+   "jp": "『メアリー・アドワード』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/01_0_003:0131",
+   "jp": "うちの学園に外国人の{br}生徒なんかいたっけか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

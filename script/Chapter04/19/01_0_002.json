@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter04/19/01_0_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/19/01_0_002:000E",
+   "jp": "イブ先生の机だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/19/01_0_002:0023",
+   "jp": "（キレイに整頓されているな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/19/01_0_002:0048",
+   "jp": "黒い布が置いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/19/01_0_002:0061",
+   "jp": "（し、下着かっ！？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/19/01_0_002:007A",
+   "jp": "と思ったらただの布切れだった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/19/01_0_002:009D",
+   "jp": "（び、びっくりさせやがって…{br}　でも、なんでこんなところに…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/19/01_0_002:00E4",
+   "jp": "特になにか気になるものはないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/19/01_0_002:0109",
+   "jp": "（あんまり見ていると怒られそうだな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

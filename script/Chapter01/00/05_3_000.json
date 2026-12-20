@@ -1,0 +1,267 @@
+{
+ "source": "_Data/Script/Chapter01/00/05_3_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/05_3_000:0020",
+   "jp": "ここなら滅多に人も来ないだろ。{br}ルル！　始めるぞ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_000:005B",
+   "jp": "ルル様の協力に感謝するですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_000:008A",
+   "jp": "{color2}めぼしいモノ{color1}はバッグに{br}ちゃんと詰めて来たですからね。{br}ぐふふふ…じゅるっ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_000:00E3",
+   "jp": "{color2}怪しい物{color1}…だろ？{br}…それになんだよ、{br}気持ち悪い笑い方だな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_000:012E",
+   "jp": "つべこべ言わずに始めるですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_000:017E",
+   "jp": "あれ、西村じゃない？{br}こんなところでなにやってるの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_000:01BB",
+   "jp": "げっ！　い、いやちょっとな…。{br}お前こそなんで{br}こんなところにいるんだよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_000:0214",
+   "jp": "ここはオカ研の部室だもの。{br}私に言わせれば、そっちが部外者よ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_000:0257",
+   "jp": "オカ研？　…ああ、オカルト研究会な。{br}（部室ができたのか…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_000:0298",
+   "jp": "で、私の城でなにしてたの！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_000:02B7",
+   "jp": "…そういえばお前、{br}オカルトマニアだったな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_000:02E8",
+   "jp": "こういうの詳しいんだろ？{br}ちょっと教えてくれよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_000:0327",
+   "jp": "お札？　へぇ～、{br}あんたもこういうの興味あったんだ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_000:0366",
+   "jp": "（あ、これ{icon1}{icon2}）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_000:0381",
+   "jp": "そ、そんなもの、私は知らないわよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_000:03AC",
+   "jp": "おいおい、ロクに見もしないで{br}知らねーはねぇだろうが。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_000:03E7",
+   "jp": "魔法とかいえば、{br}飛びついてくるようなヤツが…{br}熱でもあるんじゃねーの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_000:0438",
+   "jp": "うるさいわね！{br}そんな{color2}魔女診断のお札{color1}なんて{br}見たこともないって言ってるの！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_000:048B",
+   "jp": "ごちゃごちゃ言ってないで、{br}ちゃんと見ろって。ほら！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_000:04CA",
+   "jp": "見たってわからないって何回言ったら…{br}なっ！？{br}こ、これ…チアの……じゃない！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_000:0523",
+   "jp": "あ、あんた！　私にこんなモノ{br}見せてどうする気よっ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_000:055E",
+   "jp": "…………？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_000:056D",
+   "jp": "とにかく！　学級委員長の名において、{br}これは私が預からせてもらうわよ。{br}没収よ。ボ・ッ・シ・ュ・ウ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_000:05E0",
+   "jp": "いいわね？　このヘンタイッ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_000:061D",
+   "jp": "変態？　なんだあいつ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_000:0645",
+   "jp": "さぁ？{br}なんだか嵐のような女でしたねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_000:0672",
+   "jp": "バッグごと持っていっちまったし…。{br}なぁルル。お前、{br}何か変な物入れたりしなかったか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_000:06D7",
+   "jp": "失礼な！　天使的観点から{br}{color2}あやしいモノ{color1}を借りてきたに{br}すぎないのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_000:072E",
+   "jp": "それが一番信用できないんだよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

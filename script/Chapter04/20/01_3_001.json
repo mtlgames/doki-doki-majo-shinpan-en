@@ -1,0 +1,141 @@
+{
+ "source": "_Data/Script/Chapter04/20/01_3_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/20/01_3_001:0034",
+   "jp": "クラスのみんなが使う{br}机と椅子がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/20/01_3_001:0063",
+   "jp": "（そういえば、{br}　最近席替えとかしてないな…{br}　次はいつ席替えするんだろうな？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/20/01_3_001:00B8",
+   "jp": "（今度席替えがある時は、{br}　一番後ろの窓際をゲットしてやる！）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/20/01_3_001:0118",
+   "jp": "机の位置が少しずれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/20/01_3_001:0137",
+   "jp": "（ん、机がずれてるな…{br}　直しておこう）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/20/01_3_001:0164",
+   "jp": "んしょ。{br}（こんな感じか？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/20/01_3_001:0185",
+   "jp": "机の位置が正常に戻った{br}残り　２９台",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/20/01_3_001:01AE",
+   "jp": "やってられっか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/20/01_3_001:01C7",
+   "jp": "どの生徒も同じ机と椅子を使っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/20/01_3_001:01F4",
+   "jp": "（食堂のことも考えると{br}　ドア付近も捨て難いな…{br}　トイレにも事欠かさないし）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/20/01_3_001:024B",
+   "jp": "どの生徒も同じ机と椅子を使っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/20/01_3_001:0274",
+   "jp": "（オレの机は他の机と一味違うけれど）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/20/01_3_001:029D",
+   "jp": "ただ１つだけ、{br}教科書の詰め込みすぎで、{br}金属部分が変形している机がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/20/01_3_001:02EC",
+   "jp": "（さすがにマズイかな…{br}　常識的に考えて…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/20/01_3_001:0321",
+   "jp": "何もありませんよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

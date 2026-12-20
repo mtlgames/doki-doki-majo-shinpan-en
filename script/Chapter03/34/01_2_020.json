@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter03/34/01_2_020.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/34/01_2_020:0025",
+   "jp": "逆パンダが眠っている…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/34/01_2_020:0049",
+   "jp": "と、思ったら畳の臭いを{br}かいでいるだけだった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/34/01_2_020:0083",
+   "jp": "逆パンダが畳の臭いをかいでいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

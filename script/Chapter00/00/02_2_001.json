@@ -1,0 +1,402 @@
+{
+ "source": "_Data/Script/Chapter00/00/02_2_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/00/02_2_001:0005",
+   "jp": "オレは近くにいた{br}チアリーディング部員に声を掛けた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:0050",
+   "jp": "西村クンじゃない。なにか用？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:0075",
+   "jp": "紫仔？　お前チア部だったっけ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:0098",
+   "jp": "まあ、色々とあってね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:00B3",
+   "jp": "まあいいや、{br}ちょっと聞きたいことが{br}あるんだけれど{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:0103",
+   "jp": "センパイ♪　彼氏ですか～？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:0139",
+   "jp": "ちがうわよ…。同じクラスの西村クン。{br}ああ、この子はちよちゃん。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:0195",
+   "jp": "はじめましてー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:01C1",
+   "jp": "それでなんの話だっけ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:01E0",
+   "jp": "聞きたいことがあってさ、{br}赤井まほってここの部員だよな。{br}…どんなヤツなんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:0233",
+   "jp": "どんなって…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:025D",
+   "jp": "西村クン、{br}もしかしてまほちゃんのファン？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:02A3",
+   "jp": "あーっ！　近頃はやりの{br}ストーカーですかぁー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:02D6",
+   "jp": "ちがう違う！{br}ち、ちなみにストーカーでもない！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:0309",
+   "jp": "不思議な子だっていう{br}ウワサを聞いたから気になってさ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:035B",
+   "jp": "まほはね、見た目通り{br}とっても明るくて、{br}素直で優しい良い子だよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:03B9",
+   "jp": "なんでもお母さんが{br}チアリーダーだったらしくて、{br}お母さんを目標に頑張ってるんだって。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:0414",
+   "jp": "朝早くから、帰りも{br}遅くまで残って練習してるし、{br}まほちゃんはすごく頑張り屋さんよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:046D",
+   "jp": "へえ、家は近くなのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:049F",
+   "jp": "うわっ！{br}やっぱりストーカーさん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:04C6",
+   "jp": "違うって！　そんなんじゃ…。{br}家が遠かったら大変だろうなと思って。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:0524",
+   "jp": "そういえばまほって{br}どこに住んでるんでしょうね。{br}あたし知らないですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:0571",
+   "jp": "そうなのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:0586",
+   "jp": "（やっぱり超アヤシーですねぇ～。{br}　うさんくさいですね～）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:05C5",
+   "jp": "センパイ、知ってます？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:05F7",
+   "jp": "私の家に無理矢理遊びに{br}来させたことはあるんだけどね。{br}まぁ、まほちゃんにも事情が{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:0653",
+   "jp": "ちょっとー、{br}あんたたちなにサボってんのー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:069B",
+   "jp": "すみませーん、すぐ行きまーす！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:06D5",
+   "jp": "ごめん、もう戻らないと。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:06F2",
+   "jp": "ああ、助かったよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:071F",
+   "jp": "ちよちゃんもありがとな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:0753",
+   "jp": "まほに変なことしちゃだめですよ～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:077A",
+   "jp": "しねえよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:0797",
+   "jp": "……………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:07B5",
+   "jp": "部員も家を知らないなんて{br}おかしいですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:07F0",
+   "jp": "これは尾行して{br}突き止める必要がありますよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:0823",
+   "jp": "尾行か…なにか天使界仕込みの{br}いい方法とかないのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:0862",
+   "jp": "そんなものはありません！{br}魔女容疑者の後ろから{br}コソコソついていくんですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:08B3",
+   "jp": "ますますストーカーチックになるな…。{br}悲しくなってきた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:08F6",
+   "jp": "あとは部室を物色するのも{br}良いかもしれませんよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:092B",
+   "jp": "なにか決定的な{br}証拠が見つかるかも、ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:095E",
+   "jp": "なんか引き返せないところまで{br}来てしまっている気がする…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:09A7",
+   "jp": "アクジ、あなたは{br}{color2}ちょい悪{color1}じゃーないですか。{br}こんなことは余裕なはずですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/02_2_001:09FC",
+   "jp": "それはちょい悪どころか{color2}すご悪{color1}なの！{br}オレのポリシーと一緒にすんな！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

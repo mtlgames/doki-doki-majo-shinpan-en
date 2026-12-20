@@ -1,0 +1,519 @@
+{
+ "source": "_Data/Script/Chapter05/00/03_1_070.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/03_1_070:0061",
+   "jp": "そういえば、ゆーまは水泳{br}得意なのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:0092",
+   "jp": "いえ、それほど得意ではありません。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:00B9",
+   "jp": "じゃあ５０メートルを{br}何秒で泳げるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:00EC",
+   "jp": "そうですね、{br}平均して１５秒くらいです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:0119",
+   "jp": "１５秒？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:0126",
+   "jp": "マリア、水泳の世界記録って何秒だ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:0164",
+   "jp": "だいたい２１秒とちょっとね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:018F",
+   "jp": "ゆーま。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:01A9",
+   "jp": "はい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:01B4",
+   "jp": "世界を目指せ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:01CD",
+   "jp": "？？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:01E3",
+   "jp": "早くしないと{br}日が暮れちまうぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:0208",
+   "jp": "そうですね、せっかくみなさんが{br}ボクなんかのために気づかって{br}いただいたのですから。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:02BA",
+   "jp": "さぁさぁゆーまさん。{br}早く功労者であるあやめさんに{br}晴れ姿を見せてあげるですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:0328",
+   "jp": "晴れ姿ではありませんけど、{br}御堂さんにも迷惑をかけてしまった{br}みたいなので、申し訳ないです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:03A0",
+   "jp": "その辺は心配せずとも大丈夫ですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:03E2",
+   "jp": "水着を買うときのあやめさんの{br}顔はまんざらでもなかったご様子{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:0452",
+   "jp": "そこの天使！{br}へ、変なことを言うな！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:0493",
+   "jp": "あいたたたたた…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:04FC",
+   "jp": "まったくあやめさんは{br}素直じゃありませんねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:0546",
+   "jp": "ゆーまさん。あやめさんは{br}あんなこといってますけど、{br}楽しみでしかたないのですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:059D",
+   "jp": "早くあやめさんに{br}見せてやりましょうなのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:05E7",
+   "jp": "は、はぁ…、分かりました。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:0655",
+   "jp": "ほれほれゆーまさん。{br}あやめさんがすごく楽しみに{br}しているので早く向かうのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:06C5",
+   "jp": "ルルさん。{br}御堂さんが後ろにいますよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:0716",
+   "jp": "はっ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:0759",
+   "jp": "（ル、ルルさん…、{br}　大丈夫でしょうか…？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:079D",
+   "jp": "（ま、真っ黒に焦げてますね…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:0804",
+   "jp": "あの、ゆーまさん…。{br}その怪我でプールに入っても{br}大丈夫なんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:0868",
+   "jp": "ええ、見た目ほどたいしたことは{br}ありませんので、激しく動かなければ{br}傷に障ることはないでしょう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:08E4",
+   "jp": "そうなんですか、{br}少し安心しました。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:0928",
+   "jp": "でも、消毒用のプールは{br}傷にしみますのでなるべく{br}入りたくありませんね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:0990",
+   "jp": "えへへへ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:09F5",
+   "jp": "せっかくですから{br}たくさん楽しんでくださいね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:0A43",
+   "jp": "はい！{br}ありがとうございます！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:0AD3",
+   "jp": "そういえば、ゆーまちんの{br}得意な泳ぎ方ってなんなの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:0B23",
+   "jp": "そうですね、これと言って{br}特に得意な泳ぎはないんですが…、",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:0B79",
+   "jp": "クロール、平泳ぎ、背泳ぎ、{br}バタフライくらいなら{br}他の泳ぎよりはできます。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:0BE3",
+   "jp": "さすがゆーまちん。{br}ほとんどの泳ぎ方は{br}マスターしているワケねぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:0C74",
+   "jp": "ゆーまちん、{br}ホントに５０ｍ平均１５秒なの？{br}じゃあ変身するといったい何秒に？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:0CE2",
+   "jp": "あ、誤解を招く言い方でしたね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:0D05",
+   "jp": "そのタイムは変身しての記録です。{br}普通の状態では泳ぐことも{br}あまりままならないものですから。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:0D81",
+   "jp": "そっか。{br}でもさすがはゆーまちん、{br}って感じね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:0DF8",
+   "jp": "今はダメだろうけど、{br}いつかゆーまちんの泳ぎを{br}拝見したいものね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:0E56",
+   "jp": "そうですね。{br}機会があればお見せすることが{br}あるかもしれません。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:0F12",
+   "jp": "御堂さん、{br}わざわざ水着を用意してもらって{br}ありがとうございます。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:0F70",
+   "jp": "気にするな。{br}望月はいつも頑張っているからな。{br}これぐらいはさせてくれ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:0FD8",
+   "jp": "はい！{br}ありがとうございます！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:1012",
+   "jp": "ところで望月。{br}今日は変身はしないのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:1056",
+   "jp": "そうですね、放課後と言っても{br}人の目はありますでしょうし、",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:1095",
+   "jp": "それに、あれは{br}あまり人に見せられるものでも{br}ありませんので…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:10F5",
+   "jp": "そ、そうか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:111F",
+   "jp": "御堂さん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:1145",
+   "jp": "いや、何でもない。{br}存分に楽しんでくれ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:1189",
+   "jp": "分かりました。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:1202",
+   "jp": "せっかく作った休みなんだ。{br}思う存分羽を伸ばして行こう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_070:125A",
+   "jp": "そうですね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  }
+ ]
+}

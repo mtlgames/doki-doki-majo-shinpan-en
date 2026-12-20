@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter01/00/05_3_011.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/05_3_011:000D",
+   "jp": "実習室用の椅子だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_011:0024",
+   "jp": "壊れているものがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_011:0043",
+   "jp": "椅子には刃物でつけられたような{br}傷がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

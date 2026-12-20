@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter02/30/01_3_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/30/01_3_007:000B",
+   "jp": "布団だけが取り残されている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/30/01_3_007:0030",
+   "jp": "かすかに温もりが残っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

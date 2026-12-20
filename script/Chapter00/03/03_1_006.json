@@ -1,0 +1,69 @@
+{
+ "source": "_Data/Script/Chapter00/03/03_1_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/03/03_1_006:0039",
+   "jp": "ルル様の力を見せてやりますよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_006:0060",
+   "jp": "ルル様の力が{br}すごいことはわかりましたね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_006:0093",
+   "jp": "ルル様をほっとくな、ですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_006:00B8",
+   "jp": "気持ちいい風がふいている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_006:00DB",
+   "jp": "天気がいいので{br}外で昼食にする生徒も{br}結構いそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_006:0118",
+   "jp": "ソラ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/03_1_006:0125",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

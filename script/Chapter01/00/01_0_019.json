@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter01/00/01_0_019.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/01_0_019:000D",
+   "jp": "仕切りは少し色あせている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/01_0_019:0030",
+   "jp": "よく身体測定のときに使われる{br}仕切りがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

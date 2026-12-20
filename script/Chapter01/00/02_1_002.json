@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter01/00/02_1_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/02_1_002:0017",
+   "jp": "よし、これで最後だな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_002:005E",
+   "jp": "ほら全部どかしたぞ、ルル。{br}さっさと片付けてくれ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_002:00A2",
+   "jp": "ああ、あとでやりますから{br}そこに置いておくがいいですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_002:00E3",
+   "jp": "あとでじゃねぇだろ。{br}今すぐ片付けるんだよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_002:011E",
+   "jp": "まったく…やろうと思っている時に{br}ゴチャゴチャ言われると、{br}やる気がなくなるのですよ……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_002:017D",
+   "jp": "お前は子供かっ！{br}とにかく、{br}これでまほは大丈夫なんだな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_002:01C2",
+   "jp": "まほさんの持ち物全てを{br}調べるまでは安心できませんよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_002:01FF",
+   "jp": "教室はもういいから…{br}他は部室くらいか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_002:0236",
+   "jp": "それでは次に行くですよー。{br}うひひひひ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_002:0267",
+   "jp": "やめろっての。{br}これはまほのためなんだからな？{br}不純な動機じゃないんだよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

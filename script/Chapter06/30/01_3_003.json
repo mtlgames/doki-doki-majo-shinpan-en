@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter06/30/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/30/01_3_003:000E",
+   "jp": "肖像画に並んで、{br}記念写真が飾ってある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/30/01_3_003:003B",
+   "jp": "（モノクロの写真だ。{br}　ってこの学園そんな古いのか？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/30/01_3_003:0076",
+   "jp": "その記念写真に収められている生徒に、{br}見慣れた人が含まれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/30/01_3_003:00BB",
+   "jp": "（…………購買部の店員！？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/30/01_3_003:00E0",
+   "jp": "肖像画に知り合いはいない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/30/01_3_003:00FF",
+   "jp": "（ここに飾ってある人達とは、{br}　オレが生まれる時には既に{br}　知り合う機会がなかったのだろう）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/30/01_3_003:0164",
+   "jp": "肖像画に、{br}好みのタイプはいない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/30/01_3_003:018B",
+   "jp": "（…決して{br}　{color2}フォルティッシモ{color1}な意味ではない）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/30/01_3_003:01C2",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/30/01_3_003:01D1",
+   "jp": "（意味、違うのかな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

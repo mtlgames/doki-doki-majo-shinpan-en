@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter03/30/01_3_023.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/30/01_3_023:0013",
+   "jp": "お買い上げアルか！？{br}毎度ありがとネ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/30/01_3_023:003E",
+   "jp": "いや、まだ買うって{br}言ったわけじゃ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/30/01_3_023:006F",
+   "jp": "ならさっさと{br}元の場所に戻すヨロシ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/30/01_3_023:0098",
+   "jp": "このワルサーＰ３８が{br}火を噴く前に。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/30/01_3_023:00C1",
+   "jp": "なんでそんなもんまで{br}置いてあるんだよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/30/01_3_023:00FE",
+   "jp": "買う気がないなら{br}さっさと帰るネ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/30/01_3_023:0125",
+   "jp": "指紋をつけられて{br}商品価値が下がったら{br}たまったもんじゃないアルよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/30/01_3_023:0170",
+   "jp": "相変わらず口が悪い店員だな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

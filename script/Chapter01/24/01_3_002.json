@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter01/24/01_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/24/01_3_002:000D",
+   "jp": "体育館からボールが{br}弾む音が聞こえてくる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/24/01_3_002:003C",
+   "jp": "どうやら、体育館で{br}球技をしているようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/24/01_3_002:006F",
+   "jp": "体育館だ。{br}屋上にはプールが設置されている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

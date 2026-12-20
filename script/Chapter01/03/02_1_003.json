@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter01/03/02_1_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/03/02_1_003:000B",
+   "jp": "廊下はピカピカだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/03/02_1_003:0026",
+   "jp": "廊下にはなにも落ちてないようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

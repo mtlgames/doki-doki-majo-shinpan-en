@@ -1,0 +1,186 @@
+{
+ "source": "_Data/Script/Chapter06/37/01_3_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/37/01_3_006:0025",
+   "jp": "危険極まりないニオイのする棚だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_006:004A",
+   "jp": "売ってほしいアルか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_006:0067",
+   "jp": "いくら購買部だからって、{br}何でもかんでも買おうとは{br}思ってないぞ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_006:00B0",
+   "jp": "懸命な判断ネ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_006:00C3",
+   "jp": "（…………そう言うからには、{br}　懸命な判断だったのだろう）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_006:0106",
+   "jp": "棚自体が怪しい以外には特に{icon1}{icon0}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_006:0133",
+   "jp": "ん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_006:013C",
+   "jp": "水晶玉が落ちてきた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_006:0155",
+   "jp": "買いとってもらうネ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_006:0172",
+   "jp": "ちょっとまて！{br}オレ、何も触ってないぞ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_006:01A1",
+   "jp": "いいから。{br}サッサと出すもの出すヨロシね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_006:01D0",
+   "jp": "人の話を…………ん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_006:01E9",
+   "jp": "水晶玉からキラキラした糸が見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_006:0210",
+   "jp": "このキラキラしてるのはなんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_006:0233",
+   "jp": "ワタシが悪かったね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_006:024C",
+   "jp": "…………。{br}手の込んだことしてるわりには、{br}あっさり認めるんだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_006:0295",
+   "jp": "諦めが肝心ネ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_006:02A8",
+   "jp": "（…あまりそうは思えないのだけれど）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_006:02D5",
+   "jp": "こうでもしないと、{br}水晶玉なんて売れないアルね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_006:030A",
+   "jp": "（じゃあ他の危なそうなヤツは、{br}　全部非売品なのか？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

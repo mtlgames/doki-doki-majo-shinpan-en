@@ -1,0 +1,132 @@
+{
+ "source": "_Data/Script/Chapter04/00/14_2_019.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/14_2_019:0023",
+   "jp": "…あっ{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_019:0032",
+   "jp": "お、気が付いたか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_019:0049",
+   "jp": "あ、ありがとうございます…{br}西村さん…あ、あのっ{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_019:0082",
+   "jp": "ふぅ、なんとか落ち着いたみたいだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_019:00DB",
+   "jp": "いやー眼福、眼福ー。{br}アクジも幸せ者ですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_019:010E",
+   "jp": "なんでだよっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_019:0121",
+   "jp": "またまたぁ、そんなこと言って{br}結構ドキドキしちゃったり{br}なんかしたりしてー？　このー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_019:017C",
+   "jp": "ま、まぁちょっとは…って、おいっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_019:01BE",
+   "jp": "あら、西村クン。何してるの？{br}乱れたシーツ…息の上がった二人…{br}ま、まさか…！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_019:0213",
+   "jp": "しない、してない、{br}カンベンしてくれー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_019:0246",
+   "jp": "くすくす。冗談よ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_019:025D",
+   "jp": "大体、イブ先生が{br}フラフラしてるからだろーが。{br}どこ行ってたんだよっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_019:02AE",
+   "jp": "ナイショ…。{br}女には色々秘密があるものなのよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_019:02E7",
+   "jp": "（秘密ってなんだよ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

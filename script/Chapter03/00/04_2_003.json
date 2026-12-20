@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter03/00/04_2_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/04_2_003:0014",
+   "jp": "奥に社らしきものが見えるけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_003:003B",
+   "jp": "今はよく見えない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_003:0078",
+   "jp": "あやめは境内の中を{br}掃除している。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_003:009F",
+   "jp": "（用がないのに{br}　声をかけるのはやめておこう…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_003:00E2",
+   "jp": "奥には社がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_003:00F7",
+   "jp": "あそこにはこの神社の{br}御神体とかが置かれているのだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_003:0138",
+   "jp": "奥には賽銭箱が置いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/04_2_003:0157",
+   "jp": "ちょっと願い事でもしようかと{br}思ったけれど、今はあいにくと{br}お金を持っていない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

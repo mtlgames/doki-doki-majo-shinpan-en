@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter00/06/01_1_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/06/01_1_002:0034",
+   "jp": "アクジも往生際が悪いですねぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/06/01_1_002:0069",
+   "jp": "ルルと話せ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/06/01_1_002:007E",
+   "jp": "ルルと話せ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/06/01_1_002:0093",
+   "jp": "ルルと話せ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/06/01_1_002:00A8",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

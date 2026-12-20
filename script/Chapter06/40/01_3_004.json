@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter06/40/01_3_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/40/01_3_004:0016",
+   "jp": "オカ研の部員募集の{br}チラシが貼ってある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_004:0043",
+   "jp": "（部員が増えないほうに一票。{br}　ってかなんで壁に貼ってるんだ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_004:0092",
+   "jp": "オカ研の部員募集の{br}チラシが貼ってある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_004:00BF",
+   "jp": "『現在、部員大募集！{br}　オカルト、科学、魔女に{br}　興味のある方は是非！』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_004:010C",
+   "jp": "（なになに？{br}　受け付け担当は{br}　安倍マリアと、西村アクジ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_004:0153",
+   "jp": "オレかよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_004:016A",
+   "jp": "メモのようなラクガキがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_004:018B",
+   "jp": "『{color2}ゼブーとトーネルのソナタ{color1}は{br}　{color2}右から４つめ{color1}ですわ』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_004:01EA",
+   "jp": "（…なんだコレ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/40/01_3_004:0205",
+   "jp": "（あの本のことだよな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter03/30/01_3_043.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/30/01_3_043:000B",
+   "jp": "お兄さん。{br}ワタシは高いアルよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/30/01_3_043:0030",
+   "jp": "な、なな、何言ってんだ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/30/01_3_043:0055",
+   "jp": "でもそういうのは{br}もう少し大人に{br}なってからアルよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/30/01_3_043:0090",
+   "jp": "そんなつもりじゃねぇって！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/30/01_3_043:00B5",
+   "jp": "恥ずかしがらずともいいアルよ。{br}ワタシ魅力ありすぎて{br}お兄さん骨抜きネー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/30/01_3_043:0104",
+   "jp": "だから違うって！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/Chapter04/20/01_3_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/20/01_3_004:0043",
+   "jp": "英語の単語が書かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/20/01_3_004:0075",
+   "jp": "数式が書かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/20/01_3_004:00A1",
+   "jp": "原子記号が書かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/20/01_3_004:00D1",
+   "jp": "１月から１２月までの英単語が、{br}当然といわんばかりに並んでいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/20/01_3_004:0116",
+   "jp": "じゃに……{br}ふぇ、ふぇ？{br}まっちょ……",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/20/01_3_004:0143",
+   "jp": "英語なんて嫌いだ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/20/01_3_004:016D",
+   "jp": "（因数分解？{br}　さっきの数学の時間は{br}　これをやっていたか）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/20/01_3_004:01AE",
+   "jp": "（寝てたから全然覚えてねぇや）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/20/01_3_004:01E4",
+   "jp": "Ｈ・水素　Ｏ・酸素　Ｎ・窒素{br}Ｃｌ・塩素　Ｃ・炭素　Ｓ・硫黄",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/20/01_3_004:0238",
+   "jp": "（次の授業までどうしようか？{br}　受ける気はないんだけれど）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/20/01_3_004:028A",
+   "jp": "（んー{br}　次の授業までどうしよう？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/20/01_3_004:02C6",
+   "jp": "（暇をもてあます…{br}　ここでボーっとしてるのもなんだな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/20/01_3_004:0307",
+   "jp": "何もありませんよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

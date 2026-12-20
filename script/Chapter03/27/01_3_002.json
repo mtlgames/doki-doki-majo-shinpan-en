@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter03/27/01_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/27/01_3_002:000E",
+   "jp": "音楽室の床は壁は窓と同様、{br}音漏れがしないよう防音加工が{br}施されている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/27/01_3_002:005F",
+   "jp": "この床は傷がつきにくく{br}汚れが取れやすい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/27/01_3_002:008E",
+   "jp": "そのうえ人と環境に{br}優しいエコロジー仕様だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/27/01_3_002:00C3",
+   "jp": "今気づいたのだけれど、{br}この床はショック吸収加工も{br}されているのか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

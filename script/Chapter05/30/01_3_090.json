@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter05/30/01_3_090.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/30/01_3_090:0025",
+   "jp": "あの太鼓、いったいどんな音が{br}なるのか少し気になるけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/30/01_3_090:0066",
+   "jp": "下手に触るとあの店員に{br}何をされるか分からないから{br}止めておこう…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/30/01_3_090:00BC",
+   "jp": "ん？　太鼓の裏に何かいる？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/30/01_3_090:00DC",
+   "jp": "なんか出てきた…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/30/01_3_090:0134",
+   "jp": "　{br}　　　逆パンダをつかまえた！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/30/01_3_090:0168",
+   "jp": "何してたんだあんな所で…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

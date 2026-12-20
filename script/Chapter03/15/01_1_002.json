@@ -1,0 +1,114 @@
+{
+ "source": "_Data/Script/Chapter03/15/01_1_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/15/01_1_002:0029",
+   "jp": "ゲーオタ魔女が何を考えているのか{br}ルル様には検討もつきませんよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/15/01_1_002:006E",
+   "jp": "めずらしく気が合うな、{br}オレもまったくわからねえよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/15/01_1_002:00BE",
+   "jp": "うにー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/15/01_1_002:00D7",
+   "jp": "説明が必要ですかに？{br}つまりこれは{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/15/01_1_002:011A",
+   "jp": "る、ルル様は用事を思い出したので{br}先に行くことにします！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/15/01_1_002:0157",
+   "jp": "しもべよ、あとは任せます。{br}しっかりと聞いてあげなさい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/15/01_1_002:019E",
+   "jp": "お、おい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/15/01_1_002:01AD",
+   "jp": "･･････",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/15/01_1_002:01C5",
+   "jp": "れんげ、その話はまた{br}ルルのいるときにしよう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/15/01_1_002:01F8",
+   "jp": "ルルだけ聞き逃したら{br}かわいそうだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/15/01_1_002:023A",
+   "jp": "わかったのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/15/01_1_002:025B",
+   "jp": "わかったのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter03/05/01_2_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/05/01_2_001:0014",
+   "jp": "なんか怪しげな物が{br}たくさん並んでて気になるけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/05/01_2_001:004F",
+   "jp": "とりあえず今は{br}あの奇妙な人形を調べてみるか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

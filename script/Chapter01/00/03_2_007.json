@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter01/00/03_2_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/03_2_007:000E",
+   "jp": "壁に変わったところは{br}見られない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_007:0039",
+   "jp": "ＭのＢは○○センチと書かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_007:0060",
+   "jp": "センチの前の部分…、{br}塗りつぶされててなにが{br}書いてあったかわからないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_007:00B3",
+   "jp": "　{br}　　　　　　{color2}覗き撃退数{color1}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_007:00D6",
+   "jp": "正正正正正正正正正正{br}正正正正正正正{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_007:0103",
+   "jp": "かなり多いな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

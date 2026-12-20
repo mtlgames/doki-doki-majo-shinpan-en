@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter06/09/02_3_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/09/02_3_000:002A",
+   "jp": "アクジさまぁ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/02_3_000:003D",
+   "jp": "ああ、メリーか…。{br}どうした？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/02_3_000:0066",
+   "jp": "アクジさまはぁ、{br}お肉とお魚、どっちが好きですぅ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/02_3_000:009D",
+   "jp": "…どっちも好きだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/02_3_000:00BC",
+   "jp": "両方ですねぇ。{br}わかりましたぁ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/09/02_3_000:00F3",
+   "jp": "何を調べてるんだ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

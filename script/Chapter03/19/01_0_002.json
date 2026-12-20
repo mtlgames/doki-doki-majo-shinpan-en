@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter03/19/01_0_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/19/01_0_002:000E",
+   "jp": "フェンスの網目から{br}涼しい風が通り抜けてくる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/19/01_0_002:0041",
+   "jp": "だんだん眠くなってきた…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/19/01_0_002:0064",
+   "jp": "体育館から楽しそうに{br}おしゃべりする生徒たちの{br}声が聞こえてくる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/19/01_0_002:00AF",
+   "jp": "フェンスはしっかり{br}固定されていて、{br}壊れている部分はない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/19/01_0_002:00F0",
+   "jp": "（ってか、壊れてたら{br}　それはそれで怖いな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

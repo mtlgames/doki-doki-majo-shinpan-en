@@ -1,0 +1,150 @@
+{
+ "source": "_Data/Script/Chapter00/00/03_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/00/03_2_000:001B",
+   "jp": "放課後チアリーディング部の部室に{br}行くことにしたオレとルル。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/03_2_000:005C",
+   "jp": "もしかしたらまほが魔女である証拠が{br}なにかつかめるかもしれない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/03_2_000:00AE",
+   "jp": "さぁシモベよ！{br}さっさとその扉を開くがいいですっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/03_2_000:00E5",
+   "jp": "はぁ？　オレが開けるのかよ…。{br}まぁいいけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/03_2_000:0120",
+   "jp": "ん…？　カギが掛かってるな…。{br}まぁ当然っちゃ当然か。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/03_2_000:015B",
+   "jp": "おいルル！{br}カギが掛かってるからムリだ諦め{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/03_2_000:0196",
+   "jp": "じゃじゃーん！{br}天使界名物、ピポッドハンマー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/03_2_000:01F6",
+   "jp": "うわぁああああ！{br}めちゃくちゃやるヤツだな！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/03_2_000:0238",
+   "jp": "さっそく突撃なのですよー！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/03_2_000:02AF",
+   "jp": "うけけけけ、おジャマしますよぉ～。{br}くんかくんか…ここが先ほどまで{br}{color2}桜の園{color1}だった場所ですねー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/03_2_000:0316",
+   "jp": "オレの中で{color2}オヤジ天使{color1}という{br}造語が生まれた瞬間だった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/03_2_000:0355",
+   "jp": "っていうか{br}男が入ってもいいのかよ…ここ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/03_2_000:038A",
+   "jp": "問題ありません!{br}善のためなら何をやってもかまわないと{br}大天使さまに教えられたのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/03_2_000:03EC",
+   "jp": "どっちが魔女だかなあ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/03_2_000:0409",
+   "jp": "とにかく、人が来る前に調べるぞ！{br}見つかったらやっかいだからな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/03_2_000:0458",
+   "jp": "誰かに見つからないだろうかと{br}一抹の不安を抱きながら{br}オレは調査を開始した。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter00/06/03_1_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/06/03_1_000:0027",
+   "jp": "昇降口を降りていくと、{br}マリアとばったりと出会った。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/06/03_1_000:0064",
+   "jp": "昇降口を降りていくと、{br}マリアとばったりと出会った。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/06/03_1_000:009D",
+   "jp": "（と言うよりは{br}　待ち伏せされていたような…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/06/03_1_000:00D4",
+   "jp": "オカルト委員長が現れた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

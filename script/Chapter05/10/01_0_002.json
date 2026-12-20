@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter05/10/01_0_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/10/01_0_002:0005",
+   "jp": "最近このくつ箱の中、{br}変なのばっかりなんだよな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/01_0_002:003A",
+   "jp": "例えば…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/01_0_002:0055",
+   "jp": "アクジは１ゴールドを手に入れた！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/01_0_002:007A",
+   "jp": "どこの単価だよそれ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/01_0_002:0099",
+   "jp": "アクジは銀の剣を手に入れた！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/01_0_002:00BA",
+   "jp": "どうやって入ってたんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/01_0_002:00DB",
+   "jp": "アクジは呪いの仮面を手に入れた！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/01_0_002:0100",
+   "jp": "販売元がどこだか{br}なんとなく想像つくな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

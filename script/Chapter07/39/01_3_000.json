@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter07/39/01_3_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/39/01_3_000:0038",
+   "jp": "ここは体育館。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/39/01_3_000:004B",
+   "jp": "この広い空間は沈黙に満たされ{br}ときおり閉塞感さえ覚える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/39/01_3_000:008C",
+   "jp": "……誰もいないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

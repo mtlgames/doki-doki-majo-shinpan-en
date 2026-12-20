@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter05/00/02_1_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/02_1_001:000E",
+   "jp": "掲示板には今期のテストの{br}順位が書かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/02_1_001:0041",
+   "jp": "ふっ、ちょい悪には{br}まったく関係ない話さ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/02_1_001:0074",
+   "jp": "掲示板に変なチラシが貼られている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/02_1_001:009B",
+   "jp": "『あなたの命、売りませんか？{br}　買い取り価格１０００エンゼ！』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/02_1_001:00DE",
+   "jp": "誰が売るんだよ…。{br}ってか、{color2}エンゼ{color1}ってことは…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/02_1_001:011B",
+   "jp": "掲示板の中に何かの募集広告紙が{br}手書きで書かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/02_1_001:0156",
+   "jp": "えーと…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/02_1_001:0165",
+   "jp": "『キャトルミューティレーションに{br}　遭遇してみませんか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/02_1_001:01A2",
+   "jp": "　報酬として特製ドリンクと{br}　オカルト研究会名誉会員に任命！{br}　　　　　　　　　オカルト研究会』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/02_1_001:0207",
+   "jp": "いらねぇ！！{br}ってか、キャトルなんとかにあったら{br}生きていられないんじゃねぇのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

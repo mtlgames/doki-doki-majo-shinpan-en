@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter03/02/01_2_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/02/01_2_002:0023",
+   "jp": "イブ先生の机だ。{br}ファイルやら医学書やら{br}色々と置いてあるけれど、",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/02/01_2_002:006A",
+   "jp": "別にこれと言って{br}怪しい物は置かれていない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

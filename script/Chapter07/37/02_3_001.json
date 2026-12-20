@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter07/37/02_3_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/37/02_3_001:003D",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/37/02_3_001:0051",
+   "jp": "この机を装備できれば楽勝だけど{br}お兄さんの細腕じゃ無理ネ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/37/02_3_001:0094",
+   "jp": "モアイから切り出した机だから{br}巫力とかにも耐性があると思うネ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/37/02_3_001:00DB",
+   "jp": "この机を買うなら{br}クロスもサービスでつけるネ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/37/02_3_001:0112",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter03/07/01_2_021.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/07/01_2_021:0028",
+   "jp": "ここに何かとりついて{br}いるのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/07/01_2_021:006F",
+   "jp": "何もないわね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/07/01_2_021:00A2",
+   "jp": "ここはどうやら違うみたい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter06/00/11_2_014.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/00/11_2_014:001E",
+   "jp": "ほれほれ。{br}さっさと探すがいいですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_014:0064",
+   "jp": "どこに行ったのでしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_014:009E",
+   "jp": "ちゃんと探しなさいよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_014:00D4",
+   "jp": "なにをさがしてるのですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_014:0110",
+   "jp": "しっかり探すのだぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_014:0144",
+   "jp": "一体どこにいったんでしょうか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_014:0184",
+   "jp": "クズが…アクジさまに{br}手間ぁかけさせやがって…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_014:01C7",
+   "jp": "あやしいところはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

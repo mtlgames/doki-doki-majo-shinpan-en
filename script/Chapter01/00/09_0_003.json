@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter01/00/09_0_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/09_0_003:001C",
+   "jp": "２階の廊下が見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_003:0039",
+   "jp": "２階の廊下には{br}誰もいないようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_003:0080",
+   "jp": "なっ！！　　　　　　　　{br}　　　　　　",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_003:00B4",
+   "jp": "シモベよ！！{br}あの２階の手すりにあるガラスは{br}なんなのですかっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_003:00FB",
+   "jp": "どうしたんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_003:010E",
+   "jp": "どうもこうもありません！！{br}あのガラスのせいで２階を通った{br}女生徒のナマ足が見えなかったのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_003:0179",
+   "jp": "まさか、こんな形で{color2}おあずけ{color1}を{br}くらうとは夢にも思いません{br}でしたよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_003:01C8",
+   "jp": "………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_003:01F4",
+   "jp": "うぅ、今夜は悔し涙で{br}枕を濡らすことになりそう{br}ですよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

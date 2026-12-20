@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter05/08/01_0_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/08/01_0_003:000E",
+   "jp": "窓はもちろん、窓のサッシも{br}よくキレイにされている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_003:004B",
+   "jp": "外を見ると購買部から{br}何かを買って戻ってくる{br}生徒の姿が見えた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_003:0090",
+   "jp": "あの購買部でいったい{br}何を買うって言うんだ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_003:00C7",
+   "jp": "時計塔の芝生で気持ち良さそうに{br}寝転がっている生徒がいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_003:0106",
+   "jp": "（オレも次の授業は{br}　あそこで寝てよっかな？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

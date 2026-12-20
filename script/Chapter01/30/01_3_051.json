@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter01/30/01_3_051.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/30/01_3_051:05C5",
+   "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}一定時間炎の嵐{color1}！？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/30/01_3_051:0606",
+   "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}凍り付いて大ダメージ{color1}！？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/30/01_3_051:064D",
+   "jp": "（今日の天気は{speed8}………{speed2}{color2}晴れ{color1}か）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/30/01_3_051:067E",
+   "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}真空状態なので{br}　天候の影響はありません{color1}！？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/30/01_3_051:06D9",
+   "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}隠されたモノに{br}　敏感に反応できる一日{color1}！？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/30/01_3_051:0732",
+   "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}迷子の心配はないでしょう{color1}！？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/30/01_3_051:077D",
+   "jp": "（今日の天気は{speed8}………{speed2}{color2}雨{color1}か）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/30/01_3_051:07AC",
+   "jp": "（今日の天気は{speed8}………{speed2}{color2}くもり{color1}か）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,258 @@
+{
+ "source": "_Data/Script/Chapter06/00/03_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/00/03_0_000:0053",
+   "jp": "今ですっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/03_0_000:0079",
+   "jp": "てぇいぃっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/03_0_000:009D",
+   "jp": "うわっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/03_0_000:0109",
+   "jp": "いててて…。{br}（一瞬、記憶飛んだぞ…）{br}…って、きゃあ？？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/03_0_000:016D",
+   "jp": "アクジ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/03_0_000:017C",
+   "jp": "マ、マリア！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/03_0_000:01A9",
+   "jp": "あ、キ…！！　ば…バカ！{br}ど、どこ見て歩いてるのよ…！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/03_0_000:01E4",
+   "jp": "わ、悪かったな…大丈夫か？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/03_0_000:0203",
+   "jp": "あ、う、うん…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/03_0_000:0266",
+   "jp": "一応、言っておくけれど{br}今のはオレが悪いんじゃないぞ！{br}メリーの奴に突き飛ばされたからで…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/03_0_000:02C7",
+   "jp": "…うん。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/03_0_000:02D4",
+   "jp": "まったく、あいつら{br}どこに行きやがった！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/03_0_000:0309",
+   "jp": "あ、あの…アクジ？{br}今…わ、私とキ{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/03_0_000:0334",
+   "jp": "ん？　どうした？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/03_0_000:034F",
+   "jp": "な、なんでもないわよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/03_0_000:036C",
+   "jp": "マリアらしくねぇな。{br}言いたい事があるならはっきり言えよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/03_0_000:03B5",
+   "jp": "なんでもないって言ってるじゃない！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/03_0_000:03DC",
+   "jp": "やっぱり、いつものマリアだ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/03_0_000:03FF",
+   "jp": "いつも通りじゃないのは、{br}あんたのほうでしょ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/03_0_000:0432",
+   "jp": "…ちょっと聞いてもいいか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/03_0_000:045B",
+   "jp": "なによ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/03_0_000:046A",
+   "jp": "お前は…、どうして{br}魔女探しなんかやってるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/03_0_000:04A5",
+   "jp": "趣味よ！{br}文句でもつけようっていうワケ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/03_0_000:04D2",
+   "jp": "別に。{br}本人が楽しいなら文句はねえよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/03_0_000:0503",
+   "jp": "楽しい…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/03_0_000:0512",
+   "jp": "楽しいから今も続けてるんだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/03_0_000:0539",
+   "jp": "うん…ううん、違う。楽し…かった？{br}私…どうして楽しかったんだろう…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/03_0_000:0584",
+   "jp": "相変わらず、変なヤツだな…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

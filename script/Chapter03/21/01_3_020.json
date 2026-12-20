@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter03/21/01_3_020.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/21/01_3_020:0025",
+   "jp": "おや？{br}シモベも屋上に用ですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/21/01_3_020:004E",
+   "jp": "まぁ、そんなところだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/21/01_3_020:0086",
+   "jp": "またシモベアクジですか！{br}ルル様は若いオナゴが{br}来て欲しいのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/21/01_3_020:00D3",
+   "jp": "ひでぇ言われようだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "source": "_Data/Script/Chapter05/01/01_3_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/01/01_3_001:0005",
+   "jp": "スクリプトは{br}ちゃんと読み込めたのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

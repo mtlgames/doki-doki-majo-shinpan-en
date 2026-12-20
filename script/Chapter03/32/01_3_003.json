@@ -1,0 +1,150 @@
+{
+ "source": "_Data/Script/Chapter03/32/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/32/01_3_003:000F",
+   "jp": "あの異常な窓はうちのクラス{br}だけだと思ってたけれど、{br}ここの窓も同じみたいだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_003:0062",
+   "jp": "いったい何のために{br}どういう加工がされているんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_003:009D",
+   "jp": "薄っすらと白い手形らしきものが{br}外側の窓に映っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_003:00D8",
+   "jp": "誰かのイタズラなのか…。{br}それとも…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_003:0103",
+   "jp": "考えるのは止めとこう…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_003:0124",
+   "jp": "ツゥー、と窓のサッシに指を走らす。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_003:014B",
+   "jp": "ジィーー……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_003:016B",
+   "jp": "あの、アクジさん？{br}どうかしたんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_003:019C",
+   "jp": "窓の隅々まで拭きなさいって{br}あれほど言ったでしょシンデレラ！{br}今すぐやり直しなさい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_003:01FB",
+   "jp": "は、はい！{br}今拭き直します！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_003:021E",
+   "jp": "いや、冗談だから{br}本気にしないでくれ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_003:0257",
+   "jp": "意外と窓の汚れって{br}落ちにくいんだよなぁ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_003:0293",
+   "jp": "アクジさん。{br}新聞紙を使うとキレイになりますよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_003:02C8",
+   "jp": "へぇ、そうなんだ。{br}初めて知ったぜ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_003:02F7",
+   "jp": "えへへ、こっちの世界に{br}来てから学びました。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_003:0328",
+   "jp": "（まさに生活の知恵だな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

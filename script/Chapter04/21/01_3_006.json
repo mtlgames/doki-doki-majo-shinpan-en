@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter04/21/01_3_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/21/01_3_006:000D",
+   "jp": "天井には、{br}特に特徴のあるものはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/21/01_3_006:0038",
+   "jp": "（それが普通なんだけれどな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/21/01_3_006:005F",
+   "jp": "（特に天井には何もなさそうだ…{br}　他の場所へ移動しようか？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/21/01_3_006:00A0",
+   "jp": "（…首も疲れるし）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

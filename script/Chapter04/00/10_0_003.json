@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter04/00/10_0_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/10_0_003:0025",
+   "jp": "今日は天気もいいし、{br}風もちょうどいいぐらいに吹いている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_003:0064",
+   "jp": "こんな日は時計塔の下で寝るのが{br}最高に気持ちがいい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_003:00A4",
+   "jp": "（う～ん、考えていたら{br}　本当に時計塔の下で{br}　昼寝したくなってきた…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_003:00F1",
+   "jp": "（…午後はサボろっかな？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_003:0117",
+   "jp": "時計塔の下は確か花壇が{br}あったような気がする…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

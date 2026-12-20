@@ -1,0 +1,186 @@
+{
+ "source": "_Data/Script/Chapter02/00/06_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/00/06_2_000:001A",
+   "jp": "むー、れんげどんは{br}本当に魔女だったのですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/06_2_000:0066",
+   "jp": "うみゅう。そういえば昔、{br}母上がそんなこと言っていたような…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/06_2_000:00A9",
+   "jp": "その印がお前が魔女だっていう証拠だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/06_2_000:00E9",
+   "jp": "お～っと！{br}安心してはいけませんよー。{br}まだ契約が残っています。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/06_2_000:0149",
+   "jp": "けいやくとはなんですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/06_2_000:0168",
+   "jp": "オレと戦ってもらう。{br}お前はちゃんとその力を使って、だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/06_2_000:01BC",
+   "jp": "うみゅ！？{br}でも、そんなこと…{br}れんげどんにはできんのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/06_2_000:01FF",
+   "jp": "安心しろ、魔力同士の戦いだ。{br}身体に危害はそんなに加えられない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/06_2_000:025F",
+   "jp": "むー…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/06_2_000:026C",
+   "jp": "始めていいのか？{br}ずいぶん難しい顔をしているけれど。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/06_2_000:02BC",
+   "jp": "…ちょっとまっててほしいのです。{br}うちに帰って{br}戦士服に着替えてくるのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/06_2_000:030D",
+   "jp": "ついこのあいだ、{br}アテナの衣装をつくりなおした{br}ばかりなのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/06_2_000:0356",
+   "jp": "いいよそんなのは！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/06_2_000:0384",
+   "jp": "では、このアテナの付録の{br}カセットテープで{br}サイコソルジャーの歌だけでも！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/06_2_000:03D3",
+   "jp": "いいっつーの！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/06_2_000:0403",
+   "jp": "にー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/06_2_000:0425",
+   "jp": "まほさん、マリアさん、{br}準備はいいですかー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/06_2_000:0471",
+   "jp": "はいっ。{br}れんげさん、がんばってください！！{br}ふぁいと！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/06_2_000:04AE",
+   "jp": "まほ、この場合{br}相手を応援していいのか？{br}複雑だぞ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/06_2_000:0504",
+   "jp": "この大魔女マリア様の力を{br}見せてあげるわ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  }
+ ]
+}

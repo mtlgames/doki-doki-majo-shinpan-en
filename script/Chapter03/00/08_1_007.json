@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter03/00/08_1_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/08_1_007:0017",
+   "jp": "とりあえず、{br}本はここに置いておこう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_007:0042",
+   "jp": "じゃあ、バッグの中身を{br}調べさせてもらうか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

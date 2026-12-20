@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter04/03/03_2_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/03/03_2_004:0034",
+   "jp": "爪で引っかくとすごく鳥肌が{br}立つんだよな･･･。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_004:0077",
+   "jp": "黒板消しを二つ合わせて{br}こすると煙が出るですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_004:00AE",
+   "jp": "（小学生の時に、黒板消しを{br}　掃除するときに{br}　ついでにやってた記憶が…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_004:010B",
+   "jp": "（もうさすがにしないけどな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_004:013B",
+   "jp": "アクジよ！！{br}これはおもしろいですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_004:0168",
+   "jp": "（い、いや絶対やらないぞ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_004:0197",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_004:01AA",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_004:01BD",
+   "jp": "何もありませんよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "source": "_Data/Script/Chapter05/20/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/20/01_3_003:0013",
+   "jp": "プールの壁だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/20/01_3_003:0026",
+   "jp": "今日もまた一段と白い…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/20/01_3_003:0047",
+   "jp": "壁を良く見ると一点の{br}穴が空いていて、上に{br}『のぞき穴』と書かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/20/01_3_003:0094",
+   "jp": "ここからいったい何が{br}見えるんだよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/20/01_3_003:00D6",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/20/01_3_003:00E5",
+   "jp": "何してんだルル？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/20/01_3_003:0100",
+   "jp": "ここにのぞき穴があったので{br}のぞいてみたのですが、{br}全然オナゴが見えないのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/20/01_3_003:0155",
+   "jp": "まぁ向こうにあるのは{br}時計塔だけだからな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/20/01_3_003:018E",
+   "jp": "ルル様のロマンが{br}ブチ壊されたのですよー…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/20/01_3_003:01DA",
+   "jp": "この真っ白な壁…、{br}なかなかアートスピリッツを{br}燃やすキャンバスなのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/20/01_3_003:0233",
+   "jp": "ではでは早速{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/20/01_3_003:0248",
+   "jp": "油性ペン取り出して{br}何しようとしてんだよ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/20/01_3_003:027F",
+   "jp": "芸術的アートです！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/20/01_3_003:0298",
+   "jp": "ただのラクガキだろうが！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

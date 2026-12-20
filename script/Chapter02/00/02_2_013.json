@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter02/00/02_2_013.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/00/02_2_013:0038",
+   "jp": "やる気が出てきたですよー！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/02_2_013:0063",
+   "jp": "（まさか、マリアさんが役に立つとは{br}　思っても見ませんでしたねー）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/02_2_013:00B6",
+   "jp": "さぁ！{br}こんな場所に{br}もう用はありません。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/02_2_013:00E5",
+   "jp": "さっさと移動するですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter01/14/01_0_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/14/01_0_006:000D",
+   "jp": "黒板が、{br}白く汚れている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/14/01_0_006:002C",
+   "jp": "誰かが、朝から落書きをしたようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/14/01_0_006:0057",
+   "jp": "黒板の縁はキレイにされている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/14/01_0_006:007A",
+   "jp": "どうやら、昨日の掃除当番が{br}頑張ったようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

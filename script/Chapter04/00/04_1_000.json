@@ -1,0 +1,222 @@
+{
+ "source": "_Data/Script/Chapter04/00/04_1_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/04_1_000:00CB",
+   "jp": "きゃっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_000:00F3",
+   "jp": "あいたっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_000:011B",
+   "jp": "ええ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_000:0143",
+   "jp": "いたたた…ごめんなさい。{br}大丈夫ですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_000:0170",
+   "jp": "ったくどこ見て歩いてんのよぅ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_000:01B0",
+   "jp": "あなた、そんな言い方って{br}ないんじゃない？{br}まほちゃんだって謝ってるんだから。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_000:021E",
+   "jp": "…部外者はすっこんでろ…カスが。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_000:025A",
+   "jp": "！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_000:027F",
+   "jp": "…ジロジロ見てんじゃねぇよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_000:02BD",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_000:02EA",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_000:0308",
+   "jp": "どうしたんだ？{br}なにかあったのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_000:034E",
+   "jp": "どうしたもこうしたもないわよ！{br}きぐるみがまほちゃんとぶつかって{br}私に暴言浴びせていきやがったのよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_000:03B7",
+   "jp": "あー、もうっ！{br}思い出しただけで頭にくるー！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_000:0409",
+   "jp": "マリアさん、{br}いつも以上に壊れてますねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_000:043C",
+   "jp": "マリア…お前大丈夫か？{br}熱、ないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_000:0480",
+   "jp": "なによそれ？{br}あるワケないじゃない！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_000:04C8",
+   "jp": "ええと、私がきぐるみの人と{br}ぶつかっちゃったんです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_000:0501",
+   "jp": "まほ、大丈夫か？{br}ケガはないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_000:0534",
+   "jp": "はい。まほは元気です！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_000:056A",
+   "jp": "いつもあんなきぐるみ着てるから{br}変人だとは思っていたけど…{br}あんな性格だったなんて…はぁ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_000:05E6",
+   "jp": "か、かわいい…かも。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_000:0603",
+   "jp": "ん？　なんか言ったか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_000:0624",
+   "jp": "べ、別に…なんでもない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  }
+ ]
+}

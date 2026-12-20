@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter04/19/01_0_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/19/01_0_004:000E",
+   "jp": "プリントがはってある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/19/01_0_004:002D",
+   "jp": "健康な体を作るためには？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/19/01_0_004:004A",
+   "jp": "という{br}見出しのプリントがはってある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/19/01_0_004:0079",
+   "jp": "写真ははっていない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/19/01_0_004:0092",
+   "jp": "（ちょっと殺風景だな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

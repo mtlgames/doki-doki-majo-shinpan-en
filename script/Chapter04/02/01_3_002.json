@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter04/02/01_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/02/01_3_002:0034",
+   "jp": "てすり。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/01_3_002:0049",
+   "jp": "てすり。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/01_3_002:005C",
+   "jp": "てすり。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/01_3_002:006F",
+   "jp": "メッセージ　Ａ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/01_3_002:0086",
+   "jp": "メッセージ　Ｂ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/01_3_002:00B3",
+   "jp": "エラーなのですよー",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter00/50/01_0_012.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/50/01_0_012:002D",
+   "jp": "それは{color2}取る{color1}なのですよー。{br}素直に調べるがいいです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/50/01_0_012:0079",
+   "jp": "それは{color2}取る{color1}なのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/50/01_0_012:009A",
+   "jp": "はやくＬボタンかＲボタンで{br}ルル様に切り替えて調べるがいいです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

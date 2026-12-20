@@ -1,0 +1,905 @@
+{
+ "source": "_Data/Script/Chapter00/00/09_3_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/00/09_3_000:004E",
+   "jp": "夜明け前から学校に侵入し、{br}体育倉庫に忍び込んだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:0085",
+   "jp": "さすがに夜明け前は早すぎたようで、{br}何事もない、暇な時間が過ぎていく。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:00D0",
+   "jp": "（少し気合いを入れすぎたな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:00F7",
+   "jp": "さて、どうするかな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:0112",
+   "jp": "帰るところを捕まえるか？",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:012B",
+   "jp": "明日の朝、出直そう",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:014F",
+   "jp": "しかしですねー。誰かに{br}見つかっては困りますからねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:018E",
+   "jp": "そうなるとやっぱり早朝か…。{br}放課後だと人が{br}残ってるかもしれないしな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:01E1",
+   "jp": "よし、ここは出直すとしましょうか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:0208",
+   "jp": "そうだな。じゃあ、{br}午後の授業は間に合わないし、{br}屋上で昼寝でもするか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:0275",
+   "jp": "アクジ！　起きるですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:02BE",
+   "jp": "アクジ！！{br}さっさと起きるですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:02E9",
+   "jp": "うるせーなぁ。なんだよ…{br}って真っ暗じゃねえかよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:0320",
+   "jp": "もうすぐ朝になりますよ！{br}まったく…昼寝と言いつつ{br}一体、何時間寝てるんですか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:037B",
+   "jp": "ほれほれ、行きますよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:03B5",
+   "jp": "ふぅ…。{br}何とか間に合ったか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:03DC",
+   "jp": "さてと…どうするかな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:03F9",
+   "jp": "…朝まで待つのか？",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:040C",
+   "jp": "明日の朝、出直そう",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:0430",
+   "jp": "もちろん{br}朝まで張り込みに決まってますよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:0465",
+   "jp": "しょうがないか…{br}いつ来るかわからないしな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:04AA",
+   "jp": "　　　　　　～そして朝～",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:04D2",
+   "jp": "ふぁ～ぁあ…。{br}もうそろそろ…かな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:04FF",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:0512",
+   "jp": "…出直すとするか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:0546",
+   "jp": "（来たか…！？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:0568",
+   "jp": "予想通り、窓から体育倉庫に{br}入ってきたのは商店街で見た少女だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:05AB",
+   "jp": "少女は入ってきた窓をのぞき、{br}安全なことを確認したようだった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:07A7",
+   "jp": "やっぱり…{br}おまえが{color2}赤井まほ{color1}だったんだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:07E8",
+   "jp": "…っ！！！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:07F9",
+   "jp": "突然の呼び掛けにびくっと{br}身体を硬直させる赤井まほ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:0832",
+   "jp": "声にならない声。{br}何かを発しようとはしているけれど、{br}擦れた声は空気と同化していく。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:088B",
+   "jp": "無理もない。いつもカギが掛かっている{br}体育倉庫に自分以外の誰かがいるなんて{br}夢にも思っていなかっただろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:08FA",
+   "jp": "自分が追い詰められているということを{br}理解したのか、{br}必死に抵抗の言葉を探している。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:0959",
+   "jp": "ま、{color2}魔女{color1}ってなんのことですかっ？{br}へ、へんなこと言わないでくださいっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:09A8",
+   "jp": "オレは{color2}魔女{color1}なんて言ってないぜ？{br}{color2}赤井まほ{color1}と言ったんだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:09F5",
+   "jp": "あっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:0A19",
+   "jp": "それにさっき子供の姿から{br}今の姿に変身するところも{br}見させてもらいましたしね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:0A83",
+   "jp": "あ、あなたたちはなんなんですか…？{br}なんでまほに{br}こんなことをするんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:0AD4",
+   "jp": "悪いけど、オレも人生かかってるんだ。{br}魔女だって、認めてもらうぜ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:0B25",
+   "jp": "こ、こないでくださいっ！{br}それ以上近づいたらゆるしませんっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:0B7D",
+   "jp": "往生際の悪い娘ですねー。{br}こうなったら、抵抗できないようにして{br}じっくり調べるしかありませんねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:0BEE",
+   "jp": "ぐへへへへ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:0BFF",
+   "jp": "…おまえホントに天使なんだよな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:0C2A",
+   "jp": "コホン。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:0C41",
+   "jp": "いい機会です。シモベよ、{br}うぬにこの剣を貸しましょう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:0C7C",
+   "jp": "なんだこの趣味の悪い剣は…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:0C9D",
+   "jp": "それは対魔女用の剣{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:0CBE",
+   "jp": "その名も『{color2}天使剣{color1}』なのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:0CE7",
+   "jp": "なんとこの剣は持ち主の意思で、{br}自動的に物理剣モードと{br}魔法剣モードに切り替わるのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:0D4A",
+   "jp": "物理剣モードでは物理攻撃が可能です。{br}まあ、今回はどうでもいいです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:0D9D",
+   "jp": "注目すべきは魔法剣モードです！{br}この状態だと相手の体力を削るだけで{br}肉体を傷つけることはありません！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:0E0C",
+   "jp": "つまり、シモベアクジが{br}ケガさせたくないと思ってさえいれば{br}相手は体力を消耗するだけなのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:0E6F",
+   "jp": "間違っても物理剣モードで{br}斬りつけたりしないでくださいよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:0EB0",
+   "jp": "あ、あぁ…わかった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:0ECF",
+   "jp": "むぅー、しかし、{br}ここで戦うには狭すぎますねー。{br}二人ともついてくるがいいです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:0F2E",
+   "jp": "とうっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:0F73",
+   "jp": "さて、シモベは{br}初めての実戦なわけですが{br}戦い方を教えた方がいいですかねぇ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:0FC6",
+   "jp": "ぜひ教えてくれ！",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:0FD7",
+   "jp": "なんとかなるだろ",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:0FF2",
+   "jp": "ではシモベよ、上を見るのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:1015",
+   "jp": "ん？　上？　なにもねぇぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:103E",
+   "jp": "いいから上を見るのです。{br}説明を始めるですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:1079",
+   "jp": "　{br}　　　【{color2}ターゲットＨＰゲージ{color1}】",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:10AA",
+   "jp": "上に表示されているのは{br}ターゲットのＨＰゲージですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:10F1",
+   "jp": "これを減らしきれば{br}ルル様たちの勝ちです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:1120",
+   "jp": "　{br}　　　　【{color2}シモベＨＰゲージ{color1}】",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:114F",
+   "jp": "左下に表示されているのは{br}シモベのＨＰゲージですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:1190",
+   "jp": "これが尽きれば負けなのです！{br}さっさと善人にしてあげますので{br}覚悟しておくがいいです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:11EB",
+   "jp": "　{br}　　　　　【{color2}ＭＰゲージ{color1}】",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:1216",
+   "jp": "ルル様のＭＰゲージですよー。{br}これがなくなると{br}ルル様が突撃できなくなるのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:1271",
+   "jp": "魔女を従えたあとには{br}ルル様を休ませることもできますので、{br}そうすればＭＰが回復していくですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:12D6",
+   "jp": "　{br}　　　　【{color2}リロードゲージ{color1}】",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:1303",
+   "jp": "シモベＨＰゲージの上に表示されて{br}いるのがリロードゲージですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:1350",
+   "jp": "シモベがなにか攻撃をすると{br}バーが表示されて{br}徐々にバーは減っていきます。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:13A5",
+   "jp": "剣の上にバーが表示されていなければ{br}攻撃可能なのですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:13E4",
+   "jp": "　{br}　　【{color2}キャラクター切替ボタン{color1}】",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:1415",
+   "jp": "左上のボタンが明るくなっているときに{br}Ｌボタンを押すと{br}キャラクター切替画面になるですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:1480",
+   "jp": "ルル様のありがたいお告げも聞けるので{br}しっかりと耳を傾けるがいいです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:14CF",
+   "jp": "　{br}　　　　　　【{color2}スライド{color1}】",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:14FA",
+   "jp": "次は攻撃の方法を説明するですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:1527",
+   "jp": "今回のターゲットは{br}マジックミサイルという{br}技を放ってくるです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:1572",
+   "jp": "これは天使剣さえあれば{br}跳ね返すことができるのですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:15B5",
+   "jp": "画面をスライドして{br}マジックミサイルを直接斬ることで{br}跳ね返すことができるのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:1616",
+   "jp": "同じように２連続で撃ってきても{br}あわてずにスライドで斬り返せば{br}ルル様たち勝利は目前なのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:1681",
+   "jp": "　{br}　　　　　　【{color2}チャージ{color1}】",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:16AC",
+   "jp": "もうひとつの攻撃方法{br}チャージについてです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:16E3",
+   "jp": "画面の同じ箇所をタッチし続けると{br}光が集まっていくのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:1728",
+   "jp": "溜まりきると光が弾けるので{br}チャージ完了ですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:176D",
+   "jp": "あとは画面から離せば{br}ルル様が突撃してやるですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:17AA",
+   "jp": "他にも魔女を従えると画面を{br}押し続けることで効果を発動する技{br}なんかもあるですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:180A",
+   "jp": "以上ですよー。{br}どうですか？　戦えそうですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:183F",
+   "jp": "バッチリオーケー！",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:1852",
+   "jp": "もう一度教えてくれ",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:186F",
+   "jp": "まったくー。{br}もう一度説明してやるので{br}よく聞くがいいですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:18B6",
+   "jp": "よし、大体わかったぜ。{br}とにかく、うまいこと{br}この剣を使えばいいんだな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:1909",
+   "jp": "まぁそんなとこですかねぇ。{br}では、いきますよぉ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:1949",
+   "jp": "まっ、なんとかなるだろ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/09_3_000:196C",
+   "jp": "はいよっ！{br}では、いきますよぉ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,258 @@
+{
+ "source": "_Data/Script/Chapter08/00/00_0_009.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter08/00/00_0_009:0006",
+   "jp": "パン食い競争でも見てみるか。{br}そういえばマリアは確かこれに{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_009:0069",
+   "jp": "なによ？{br}なにか呼んだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_009:008A",
+   "jp": "うわっ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_009:00A3",
+   "jp": "なによ、幽霊でも見たような反応は？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_009:00CE",
+   "jp": "い、いや。{br}驚いただけだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_009:00F3",
+   "jp": "そう。それで私がどうかした？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_009:0118",
+   "jp": "ああ。お前これから競技に出るんだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_009:0141",
+   "jp": "そうよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_009:014E",
+   "jp": "ケガすんなよ、って{br}言いたかっただけさ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_009:0185",
+   "jp": "失礼ね！　まるで私が{br}転ぶみたいな言い方じゃない！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_009:01BE",
+   "jp": "そういうつもりで言ったんじゃ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_009:01ED",
+   "jp": "まぁいいわ。ありがと。{br}それじゃ、行ってくるわね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_009:0224",
+   "jp": "お、おお。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_009:023D",
+   "jp": "ふふっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_009:024A",
+   "jp": "変なヤツだな…。{br}ま、少しくらい見てやるか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_009:0285",
+   "jp": "はぁ…はぁ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_009:0298",
+   "jp": "へぇ、オカ研なのに意外とやるな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_009:02C7",
+   "jp": "えい！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_009:02D4",
+   "jp": "おーパンも１発で…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_009:02F7",
+   "jp": "はぁ…はぁ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_009:030A",
+   "jp": "ああ！{br}惜しい！！{br}あとちょっとだったのに！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_009:0347",
+   "jp": "アクジ！{br}どう？{br}私の勇姿は？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_009:036E",
+   "jp": "ああ。２位だったけど、よかったぜ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_009:039B",
+   "jp": "なにかトゲのある言い方ね…。{br}まぁ、いいわ。{br}そうだ、このパン、半分食べる？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_009:03EC",
+   "jp": "お、くれるのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_009:0401",
+   "jp": "うん、多分…クリームパンかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_009:0426",
+   "jp": "へぇ、オレ割と好きだぜ。{br}ありがとな、マリア。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_009:0463",
+   "jp": "ふふっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  }
+ ]
+}

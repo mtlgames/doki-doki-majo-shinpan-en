@@ -1,0 +1,213 @@
+{
+ "source": "_Data/Script/Chapter04/02/02_0_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/02/02_0_007:0034",
+   "jp": "何かが壁に垂れてきた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_007:004F",
+   "jp": "！！{br}上からさらに垂れてきている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_007:0076",
+   "jp": "な、なんだ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_007:0087",
+   "jp": "なんと！！　さらに上を見ると{br}ルルが壁に顔をつけている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_007:00C4",
+   "jp": "ルル、なにしてるんだ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_007:00EE",
+   "jp": "いばぁりぃにぇのいのおが{br}しるぁえあすおー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_007:011F",
+   "jp": "訳：イブローニュの匂いが{br}　　するのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_007:0152",
+   "jp": "ってことは、この壁に垂れてるものは…{br}ヨダレかよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_007:018B",
+   "jp": "なにやってんだ！　はやくはなれろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_007:01B2",
+   "jp": "ていっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_007:01C7",
+   "jp": "ルルの足を引っ張って{br}無理やりはがした。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_007:01FE",
+   "jp": "なにするですかー！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_007:0217",
+   "jp": "それはこっちのセリフだ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_007:0236",
+   "jp": "それに壁にこんなにヨダレ{br}たらしやがって。汚ねぇだろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_007:0277",
+   "jp": "ルル様のヨダレは、聖水よりもキレイな{br}けがれのないものなんですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_007:02C0",
+   "jp": "そんなわけねぇだろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_007:02E7",
+   "jp": "ルル、ちゃんと掃除しとけよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_007:0315",
+   "jp": "掃除などする必要はないのですよー。{br}むしろ、清められていいのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_007:036A",
+   "jp": "（掃除する気、全然ないな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_007:038F",
+   "jp": "ルルのヨダレつきの壁だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_007:03B0",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_007:03C3",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_007:03D6",
+   "jp": "何もありませんよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

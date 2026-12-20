@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter04/00/14_2_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/14_2_003:0029",
+   "jp": "人体の図が書かれたものが{br}掲示されている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_003:0058",
+   "jp": "心筋やら平骨筋やら上腕二頭筋やら{br}色々と書かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_003:0093",
+   "jp": "（筋肉の種類だけでここまで{br}　あるなんてすごいな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_003:00D4",
+   "jp": "もう一つ紙が貼ってある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_003:00F1",
+   "jp": "なになに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_003:0100",
+   "jp": "『{color2}男の子の成長！{color1}』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_003:011B",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_003:012A",
+   "jp": "（本当に大丈夫かよ、この先生…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_003:0155",
+   "jp": "他に気になる貼り紙はない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

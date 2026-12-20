@@ -1,0 +1,69 @@
+{
+ "source": "_Data/Script/Chapter03/11/01_0_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/11/01_0_002:000E",
+   "jp": "特に怪しいところはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_002:002B",
+   "jp": "（扉を調べるのもな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_002:004A",
+   "jp": "扉に変わった様子はない。{br}あるとしたら、変な封印っぽい{br}しるしが書かれているだけだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_002:00A3",
+   "jp": "（部員以外立ち入り禁止ってやつか？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_002:00D0",
+   "jp": "オカルト研究会の部室、{br}もとい理科室の扉がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_002:0105",
+   "jp": "（扉をくぐれば地獄にようこそ！）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_002:012A",
+   "jp": "（なんて歓迎されたりしてな…。{br}　いや、ありえそうで笑えねぇ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter06/05/01_1_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/05/01_1_000:0026",
+   "jp": "…ファイトです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/05/01_1_000:0052",
+   "jp": "まほちゃん？{br}元気ないわよ、大丈夫？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/05/01_1_000:0092",
+   "jp": "は…はいっ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/05/01_1_000:00A9",
+   "jp": "ふぁ…ファイトですっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/05/01_1_000:00DB",
+   "jp": "まほっ！　声だしてっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/05/01_1_000:010D",
+   "jp": "は…はいぃ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/05/01_1_000:0128",
+   "jp": "（ん？{br}　あの子まほに似ているな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/05/01_1_000:0151",
+   "jp": "（まぁ、いいか）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

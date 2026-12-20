@@ -1,0 +1,213 @@
+{
+ "source": "_Data/Script/Chapter03/00/03_1_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/03_1_000:000E",
+   "jp": "…あははっ………ぱり…{br}…かわい……まえは{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_000:0045",
+   "jp": "この声、あやめさんでしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_000:0068",
+   "jp": "…いや、あいつの声にしては{br}テンション高すぎないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_000:00A1",
+   "jp": "そんなことは{br}見て確かめればいいですよー。{br}とっとと行くです。うらっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_000:0115",
+   "jp": "扉の開く音で自分の空間への侵入者に{br}気付いた御堂あやめは{br}少し不機嫌そうにこちらに歩いてくる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_000:0190",
+   "jp": "なんだ…キミたちか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_000:01A9",
+   "jp": "よう！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_000:01B4",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_000:01C3",
+   "jp": "…………。{br}（本当よくわかんねぇヤツだな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_000:0228",
+   "jp": "あ、あの……、{br}あやめさんはこんなところで{br}なにをしていたんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_000:0288",
+   "jp": "…空を見ていた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_000:02B4",
+   "jp": "空…ですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_000:02C5",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_000:02D4",
+   "jp": "すっかりいつも通りの{br}御堂あやめだった。{br}じゃあさっきの声は誰だ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_000:0333",
+   "jp": "と、考えているうちに{br}御堂あやめは階段を下り、{br}どこかへ行ってしまった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_000:0380",
+   "jp": "行っちまったか…。{br}なぁまほ、あいつ{br}いつも怒ってないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_000:03DE",
+   "jp": "心配しないでください、アクジさん。{br}あまり話さない人みたいですけど、{br}そんなことないと思いますよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_000:0445",
+   "jp": "それなら…いいけれど。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_000:0466",
+   "jp": "あ、ルルさん。{br}そちらの様子はどうでしたか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_000:04AE",
+   "jp": "こっちにも特に怪しい人は{br}いませんでしたねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_000:04F8",
+   "jp": "それじゃ、さっきの声は{br}やっぱりあやめさん{br}だったんでしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_000:0554",
+   "jp": "あったものといえば{br}アクジの残した吸殻くらいですかねー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_000:0591",
+   "jp": "話を勝手に作るな！{br}んなもん吸ってねえんだよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

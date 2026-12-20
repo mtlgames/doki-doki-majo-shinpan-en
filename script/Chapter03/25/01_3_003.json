@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter03/25/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/25/01_3_003:000D",
+   "jp": "空はいつも晴れている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/25/01_3_003:0028",
+   "jp": "その方が清々しくていいけれどな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/25/01_3_003:0051",
+   "jp": "時計塔の向こうには{br}オフィス街のビル群が{br}建ち並んでいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

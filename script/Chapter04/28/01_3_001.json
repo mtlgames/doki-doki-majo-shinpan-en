@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter04/28/01_3_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/28/01_3_001:000E",
+   "jp": "もっと汚れていてもおかしくない。{br}そう感じさせるほど床は磨かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_001:0059",
+   "jp": "（だからよく転ぶ。{br}　って、それはワックスのせいか）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_001:0096",
+   "jp": "キュッキュッと鳴る床だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_001:00B3",
+   "jp": "（鳴っているのは床ではなく、{br}　シューズなのだけれど）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_001:00F2",
+   "jp": "バスケットシューズを、{br}軽快に弾かせる床だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/28/01_3_001:0123",
+   "jp": "（もっともそれは{br}　デキるヤツの話だけれど）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

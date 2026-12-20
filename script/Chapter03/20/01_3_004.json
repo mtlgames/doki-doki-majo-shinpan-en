@@ -1,0 +1,312 @@
+{
+ "source": "_Data/Script/Chapter03/20/01_3_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/20/01_3_004:0046",
+   "jp": "黒板には昨日の日付と{br}連絡事項が書かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_004:007F",
+   "jp": "昼休みは生徒が暇つぶし{br}代わりに黒板で遊んでいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_004:00B6",
+   "jp": "ラクガキやら○×ゲームやら{br}色々と描かれているけれど、",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_004:00F1",
+   "jp": "休み時間が終わったら{br}跡形もなく消えている。{br}さすがと言うべきなのだろうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_004:0148",
+   "jp": "黒板には何も書かれていない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_004:0169",
+   "jp": "黒板けしもチョークも定位置に{br}戻ってキレイにされている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_004:01B0",
+   "jp": "どこの教室にもある黒板。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_004:01CD",
+   "jp": "緑色をしているのは目に{br}負担をかけないからだとか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_004:0208",
+   "jp": "黒板を引っかく音はなぜあんなにも{br}人に不快感を与えるのか。{br}オレにはよく分からない…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_004:0263",
+   "jp": "ただ、その音を思い出しただけでも{br}背筋が凍りそうになるのは確かだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_004:02C1",
+   "jp": "この色は…こっちね。{br}これで大丈夫かしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_004:02F0",
+   "jp": "何やってんだマリア？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_004:030F",
+   "jp": "チョークを色で分けて{br}先生が使いやすいようにしてたのよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_004:0352",
+   "jp": "よく使う白のチョークは左の引き出し、{br}赤とかその他の色のチョークは{br}右の引き出し、って言う風にね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_004:03B9",
+   "jp": "へぇ、こまめだなマリア。{br}よくそこまでやるな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_004:03F2",
+   "jp": "私はクラスの委員長なんだから{br}これくらいは当然でしょう？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_004:0449",
+   "jp": "これをこうして、こう描いて…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_004:046C",
+   "jp": "なぁ、マリア。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_004:0485",
+   "jp": "えっ！？{br}な、なにアクジ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_004:04A4",
+   "jp": "新しく覚えた魔法陣を試したい{br}気持ちは分からなくもないけれど、{br}とりあえず黒板に描くのはやめろ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_004:050F",
+   "jp": "しょうがないわね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_004:052E",
+   "jp": "それじゃあ、{br}あんたの机に描いていい？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_004:0559",
+   "jp": "好きなだけ黒板を使っていいぞ？{br}あれは公共物だからな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_004:05AE",
+   "jp": "あしたの日直当番書き忘れてたわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_004:05D3",
+   "jp": "そんなことまでお前がやるのか？{br}思ってたより大変なんだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_004:0618",
+   "jp": "あんたがちょい悪気取っている{br}ときでも、他の人が穴埋めしてたり{br}するんだから大変なのよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_004:0675",
+   "jp": "うっ、それは悪かったな…。{br}少し考えておく…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_004:06AE",
+   "jp": "ちゃんと更正しなさいよね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_004:06D6",
+   "jp": "ん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_004:06EC",
+   "jp": "アクジ、どうしたの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_004:0705",
+   "jp": "いや、ここに猫っぽい絵が{br}描かれてるんだけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_004:0742",
+   "jp": "え？　これ猫なの？{br}私には宇宙人にしか{br}見えないんだけど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_004:0783",
+   "jp": "ってか地球上の{br}生物じゃない気がするな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_004:07B0",
+   "jp": "耳が４つあるし…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

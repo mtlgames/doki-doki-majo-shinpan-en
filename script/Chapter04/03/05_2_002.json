@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter04/03/05_2_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/03/05_2_002:0034",
+   "jp": "教室の床はタイル張りだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/05_2_002:0055",
+   "jp": "（床のタイルのめに合わせて{br}　机を並べるとキレイに{br}　並べられるんだよな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/05_2_002:00B1",
+   "jp": "おやおや、ちょい悪の{br}くせに変にマメですな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/05_2_002:00E2",
+   "jp": "な！　どうしてオレの考えていることが{br}分かるんだ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/05_2_002:0121",
+   "jp": "愚民の考えていることぐらい{br}ルル様にはお見通しですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/05_2_002:016C",
+   "jp": "ルルには意外な能力が{br}あるのかもしれない…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/05_2_002:01A1",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/05_2_002:01B4",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/05_2_002:01C7",
+   "jp": "何もありませんよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter01/23/01_2_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/23/01_2_005:000E",
+   "jp": "担任の机だ。{br}机の上に出席簿が置いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/23/01_2_005:0041",
+   "jp": "担任の机がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/23/01_2_005:0056",
+   "jp": "担任って、誰なんだろう…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/23/01_2_005:0086",
+   "jp": "あ、アクジ！！{br}机のなかにこんな大金が！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/23/01_2_005:00B3",
+   "jp": "バカッ、もとの場所に戻してこい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

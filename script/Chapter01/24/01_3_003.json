@@ -1,0 +1,222 @@
+{
+ "source": "_Data/Script/Chapter01/24/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/24/01_3_003:0045",
+   "jp": "ここのグラウンドは、{br}鉄棒などがなくシンプルだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/24/01_3_003:007E",
+   "jp": "グラウンドには{br}石などの危険物は落ちていない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/24/01_3_003:00B5",
+   "jp": "グラウンドだ。{br}辺りに見知った人物はいない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/24/01_3_003:00EA",
+   "jp": "チア部が練習をしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/24/01_3_003:0118",
+   "jp": "おお、胸が…ナマ足が……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/24/01_3_003:0137",
+   "jp": "お前、少し黙ってろ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/24/01_3_003:0171",
+   "jp": "シモベ…。{br}オナゴ達がいないのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/24/01_3_003:019A",
+   "jp": "そんなことで泣くなよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/24/01_3_003:01C7",
+   "jp": "シモベよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/24/01_3_003:01DC",
+   "jp": "ん？　どうした…って、いねぇ！！{br}どこにいるんだ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/24/01_3_003:0215",
+   "jp": "シモベよ、足元を見るのです……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/24/01_3_003:0247",
+   "jp": "足元……？　って、{br}お前なにやってんだよ!？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/24/01_3_003:027B",
+   "jp": "着地したところに落とし穴が{br}あったのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/24/01_3_003:02AC",
+   "jp": "シモベ、早くルル様を助けるのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/24/01_3_003:02D7",
+   "jp": "ったく、しょうがねぇな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/24/01_3_003:030E",
+   "jp": "ふぅ、助かったのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/24/01_3_003:0329",
+   "jp": "（それにしても、なんで{br}　落とし穴なんかあったんだ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/24/01_3_003:0375",
+   "jp": "グラウンドでは{br}チア部が練習をしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/24/01_3_003:03A6",
+   "jp": "お？　ちよちゃんと紫仔がいるな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/24/01_3_003:03ED",
+   "jp": "あの二人…対照的な{br}ボディをしてますねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/24/01_3_003:041C",
+   "jp": "お前は体しか見てないのかよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/24/01_3_003:0441",
+   "jp": "失礼な！{br}ルル様はちゃんと{br}全体を見ているのです！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/24/01_3_003:047E",
+   "jp": "できれば隅々まで{br}見たいところですよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/24/01_3_003:04AB",
+   "jp": "（結局それかよ、{br}　この駄天使は……）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

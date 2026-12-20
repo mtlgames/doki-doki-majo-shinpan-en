@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter07/20/01_3_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/20/01_3_005:0039",
+   "jp": "壁ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/20/01_3_005:004E",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/20/01_3_005:0062",
+   "jp": "壁に変わった点は見られない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/20/01_3_005:0083",
+   "jp": "むしろ変わったのはオレのほうだ。{br}ちょい悪だったオレは{br}今や更生して善人に{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/20/01_3_005:00D7",
+   "jp": "な、なってないよな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/20/01_3_005:00F4",
+   "jp": "いつもの壁と同じみたいだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/20/01_3_005:0115",
+   "jp": "…いつもの壁ってどんなのだったっけ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/20/01_3_005:0142",
+   "jp": "さわり心地も同じだし、{br}いつも通りのただの壁らしい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/20/01_3_005:017B",
+   "jp": "このヒヤッとした感じが{br}たまらないぜぇ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/20/01_3_005:01AE",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

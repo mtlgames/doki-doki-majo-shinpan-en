@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter01/01/03_1_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/01/03_1_000:002B",
+   "jp": "（ん？　あれはマリアか…？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/03_1_000:004C",
+   "jp": "な…い…まだ…し…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/03_1_000:0065",
+   "jp": "何してんだ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/03_1_000:008F",
+   "jp": "怪しいですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/03_1_000:00A4",
+   "jp": "いつものことだろ？{br}また何かつまらないもんでも{br}買ってるんだって。ほら、行くぞ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/03_1_000:00FF",
+   "jp": "シモベよ、待つのですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

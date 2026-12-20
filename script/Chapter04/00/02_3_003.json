@@ -1,0 +1,114 @@
+{
+ "source": "_Data/Script/Chapter04/00/02_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/02_3_003:0018",
+   "jp": "本棚にＵＭＡの情報が{br}あるかもしれない。{br}調べてみよう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_003:0090",
+   "jp": "本を読むために用意されている{br}椅子と机だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_003:00C7",
+   "jp": "教室にある椅子よりも{br}座り心地がよさそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_003:0100",
+   "jp": "本を読む以外では{br}使わないほうがいいな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_003:013C",
+   "jp": "ちょい悪なのにですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_003:0157",
+   "jp": "うるせぇ、ほっとけ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_003:01C9",
+   "jp": "シモベは、ここで本を読んだことは{br}あるのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_003:01FE",
+   "jp": "オレが本を読むわけないだろ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_003:0236",
+   "jp": "やはりシモベとは無縁の場所ですね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_003:025D",
+   "jp": "うるせぇよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_003:028D",
+   "jp": "ＵＭＡの情報も手に入れたし{br}ここにはもう用がないのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_003:02F1",
+   "jp": "シモベよ。{br}帰るのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

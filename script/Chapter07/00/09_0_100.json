@@ -1,0 +1,150 @@
+{
+ "source": "_Data/Script/Chapter07/00/09_0_100.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/00/09_0_100:0052",
+   "jp": "これは…？　ボクたちがくぐったのは{br}屋上の扉のハズなのに{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_100:00AA",
+   "jp": "でも、キレイ…{br}まるで別の世界みたいです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_100:00F0",
+   "jp": "ふぇぇ…見てくださぁい！{br}キレイな階段が空に続いてるですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_100:014C",
+   "jp": "くんかくんか。{br}ふむ？　…こ、この匂い！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_100:0181",
+   "jp": "間違いありません。{br}ここは天使界ですよー！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_100:01B2",
+   "jp": "確かに…{br}普通の屋上じゃなくなってるな…でも、{br}どうして匂いで判断するんだよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_100:0222",
+   "jp": "へぇ…ってことはもしかしてここが{br}天使界に繋がってるってこと？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_100:027C",
+   "jp": "…場所はわかった。しかし、それがなぜ{br}学園の屋上とつながっているのだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_100:02DE",
+   "jp": "それは当然、２つをつなげようとする{br}力が働いているからよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_100:0323",
+   "jp": "困ったわね…本気で天使界に{br}攻め込むつもりなのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_100:035E",
+   "jp": "心配するなって。こういうのは{br}黒幕を倒せば、全部丸く収まるってのが{br}昔からのお約束だろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_100:03D6",
+   "jp": "みゅ？{br}他にも自爆のカウントダウンが{br}始まるパターンもあるのですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_100:0425",
+   "jp": "どちらにしても、ゲームならこの辺りが{br}{color2}最終セーブポイント{color1}になるのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_100:0478",
+   "jp": "縁起でもない話だな…。まぁ、{br}なるようになれだ！　それよりまずは、{br}例の大天使を探さないとな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_100:04F2",
+   "jp": "そうね。これがあの子の仕業なら、{br}この先…天使界との接点にいるはずよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_100:053D",
+   "jp": "よし、先に進むぞ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

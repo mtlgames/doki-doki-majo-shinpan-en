@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter04/00/10_0_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/10_0_002:0025",
+   "jp": "正門をくぐると、時計塔と{br}購買部と食堂があって、{br}その先に校舎がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_002:0070",
+   "jp": "時間がない時には{br}この道のりが少し辛い。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_002:00A4",
+   "jp": "走って登校する生徒を{br}ちらほら見かける。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_002:00D1",
+   "jp": "結構時間がおしてるのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/10_0_002:00F5",
+   "jp": "一日の始まりと終わりは{br}必ずこの門を通っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

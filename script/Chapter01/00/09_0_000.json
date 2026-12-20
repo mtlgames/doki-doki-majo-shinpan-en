@@ -1,0 +1,294 @@
+{
+ "source": "_Data/Script/Chapter01/00/09_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/09_0_000:001D",
+   "jp": "見たかよ、ルル？{br}廊下にまで魔法陣があったぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_000:005D",
+   "jp": "そんなことを気にしてる場合では{br}ありません！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_000:008E",
+   "jp": "偉大なルル様が、{br}それっぽく怪しい人間を{br}探し当てたですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_000:00EA",
+   "jp": "ええ！？{br}それで、その怪しい人というのは{br}誰なんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_000:013E",
+   "jp": "ええと、あの人ですねー。{br}あのメガネを掛けた{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_000:018A",
+   "jp": "確か…安倍マリアさん。{br}アクジさんのクラスの{br}委員長さんですよね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_000:01E8",
+   "jp": "そう！　奴の名はマリア！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_000:020B",
+   "jp": "その言い方、どうかと思うけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_000:0238",
+   "jp": "思えばあのメガネっ娘は、{br}お札を買った容疑者ですし、{br}集めた証拠品を奪われてるです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_000:0291",
+   "jp": "それに、こちらを観察しているような{br}ところもありますからねー。{br}充分に魔女の素質ありありですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_000:02FA",
+   "jp": "おいおい、あいつは魔女じゃなくて{br}ただのオカルトマニアだっての！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_000:033F",
+   "jp": "お札を買ったのも、{br}まほやこっちを気にしてるのも{br}それで全部、説明付くだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_000:0396",
+   "jp": "ならば、お札によって{br}まほさんが倒れたことは、{br}どう説明するですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_000:03FA",
+   "jp": "イブ先生は{br}まほに疲れが溜まったからと{br}言ってましたけど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_000:0456",
+   "jp": "まーったく、{br}聞き分けの悪い人たちですねー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_000:048D",
+   "jp": "では、どうしてシモベが{br}狙われたのですかねー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_000:04C0",
+   "jp": "相手が一般人なら、{br}魔女であるまほさんはともかく、{br}シモベの正体が知れる筈がないですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_000:051D",
+   "jp": "う…すぐには答えられないけど、{br}なにか機会があったはずだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_000:0562",
+   "jp": "お話になりませんねー。{br}この勝負、ルル様の勝ちなのです。{br}それでは大人しく従ってもらうですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_000:05E0",
+   "jp": "それで、まほたちは{br}一体なにをすればいいのでしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_000:0632",
+   "jp": "小さいことからコツコツと！{br}とりあえず、あの魔女容疑者の{br}情報を集めるべきですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_000:068B",
+   "jp": "仕方ねーか。{br}まぁ、マリアのヤツも{br}元から変だけれど最近変だしな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_000:06ED",
+   "jp": "アクジさん。{br}言ってることがよく分からないです…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_000:073F",
+   "jp": "ではシモベよ。{br}さっそく、あのマリアさんの{br}周りをコソコソと嗅ぎ回るですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_000:0794",
+   "jp": "どうしていつも{br}そんなに変態っぽい言い方するんだよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_000:07D3",
+   "jp": "気にする必要はありませんですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_000:07FC",
+   "jp": "善人になってしまえば、{br}とても変態というレベルでは{br}済まないですからねぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_000:084B",
+   "jp": "げっ。やるよ、やればいいんだろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_000:088B",
+   "jp": "マリアさんの情報…やっぱり、{br}マリアさんのお友達に聞いちゃ{br}いけませんよね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_000:08DC",
+   "jp": "どうしましょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_000:08F3",
+   "jp": "まず職員室だな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_000:0908",
+   "jp": "さすがに生徒の名簿くらいあるだろ？{br}ただ、先生と顔は合わせたくないし、{br}時間を見て行くべきだろうな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

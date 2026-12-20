@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/Chapter07/31/01_3_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/31/01_3_007:0045",
+   "jp": "窓ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/31/01_3_007:005A",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/31/01_3_007:006E",
+   "jp": "窓の外は明るい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/31/01_3_007:0087",
+   "jp": "窓におかしなところはなさそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/31/01_3_007:00B0",
+   "jp": "夜なのに明るいって{br}一体どんな天気だよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/31/01_3_007:00E1",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/31/01_3_007:00F4",
+   "jp": "これは非常口、{br}いざという時の脱出口。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/31/01_3_007:011F",
+   "jp": "オレは絶対、飛び降りないけれどな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/31/01_3_007:014A",
+   "jp": "窓の外にはグラウンドが見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/31/01_3_007:0173",
+   "jp": "そこでは逆パンダが踊り狂っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/31/01_3_007:019A",
+   "jp": "…なんか楽しそうだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/31/01_3_007:01B9",
+   "jp": "そこには普通のパンダがいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/31/01_3_007:01DA",
+   "jp": "逆パンダじゃなくて本物のパンダ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "source": "_Data/Script/Chapter08/00/00_0_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter08/00/00_0_003:0023",
+   "jp": "あ、アクジさまぁ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_003:0040",
+   "jp": "お、おう、メリー。{br}どうした？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_003:0069",
+   "jp": "メリィ、アクジさまと{br}二人三脚に出たいんですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_003:009E",
+   "jp": "そ、そうか。{br}オレも出ようと思ってたんだ。{br}一緒にやるか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_003:00E3",
+   "jp": "ほ、ホントですかぁ！？{br}メリィ、すっごくうれしいですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_003:0120",
+   "jp": "アクジさまとぉ、{br}こんなに近くにいられるなんてぇ、{br}メリィ、幸せですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_003:016D",
+   "jp": "大げさだな。{br}ほら、行くぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_003:0194",
+   "jp": "はぁい！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_003:01B3",
+   "jp": "メリー、手は相手の肩に置くんだぜ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_003:01E7",
+   "jp": "は、はいぃ～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_003:01FA",
+   "jp": "オレに抱きつくんじゃなくて…。{br}肩を…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_003:022D",
+   "jp": "はい～～～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_003:023E",
+   "jp": "メリー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_003:024B",
+   "jp": "はい～～。{br}メリィたん幸せですぅ！！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_003:0276",
+   "jp": "おい…。{br}どんどん抜かされてるぞ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_003:02B6",
+   "jp": "イチ、ニ、イチ、ニ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "狩枝えりか",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_003:02EC",
+   "jp": "ああ！？　てめーら{icon1}{icon0}{br}前にでしゃばってんじゃねぇよ…？{br}消すぞ？　カスがッ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_003:0358",
+   "jp": "ひ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "狩枝えりか",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_003:036D",
+   "jp": "おいおい…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_003:038B",
+   "jp": "おら、どけよクズどもがッ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_003:03C3",
+   "jp": "ひぃ！！{br}ど…どうぞ、お通りください…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "浪丘オミナ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_003:040B",
+   "jp": "きゃは！　アクジさまぁ！{br}メリィたちぃ、１位ですぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_003:044A",
+   "jp": "あ、ああ、そうだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_003:0469",
+   "jp": "メリィ、アクジさまとぉ、{br}一緒にゴールできてうれしいですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_003:04AA",
+   "jp": "そ、そうか。よかったな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_003:04CF",
+   "jp": "このままぁ、{br}一緒にゴールインなんてぇ～{br}しませんかぁ～～～？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_003:0516",
+   "jp": "あ、ああ。{br}考えておくよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_003:053B",
+   "jp": "考えておく、じゃなくてぇ～～{br}今からすぐに役所に{br}行くですぅ～～～！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/00/00_0_003:0586",
+   "jp": "め、メリー～～～！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter04/25/01_3_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/25/01_3_001:000E",
+   "jp": "長机だ。{br}汚れているのもあいまって、{br}ボロい感じがする。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/25/01_3_001:004F",
+   "jp": "長机だ。{br}脚の柱にラクガキがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/25/01_3_001:0076",
+   "jp": "（…へのへのもへじとか、{br}　久しぶりにみたな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/25/01_3_001:00AD",
+   "jp": "時代の流れを感じさせる、{br}古ぼけた長机がある。{br}１００人は乗れないだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/25/01_3_001:00FC",
+   "jp": "（……乗る必要は、{br}　まったくないんだけれどな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

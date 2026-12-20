@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter03/32/01_3_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/32/01_3_004:000E",
+   "jp": "黒板の見た目はどこのクラスに{br}行っても変わらない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_004:0049",
+   "jp": "隅に今日の日直の生徒の{br}名前が書かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_004:007A",
+   "jp": "日直…、最後にやったのは{br}何年前になるだろう…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_004:00B3",
+   "jp": "まほってさ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_004:00D3",
+   "jp": "はい、なんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_004:00EA",
+   "jp": "黒板を爪で引っかく音は{br}平気な方か？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_004:0119",
+   "jp": "いえ…、あの音は{br}何回聞いても慣れません…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_004:014A",
+   "jp": "ならルルには気をつけた方がいい。{br}あいつそういうやつ見ると{br}面白がってあの怪音波を出すからな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/32/01_3_004:01B3",
+   "jp": "そ、そうなんですか？{br}き、気をつけます…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  }
+ ]
+}

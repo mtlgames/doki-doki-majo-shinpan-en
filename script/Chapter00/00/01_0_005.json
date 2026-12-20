@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter00/00/01_0_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/00/01_0_005:0034",
+   "jp": "ただの壁だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_005:0056",
+   "jp": "ただの壁だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_005:0067",
+   "jp": "なぜか足跡がついてるけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_005:008E",
+   "jp": "ただの壁だ。{br}これといって変わったところもない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_005:00C7",
+   "jp": "カベ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/01_0_005:00D4",
+   "jp": "こっちを見なさいよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  }
+ ]
+}

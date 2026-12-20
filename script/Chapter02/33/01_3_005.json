@@ -1,0 +1,69 @@
+{
+ "source": "_Data/Script/Chapter02/33/01_3_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/33/01_3_005:000F",
+   "jp": "ここからでも{br}２階の廊下が見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/33/01_3_005:003A",
+   "jp": "さすがにスカートの中は見えない…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/33/01_3_005:0061",
+   "jp": "はっ！{br}オレはなにを考えてるんだ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/33/01_3_005:008A",
+   "jp": "どうやら頭が{color2}ルル思考{color1}に{br}なってたようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/33/01_3_005:00BF",
+   "jp": "ときどき、手すりに座って{br}話をしているヤツがいるけれど、{br}正直見てるこっちが恐いんだよな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/33/01_3_005:0122",
+   "jp": "ジャンプで２階の廊下に…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/33/01_3_005:0141",
+   "jp": "行けるわけないな……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

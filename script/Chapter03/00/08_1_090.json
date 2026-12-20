@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter03/00/08_1_090.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/08_1_090:0043",
+   "jp": "遠くで見たときはそんなに{br}高いって感じなかったけれど、{br}近くで見ると結構高いんだなぁ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_090:00A5",
+   "jp": "周りにある花壇も結構広い…。{br}ん？　なんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_090:00D6",
+   "jp": "向こうから小さな物影が{br}動いたように見えたけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_090:010F",
+   "jp": "気のせいだったのだろうか…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_090:013F",
+   "jp": "やっぱりこの辺から{br}小さな気配を感じる…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_090:016E",
+   "jp": "けれど、何もないよな…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_090:01A4",
+   "jp": "そ、そんなとこに隠れてたのかよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_090:0235",
+   "jp": "　{br}　　　逆パンダをつかまえた！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "source": "_Data/Script/Chapter00/11/05_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/11/05_2_000:0026",
+   "jp": "あ、お兄さんっ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "少女",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/05_2_000:003B",
+   "jp": "お、今日はなにを見てるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/05_2_000:0066",
+   "jp": "お…お料理番組！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "少女",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/05_2_000:007B",
+   "jp": "へぇ、料理作るのが好きなのか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/05_2_000:00A4",
+   "jp": "う、うん…作るのも好きだけど…{br}あの、その…あれ…{br}おいしそうだなって……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "少女",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/05_2_000:00F5",
+   "jp": "…お子様ランチ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/05_2_000:010A",
+   "jp": "へー可愛いなぁ。{br}オレも昔そんなの食べた記憶が{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/05_2_000:014B",
+   "jp": "えっ！　お兄さん、{br}食べたことあるんですか！？{br}ど、どんな味なんでしょうか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "少女",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/05_2_000:019E",
+   "jp": "君もお母さんに頼んで食べに{br}連れてってもらえばどうだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/05_2_000:01DF",
+   "jp": "えと…あの……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "少女",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/05_2_000:01FA",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "少女",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/05_2_000:020F",
+   "jp": "ううん、な、なんでもないです！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "少女",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/05_2_000:0234",
+   "jp": "（やべ…まずいこと{br}　聞いちゃったかな？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/05_2_000:027A",
+   "jp": "アクジは最悪なのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/05_2_000:0297",
+   "jp": "おっ！{br}このバナナパフェうまそうだなぁ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/05_2_000:02DB",
+   "jp": "ホントですね！{br}いつか食べてみたいです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "少女",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/05_2_000:0321",
+   "jp": "あの子も複雑な家庭なんだろうな…。{br}せめてテレビでも{br}与えられるといいのにな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/05_2_000:0385",
+   "jp": "神様に祈ってもそんな高価なもんは{br}空から降ってはきませんよ～？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/05_2_000:03CE",
+   "jp": "降ってきたらそれこそ一大事！{br}地上はまさに地獄絵図！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/05_2_000:0407",
+   "jp": "ったく。…お前は夢も希望もないな。{br}本当に天使なのかよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/05_2_000:044A",
+   "jp": "ルル様はいたいけな天使ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/11/05_2_000:046F",
+   "jp": "はぁ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

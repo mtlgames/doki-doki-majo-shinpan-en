@@ -1,0 +1,231 @@
+{
+ "source": "_Data/Script/Chapter07/99/00_0_016.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/99/00_0_016:0016",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_016:0025",
+   "jp": "…ふぅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_016:0052",
+   "jp": "うふふふ。だ～れだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_016:006F",
+   "jp": "イブ先生！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_016:00AD",
+   "jp": "どうしてわかっちゃったのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_016:00D2",
+   "jp": "いや、胸が…な。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_016:00E7",
+   "jp": "それより、いつ帰って来たんだよ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_016:0125",
+   "jp": "当然、今ですよー。{br}やさぐれ、たそがれたシモベのところに{br}そのまま降りたわけですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_016:0180",
+   "jp": "げ…アホ天使。{br}お前まで戻って来たのかよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_016:01BB",
+   "jp": "まったくヒネくれた{br}反応をする男ですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_016:01EA",
+   "jp": "素直に、ルル様に{br}会いたかったと言えばいいものを！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_016:0238",
+   "jp": "そうね。先生も会いたかったわ。{br}西村クンのこと考えるだけで{br}毎晩濡れちゃってたのよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_016:0295",
+   "jp": "枕が…だろ？{br}ったく、相変わらずだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_016:02DB",
+   "jp": "時にアクジよ。{br}こんなところで何をしているのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_016:0314",
+   "jp": "毎日、屋上で{br}ルル様たちの帰りを待っていたとか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_016:0349",
+   "jp": "なっ！？　このバカ天使！{br}ちょい悪のオレに限って{br}そんなことあるわけねえだろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_016:03B7",
+   "jp": "あら？　それじゃ先生たち、{br}帰って来なかったほうが{br}よかったのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_016:0402",
+   "jp": "い、いや、それは…。{br}あー！！　もう面倒くせぇな！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_016:0439",
+   "jp": "みんなも待ってるんだ。{br}ほら！　早く会いに行ってやろうぜ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_016:0498",
+   "jp": "こうして、オレの{br}魔女探しは終わりを迎えた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_016:04C9",
+   "jp": "魔女たちとの関係は{br}事件があったからこそ{br}作りあげられたものだと思う。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_016:0514",
+   "jp": "それは、今という時間全てを{br}愛おしく感じさせてくれる、{br}かけがえのないものだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_016:0567",
+   "jp": "過去のオレからは今を{br}想像することができなかったように、",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_016:05A4",
+   "jp": "オレたちが{br}どんな未来を築いていくのか、{br}それは神にすらわからない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_016:05ED",
+   "jp": "ただ、この幸せな瞬間を{br}オレは一生忘れない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

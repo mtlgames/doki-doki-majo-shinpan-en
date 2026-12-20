@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter02/32/01_3_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/32/01_3_006:000E",
+   "jp": "音楽の授業をしやすいように{br}改善された黒板だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/32/01_3_006:0045",
+   "jp": "ト音記号が書いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/32/01_3_006:0060",
+   "jp": "ト音記号…だったよな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/32/01_3_006:007F",
+   "jp": "見覚えのない記号が書いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/32/01_3_006:00A2",
+   "jp": "なんだこれ…。{br}まさかテストに出たりしないよな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

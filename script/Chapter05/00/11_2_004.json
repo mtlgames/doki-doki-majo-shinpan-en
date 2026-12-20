@@ -1,0 +1,366 @@
+{
+ "source": "_Data/Script/Chapter05/00/11_2_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/11_2_004:0052",
+   "jp": "見事にメリーを{br}見失っちまったな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:0086",
+   "jp": "仕方ありませんよ。{br}また明日頑張りましょう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:00B7",
+   "jp": "れんげちゃん、困るよぉ～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:00DC",
+   "jp": "？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "ｱｸｼﾞ&まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:010B",
+   "jp": "いいだぁ…、こで、ブデミアづいで{br}だがいでぶよ…いっがいでいいだら{br}れんげどんあどんでみだいでずぅ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:0176",
+   "jp": "れんげちゃん、そんなに{br}へばりついてたってあげないよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "おっちゃん",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:01DC",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "ｱｸｼﾞ&まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:01EB",
+   "jp": "なぁ、まほ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:0202",
+   "jp": "はい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:020D",
+   "jp": "オレは前にもこんな光景を{br}見た気がするんだけれど、{br}あれは何年前だったかな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:0268",
+   "jp": "あの…、{br}ほんの数日前のことですけど。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:0293",
+   "jp": "そっか、つい最近か。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:02AC",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:02BB",
+   "jp": "ところで、まほ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:02D6",
+   "jp": "はい？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:02E1",
+   "jp": "あのいじきたないゲーオタは誰だ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:030C",
+   "jp": "れんげさんですよ！{br}忘れちゃだめですアクジさん！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:0341",
+   "jp": "そっか、何か遠い思い出の{br}ような感じがしちまって…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:037A",
+   "jp": "てか、あの姿を見ていると、{br}遠い思い出にしたくなるな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:03C3",
+   "jp": "展示ケースの中には{br}様々な種類のゲーム機が{br}並べられている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:0404",
+   "jp": "しっかし、ゲーム機だけでも{br}色んなものがあるんだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:043D",
+   "jp": "携帯ゲーム機だけで５種類{br}以上あるってすげぇな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:0472",
+   "jp": "こっちは最近出たばかりの{br}体感型のゲーム機か？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:04A5",
+   "jp": "何だか時代の流れが{br}早く感じるな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:04CC",
+   "jp": "（しかし、そういう最新型をはしに{br}　置いて、レトロな時代のゲームを{br}　正面に並べているこの店は一体…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:054C",
+   "jp": "いっがいでいいだら{br}あどんでみだいでずぅ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:057D",
+   "jp": "まだはり付いてる…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:05A4",
+   "jp": "謎の未確認生物がゲーム屋の{br}展示ケースにへばりついている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:05E3",
+   "jp": "視野に入れないのが賢明だろう…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:061C",
+   "jp": "わぁ…。{br}ゲーム機って思っていた以上に{br}たくさんあるんですね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:065F",
+   "jp": "携帯ゲーム機とか色々あるからな。{br}まほはどういうのが好きなんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:06AA",
+   "jp": "そうですね…。まほ、{br}あんまりゲームをしたことがないので{br}どれが一番好きとはいえませんが…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:070B",
+   "jp": "まぁ家にあるのは１台だけだからな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:0738",
+   "jp": "あっ、でもこの前マリアさんと{br}一緒にやりました音楽に合わせて{br}体を動かすゲームは好きです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:0797",
+   "jp": "へぇ、あの音楽に乗りながら{br}手とか足とか動かすやつか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:07DA",
+   "jp": "はい、まほはやっぱり体を{br}動かしている方が楽しいです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:0815",
+   "jp": "なるほど、さすがチア部員か。{br}なら今度オレとやってみないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:0856",
+   "jp": "こう見えてオレは{br}ああいうゲーム結構できるんだぜ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:0897",
+   "jp": "はい！　楽しみにしています！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_004:08D3",
+   "jp": "（アクジさんと一緒にゲーム…。{br}　すごく楽しみです！）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  }
+ ]
+}

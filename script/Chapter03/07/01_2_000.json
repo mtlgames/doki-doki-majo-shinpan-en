@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter03/07/01_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/07/01_2_000:0019",
+   "jp": "（…………）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "ｱｸｼﾞ&ﾏﾘｱ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/07/01_2_000:002A",
+   "jp": "（どう？　なにか聞こえる？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/07/01_2_000:004B",
+   "jp": "（いや、なにも聞こえねぇぜ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/07/01_2_000:006E",
+   "jp": "（仕方ないわね…じゃあ入るわよ！）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/07/01_2_000:00B1",
+   "jp": "誰もいねぇな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/07/01_2_000:00D1",
+   "jp": "…そうね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/07/01_2_000:00E0",
+   "jp": "それにしても、屋上から笑い声か…。{br}誰もいないんだろ？{br}何なんだろうな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/07/01_2_000:0133",
+   "jp": "とにかく、調べるわよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  }
+ ]
+}

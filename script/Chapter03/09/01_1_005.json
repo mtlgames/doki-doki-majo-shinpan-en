@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter03/09/01_1_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/09/01_1_005:0014",
+   "jp": "非常ベルがある。{br}使う機会はめったにない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_005:0067",
+   "jp": "いひひひひ。{br}このボタンを押せば{br}慌てふためく愚民どもの姿が{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_005:00AC",
+   "jp": "絶対に押すなよ？{br}はた迷惑この上ないからな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_005:00FB",
+   "jp": "う～ん、一度でいいから{br}押してみたいものですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/01_1_005:0132",
+   "jp": "頼むから止めてくれ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

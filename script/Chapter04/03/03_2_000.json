@@ -1,0 +1,150 @@
+{
+ "source": "_Data/Script/Chapter04/03/03_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/03/03_2_000:0026",
+   "jp": "あやめ、これあげるわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_000:0058",
+   "jp": "良いのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_000:007E",
+   "jp": "ふふふっ。{br}私とあやめの仲じゃない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_000:00BE",
+   "jp": "そうか。{br}…ありがとう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_000:00DF",
+   "jp": "おい、あやめ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_000:00F8",
+   "jp": "な、なんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_000:0109",
+   "jp": "お前、なに集めてるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_000:012C",
+   "jp": "そ…それは…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_000:015A",
+   "jp": "さぁ、ゲロった方が楽ですよー{br}いひひひひ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_000:01A6",
+   "jp": "う…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_000:01B1",
+   "jp": "！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_000:01BA",
+   "jp": "しまった！　バイトに遅れる！！{br}じ、じゃあまた！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_000:01F9",
+   "jp": "ち…逃がしたか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_000:0221",
+   "jp": "何してるんですか！　追うのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_000:0246",
+   "jp": "やめておこうぜ。{br}バイトだし、迷惑かけちまう。{br}お前も殴られたくないだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/03_2_000:02B0",
+   "jp": "ふん、仕方ないですねー。{br}またの機会に問い詰めるですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

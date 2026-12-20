@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/Chapter07/25/01_3_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/25/01_3_004:0045",
+   "jp": "天井ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/25/01_3_004:005C",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/25/01_3_004:0070",
+   "jp": "天井におかしな点はないようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/25/01_3_004:0097",
+   "jp": "天井におかしな点はないようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/25/01_3_004:00BA",
+   "jp": "さっきはマユがあったけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/25/01_3_004:00E1",
+   "jp": "廊下にもずっと続いている天井に{br}異常は見られない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/25/01_3_004:011C",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/25/01_3_004:012F",
+   "jp": "オカ研の『学園の怪談報告書』。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/25/01_3_004:0152",
+   "jp": "その中に天井を歩く人々がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/25/01_3_004:0175",
+   "jp": "これは１階なら天井だけれど{br}２階では床になっているという、{br}建物の構造を逆手にとった怪談だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/25/01_3_004:01D6",
+   "jp": "その証拠に天井を{color2}逆さま{color1}で歩いている。{br}とは一つも書かれてはいない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/25/01_3_004:0225",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/25/01_3_004:0234",
+   "jp": "…天井を走り去る男なんて{br}オレは見てない見てない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

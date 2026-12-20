@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter03/03/01_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/03/01_2_000:0026",
+   "jp": "あそこのスペースね？{br}確かに不自然だわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/03/01_2_000:0053",
+   "jp": "ん？　どこだよ？{br}特に気になるところはないけれど。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/03/01_2_000:0090",
+   "jp": "あんたの目は節穴かしら？{br}あそこよ！{br}さっ、調べるわよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  }
+ ]
+}

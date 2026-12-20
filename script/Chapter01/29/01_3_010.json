@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter01/29/01_3_010.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/29/01_3_010:000B",
+   "jp": "言いようのない仮面が飾られている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/29/01_3_010:0032",
+   "jp": "あの仮面はいったい{br}何をかたどったものなんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/29/01_3_010:0069",
+   "jp": "こんな仮面を{br}かぶってるヤツがいるのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

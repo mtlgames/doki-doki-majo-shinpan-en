@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter07/37/01_3_008.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/37/01_3_008:003D",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/37/01_3_008:0051",
+   "jp": "これは無反動バズーカアルよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/37/01_3_008:0076",
+   "jp": "この羽がお洒落ポイントネ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/37/01_3_008:0099",
+   "jp": "これは無反動バズーカだから{br}一発しか撃てないけど{br}威力は保証するネ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/37/01_3_008:00E6",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter01/29/01_3_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/29/01_3_007:000B",
+   "jp": "どこかの部族で{br}使われていそうな太鼓がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/29/01_3_007:0040",
+   "jp": "いつ見ても思うけれど、{br}変わった太鼓だよな…これ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

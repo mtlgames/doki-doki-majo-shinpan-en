@@ -1,0 +1,141 @@
+{
+ "source": "_Data/Script/Chapter01/00/02_1_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/02_1_000:0026",
+   "jp": "ここがまほさんの教室ですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_000:0053",
+   "jp": "ふふふ、シモベよ。{br}分からないことなら{br}なんでもルル様に聞くがいいです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_000:00A0",
+   "jp": "それじゃ期待しないで聞くが、{br}クラス委員はどこにいるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_000:00DF",
+   "jp": "まほの欠席はどいつに話せばいい？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_000:010E",
+   "jp": "ときにアクジよ。{br}クラスとは一体なんなのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_000:0147",
+   "jp": "知らねーのかよ！　もういい…{br}誰かその辺のやつにでも聞くよ。{br}ええっと{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_000:01AD",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "？？？",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_000:01C0",
+   "jp": "うわっ！？　人がいたのか！？{br}影が薄すぎて気付かなかったぞ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_000:0207",
+   "jp": "…赤井たんの机なら…あそこです……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "？？？",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_000:0234",
+   "jp": "いや、聞きたいのは席じゃなくて、{br}クラス委員なんだけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_000:027F",
+   "jp": "行っちまった…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_000:02A5",
+   "jp": "まったく…{br}アクジは使えませんねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_000:02CE",
+   "jp": "使えないも何も{br}会話さえ成立してなかったんだぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_000:0309",
+   "jp": "まぁ使えないシモベは置いといて…{br}しかたないですから{br}黒板にでも書いておけばいいですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_000:0366",
+   "jp": "……最初から{br}そうすればよかったな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

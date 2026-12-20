@@ -1,0 +1,114 @@
+{
+ "source": "_Data/Script/Chapter04/06/01_1_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/06/01_1_000:0021",
+   "jp": "アクジ君っ…！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "柾楽マサル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/06/01_1_000:0036",
+   "jp": "またお前か…。あのな、オレは{br}お前にかまってるヒマは{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/06/01_1_000:0076",
+   "jp": "あふ…あふっ……、{br}今日こそ白状してもらうよ。{br}ルルちゃんはどこにいるんだい？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "柾楽マサル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/06/01_1_000:00C9",
+   "jp": "は！？{br}（こ、こいつどうして名前を！？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/06/01_1_000:00FC",
+   "jp": "…し、知らねえよそんなの！{br}{color2}ルル{color1}ってどこの風邪薬だよ！？{br}ほ、ほらどこにもいねぇだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/06/01_1_000:015B",
+   "jp": "あふ、調べさせてもらうよぉ。{br}………………………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "柾楽マサル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/06/01_1_000:0192",
+   "jp": "本当だ…ルルちゃんはどこにもいない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "柾楽マサル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/06/01_1_000:01BB",
+   "jp": "いや、さっきもアクジ君は{br}独り言をいっていた！{br}必ず天使ちゃんはいるんだ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "柾楽マサル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/06/01_1_000:020E",
+   "jp": "だからいねえって言ってるだろ！{br}じゃあな！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/06/01_1_000:023D",
+   "jp": "…ひょっとして、見えるときと{br}見えないときがあるのかな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "柾楽マサル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/06/01_1_000:027A",
+   "jp": "あふ、よく思い出してみよう…{br}そういえば見えたときは{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "柾楽マサル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/06/01_1_000:02C0",
+   "jp": "あふ、そうかわかったぞ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "柾楽マサル",
+   "status": "untranslated"
+  }
+ ]
+}

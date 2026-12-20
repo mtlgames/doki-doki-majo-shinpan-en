@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter06/19/01_3_017.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/19/01_3_017:0014",
+   "jp": "ったくれんげのヤツ…、{br}やるならちゃんと片付けておけよな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_017:005A",
+   "jp": "散らかしっぱなしってのも{br}気になるな…。{br}しょうがねぇな、片付けるか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

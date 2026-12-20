@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter04/00/02_3_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/02_3_000:002A",
+   "jp": "ここは図書室。頭の悪いオレ様には{br}まったく縁のない場所だ。{br}どこか別のところに行こう！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_000:0089",
+   "jp": "ちょっと待て！{br}人のマネして仕切るな駄天使！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_000:00BA",
+   "jp": "あやうく{br}立ち去るところだったじゃねーか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_000:00F3",
+   "jp": "それにしても小難しそうな{br}本ばかり並べて、何を考えて{br}こんな場所作っているですかねー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_000:014E",
+   "jp": "まったく人間という生物は{br}頭わるすぎです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_000:0181",
+   "jp": "オレは{br}聞かなかったことにしておくわ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

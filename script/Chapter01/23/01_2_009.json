@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter01/23/01_2_009.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/23/01_2_009:000F",
+   "jp": "チア部室の扉を壊した犯人は{br}名乗り出てください…か。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/23/01_2_009:004C",
+   "jp": "最近落書きが多発しています…か。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/23/01_2_009:0075",
+   "jp": "年間行事の一覧表がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/23/01_2_009:00A3",
+   "jp": "シモベよ。{br}なにか魔女探しに{br}役立つ情報はありますか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/23/01_2_009:00DE",
+   "jp": "いや、特にないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

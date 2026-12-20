@@ -1,0 +1,564 @@
+{
+ "source": "_Data/Script/Chapter00/02/01_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/02/01_2_000:001B",
+   "jp": "ちょうど夕食の買物客などで{br}にぎわう商店街。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:004C",
+   "jp": "こういう場所でばったりと赤井まほに{br}会えれば運が良いのだけれど。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0091",
+   "jp": "ま、そんな簡単にはいかねーか。{br}夕飯でも買って帰るかな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:00DF",
+   "jp": "くんかくんかくんかくんかくんか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0104",
+   "jp": "どうしたんだよルル？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0121",
+   "jp": "くんかくんかくんかくんかくんかくんか{br}くんかくんかくんかくんか{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0168",
+   "jp": "なんなんだよ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0183",
+   "jp": "こ、この匂いは！　ルル様の大好物の{br}天使界名物{color2}フェーブ豆{color1}ですよぉ～！{br}たまりません～！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:01EE",
+   "jp": "おい、どこ行くんだよ!{br}ちょっと待て、ルル！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0243",
+   "jp": "み、みつけましたよー！！！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0264",
+   "jp": "ただの枝豆じゃねーか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0281",
+   "jp": "い、いえ、こ、これは！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:029C",
+   "jp": "ふぇ、ふぇ、ふぇ、{br}フェーブ豆そっくりですよっ！！{br}ほら！　アクジ！　人間！　シモベ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:02FB",
+   "jp": "わーったよ！　買ってやるから！{br}飛び回るな、うぜー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0334",
+   "jp": "まいどー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "おっちゃん",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0349",
+   "jp": "モグモグ…{br}こでは、まだぢくフェーブ豆！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0376",
+   "jp": "モグモグ…{br}じがもさいごうぎゅうひんでずよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:03A7",
+   "jp": "モグモグ！　はあ、ひぃ、ふう。{br}おいしすぎますですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:03EA",
+   "jp": "これで天使界最高級品の炭酸水{br}{color2}イブローニュ{color1}があれば完璧…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0437",
+   "jp": "くんかくんか…この匂いは！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:045E",
+   "jp": "ああっ！！　イブローニュ！{br}なんて偶然！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:048D",
+   "jp": "お、おい！{br}それは未成年じゃ飲めねえよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:04C0",
+   "jp": "ルル様はこう見えても{br}１０万とんで８歳ですので。{br}まったくもって問題ありません。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0515",
+   "jp": "ほら！　アクジ！　人間！　シモベ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:053C",
+   "jp": "うう、金が……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0564",
+   "jp": "　　　　　　～３０分後～",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0591",
+   "jp": "あっひゃひゃひゃ～。{br}ルル様は、大天使ですにょ～！{br}へにょーん、ばふーん！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:05E0",
+   "jp": "あーあ、できあがっちまって…。{br}このオヤジ天使が…ん？　あれは？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0643",
+   "jp": "そこには、どことなく{color2}赤井まほ{color1}に{br}似ている少女が{color2}バナナクリームパフェ{color1}を{br}眺めている姿があった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:06B6",
+   "jp": "しばらくすると、少女は{br}なごりおしそうにしながらも{br}商店街を歩き出した。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0709",
+   "jp": "どこに行くんだ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:073C",
+   "jp": "後を追っていくと、{br}少女は魚屋で買い物を{br}しているようだった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0783",
+   "jp": "あの…その…お魚、欲しいんです…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "少女",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:07AA",
+   "jp": "まいどー！　で、どれかい？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "おばちゃん",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:07C9",
+   "jp": "あの…すみません…。{br}できるだけ安くて、{br}栄養のあるのが…いいです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "少女",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0812",
+   "jp": "うーん、そうやねー、{br}これなんてお買い得だと思うけど。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "おばちゃん",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:084D",
+   "jp": "そう言って、少女に{br}マグロのトロを見せるおばちゃん。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:08B0",
+   "jp": "…ひゃあ！　ご、ごめんなさい！{br}私これしか…持ってなくて…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "少女",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:08F1",
+   "jp": "……それじゃあ、{br}さんまが１匹くらいしか買えないねぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "おばちゃん",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0932",
+   "jp": "そうですか…で、でもいいんです！{br}それひとつください！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "少女",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:096D",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:097C",
+   "jp": "ほら、２匹おまけしといたよ！{br}あんたもいろいろ{br}あるだろうけど頑張りな！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "おばちゃん",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:09D3",
+   "jp": "あ、ありがとうございます！{br}おばさんも頑張ってください！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "少女",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0A16",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0A53",
+   "jp": "少女の後をつけると、{br}学園の…見覚えのある{br}体育倉庫の前にたどり着いた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0AA0",
+   "jp": "みんな、今日はごちそうだよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "少女",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0AC1",
+   "jp": "おばさんがね、２匹も{br}おまけしてくれたんだよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "少女",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0AF4",
+   "jp": "おなかいっぱいたべてね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "少女",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0B11",
+   "jp": "子猫は魚よりもまず{br}少女にじゃれ付いている。{br}よっぽど彼女が好きなんだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0B66",
+   "jp": "ひゃあ、くすぐったい！{br}あはは！　みんなありがとう！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "少女",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0B9F",
+   "jp": "ニャ～ン♪",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "こねこ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0BAE",
+   "jp": "えへへへ、みんなに{br}喜んでもらえてうれしいよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "少女",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0BFB",
+   "jp": "（あいつは、{br}　ちゃんと食べてるのかな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0C2A",
+   "jp": "おま{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0C52",
+   "jp": "ルル！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0C6C",
+   "jp": "ふふん、{br}あの子も魔女かもしれないですね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0C9B",
+   "jp": "この場所には魔女を引き付ける{br}なにかがあるんでしょう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0CE0",
+   "jp": "さすがはこのルル様の見込んだ男です！{br}よくぞ気が付きました！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0D21",
+   "jp": "いや、オレは{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0D36",
+   "jp": "とりあえず、これからは{br}あのチビっ子も調査対象ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0D73",
+   "jp": "アクジよ、この写真は忘れないように{br}持っているがいいですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/02/01_2_000:0DE0",
+   "jp": "{color2}子供魔女の写真{color1}を手に入れた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

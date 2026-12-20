@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter06/39/01_3_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/39/01_3_005:0016",
+   "jp": "窓からは日が差し込んでいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/39/01_3_005:0037",
+   "jp": "（天気は上々だ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/39/01_3_005:0057",
+   "jp": "体育の先生が{br}体育館でもサングラスを外さないのは、{br}この窓から来る日光による。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/39/01_3_005:00AA",
+   "jp": "（…ムダにフォローしてみたが、{br}　イマイチだな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/39/01_3_005:00E3",
+   "jp": "青空にボールがいくつも浮かんでいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/39/01_3_005:010C",
+   "jp": "！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/39/01_3_005:0115",
+   "jp": "（…なんだ、天井が反射されて{br}　映ってるだけか）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/39/01_3_005:014E",
+   "jp": "窓からは日が差し込んでいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/39/01_3_005:016F",
+   "jp": "（外よりも中を見よう）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

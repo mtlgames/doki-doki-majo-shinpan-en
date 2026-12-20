@@ -1,0 +1,195 @@
+{
+ "source": "_Data/Script/Chapter01/00/03_2_009.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/03_2_009:0025",
+   "jp": "靴が脱ぎ捨てられている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_009:004F",
+   "jp": "さぁ、アクジよ！{br}においを調べなさい！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_009:0080",
+   "jp": "はぁ！？{br}誰がそんなことするか！！{br}オレはそんな変態じゃねぇ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_009:00CB",
+   "jp": "愚か者っ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_009:00DC",
+   "jp": "そんなことでは{br}一人前のシモベには{br}なれないですよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_009:0117",
+   "jp": "ならねぇよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_009:015A",
+   "jp": "靴が脱ぎ捨てられている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_009:0184",
+   "jp": "しかも、まだ温かい…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_009:01A3",
+   "jp": "って、お前なにやってんだよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_009:01CC",
+   "jp": "なにって、温もりを{br}感じていただけですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_009:01FB",
+   "jp": "なに普通のことをしてた{br}みたいな顔してんだよ！！{br}このオヤジ天使！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_009:024C",
+   "jp": "失礼な！{br}ルル様は、{color2}天使的観点{color1}からみて{br}普通のことをしていたですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_009:02A3",
+   "jp": "ふふふ…。なんなら、{br}シモベもこの靴に残った温もりを{br}感じてみますか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_009:02EE",
+   "jp": "しねぇよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_009:0305",
+   "jp": "まったく、シモベは{br}ノリが悪いですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_009:0338",
+   "jp": "まぁ、温もりは十分感じたので{br}そろそろやめてやるですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_009:038B",
+   "jp": "くんかくんか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_009:03A0",
+   "jp": "ん？　何か聞こえたような…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_009:03D2",
+   "jp": "くんかくんか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_009:03E7",
+   "jp": "においを嗅ぐな！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_009:040E",
+   "jp": "脱ぎ捨てられた靴がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

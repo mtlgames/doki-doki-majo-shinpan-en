@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter02/35/01_3_052.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/35/01_3_052:05C5",
+   "jp": "（{color2}うなぎのにんにく炒め{color1}か。{br}　こんなの食べたら、{br}　スタミナを垂れ流しそうだ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/35/01_3_052:0620",
+   "jp": "（{color2}鶏のレバニラ炒め{color1}か。{br}　鶏もニラも好きな自分は幸せだ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/35/01_3_052:0665",
+   "jp": "（{color2}ドライフルーツジュース{color1}か。{br}　…ドライを使う必要は？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/35/01_3_052:06AA",
+   "jp": "（{color2}グラノーラ{color1}か。{br}　作り置きが出来るのはありがたい）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/35/01_3_052:06EB",
+   "jp": "（{color2}こんにゃくゼリー{color1}か。{br}　ダイエットする気はないが、{br}　コレは美味そうだな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/35/01_3_052:0744",
+   "jp": "（{color2}メロンパン{color1}か。{br}　…なんで中の部分に{br}　薬の錠剤を入れる必要が？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/35/01_3_052:0795",
+   "jp": "（{color2}青汁{color1}か。{br}　…正直、好んで飲みたくはないな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/35/01_3_052:07D0",
+   "jp": "（{color2}元気ピラフ{color1}か。{br}　具剤と一緒に栄養剤も炒めるのか…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

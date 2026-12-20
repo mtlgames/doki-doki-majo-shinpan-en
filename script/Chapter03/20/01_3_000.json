@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter03/20/01_3_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/20/01_3_000:00AB",
+   "jp": "あれ？　アクジじゃない。{br}珍しいわね、アンタが{br}こんなとこにいるなんて。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_000:00F8",
+   "jp": "いや、ここオレの{br}教室でもあるんだから、{br}たいして珍しくはないだろう…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_000:014B",
+   "jp": "いいえ、サボり魔のアンタが{br}ここにいるのは、ここでアダムスキー型{br}ＵＦＯを見つけるよりありえないわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_000:01B4",
+   "jp": "そんな天文学的低確率なのかよ{br}オレの登場は…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

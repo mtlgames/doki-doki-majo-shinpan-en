@@ -1,0 +1,186 @@
+{
+ "source": "_Data/Script/Chapter05/00/07_2_011.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/07_2_011:002C",
+   "jp": "理科準備室への扉が見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_011:004B",
+   "jp": "中には実験用具やら何やら{br}いっぱい道具が置いてあるけれど、{br}今はすごいことになっていそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_011:00B0",
+   "jp": "理科準備室にはビーカーやフラスコ、{br}試験管など一般的な実験用具が{br}置かれていたはずだけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_011:0113",
+   "jp": "いまやマリアが住みついたせいで、{br}中の様子はまったく想像がつかない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_011:015C",
+   "jp": "実際、あそこに入ったのは{br}マリアが居座る前の話なので{br}現状どうなのか知らない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_011:01B3",
+   "jp": "そういえば、上のランプ{br}みたいなものはなんなんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_011:01F7",
+   "jp": "…なぁマリア。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_011:0217",
+   "jp": "なに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_011:0222",
+   "jp": "理科準備室って{br}今どうなってんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_011:024F",
+   "jp": "実際に中をのぞいてみる？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_011:026C",
+   "jp": "いや…、なんかトラウマに{br}なりそうだから遠慮しておく…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_011:02AF",
+   "jp": "いったい何を想像してるのよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_011:02D0",
+   "jp": "なにって…未知の世界？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_011:02F1",
+   "jp": "あながち間違っていないわねぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_011:0314",
+   "jp": "ちょっと待て！{br}オレ今冗談でいったんだぞ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_011:0360",
+   "jp": "そういえば、ウリクサを{br}切らしちゃってたわね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_011:0393",
+   "jp": "また調達しないと。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_011:03C5",
+   "jp": "（あっ！{br}　そういえば調合中の薬品{br}　置きっぱなしにしてた！）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_011:040E",
+   "jp": "（あれってたしか上限温度を{br}　超えると発火するような{br}　仕組みにしたんだっけ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_011:0463",
+   "jp": "（大丈夫かしら…。{br}　扉を開けたら火の海でした、{br}　とか冗談じゃ済まされないわね…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  }
+ ]
+}

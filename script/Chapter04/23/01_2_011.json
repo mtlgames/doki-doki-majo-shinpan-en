@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter04/23/01_2_011.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/23/01_2_011:0007",
+   "jp": "ブックスタンドだ。{br}教科書や参考書が並んでいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_011:0043",
+   "jp": "（絵本が置いてある…。{br}　授業で使うんだろうな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_011:007C",
+   "jp": "折りたたんだ地図がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_011:0099",
+   "jp": "よく見ると、{br}地図を折っているようにみせる、{br}教科書の表紙だった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_011:00E0",
+   "jp": "（地理の本か…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_011:00F9",
+   "jp": "本と本の間に、{br}紙がはさまっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_011:0122",
+   "jp": "（なんの紙だろう、{br}　ん、メモが書いてある）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_011:0153",
+   "jp": "『早く他の場所を探せ！』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_011:0170",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_011:017F",
+   "jp": "（空き巣対策？{br}　ちょい悪対策？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

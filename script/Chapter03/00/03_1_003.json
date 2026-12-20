@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter03/00/03_1_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/03_1_003:000E",
+   "jp": "屋上には多少なりと{br}砂や石などはあるがゴミはない。{br}意外とキレイにされている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_003:0065",
+   "jp": "屋上には誰もいない。{br}誰かあやめの何か見た人がいれば{br}色々聞こうと思ってたけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_003:00BE",
+   "jp": "そもそも、誰かいたなら{br}あやめはこの場にいないか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_003:00F9",
+   "jp": "床には何も違和感はない…、{br}って言いたいんだけれど、何か{br}引っかかっている感じがするな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

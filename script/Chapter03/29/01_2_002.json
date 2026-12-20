@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter03/29/01_2_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/29/01_2_002:000E",
+   "jp": "自動ドアがなく、常に{br}店の中身をオープンにしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/29/01_2_002:0047",
+   "jp": "（オープンにしてるはずなのに{br}　店の中が真っ暗で{br}　見えないのはなんでだ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/29/01_2_002:009C",
+   "jp": "（そういえば、この店には{br}　一度も入ったことがないな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/29/01_2_002:00D7",
+   "jp": "（いったい何の店なんだ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/29/01_2_002:00FA",
+   "jp": "真っ暗で何も見えないが、{br}中から冷たい風が吹いてくる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/29/01_2_002:0135",
+   "jp": "何か寒気がするから{br}これ以上のぞき込むのは{br}止めておこう…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

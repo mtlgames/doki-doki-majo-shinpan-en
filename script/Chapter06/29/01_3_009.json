@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter06/29/01_3_009.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/29/01_3_009:0034",
+   "jp": "床に変なところはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_009:0063",
+   "jp": "なにも落ちてないか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_009:0080",
+   "jp": "図書室の床には{br}カーペットのようなものが{br}敷かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_009:00C1",
+   "jp": "床はきれいだけれど{br}司書さんが掃除してるのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_009:00F8",
+   "jp": "エラー",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

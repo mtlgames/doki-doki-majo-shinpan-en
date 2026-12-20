@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter07/36/01_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/36/01_3_002:0039",
+   "jp": "空ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/36/01_3_002:004E",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/36/01_3_002:0062",
+   "jp": "空は夜にもかかわらず{br}明るいままだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/36/01_3_002:008B",
+   "jp": "ここは眠らない町か！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/36/01_3_002:00AA",
+   "jp": "明るいと夜なのに眠くならないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/36/01_3_002:00D3",
+   "jp": "空はなにかに照らされ明るい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/36/01_3_002:00F4",
+   "jp": "光源はどこにあるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/36/01_3_002:0113",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

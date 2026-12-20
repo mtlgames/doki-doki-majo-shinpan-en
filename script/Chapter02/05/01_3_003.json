@@ -1,0 +1,159 @@
+{
+ "source": "_Data/Script/Chapter02/05/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/05/01_3_003:0014",
+   "jp": "（オレにはただのマットに見える…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/05/01_3_003:006A",
+   "jp": "あ、アクジさん。{br}ここからまほの{br}魔力を感じます。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/05/01_3_003:00B2",
+   "jp": "あ、アクジさん。{br}ここからもまほの{br}魔力を感じます",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/05/01_3_003:00ED",
+   "jp": "マット？{br}何でそんなところから？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/05/01_3_003:0118",
+   "jp": "まほはよくここのマットを{br}ベッド代わりとして{br}使わせてもらってたんです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/05/01_3_003:0165",
+   "jp": "ベッドの代わりに？{br}まほはここで寝てたり{br}してたのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/05/01_3_003:01A6",
+   "jp": "はい、猫ちゃんたちの{br}お世話などして夜遅くなって{br}しまった時などに…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/05/01_3_003:01F1",
+   "jp": "そっか…。{br}まぁ、これからはオレも{br}いるからいつでも頼ってくれ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/05/01_3_003:023C",
+   "jp": "アクジさん…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/05/01_3_003:0255",
+   "jp": "はい！{br}ありがとうございます！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/05/01_3_003:0278",
+   "jp": "ところで、そのマットの{br}上には魔力の結晶はあったのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/05/01_3_003:02B9",
+   "jp": "いえ、ここにはまほの{br}魔力しかありませんし、",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/05/01_3_003:02EA",
+   "jp": "結晶ができるほどの{br}魔力はないみたいです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/05/01_3_003:0319",
+   "jp": "じゃあ、他を探すか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/05/01_3_003:0338",
+   "jp": "はい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/05/01_3_003:0367",
+   "jp": "ここには魔力の結晶は{br}ないみたいですよ？{br}アクジさん。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/05/01_3_003:03A2",
+   "jp": "よし、次いくか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

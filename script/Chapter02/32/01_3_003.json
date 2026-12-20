@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter02/32/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/32/01_3_003:000F",
+   "jp": "ここの壁は教室とは違う素材で{br}作られているようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/32/01_3_003:004A",
+   "jp": "壁には、校歌の歌詞が書いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/32/01_3_003:006F",
+   "jp": "なんで、壁なんかに書いたんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/32/01_3_003:0096",
+   "jp": "壁には、校歌の替え歌バージョンの{br}歌詞が書いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/32/01_3_003:00CF",
+   "jp": "へぇ、意外と面白いな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/32/01_3_003:00FD",
+   "jp": "そういえば、音楽室にはまだ{br}なにも書いていませんでしたねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/32/01_3_003:013E",
+   "jp": "書くなよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/32/01_3_003:0153",
+   "jp": "仕方ない、書かないでおきましょう。{br}（今はですけどねー）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

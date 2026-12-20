@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter06/37/01_3_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/37/01_3_005:0016",
+   "jp": "叩いてもイイアルが、{br}叩いたら買い取ってもらうネ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_005:004D",
+   "jp": "試し打ちの出来ない太鼓だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_005:006C",
+   "jp": "べ、別に叩きたいってわけじゃねぇ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_005:009E",
+   "jp": "あまりお目にかかれないカタチの、{br}太鼓が並んでいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_005:00D7",
+   "jp": "（音楽室にもなさそうだよな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_005:00FE",
+   "jp": "試し打ちの出来ない太鼓だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_005:011D",
+   "jp": "（お金をだしてまで、{br}　叩きたいってわけじゃない）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_005:0158",
+   "jp": "この太鼓は隣の太鼓の２倍の値段で、{br}その隣の太鼓は、{br}この太鼓の６倍の値段アルよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_005:01AF",
+   "jp": "（見た感じだと、{br}　どれも変わらないんだけどな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

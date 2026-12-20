@@ -1,0 +1,285 @@
+{
+ "source": "_Data/Script/Chapter08/01/00_0_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter08/01/00_0_007:0006",
+   "jp": "人が多いところなんていけるかよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_007:0049",
+   "jp": "あ、アクジさまぁ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_007:0062",
+   "jp": "お、メリーどうした？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_007:0085",
+   "jp": "メリィはぁ、アクジさまとぉ、{br}一緒にまわろうとおもってぇ、{br}ずぅぅっとぉ探してたんですぅ！！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_007:00E8",
+   "jp": "そ、そうか。{br}じゃあ、一緒にまわるか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_007:011D",
+   "jp": "はぁい！{br}メリィたん感激ですぅ！！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_007:0146",
+   "jp": "メリー、どこか行きたいとこはあるか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_007:0175",
+   "jp": "やっぱりぃ、{br}占いのぉ館にぃ、行きたいですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_007:01AC",
+   "jp": "わかった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_007:01D8",
+   "jp": "視聴覚室で占いか…。{br}変わってるな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_007:0203",
+   "jp": "何を占って欲しいか{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "女子生徒",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_007:022F",
+   "jp": "…アクジさまとの相性に{br}決まってるだろうが、クズが…。{br}空気読めやっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_007:027A",
+   "jp": "！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_007:0283",
+   "jp": "…わ、わかりました。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "女子生徒",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_007:02A2",
+   "jp": "アクジさまぁ、{br}メリィ、アクジさまとの相性はぁ{br}バッチリだと思いますぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_007:02F1",
+   "jp": "そ、そうか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_007:0302",
+   "jp": "出ました。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "女子生徒",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_007:0317",
+   "jp": "…さっさと言えやカスが。{br}もったいぶってんじゃねぇぞ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_007:0354",
+   "jp": "……………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "女子生徒",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_007:0365",
+   "jp": "お二人の相性は最悪です。{br}ありえないと星から否定を{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "女子生徒",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_007:03AC",
+   "jp": "あぁ！？{br}なんか言ったかこの虫ケラがッ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_007:03DB",
+   "jp": "ひ…。{br}ま、間違えました…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "女子生徒",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_007:0402",
+   "jp": "…だったらさっさとちゃんと言えや？{br}あぁ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_007:0433",
+   "jp": "お、お二人の相性は最高です。{br}も、もう、運命って言うくらいの勢いで{br}あ、ああ、あ、相性良すぎです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "女子生徒",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_007:04A4",
+   "jp": "アクジさまぁ！{br}アクジさまはぁ、やっぱりぃ、{br}メリィの運命の人なんですぅ！！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_007:04F7",
+   "jp": "あ、ああ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_007:050E",
+   "jp": "メリィ、アクジさまとぉ、結婚{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_007:0535",
+   "jp": "メリィ、他も見てまわるか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_007:055A",
+   "jp": "はぁい！！！{br}アクジさまとならぁ、{br}どこへでも行きますぅ！！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_007:059D",
+   "jp": "よし、じゃあついてこい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/01/00_0_007:05BA",
+   "jp": "はぁい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  }
+ ]
+}

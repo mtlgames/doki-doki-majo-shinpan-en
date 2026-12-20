@@ -1,0 +1,206 @@
+{
+ "source": "_Data/Script/Chapter04/23/01_2_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/23/01_2_002:0010",
+   "jp": "キレイに整理されている机もあれば、{br}散らかっている机もある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_002:0051",
+   "jp": "（先生も人によるんだな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_002:0074",
+   "jp": "キレイな机の上に、{br}ポツンと封筒が置いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_002:00A7",
+   "jp": "（…辞表！？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_002:00BE",
+   "jp": "椅子の上に、{br}犬の顔のクッションがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_002:00EB",
+   "jp": "（女の先生のクッションかな？{br}　まほやあやめが喜びそうだな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_002:0132",
+   "jp": "椅子の上に、{br}ビール瓶の形をしたクッションがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_002:0169",
+   "jp": "（男の先生のクッションかな？{br}　ルルが喜びそうだな…",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_002:01A2",
+   "jp": "　にしても座りにくそうだ。{br}　股にはさむのだろうか？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_002:01DF",
+   "jp": "はさんでみる",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter04/23/01_2_002:01EC",
+   "jp": "やめておく",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter04/23/01_2_002:01FF",
+   "jp": "…こんな感じか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_002:0214",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_002:0227",
+   "jp": "ブンッ{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_002:023C",
+   "jp": "ブンッ{br}ブンッ{br}ブンッ{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_002:025D",
+   "jp": "……………………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_002:0274",
+   "jp": "なんだか立派になった気分だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_002:0295",
+   "jp": "…誰かに見られる前にやめておこう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_002:02C0",
+   "jp": "（…やめておこう。{br}　想像した感じだと、{br}　見た目がよろしくない）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_002:030B",
+   "jp": "椅子の上に、{br}長方形のクッションがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_002:0338",
+   "jp": "（…サイコソルジャー？{br}　カセットみたいな形だ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/23/01_2_002:036D",
+   "jp": "れんげが喜びそうだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

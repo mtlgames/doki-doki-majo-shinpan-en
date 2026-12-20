@@ -1,0 +1,186 @@
+{
+ "source": "_Data/Script/Chapter04/00/03_0_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/03_0_002:0043",
+   "jp": "掲示板に何か掲示されている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_002:0064",
+   "jp": "『風紀委員からのお知らせ』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_002:0083",
+   "jp": "最近、学生の服装が乱れています。{br}来客の方々が来られることも{br}ありますので気をつけましょう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_002:00E4",
+   "jp": "さっきの包帯の子とかは{br}どうなるんだ？　乱れてるとかの{br}レベルじゃない感じだけれど。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_002:0145",
+   "jp": "他にも掲示されているな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_002:0164",
+   "jp": "『月刊ヌゥー研究会』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_002:017D",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_002:018C",
+   "jp": "あの超ホットな月刊誌ヌゥーが{br}なぜ売れているか！？{br}その魅力と秘密に迫ります！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_002:01DF",
+   "jp": "…ヌゥーって本当に売れてるのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_002:0204",
+   "jp": "なんか、マリアとかが{br}好きそうな感じだけれど…{br}オレには関係ないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_002:024D",
+   "jp": "っていうかオカ研とどう違うんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_002:0278",
+   "jp": "マリアさんが{br}率いてるかどうかですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_002:02A5",
+   "jp": "そこかよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_002:02C2",
+   "jp": "『購買部セール中』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_002:02D9",
+   "jp": "（ただの宣伝だろっ！{br}　こんなところにはるなよ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_002:0318",
+   "jp": "（この学校って、変な掲示しか{br}　されていないと思うのは{br}　オレの気のせいだろうか…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_002:03CE",
+   "jp": "まほが気になるものはないです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_002:0410",
+   "jp": "う～ん。{br}やっぱりなにもないですね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_002:0458",
+   "jp": "他をしらべましょう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/03_0_002:0490",
+   "jp": "もう何もなさそうです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  }
+ ]
+}

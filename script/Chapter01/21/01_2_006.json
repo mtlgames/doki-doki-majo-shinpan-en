@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter01/21/01_2_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/21/01_2_006:000E",
+   "jp": "床にはバッグやタオルが{br}置かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/21/01_2_006:003D",
+   "jp": "髪を束ねるときに使う{br}ゴムが落ちている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/21/01_2_006:006E",
+   "jp": "床には長い髪の毛が落ちている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

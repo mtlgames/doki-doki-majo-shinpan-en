@@ -1,0 +1,777 @@
+{
+ "source": "_Data/Script/Chapter06/00/08_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/00/08_2_000:0019",
+   "jp": "この場所…なんだか、見覚えがあるな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0053",
+   "jp": "おや、シモベよ。どこに行くですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0097",
+   "jp": "ここだ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:00B1",
+   "jp": "…こんな人気のない場所に{br}何の用があるのだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:00FD",
+   "jp": "なるほど！　ほれ、ルル様たちは{br}後ろを向いていますから{br}さっさと済ますですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0158",
+   "jp": "お前、なんか勘違いしてるだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0196",
+   "jp": "西村さん。必ず来ると思っていました。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:01D6",
+   "jp": "ほほう？{br}ゆーまさんもいるということは{br}シモベと路地裏でツ{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:023D",
+   "jp": "…それ以上はやめておけ。殴るぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0279",
+   "jp": "あたた…。何するですかー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:02AF",
+   "jp": "御堂さん。もう、殴っていますよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:02EB",
+   "jp": "もっと！　という意味だ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0312",
+   "jp": "さて、ルルも大人しくなったことだし、{br}話を戻そうか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:034B",
+   "jp": "ゆーま。お前はどうして{br}こんなところにいるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0391",
+   "jp": "信じていましたから。{br}西村さんなら、必ずここに来るって。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:03CE",
+   "jp": "…そう思ったのは、{br}ボクだけじゃないみたいですけど。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0407",
+   "jp": "そうか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:041C",
+   "jp": "そして西村さんは、{br}ボクの期待に応えてくれました。{br}今度はボクの番です。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0484",
+   "jp": "ふむ、望月も{br}協力してくれるというわけだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:04CC",
+   "jp": "はい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:04D7",
+   "jp": "話が早くて助かる。{br}確か、ゆーまも魔女だったんだよな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:052D",
+   "jp": "いえいえ。{br}この場合、魔男ではないでしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0577",
+   "jp": "そういう言い方はちょっと…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:05AF",
+   "jp": "…正確には魔女ではないな。{br}そこから先を思い出すのが、{br}キミの仕事だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:05FA",
+   "jp": "ゆーまの正体か…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0617",
+   "jp": "…ふふっ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0626",
+   "jp": "あやめ。顔がにやけてるぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:064B",
+   "jp": "そ、そんなことは…ないぞ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0685",
+   "jp": "それで、具体的には{br}何をすればいいんでしょーかね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:06BC",
+   "jp": "なんでお前が聞いてくるんだよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:06F6",
+   "jp": "どうせ、望月への説明も必要なのだ…。{br}気にするな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:072D",
+   "jp": "…ったく。簡単に言えば、{br}ゆーまの正体を知るまでの出来事を、{br}順番に思い出していけばいいらしい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:07A9",
+   "jp": "追体験みたいなものですね？{br}もっとも、この場合は{br}自分の記憶ですけど。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:07F4",
+   "jp": "しかし、何をどこから{br}始めればいいのやら…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:082B",
+   "jp": "場所は、ここでいいんじゃないですか？{br}校内ではともかく、外では{br}初めて会った場所のはずですから。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:08A7",
+   "jp": "…あたしたちの知らない話だな。{br}西村、キミ自身が頼りなのだぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0905",
+   "jp": "ルル様も知ったこっちゃないですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:092C",
+   "jp": "そう言われても何も思い出せないな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:096C",
+   "jp": "それなら、ヒントを出しましょう。{br}ここで何かがあったから、西村さんは{br}ボクを疑い始めたんですよね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:09D3",
+   "jp": "なんかこう、ゆーまを{br}想像させるようなことだ。{br}いや…物か！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0A31",
+   "jp": "…何かを見つけたというのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0A5C",
+   "jp": "それは{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0A70",
+   "jp": "スクール水着",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0A7D",
+   "jp": "血痕",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0A82",
+   "jp": "生徒手帳",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0A8F",
+   "jp": "なぜか女子用のスクール水着に{br}『ゆーま』って名前が付いて{br}落ちてたんだよな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0AED",
+   "jp": "そ、それは言わないでください！！{br}落としてません！{br}それにそれはもっと後の話です！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0B44",
+   "jp": "ん…そうか…。あまりに印象が{br}強かったんでそのせいかな…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0B91",
+   "jp": "そう、現場には{br}大量の血痕が残っていたんだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0BC2",
+   "jp": "オレはすぐさま鑑識にまわし{br}ＤＮＡ鑑定を始めた…{br}それがゆーまと一致したんだ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0C22",
+   "jp": "いえ、確かにケガはしてましたけど{br}そこまでのケガじゃあ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0C67",
+   "jp": "それに鑑識とか…{br}…呼んでないですよね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0C94",
+   "jp": "オレの記憶違いか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0CB9",
+   "jp": "生徒手帳か。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0CDB",
+   "jp": "はい。あの時は助かりました。{br}落としていたことにも、{br}気づいていませんでしたから。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0D49",
+   "jp": "…順番が逆になってしまったが、{br}魔女探しのきっかけも{br}思い出せるのではないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0D9C",
+   "jp": "きっかけはあれだ…{br}ＵＭＡがどうとか書いてあった、{br}雑誌の記事だな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0DEB",
+   "jp": "…それでは、{br}肝心な望月の正体はどうなのだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0E1C",
+   "jp": "ゆーまの正体か。{br}思い出したぞ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0E54",
+   "jp": "本当は女の子",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0E61",
+   "jp": "頭脳は１７歳",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0E6E",
+   "jp": "フライング・ヒューマノイド",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0E8D",
+   "jp": "ほ、本当は女の子なんだよな…？{br}こ、こんなかわいい子が{br}男なわけねぇもんな…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0EED",
+   "jp": "そうですよー。{br}女の子だということを{br}ばらさないことを条件にー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0F3C",
+   "jp": "ゆーまさんをこの路地裏に連れ込んでは{br}あんなことやこんなことを{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0F91",
+   "jp": "体は子供！　頭脳は大人！{br}性格もしっかりしてるし、{br}うん、間違いないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:0FEB",
+   "jp": "そうですそうですー。{br}変なクスリを飲まされて{br}子供の姿にさせられているのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:1050",
+   "jp": "フライング・ヒューマノイド！{br}皮膚はこげ茶色、大きな真っ黒い{br}目玉を持っている謎の生き物。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:10AF",
+   "jp": "一説では真っ黒いドレスと{br}マントのようなものを身に着けていて、{br}魔女のような姿だともいわれている！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:111A",
+   "jp": "そうだな…じゃあ{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:1144",
+   "jp": "なるほど！{br}記憶はバッチリ戻ったみたいですね！{br}これぞまさに完璧です！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:11A6",
+   "jp": "違うな。やはりダメか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:11DE",
+   "jp": "…西村さん。もしかして、{br}わざと言っていませんか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:1215",
+   "jp": "やっぱり、わかるか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:1245",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:1254",
+   "jp": "そんなに怒るなよ。{br}ちょい悪のかわいい冗談だろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:128F",
+   "jp": "あたしがどれだけ心配を…{br}いや、もういい！{br}…とにかく、キミの冗談は笑えない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:12FD",
+   "jp": "まぁまぁ、狼男も{br}フライング・ヒューマノイドも{br}似たようなものですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:1361",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:1370",
+   "jp": "こいつの場合は{br}本気で言ってるから、始末が悪いな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:13C4",
+   "jp": "まぁ、キミも冗談が言えるのだから、{br}心配の必要はあるまい？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:141A",
+   "jp": "そういえば結局、記憶喪失の原因は{br}何だったんでしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:1457",
+   "jp": "さぁな。ただ、誰かに{br}呼び出されたような気がするな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:14A9",
+   "jp": "…すると、キミの記憶喪失は{br}誰かが仕組んだものになるぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/08_2_000:14E6",
+   "jp": "それも記憶が戻ればわかるだろ？{br}犯人探しは、とりあえず後回しだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

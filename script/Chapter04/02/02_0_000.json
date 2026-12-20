@@ -1,0 +1,213 @@
+{
+ "source": "_Data/Script/Chapter04/02/02_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/02/02_0_000:001D",
+   "jp": "ルル！{br}いい加減にしろよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_000:0049",
+   "jp": "イヤなのです～～！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_000:0077",
+   "jp": "今のって西村さんの声…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_000:00A2",
+   "jp": "おい、ルル！　待て！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_000:00EF",
+   "jp": "失礼します{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_000:0108",
+   "jp": "ゆ、ゆーま！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_000:0125",
+   "jp": "え？　今、ビーカー浮いて{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_000:0146",
+   "jp": "（しまった！{br}　こいつにはルルが見えないんだ！）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_000:017B",
+   "jp": "そうなんだよ！{br}今、手品の実験中なんだよ！{br}（ああ、苦しい言い訳だな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_000:01D4",
+   "jp": "え？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_000:01DD",
+   "jp": "いやぁ、ゆーまに{br}こんなところを見られるなんて…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_000:0220",
+   "jp": "え？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_000:0229",
+   "jp": "お前を驚かせてやろうと{br}思ってたんだけれど失敗だな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_000:0268",
+   "jp": "え？　そうなんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_000:0283",
+   "jp": "ああ、お前、{br}この前元気なさそうだったからな。{br}（ああ、ウソにウソを塗り重ねて…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_000:02E0",
+   "jp": "そんな…うれしいです。{br}西村さんがボクのこと{br}気にとめててくれたなんて。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_000:0331",
+   "jp": "ああ。もちろん、{br}お前のこと気にしてるぜ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_000:037B",
+   "jp": "おぉ！{br}愛の告白ですかっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_000:039C",
+   "jp": "（違うっての！！{br}　くそ！　つっこめねぇ！）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_000:03E8",
+   "jp": "ボク、お邪魔しちゃったみたい{br}ですからもう行きますね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_000:0423",
+   "jp": "あ、ああ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_000:0438",
+   "jp": "面白いもの見せてくれて{br}ありがとうございます、西村さん。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/02/02_0_000:0475",
+   "jp": "あ、ああ。{br}（なんだ、この罪悪感は…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

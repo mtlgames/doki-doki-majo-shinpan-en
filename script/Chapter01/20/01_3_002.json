@@ -1,0 +1,105 @@
+{
+ "source": "_Data/Script/Chapter01/20/01_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/20/01_3_002:0023",
+   "jp": "床に鉛筆削りが落ちている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_002:0042",
+   "jp": "鉛筆派が{br}このクラスにいたとは…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_002:006D",
+   "jp": "床に消しゴムが落ちている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_002:008C",
+   "jp": "消しゴムのカスも落ちている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_002:00BE",
+   "jp": "床に５００エンゼが落ちている…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_002:00E3",
+   "jp": "なに！　どこだ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_002:00FA",
+   "jp": "って、円じゃなくてエンゼかよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_002:0138",
+   "jp": "アクジはガムを踏んだ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_002:0155",
+   "jp": "踏んでねぇよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_002:0178",
+   "jp": "床に消しゴムが落ちている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_002:0197",
+   "jp": "消しゴムのカスも落ちている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

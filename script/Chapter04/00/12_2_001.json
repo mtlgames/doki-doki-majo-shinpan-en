@@ -1,0 +1,447 @@
+{
+ "source": "_Data/Script/Chapter04/00/12_2_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/12_2_001:0047",
+   "jp": "ん？　これは…{br}うちの生徒手帳じゃねぇか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:0076",
+   "jp": "こんなとこに誰が落としていったんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:009F",
+   "jp": "{color2}１年Ｃ組望月ゆーま{color1}…例の１年生のか。{br}まっ、関係ねぇし捨ててくか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:00F7",
+   "jp": "待つですよー。{br}せっかくのチャンスを逃す気ですかー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:0130",
+   "jp": "なんのチャンスだよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:0160",
+   "jp": "落とした生徒手帳を届け{br}ただのちょい悪から気になる{br}ちょい悪の先輩になるのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:01B9",
+   "jp": "お前はオレになにをさせたいんだ！？{br}まぁ…悪いヤツじゃなさそうだけどな。{br}仕方ねぇ…持ってってやるか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:023D",
+   "jp": "まったく。{br}最初から素直に{br}そうしてればいいのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:02A4",
+   "jp": "{color2}ゆーまの生徒手帳{color1}を手に入れた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:02E3",
+   "jp": "結構　暗くなってきちまったな。{br}そろそろ帰ろうぜ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:0327",
+   "jp": "ルル様はお腹が持ちません。{br}天使界からのお告げです。シモベよ、{br}コンビニでおまんじゅうを買うのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:0390",
+   "jp": "あの月のように大きくて、{br}丸くて、ぷにぷにして、そうそう！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:03CF",
+   "jp": "あの影みたいにハミ出すくらい{br}アンコたっぷりの{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:0406",
+   "jp": "影！？　まさか昨日のやつか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:043E",
+   "jp": "ほほー、なんだか{br}フラフラしながら戦ってますねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:0475",
+   "jp": "まるでお腹を空かせた{br}今のルル様の気持ちを表すようなー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:04B2",
+   "jp": "確かに、なんか調子が悪そうだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:04EE",
+   "jp": "それはもう、お腹が空いて空いて{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:0515",
+   "jp": "お前のことじゃねーよっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:0534",
+   "jp": "また、消えちまったか…。{br}アイツ、なにと戦ってるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:0588",
+   "jp": "……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:0599",
+   "jp": "……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:05AA",
+   "jp": "何もありませんよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:061D",
+   "jp": "おや？　これはなんですかねぇ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:0640",
+   "jp": "それはうちの生徒手帳じゃねぇか。{br}こんなとこに誰が落としていったんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:068B",
+   "jp": "どれどれー、{br}さっそく中身を見てみるですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:06C8",
+   "jp": "{color2}１年Ｃ組望月ゆーま{color1}…例の１年生のか。{br}まっ、関係ねぇし捨ててくか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:0720",
+   "jp": "待つですよー。{br}せっかくのチャンスを逃す気ですかー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:0759",
+   "jp": "なんのチャンスだよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:0789",
+   "jp": "落とした生徒手帳を届け{br}ただのちょい悪から気になる{br}ちょい悪の先輩になるのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:07E2",
+   "jp": "お前はオレになにをさせたいんだ！？{br}まぁ…悪いヤツじゃなさそうだけどな。{br}仕方ねぇ…持ってってやるか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:0866",
+   "jp": "まったく。{br}最初から素直に{br}そうしてればいいのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:08CD",
+   "jp": "{color2}ゆーまの生徒手帳{color1}を手に入れた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:090B",
+   "jp": "結構　暗くなってきちまったな。{br}そろそろ帰ろうぜ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:094F",
+   "jp": "ルル様はお腹が持ちません。{br}天使界からのお告げです。シモベよ、{br}コンビニでおまんじゅうを買うのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:09B8",
+   "jp": "あの月のように大きくて、{br}丸くて、ぷにぷにして、そうそう！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:09F7",
+   "jp": "あの影みたいにハミ出すくらい{br}アンコたっぷりの{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:0A2E",
+   "jp": "影！？　まさか昨日のやつか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:0A66",
+   "jp": "ほほー、なんだか{br}フラフラしながら戦ってますねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:0A9D",
+   "jp": "まるでお腹を空かせた{br}今のルル様の気持ちを表すようなー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:0ADA",
+   "jp": "確かに、なんか調子が悪そうだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:0B16",
+   "jp": "それはもう、お腹が空いて空いて{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:0B3D",
+   "jp": "お前のことじゃねーよっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:0B5C",
+   "jp": "また、消えちまったか…。{br}アイツ、なにと戦ってるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:0BB7",
+   "jp": "……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:0BC6",
+   "jp": "……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:0BD5",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:0BE8",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/12_2_001:0BFB",
+   "jp": "何もありませんよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "source": "_Data/Script/Chapter00/00/10_3_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/00/10_3_000:001B",
+   "jp": "はぁ…はぁ…{br}もう限界…です……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_000:0042",
+   "jp": "よっしゃ！{br}…って勝ったのはいいんだけれど、{br}どうすりゃいいんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_000:00A0",
+   "jp": "むぅー…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_000:00C4",
+   "jp": "こうなったら『{color2}魔女神判{color1}』を行います！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_000:00F1",
+   "jp": "まじょ…しんぱん…？{br}なんだそれ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_000:011E",
+   "jp": "{color2}魔女神判{color1}とは{br}天使界に古くから伝わる{br}魔女を見分けるための方法です。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_000:0171",
+   "jp": "そもそも、魔女には{br}その証である{color2}紋章{color1}が{br}身体のどこかに必ずあります。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_000:01BE",
+   "jp": "要はそれを見つけて決定的な{br}証拠としてやるのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_000:01FB",
+   "jp": "はぁ！？{br}その…魔女神判だっけ？{br}ルルじゃなくてオレがやるのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_000:024A",
+   "jp": "シモベなので当たり前です。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_000:0269",
+   "jp": "本当はルル様がやりたいのですが{br}大天使さまからシモベにやらせるように{br}言われているのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_000:02D2",
+   "jp": "さぁ、この腕輪を付けるのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_000:02F5",
+   "jp": "これを付け、ターゲットを調べると{br}なんらかの作用で、紋章を浮かび{br}上がらせることができるのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_000:035A",
+   "jp": "なんらかの作用ってなんだよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_000:0385",
+   "jp": "そんなことは知らないのですよー。{br}重要なのは紋章を浮かび{br}上がらせることができるところです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_000:03EC",
+   "jp": "それではさっそく始めるですよぉ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_000:0411",
+   "jp": "って、ここでやるのか！？{br}どこかに移動したほうが{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_000:0454",
+   "jp": "ついてくるわけないじゃないですかー！{br}ほかの生徒が来る前に{br}さっさと終わらせれば問題ないですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_000:04B9",
+   "jp": "そ、そう…か？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_000:04D2",
+   "jp": "おっと、その前に練習しておいたほうが{br}いいですかねぇ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_000:050F",
+   "jp": "練習したい",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter00/00/10_3_000:051A",
+   "jp": "ぶっつけ本番！",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter00/00/10_3_000:0537",
+   "jp": "良い心がけです。{br}ここにたまたま逆パンダがいたので{br}こいつで練習をしましょう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_000:058A",
+   "jp": "…そいつも魔女なのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_000:05AB",
+   "jp": "細かく言うとちょっと{br}違うような気もしますが、{br}気にしない、気にしない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_000:05F8",
+   "jp": "魔力を微かに感じるので{br}練習にはぴったりだと思いますよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_000:0642",
+   "jp": "練習なんていらねぇよ。{br}さっさと始めようぜ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_000:068E",
+   "jp": "まほは魔女じゃありません！{br}そんなことしてもムダだと…思います！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_000:06D3",
+   "jp": "お前な…あれだけ堂々と{br}魔法を使っておいて…{br}今さらそれはないだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_000:071C",
+   "jp": "マジックミサイルか？{br}手元からビューッてなんか{br}飛ばしてきただろうが！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_000:0771",
+   "jp": "あ、あれは…ポンポン。{br}そう、応援用のポンポンです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_000:07C1",
+   "jp": "なんでもいいですよー。{br}どっちにしろもう、{br}抵抗は出来ないみたいですからねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_000:0818",
+   "jp": "ったく…。とにかく魔女の印か？{br}それを見つければいいんだな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/10_3_000:085F",
+   "jp": "そうですよー。{br}さぁさぁ、始めるですよー♪",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

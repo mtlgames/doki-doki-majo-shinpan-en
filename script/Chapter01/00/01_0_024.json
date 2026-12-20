@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter01/00/01_0_024.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/01_0_024:0007",
+   "jp": "逆パンダが{color2}反省{color1}をしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/01_0_024:002A",
+   "jp": "この逆パンダ…{br}なにかやらかしたのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

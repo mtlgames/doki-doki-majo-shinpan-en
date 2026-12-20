@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter03/30/01_3_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/30/01_3_007:0005",
+   "jp": "あの壺の中には{br}いったい何が入っているのか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/30/01_3_007:0038",
+   "jp": "気になるけれど、{br}触れない方が良さそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

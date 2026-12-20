@@ -1,0 +1,195 @@
+{
+ "source": "_Data/Script/Chapter06/37/01_3_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/37/01_3_001:000E",
+   "jp": "この机、{br}店の一部アルよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_001:002D",
+   "jp": "ん？{br}それがどうかしたのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_001:004E",
+   "jp": "なので机が欲しかったら{br}店ごと買うネ。{br}今なら８ケタ台にまけとくアルよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_001:009F",
+   "jp": "机も店も買わねぇよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_001:00BC",
+   "jp": "ポスターが机の側面に貼ってある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_001:00F3",
+   "jp": "（…どこかのアーティストなのかな？{br}　見覚えはないけれど）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_001:0132",
+   "jp": "それはライブの告知アルよ。{br}チケットもここで扱っているネ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_001:0171",
+   "jp": "そうなのか？{br}いや、別に興味はないぞ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_001:019C",
+   "jp": "１枚５００円で好評発売中ネ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_001:01BD",
+   "jp": "（…結構お買い得だな）{br}っていらねえよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_001:01EA",
+   "jp": "今、{br}ちょっとリーズナブルだ…。{br}とか心の中でつぶやいたネ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_001:022B",
+   "jp": "（…ぎくっ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_001:023C",
+   "jp": "まぁ、お求め安い価格って感じだな。{br}コレ、どこでやってるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_001:027F",
+   "jp": "体育館でやる予定ネ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_001:029C",
+   "jp": "ウチでやるのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_001:02B1",
+   "jp": "演奏するのも生徒達アルよ。{br}入場無料でオールスタンディング、{br}４時間ぶっ通しでやるらしいネ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_001:0312",
+   "jp": "{speed8}………{speed2}無料なんじゃねえか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_001:0339",
+   "jp": "そこは流して欲しかったアルよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_001:0360",
+   "jp": "（どうせ無料だし、{br}　もし暇だったら行ってみよう）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_001:0397",
+   "jp": "１枚５００円で{br}ドリンク券が好評発売中ネ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_001:03CA",
+   "jp": "しつこい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

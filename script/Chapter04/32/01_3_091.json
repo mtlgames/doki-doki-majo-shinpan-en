@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter04/32/01_3_091.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/32/01_3_091:0005",
+   "jp": "テレビの上に逆パンダが座っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_091:002C",
+   "jp": "なんでオレの家にいるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

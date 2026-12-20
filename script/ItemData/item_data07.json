@@ -1,0 +1,16 @@
+{
+ "source": "_Data/ItemData/item_data07.dat",
+ "kind": "items",
+ "entries": [
+  {
+   "id": "ItemData/item_data07:000C",
+   "jp": "{color2}体育倉庫のカギ{color1}{nl}職員室から借りてきたカギ。{nl}これでいつでも体育倉庫に侵入できる。",
+   "en": "",
+   "max": 0,
+   "box": "item_desc",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "icon type 1"
+  }
+ ]
+}

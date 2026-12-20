@@ -1,0 +1,105 @@
+{
+ "source": "_Data/Script/Chapter03/00/05_4_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/05_4_000:0026",
+   "jp": "あれ？　どうしたの、まほちゃん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/05_4_000:0062",
+   "jp": "う…ううん…なんでもないです…{br}…まほは元気です…よ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/05_4_000:009D",
+   "jp": "しまった！{br}さっきのお守り、{br}まほに渡したままだったな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/05_4_000:00F3",
+   "jp": "なに？{br}どういうこと？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/05_4_000:0125",
+   "jp": "なんだか小難しい理屈で、{br}お守りの力が{br}魔女の力とぶつかるんですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/05_4_000:0170",
+   "jp": "とりあえず、お守りは返してもらうぞ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/05_4_000:01B4",
+   "jp": "あ……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/05_4_000:01C1",
+   "jp": "ん？　どうかしたか？　…ああ。{br}ほら、さすがに中身はまずいからな。{br}ガワだけでもいいか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/05_4_000:0228",
+   "jp": "はいっ！　えへへへ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/05_4_000:0258",
+   "jp": "変わってるわね？{br}効果のないお守りもらって喜ぶなんて、{br}私には理解できないわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/05_4_000:02D4",
+   "jp": "{color2}お守り{color1}を手に入れた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

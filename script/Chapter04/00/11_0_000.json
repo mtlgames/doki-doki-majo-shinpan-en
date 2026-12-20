@@ -1,0 +1,69 @@
+{
+ "source": "_Data/Script/Chapter04/00/11_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/11_0_000:0019",
+   "jp": "きぐるみ少女には{br}特に変わったところなし…と。ん？{br}どうしたんだまほ、コソコソして？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_000:007F",
+   "jp": "はははは…ちょっと{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_000:00B1",
+   "jp": "どうやら、まほさんは{br}メリーさんが苦手のようですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_000:00EC",
+   "jp": "さっそく、この弱みを使って{br}言うことを聞かせるですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_000:0129",
+   "jp": "いや、そういう趣旨じゃねーから！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_000:0169",
+   "jp": "あ、あれ？　あの人…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_000:01A9",
+   "jp": "あいつ…{br}なんか昨日よりケガ増えてねーか…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

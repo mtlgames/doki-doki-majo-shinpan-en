@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter00/03/01_1_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/03/01_1_003:003D",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/01_1_003:0051",
+   "jp": "黒板には数式が書かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/01_1_003:0072",
+   "jp": "（さっぱり判らん…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/01_1_003:008F",
+   "jp": "さっきの授業では{br}数学をやっていたらしい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/01_1_003:00C2",
+   "jp": "黒板には数式が書かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/03/01_1_003:00E7",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

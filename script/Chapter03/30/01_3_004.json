@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter03/30/01_3_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/30/01_3_004:0005",
+   "jp": "机の上には色々な{br}商品が置いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/30/01_3_004:002E",
+   "jp": "が、普通の購買部とは違って{br}珍品ばかり並べられているのは{br}言うまでもない…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

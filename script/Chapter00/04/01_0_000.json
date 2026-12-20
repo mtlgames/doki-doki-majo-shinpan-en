@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter00/04/01_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/04/01_0_000:001B",
+   "jp": "今日も遅刻２分前…{br}なかなかいい感じだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/04/01_0_000:0059",
+   "jp": "どうしたの西村？{br}やけに早いじゃない？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/04/01_0_000:0084",
+   "jp": "ん？　どういうことだ？{br}そういえばやけに人数が少ねぇな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/04/01_0_000:00C7",
+   "jp": "あ、そういうこと？{br}ちょっと時計、見せてみなさいよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/04/01_0_000:0100",
+   "jp": "お、おい、ちょっと{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/04/01_0_000:0121",
+   "jp": "ほら、時間が狂ってるじゃない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/04/01_0_000:0176",
+   "jp": "！！　おま{icon1}{icon2}！！{br}あ…いや、なんでもない…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/04/01_0_000:01AF",
+   "jp": "……？　まぁいいわ。{br}ちゃんとあわせときなさいよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/04/01_0_000:01E6",
+   "jp": "お、おぅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/04/01_0_000:0210",
+   "jp": "………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,393 @@
+{
+ "source": "_Data/Script/Chapter04/00/09_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/09_2_000:001D",
+   "jp": "日が落ちるとほぼ同時刻、{br}オレたちは商店街を抜けた先にある{br}オフィス街へと集合した。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:0076",
+   "jp": "昼間の喧騒が嘘のように{br}静まり返っているこの空間は{br}異様な雰囲気を醸し出している。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:00DA",
+   "jp": "それじゃあ、隊を２班に分けます！{br}私とルルちんと御堂さんが捜索班。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:0140",
+   "jp": "うむ、わかった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:0166",
+   "jp": "任せるがいいです。{br}ルル様が誰よりも早く見つけて{br}始末するですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:01B3",
+   "jp": "いや、そういう目的じゃねぇだろ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:01FF",
+   "jp": "れんげちんとまほちゃん、{br}それとアクジ！　聞いてんの？{br}あんたたちは待機班よ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:0252",
+   "jp": "ボケっとしてないで、{br}ちゃんと見張りなさいよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:0285",
+   "jp": "はいはい。まぁ、せいぜい頑張れよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:02C9",
+   "jp": "アクジさん。{br}まほたちも頑張りましょう！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:02F6",
+   "jp": "まほ、あんまり気合い入れすぎるなよ、{br}疲れちまうぞ。どうせビル見て{br}座ってるだけだから気楽にいこーぜ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:0365",
+   "jp": "はいっ、気楽に頑張ります！{br}えへへへ、やっぱりアクジさんって{br}優しいんですね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:03CF",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:03DE",
+   "jp": "やけに静かだと思ったら、れんげ…{br}お前はここに来てまでゲームなのか？{br}ま、どーせ何も起きやしねーか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:045F",
+   "jp": "　　　　　　～１時間後～",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:0492",
+   "jp": "まほ…ヒマだなー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:04AD",
+   "jp": "アクジさん…おひまですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:04CE",
+   "jp": "れんげよ、お前は忙しそうでいいな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:04F7",
+   "jp": "…アクジさん？{br}まほはお弁当を用意して来ました。{br}あの、一緒に食べませんか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:0548",
+   "jp": "お、さすが女の子！{br}まほは本当に気がきくな。{br}ちょっとしたお月見ってとこだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:05AF",
+   "jp": "えへへ…なんだか久しぶりですね？{br}こういうの。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:05E2",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:05F1",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:061B",
+   "jp": "あーたん、あーたん大変です！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:063C",
+   "jp": "な、なんだ！　どうした！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:0672",
+   "jp": "ますます暗くなってきて、{br}ネオポケの画面が{br}見づらくなってきたとですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:06CD",
+   "jp": "知らねぇよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:06EF",
+   "jp": "あーたん、あーたん！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:070A",
+   "jp": "どうした！？　なにか見つけたのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:0748",
+   "jp": "ねおぽけくんが{br}ミニゲームを作ってくれないのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:078F",
+   "jp": "…お前、わざとやってねぇか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:07C1",
+   "jp": "あーたん、あーたん{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:07DC",
+   "jp": "なんだよ？{br}もう裏技でも隠れキャラでも{br}好きにしてくれ{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:0833",
+   "jp": "ビルの上になにかいるのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:0861",
+   "jp": "！？　人？{br}いや、耳と尻尾…獣？{br}例のヤツか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:08B1",
+   "jp": "アクジさん、なにか違うのもいます！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:08D8",
+   "jp": "喧嘩か…？　どっちにしても{br}ただごとじゃねーや。まほ！　れんげ！{br}ヤツらを追いかけるぞ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:0952",
+   "jp": "うに？　れんげどんはセーブポイントを{br}探してから追いかけるのですよ。{br}イベント前のセーブは常識なのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:09BF",
+   "jp": "しょうがねーヤツだな…。{br}お前はここでマリアたちを待ってろ！{br}いくぞ、まほ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:0A2B",
+   "jp": "はいっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:0A87",
+   "jp": "ひゃあ！{br}ビルから落ちて…アクジさんっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:0AB6",
+   "jp": "まほっ、先に行くぞ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_000:0AE8",
+   "jp": "いない…？　消えた…ってのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

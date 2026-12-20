@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter04/00/05_0_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/05_0_004:0034",
+   "jp": "アスファルトの道だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_004:0055",
+   "jp": "最近、舗装された{br}ばかりのようでキレイだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_004:008C",
+   "jp": "道の舗装とかってどういう{br}タイミングでやるんだろうな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/05_0_004:00CF",
+   "jp": "（まぁ、あんまり{br}　深く考えても仕方ないか）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

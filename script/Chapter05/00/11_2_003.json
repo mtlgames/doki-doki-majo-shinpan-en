@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter05/00/11_2_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/11_2_003:0016",
+   "jp": "いろいろなゲームの宣伝や{br}発売日が書かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_003:004B",
+   "jp": "その中でも、ひときわ大きく{br}宣伝されているゲームがあった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_003:008A",
+   "jp": "何だ？　あの看板の{br}半分以上をしめているゲームは？{br}なになに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_003:00CD",
+   "jp": "『どきどき魔女神判！{br}　好評発売中！』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_003:00F8",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_003:0114",
+   "jp": "アクジよ。ルル様はゲーオタでは{br}ないですが、これはなかなか{br}いけると思うですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_003:0169",
+   "jp": "何か、違う意思を感じるのは{br}オレの気のせいか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_003:01AA",
+   "jp": "（何かとてつもなく{br}　引っかかる感じがするが、{br}　気にしないでおこう…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

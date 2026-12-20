@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter06/37/01_3_011.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/37/01_3_011:000E",
+   "jp": "お客さんいい目してるネ。{br}そのジュウタン結構値打ちモノね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_011:004D",
+   "jp": "そ、そうか。{br}（オレは一体どんな目で見てたんだ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_011:0088",
+   "jp": "床は何もない…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_011:009D",
+   "jp": "（怪しいモノは、だけれど）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_011:00C0",
+   "jp": "床を見ても、{br}鏡は設置されてないアルよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/37/01_3_011:00ED",
+   "jp": "探してないって。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter07/25/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/25/01_3_003:0039",
+   "jp": "すのこですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/25/01_3_003:0052",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/25/01_3_003:0066",
+   "jp": "すのこはいつもと変わりがないようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/25/01_3_003:0093",
+   "jp": "これは靴を履き替えるときに乗る{br}重要なアイテムだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/25/01_3_003:00CA",
+   "jp": "それ以外の使い道は{br}今のところ思いつかない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/25/01_3_003:00FF",
+   "jp": "すのこの隙間は広がっていない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/25/01_3_003:0122",
+   "jp": "もちろん幅も広がっていない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/25/01_3_003:0147",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

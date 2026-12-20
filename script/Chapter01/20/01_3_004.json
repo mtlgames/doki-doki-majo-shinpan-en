@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter01/20/01_3_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/20/01_3_004:0024",
+   "jp": "黒板がある。{br}意外とキレイにされている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_004:0051",
+   "jp": "（誰かが定期的に{br}　キレイにしてるみたいだな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_004:008A",
+   "jp": "世の中には紫や{br}茶色のチョークがあるらしい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_004:00BF",
+   "jp": "そういえば、{br}チョークを正確に投げられる{br}教師っているのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_004:0111",
+   "jp": "この爪で素晴らしい音を{br}奏でるですよ～！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_004:013E",
+   "jp": "やめろ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_004:016C",
+   "jp": "アクジよ…。{br}この黒板消しを扉に仕掛けるのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_004:01A1",
+   "jp": "罠かよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

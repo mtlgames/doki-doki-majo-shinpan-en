@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter03/30/01_3_040.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/30/01_3_040:0011",
+   "jp": "いらっしゃい、いらっしゃい。{br}本日、入荷したハルバードは{br}いかがアルかー！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/30/01_3_040:0062",
+   "jp": "今ならタイムサービスで{br}ひのきの棒をプレゼント{br}するアルよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/30/01_3_040:00A5",
+   "jp": "本当に何の店だここは…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/30/01_3_040:00D2",
+   "jp": "いらっしゃい、いらっしゃい。{br}付けると動物に変わる{br}仮面はいかがアルかー！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/30/01_3_040:0123",
+   "jp": "付けたら最後。{br}二度と元の姿には{br}戻れないアルけどネー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/30/01_3_040:0160",
+   "jp": "誰が買うんだ{br}そんな危険な商品…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

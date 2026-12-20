@@ -1,0 +1,141 @@
+{
+ "source": "_Data/Script/Chapter05/00/11_2_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/11_2_007:0025",
+   "jp": "そういえば、最近{br}立ち読みとか全然してないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_007:0065",
+   "jp": "仕方ありませんよ。{br}アクジさんはこの頃すごく{br}忙しかったんですから。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_007:00AE",
+   "jp": "まぁ、そうじゃなくても{br}そんなに立ち寄ることは{br}なかったけれど。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_007:010A",
+   "jp": "ルル様は結構{br}利用しているのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_007:0135",
+   "jp": "ルルでも小説とか哲学書とか{br}読んだりするのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_007:0178",
+   "jp": "しょうせつ？{br}てつがくしょ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_007:019F",
+   "jp": "ルル様が読むのは絵がいっぱい{br}かかれていて、文字が少ない{br}面白い本なのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_007:01F4",
+   "jp": "結局、読むのはマンガかよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_007:0223",
+   "jp": "ビール飲んで{br}枝豆食って{br}マンガ読んで…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_007:0252",
+   "jp": "お前ってホンットに{br}駄天使だよなー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_007:027B",
+   "jp": "他の天使もお前みたいな{br}やつばっかりなのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_007:02B9",
+   "jp": "何を言うですか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_007:02CE",
+   "jp": "ルル様みたいに、{br}澄み渡った青空のような心の{br}持ち主は他にはいないですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_007:031D",
+   "jp": "だよな。お前みたい{br}なのが何十人もいたら{br}きっと天国は地獄だろうな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/11_2_007:0374",
+   "jp": "（最後に本屋に入ったのは{br}　いつだっけな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

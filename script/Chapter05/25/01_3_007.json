@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter05/25/01_3_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/25/01_3_007:000D",
+   "jp": "食堂の床は教室と同じ材質で{br}傷がつきにくく、ショック吸収材が{br}入っているものだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/25/01_3_007:0066",
+   "jp": "床の色も天井と同じで{br}目に優しい色、ということで{br}緑色になっているのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

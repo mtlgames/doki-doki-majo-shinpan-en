@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter04/00/13_1_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/13_1_007:0034",
+   "jp": "保健室の壁だ。{br}清潔感あふれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/13_1_007:0065",
+   "jp": "うっすらと{br}消毒薬の匂いが漂っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/13_1_007:0096",
+   "jp": "特に目立った汚れはないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/13_1_007:00B5",
+   "jp": "（あんまり壁だけを見ていると{br}　変な人扱いされそうだな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/13_1_007:00FA",
+   "jp": "気になるところはないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

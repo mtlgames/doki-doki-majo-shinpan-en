@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter02/36/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/36/01_3_003:000E",
+   "jp": "屋上にしては{br}けっこう綺麗だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/36/01_3_003:0035",
+   "jp": "端の方にタバコの吸殻が…",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/36/01_3_003:0052",
+   "jp": "あるわけないだろ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/36/01_3_003:006D",
+   "jp": "ここは、授業をサボるのに{br}もってこいの場所だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter06/32/01_3_008.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/32/01_3_008:0016",
+   "jp": "今にも崩れてきそうな箱がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_008:0039",
+   "jp": "（災いの詰まった箱だな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_008:0063",
+   "jp": "『中に入っている器具を{br}　{color2}かわいがってあげて下さい{color1}』{br}と書いてあるダンボール箱がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_008:00C2",
+   "jp": "（紛らわしい書き方をするなよ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_008:00EB",
+   "jp": "収納用具だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_008:00FC",
+   "jp": "（別にこの体育倉庫は、{br}　引越ししてきたわけではない）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_008:013B",
+   "jp": "ダンボールから、{br}ヒゲメガネがはみ出ている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_008:016C",
+   "jp": "（…なんで{br}　パーティーグッズが入ってるんだ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

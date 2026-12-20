@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter05/11/02_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/11/02_0_000:0026",
+   "jp": "シモベよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/11/02_0_000:0037",
+   "jp": "なんだルル？{br}珍しく神妙な顔をして。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/11/02_0_000:0066",
+   "jp": "最近、身の危険を感じるのですよ。{br}誰かに見られているような気がして{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/11/02_0_000:0158",
+   "jp": "寒気がとまらないのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/11/02_0_000:0179",
+   "jp": "……あいつかな……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/11/02_0_000:01B4",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "柾楽マサル",
+   "status": "untranslated"
+  }
+ ]
+}

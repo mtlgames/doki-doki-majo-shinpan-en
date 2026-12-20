@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter02/00/02_2_014.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/00/02_2_014:0025",
+   "jp": "ルルはかなり機嫌がよさそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/02_2_014:004C",
+   "jp": "ルルのヤツ…。{br}なにか失礼なことを考えているようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/02_2_014:0089",
+   "jp": "そろそろ移動するか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

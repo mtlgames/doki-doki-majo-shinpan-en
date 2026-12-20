@@ -1,0 +1,69 @@
+{
+ "source": "_Data/Script/Chapter00/21/01_3_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/21/01_3_000:004E",
+   "jp": "グラウンドですね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/21/01_3_000:0065",
+   "jp": "グラウンドだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/21/01_3_000:0095",
+   "jp": "そういえばアクジは部活などを…{br}してないですね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/21/01_3_000:00CA",
+   "jp": "ちょい悪は{br}熱血なんてしないんだよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/21/01_3_000:010E",
+   "jp": "いやーここは目にいいですねー。{br}眼福ー眼福ー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/21/01_3_000:0141",
+   "jp": "ったく…。{br}（なに見てんだか…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/21/01_3_000:0181",
+   "jp": "こういうところでお昼寝すると{br}気持ちがいいのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

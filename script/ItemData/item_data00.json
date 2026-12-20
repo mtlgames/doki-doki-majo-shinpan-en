@@ -1,0 +1,46 @@
+{
+ "source": "_Data/ItemData/item_data00.dat",
+ "kind": "items",
+ "entries": [
+  {
+   "id": "ItemData/item_data00:000C",
+   "jp": "{color2}赤井まほ母の写真{color1}{nl}赤井まほの荷物から見つけた写真。{nl}恐らくは母親の姿だろう。",
+   "en": "",
+   "max": 0,
+   "box": "item_desc",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "icon type 0"
+  },
+  {
+   "id": "ItemData/item_data00:0062",
+   "jp": "{color2}体育倉庫のカギ{color1}{nl}職員室から借りてきたカギ。{nl}これでいつでも体育倉庫に侵入できる。",
+   "en": "",
+   "max": 0,
+   "box": "item_desc",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "icon type 1"
+  },
+  {
+   "id": "ItemData/item_data00:00BC",
+   "jp": "{color2}体育倉庫の写真{color1}{nl}体育倉庫内を撮影した写真。{nl}いわゆる密室だ。",
+   "en": "",
+   "max": 0,
+   "box": "item_desc",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "icon type 0"
+  },
+  {
+   "id": "ItemData/item_data00:0102",
+   "jp": "{color2}子供魔女の写真{color1}{nl}魔女かどうかわからないけれど{nl}ルルがそう言い張った子供の写真。",
+   "en": "",
+   "max": 0,
+   "box": "item_desc",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "icon type 0"
+  }
+ ]
+}

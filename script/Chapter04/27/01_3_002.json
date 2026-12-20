@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter04/27/01_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/27/01_3_002:000E",
+   "jp": "窓から差し込む光が、{br}床に元気を与えている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/27/01_3_002:003F",
+   "jp": "（オレには眠気しか{br}　与えてくれないけれどな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/27/01_3_002:0072",
+   "jp": "ふわぁ……{br}眠い。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/27/01_3_002:008D",
+   "jp": "窓からは特に何も見えない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/27/01_3_002:00AC",
+   "jp": "（他の場所に行くか…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/27/01_3_002:00CB",
+   "jp": "窓はキレイに掃除されているようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/27/01_3_002:00F2",
+   "jp": "（…と思ったら、{br}　ここ、ガラスはまってねえや）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/27/01_3_002:0127",
+   "jp": "天界へつながる窓がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/27/01_3_002:0148",
+   "jp": "そんな窓はいらん！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

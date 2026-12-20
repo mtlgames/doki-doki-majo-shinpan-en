@@ -1,0 +1,105 @@
+{
+ "source": "_Data/Script/Chapter04/00/02_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/02_3_002:0018",
+   "jp": "本棚にＵＭＡの情報が{br}あるかもしれない。{br}調べてみよう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_002:009B",
+   "jp": "教室の天井と違って{br}少し図書室の天井は豪華な気がする。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_002:00DE",
+   "jp": "（ん？　蛍光灯の一つが{br}　チカチカしてるな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_002:010F",
+   "jp": "（あれって意外と消えそうで{br}　消えないんだよな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_002:014E",
+   "jp": "（あの蛍光灯って{br}　誰が取り替えるんだ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_002:0185",
+   "jp": "天井には何もなさそうだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_002:01FE",
+   "jp": "天井ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_002:0230",
+   "jp": "シモベよ。{br}天井に何かあったのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_002:027A",
+   "jp": "ぼーっと天井なんて見てる{br}場合じゃないですよー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_002:02CE",
+   "jp": "天井には桜の園なんてないですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/02_3_002:02F5",
+   "jp": "当たり前だ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

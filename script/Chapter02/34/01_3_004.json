@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter02/34/01_3_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/34/01_3_004:000E",
+   "jp": "天井に変わったところはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/34/01_3_004:0033",
+   "jp": "天井に目立った汚れはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/34/01_3_004:0056",
+   "jp": "蛍光灯が部屋全体を照らしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "source": "_Data/Script/Chapter04/00/09_2_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/09_2_002:0034",
+   "jp": "ん？　あれは…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_002:0056",
+   "jp": "どうしたんですか、アクジさん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_002:0079",
+   "jp": "いや、今ビルの上に{br}黒い影が動いたような。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_002:00AE",
+   "jp": "ええっ！？{br}さっきの影ですか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_002:00D3",
+   "jp": "そこに……あれ？{br}見えなくなった、気のせいか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_002:010C",
+   "jp": "この暗さではビルの方は{br}よく見えませんね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_002:013B",
+   "jp": "確かにな、これ以上見てても{br}変わりなさそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_002:0180",
+   "jp": "ビルには明かりが{br}いくつか点いている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_002:01AB",
+   "jp": "明かりの点き具合から{br}結構な時間なのだろうか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_002:01E4",
+   "jp": "ビルの向こうは暗くなっていて{br}あまりよく見えない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_002:0221",
+   "jp": "さすがにオレの視力では{br}そこまで遠くは見えない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

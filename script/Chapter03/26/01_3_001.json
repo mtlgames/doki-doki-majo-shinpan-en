@@ -1,0 +1,105 @@
+{
+ "source": "_Data/Script/Chapter03/26/01_3_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/26/01_3_001:0040",
+   "jp": "バスケット同好会が{br}練習試合をしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/26/01_3_001:006D",
+   "jp": "人数がけっこう多いのに{br}なんで廃部になったのだろうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/26/01_3_001:00AC",
+   "jp": "生徒がバスケットの{br}３オン３で試合をしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/26/01_3_001:00DF",
+   "jp": "なかなかハイレベルな戦いのようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/26/01_3_001:010E",
+   "jp": "ダァンッ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/26/01_3_001:011F",
+   "jp": "バスケット同好会の一人が{br}今ダンクを決めた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/26/01_3_001:0150",
+   "jp": "ホント、なんで廃部に{br}なったんだろうな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/26/01_3_001:0183",
+   "jp": "体育館の床は常に照明などを{br}映すほどのキレイさを保っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/26/01_3_001:01C8",
+   "jp": "体育館の床掃除は基本的に{br}モップがけなのだけれど…、",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/26/01_3_001:0201",
+   "jp": "終業式などの場合は{br}大掃除の意味も兼ね、{br}雑巾がけをしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/26/01_3_001:0244",
+   "jp": "体育館の雑巾がけは{br}なかなかの重労働だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

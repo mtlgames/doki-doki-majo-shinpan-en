@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter03/00/06_0_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/06_0_004:000E",
+   "jp": "壁がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/06_0_004:001D",
+   "jp": "他に気にすることは{br}あまりないだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/06_0_004:004C",
+   "jp": "塗装が一部はげ落ちている{br}ところがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/06_0_004:0079",
+   "jp": "なんかボロッちく見えるな…。{br}ガムテープで補強してみるか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/06_0_004:00B8",
+   "jp": "ペタッ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/06_0_004:00C5",
+   "jp": "余計ボロッちく見えるな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/06_0_004:00E8",
+   "jp": "壁にはヒビが入っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/06_0_004:0105",
+   "jp": "ヒビ？　どうやって入ったんだ？{br}ってよく見ると、そう見える{br}ラクガキじゃねぇか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/06_0_004:015A",
+   "jp": "紛らわしいなまったく…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

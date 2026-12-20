@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter01/00/01_0_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/01_0_002:0054",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/01_0_002:0074",
+   "jp": "うふふ、ありがと！{br}それじゃ、後は先生にまかせて。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/01_0_002:00AB",
+   "jp": "西村クンは学生の本分…お勉強。{br}がんばってね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/01_0_002:011E",
+   "jp": "こんなところにいましたか。{br}ん？　シモベよ、{br}顔が赤いようですが風邪ですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/01_0_002:0175",
+   "jp": "それではルル様が{br}いいことを教えてあげましょう！{br}そこに保健室がありますですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/01_0_002:01CE",
+   "jp": "そこから出てきたんだよ！{br}くだらないこと言ってないで行くぞ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/01_0_002:0215",
+   "jp": "はて、行くとはどこへですかねぇ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/01_0_002:023A",
+   "jp": "２‐Ｄ、まほのクラスだよ。{br}保健室で休んでるって{br}伝えにいっといた方がいいだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/01_0_002:0295",
+   "jp": "ちょい悪らしくありませんねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/01_0_002:02B8",
+   "jp": "うるせぇ、それとこれとは話が別だ。{br}行くぞ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

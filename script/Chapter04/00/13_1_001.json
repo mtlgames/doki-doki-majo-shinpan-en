@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter04/00/13_1_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/13_1_001:0031",
+   "jp": "{color2}ボールペン{color1}を手に入れた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/13_1_001:008C",
+   "jp": "いやー眼福、眼福ー。{br}アクジも幸せ者ですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/13_1_001:00BF",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/13_1_001:00E5",
+   "jp": "くすっ、ありがと！　それじゃ、{br}後は先生にまかせて。西村クンは{br}学生の本分…お勉強。がんばってね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  }
+ ]
+}

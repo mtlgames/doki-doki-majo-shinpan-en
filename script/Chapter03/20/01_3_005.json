@@ -1,0 +1,474 @@
+{
+ "source": "_Data/Script/Chapter03/20/01_3_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/20/01_3_005:004B",
+   "jp": "コルクボードがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:0064",
+   "jp": "画鋲とかで張り紙を張るとき{br}すんなり刺さるので便利だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:00A3",
+   "jp": "朝の時間に新しい連絡事項や{br}注意書きのプリントが張られる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:00E2",
+   "jp": "今日は注意書きは{br}学校の風紀についてか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:0115",
+   "jp": "朝の時間に新しい連絡事項や{br}注意書きのプリントが張られる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:0154",
+   "jp": "連絡事項のプリントは何が{br}書いてあるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:0183",
+   "jp": "『{color2}体育祭{color1}の競技について』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:01A4",
+   "jp": "そういえば、もうそんな時期だったな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:01D7",
+   "jp": "この掲示板は時間帯によって{br}張られるものが変わる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:020E",
+   "jp": "昼間は生徒によるわけの分からない{br}ラクガキや意味不明な文章が{br}張られていたりする。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:0269",
+   "jp": "オカルト研究会{br}会員大募集！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:028C",
+   "jp": "そういえばあの部、{br}いまだ部員が足りてないんだよな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:02C9",
+   "jp": "昼間ＭＳＧ３",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:02E5",
+   "jp": "この掲示板は夜になると{br}なぜかスーパーなどの広告紙が{br}張られていたリする。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:0334",
+   "jp": "いったい誰がいつも{br}張り替えてんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:0361",
+   "jp": "タマゴ１パック５０円！{br}１分間のタイムサービス！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:0396",
+   "jp": "１分間って…、なんか戦場に{br}なってそうだなその売り場…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:03D7",
+   "jp": "新製品！{br}トイレットペーバー{br}トリプルロール！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:040C",
+   "jp": "トリプルって…、{br}すげぇ分厚そうだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:0450",
+   "jp": "体育祭…か。{br}忙しくなるわね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:0473",
+   "jp": "お前、自称風紀委員だろう？{br}なんで体育祭で忙しくなるんだよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:04BA",
+   "jp": "それは体育祭の祭り気分に便乗して{br}おかしな格好をしてくる連中とか{br}出てくるからよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:0517",
+   "jp": "特にちょい悪を気取っている{br}生徒は要注意ね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:0548",
+   "jp": "オレのことかよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:0597",
+   "jp": "さぁて、今日もオカ研{br}新聞を更新しないとね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:05CB",
+   "jp": "あの掲示板の一角はすでに{br}オカ研のテリトリーと化している…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:0623",
+   "jp": "クコにドクダミ、スイカズラに{br}エゾノレンリソウ…。{br}うん、今日は買い時ね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:0672",
+   "jp": "なに見てんだマリア？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:0691",
+   "jp": "薬局の広告紙よ？{br}欲しい薬草があるか{br}チェックしていたところなの。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:06D8",
+   "jp": "お前のあの危険な薬品の数々は{br}全部薬草からできてたのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:071B",
+   "jp": "そういうものもあれば{br}そうじゃないものもあるけどね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:0754",
+   "jp": "いったい何使ってんだよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:0789",
+   "jp": "掲示板、大きくできないかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:07AC",
+   "jp": "広くして何すんだよ？{br}もっとクラスの生徒に使って{br}もらおうってことか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:07FD",
+   "jp": "そんなの決まってるわ！{br}オカ研のレポートをドーン、{br}と貼るのよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:0844",
+   "jp": "結局私欲かよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:0871",
+   "jp": "な、なによこれ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:0888",
+   "jp": "何だよ大声出して…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:08A7",
+   "jp": "これを見なさい！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:08C1",
+   "jp": "なになに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:08D0",
+   "jp": "『この世にある不思議は{br}　科学で解明できる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:0901",
+   "jp": "　霊など不可視なもの全てプラズマと{br}　証明でき、ネッシーやＵＦＯなどは{br}　ただの見間違いだと思われる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:096C",
+   "jp": "　不確かなものなど存在せず、{br}　その姿は必ずや我々の{br}　既知してるものに相違ない。』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:09C5",
+   "jp": "なんだこりゃ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:09E5",
+   "jp": "これは私たちオカルト研究会に{br}対する挑戦状よ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:0A1A",
+   "jp": "別にこういう人間がいても{br}おかしくないだろ？{br}そう躍起になるなよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:0A67",
+   "jp": "どこのどいつか知らないけど、{br}白黒はっきりつける{br}必要があるみたいね！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:0AB4",
+   "jp": "もう止めないけれど、{br}平和的な話し合いで解決してくれよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:0AF7",
+   "jp": "このマリア様を冒涜した罪、{br}死をもってあがなってもらうわ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:0B38",
+   "jp": "聞いちゃいねぇ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:0B6A",
+   "jp": "必ず私たちが正しいと言うことを{br}証明して見せるわ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_005:0BA3",
+   "jp": "頼むから死人は出すなよな…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

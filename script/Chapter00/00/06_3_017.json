@@ -1,0 +1,132 @@
+{
+ "source": "_Data/Script/Chapter00/00/06_3_017.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/00/06_3_017:0034",
+   "jp": "ただの床だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/06_3_017:0050",
+   "jp": "地下への階段とか…{br}やっぱりないか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/06_3_017:007D",
+   "jp": "地下への階段とか…{br}やっぱりないか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/06_3_017:00AA",
+   "jp": "特に怪しいところはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/06_3_017:00D4",
+   "jp": "ふ～む。{color2}転移魔法{color1}を使った{br}形跡もありませんね～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/06_3_017:0111",
+   "jp": "てんいまほう？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/06_3_017:013B",
+   "jp": "簡単に言うと瞬間移動ですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/06_3_017:015C",
+   "jp": "そんなこともできるのか…{br}でもどうして分かるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/06_3_017:01AA",
+   "jp": "めんどくさいですねぇ…。{br}まぁ、ルル様が教えてやるですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/06_3_017:0200",
+   "jp": "そうですねぇ、一口に{br}転移魔法と言っても{br}色々な手法があるのですが、",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/06_3_017:0249",
+   "jp": "基本的には{br}魔法陣と魔法陣を空間的につなげて{br}出入り口として使うのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/06_3_017:029A",
+   "jp": "つまりここには入り口になる{br}魔法陣がないってことか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/06_3_017:02D3",
+   "jp": "そういうことですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/00/06_3_017:02FC",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

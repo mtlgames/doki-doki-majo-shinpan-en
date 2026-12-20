@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter01/00/07_0_008.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/07_0_008:000D",
+   "jp": "壁に変わったところはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/07_0_008:0030",
+   "jp": "壁に魔法陣は描かれていないようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

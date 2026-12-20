@@ -1,0 +1,168 @@
+{
+ "source": "_Data/Script/Chapter03/00/08_1_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/08_1_000:001B",
+   "jp": "時計塔前に来ると{br}あやめが独りで読書に励んでいた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_000:0052",
+   "jp": "まるでこちらには気付かずに、{br}本に夢中になっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_000:008B",
+   "jp": "なぁ、あやめのヤツ{br}何の本読んでるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_000:00B8",
+   "jp": "あんた、それ嫌味？{br}私に見えるワケないじゃない！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_000:00ED",
+   "jp": "３{icon2}Ａの御堂さん、３{icon2}Ａの{br}御堂あやめさん、今すぐ職員室へ{br}来てください。繰り返します{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "校内放送",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_000:014C",
+   "jp": "……………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_000:015D",
+   "jp": "相当に面白い本なのか、入り込んで{br}いるのか、校内放送にもお構いなしで{br}彼女は読書を続けている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_000:01C4",
+   "jp": "あれ？　今の放送…あやめさん{br}気付いてないみたいですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_000:0201",
+   "jp": "完全に入り込んでるわね。{br}その気持ちは分かるわ～。{br}って、アクジ！　どこいくのよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_000:02BC",
+   "jp": "おい、あやめ。{br}呼ばれてるぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_000:02F0",
+   "jp": "…ん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_000:0316",
+   "jp": "って、キミ！！{br}い、いつからそこに！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_000:0341",
+   "jp": "たまたま通りかかったんでな。{br}それより、さっきから呼ばれてたぞ？{br}職員室に来いってさ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_000:03A2",
+   "jp": "へ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_000:03B1",
+   "jp": "あ、ありがとう…。{br}じ、じゃあ、ちょっと行ってくる！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_000:03FD",
+   "jp": "よほど驚いたのか、片言になりつつ、{br}荷物を置いたまま行ってしまった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_000:0446",
+   "jp": "おいおい、あいつ自分の荷物{br}置いて行っちまったぞ…ったく、{br}無用心なヤツだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_000:04AA",
+   "jp": "今回は天もルル様に{br}味方しているみたいですね。{br}これはチャンスですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

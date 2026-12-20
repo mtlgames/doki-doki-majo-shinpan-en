@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter05/00/08_2_011.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/08_2_011:0016",
+   "jp": "床は相当キレイにされている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_011:0037",
+   "jp": "ゴミどころか髪の毛１本もない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_011:005E",
+   "jp": "床の手入れは相当なものだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

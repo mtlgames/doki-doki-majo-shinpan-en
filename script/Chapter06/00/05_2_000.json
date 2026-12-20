@@ -1,0 +1,447 @@
+{
+ "source": "_Data/Script/Chapter06/00/05_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/00/05_2_000:0019",
+   "jp": "マリア…。{br}調べ物なら図書室って安易すぎないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:005B",
+   "jp": "いいのよ！{br}書物こそ、古今東西あらゆる記憶が{br}記された知識の泉。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:00AA",
+   "jp": "記憶喪失を治すには{br}最適な場所じゃないかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:00DD",
+   "jp": "学校の図書室なんかに{br}記憶の専門書なんてあるのかよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:012F",
+   "jp": "あなたたち？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:0140",
+   "jp": "げ…また出た！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:0159",
+   "jp": "失礼な子ね。…いいこと？{br}今度また騒いだりしたら、{br}本当に入室禁止にするわよ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:01AE",
+   "jp": "わかってるって。{br}相変わらず{br}態度のでかい図書委員だな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:01F1",
+   "jp": "私は司書ですっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:0206",
+   "jp": "ちゃんと言っただろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:021F",
+   "jp": "言ってません！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:0232",
+   "jp": "言ったよ。辞書だろ？{br}それで、なんて読むんだっけ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:0269",
+   "jp": "司書よ！　ししょ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:0282",
+   "jp": "じゃあ、ししょさん。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:02A1",
+   "jp": "漢字を使いなさい！{br}…ホント、バカに{br}されているんじゃないかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:02E8",
+   "jp": "冗談だって。司書さんだろ？{br}初めて会うわけじゃあるまいし。{br}それくらい知ってるよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:0345",
+   "jp": "…頭が痛くなってきたわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:0362",
+   "jp": "まぁ、本ばかりに囲まれて{br}暮らしていたら頭に悪そうだもんな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:03BA",
+   "jp": "もうっ！　本のどこが悪いのよっ！{br}それに、司書さんにも失礼でしょ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:0403",
+   "jp": "怒るなよ。それにしても…{br}からかい甲斐のある人だよな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:0455",
+   "jp": "…それで、今日は何の用かしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:048F",
+   "jp": "ちょっと、調べたいことがあるんです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:04CF",
+   "jp": "残念ね。図書室は本の整理中で{br}利用は出来ないわよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:051D",
+   "jp": "えー。なんとかならないんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:0559",
+   "jp": "私でわかることなら、教えてあげるわ。{br}それで、何が知りたいのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:05A6",
+   "jp": "記憶喪失についてかな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:05C9",
+   "jp": "くすっ。…あなたが！？{br}別にいつもと変わらないでしょう？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:060C",
+   "jp": "…その手には乗らないわよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:062B",
+   "jp": "別に、あんたに{br}信じてもらおうとは思ってねえよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:0660",
+   "jp": "特定のことだけ忘れてるって話だし、{br}証明なんて出来ないからな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:06A9",
+   "jp": "特定のこと…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:06D3",
+   "jp": "そう。例えば、魔女とかね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:0709",
+   "jp": "魔女…！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:0718",
+   "jp": "マリア！{br}余計なことは口にするなよ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:0743",
+   "jp": "ちょっと、私に診せてみなさい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:0766",
+   "jp": "なんでだよ！？{br}あんたは医者じゃなくて司書だろうが。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:07A5",
+   "jp": "お黙りなさい！{br}これは…記憶が封印されている！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:07F1",
+   "jp": "封印？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:07FC",
+   "jp": "封印でも何でもいいけれど、{br}どうしてあんたにわかるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:0850",
+   "jp": "うっ…。そ、そう、そんな気がするわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:0879",
+   "jp": "取ってつけたような言い方だな…。{br}相変わらず、胡散臭い人だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:08C0",
+   "jp": "それであなたの場合、あまり強い封{icon1}{icon0}{br}いえ、重い症状じゃないみたいね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:090B",
+   "jp": "すぐに戻るってことか？{br}（当てにならなそうだけれど…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:0946",
+   "jp": "そうね。{br}思い出すきっかけを作ってあげれば{br}すぐ戻るでしょうね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:09A2",
+   "jp": "それならルルちんに、{br}魔女探しの経緯を説明してもらえば{br}簡単じゃない！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:0A06",
+   "jp": "それではダメね。{br}周りが与えていいのはきっかけだけ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:0A3F",
+   "jp": "本人が思い出さない記憶には、{br}意味がないでしょうね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:0A78",
+   "jp": "結局どういうことなんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_000:0AAC",
+   "jp": "もうっ、あんたの{br}やる気次第ってことでしょ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  }
+ ]
+}

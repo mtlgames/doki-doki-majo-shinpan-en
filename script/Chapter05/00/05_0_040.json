@@ -1,0 +1,980 @@
+{
+ "source": "_Data/Script/Chapter05/00/05_0_040.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/05_0_040:0089",
+   "jp": "でも、替えがあるって言っても{br}同じきぐるみっていうのは{br}どういうことなのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:00DE",
+   "jp": "さぁ？{br}これがお気に入りなんだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:010B",
+   "jp": "分かったわ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:011C",
+   "jp": "何がだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:012F",
+   "jp": "彼女は成長する度に、今まで{br}身につけていたきぐるみがはげて{br}新しいきぐるみが生え変わる{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0190",
+   "jp": "それは脱皮だ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:01C0",
+   "jp": "あんたは何も分かってないのね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:01E9",
+   "jp": "じゃあ仮説を立てて{br}あげるからよく聞きなさい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:021C",
+   "jp": "はいはい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:022B",
+   "jp": "私が考えたところ、{br}あの魔女は今までで{br}一番危険な気がするの。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:026E",
+   "jp": "まだ魔女だって決まってないだろ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0299",
+   "jp": "脱皮をするなんて{br}魔女以外の何者でもないわ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:02CA",
+   "jp": "まずそこが間違ってるだろうが！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:02F3",
+   "jp": "いい？{br}かの有名な蛇女ラミアも{br}実は魔女だという説があるの。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:033A",
+   "jp": "ラミアは月に１回、魔力でおおわれた{br}皮膚をはがし、また新しい皮膚に{br}替えて魔力を高めていたらしいわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:03A3",
+   "jp": "またある一説によると、ラミアは{br}そのふくれあがった魔力で{br}自分を蛇女の姿に変えた",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:03F8",
+   "jp": "女神ヘラを打ち倒した、{br}というのもあるの。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0427",
+   "jp": "へぇ～、で？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:043E",
+   "jp": "まだ分からないの！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:045D",
+   "jp": "同じ理論で言うと、{br}あのきぐるみは日を重ねるたびに{br}古い魔力の塊を脱ぎ捨て",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:04AC",
+   "jp": "新しくより強い魔力で{br}きぐるみを構築する。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:04DB",
+   "jp": "つまりこれを繰り返せば無制限に{br}魔力を強化することができるの。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0535",
+   "jp": "おお！{br}何となく理にかなっている{br}気がするのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0583",
+   "jp": "それを許していたら手に負えない{br}最強の魔女が誕生しちゃうのよ！？{br}これは一刻の猶予もないわ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:05EA",
+   "jp": "（……何て言うか、{br}　全てがこいつの想像で{br}　終わる気がする……）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0648",
+   "jp": "早くあのきぐるみを{br}捕まえないと世界が終わるわよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0696",
+   "jp": "シモベアクジよ！{br}これは最優先重要事項です！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:06C7",
+   "jp": "はやくあのきぐるみを{br}捕まえるですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:06FC",
+   "jp": "（何だか大規模な{br}　話になってきてるな……）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0748",
+   "jp": "マリアさん。このきぐるみは{br}本当にカラなのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:07A5",
+   "jp": "見ての通りよルルちん。{br}ほら、空っぽでしょ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:07EA",
+   "jp": "なるほど、つまりこれは{br}被害者の遺留品と言う{br}ことになるのですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0833",
+   "jp": "なんでそうなるんだよ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0856",
+   "jp": "これは事件の臭いがしてきました。{br}アクジ警部補、さっそく遺留品を{br}調べてみるのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:08AF",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:08C0",
+   "jp": "話に乗る",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:08C9",
+   "jp": "つっこむ",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:08DC",
+   "jp": "了解です、ルル警部！{br}直ちに遺留品の周りを{br}調べてまいります！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0925",
+   "jp": "うむ、頼んだぞアクジ警部補。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0946",
+   "jp": "ルル警部！{br}早速不審な点を発見しました！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0979",
+   "jp": "おお！　さすがはアクジ警部補！{br}して、それはどこなのですか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:09BC",
+   "jp": "これです。{br}被害者の遺留品から水か何かを{br}滴らせた跡があります！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0A07",
+   "jp": "こ、これはもしや、{color2}結婚{color1}！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0A2A",
+   "jp": "{color2}血痕{color1}です警部！！{br}さっそく鑑識に調べさせてみます！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0A65",
+   "jp": "鑑識のマリアさん。{br}この跡を調べてみてください。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0AB1",
+   "jp": "はいはい、じゃあちょっと{br}どいてもらえる？{br}今ルミノール液をかけてみるから。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0B02",
+   "jp": "では早速頼みます。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0B1F",
+   "jp": "シュッシュッと。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0B3A",
+   "jp": "あっ！{br}ところどころ青白く光りだした！！{br}警部補、これは血のようです！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0B91",
+   "jp": "警部！{br}どうやらこの水跡らしきものに血痕が{br}含まれているのは間違いないです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0BEF",
+   "jp": "ふふふふ…、{br}謎は全て解決したのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0C1E",
+   "jp": "な！？　本当ですか警部！{br}証拠も何もないのに早いですね！{br}それで、この事件の真相はいったい…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0C87",
+   "jp": "まず被害者、きぐるみメリー{br}もとい綿引メリーの{br}きぐるみがあり中身がない…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0CD8",
+   "jp": "ではその消えた{br}中身はどこに行ったのか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0D0D",
+   "jp": "そう！{br}中身はこの屋上にあり、{br}存在しないのです！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0D46",
+   "jp": "そ、それはいったい{br}どういう意味なのですか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0D7F",
+   "jp": "そして、{br}綿引メリーを殺害した犯人は…、",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0DB2",
+   "jp": "この中にいる！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0DC7",
+   "jp": "！！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "ｱｸｼﾞ&ﾏﾘｱ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0DD8",
+   "jp": "それでは犯行手口から{br}解き明かしていきましょう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0E13",
+   "jp": "おそらく犯人は３階にある{br}被害者の教室付近で待ち伏せ、{br}被害者が来るのを待っていたのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0E72",
+   "jp": "そして、被害者が教室に{br}入ろうとしたと角を曲がった瞬間、{br}消火器などの鈍器で一発殴った…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0ED1",
+   "jp": "気を失った被害者は{br}そのまま犯人に引きずられ屋上に…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0F0C",
+   "jp": "し、しかし教室付近で犯行を{br}行っては他の生徒に{br}目撃されてしまうのでは！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0F61",
+   "jp": "被害者の教室は屋上の{br}階段の付近でもあり、",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0F90",
+   "jp": "ちょっと奥に呼び出せば{br}誰の目にもつかなくなるです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0FC9",
+   "jp": "なるほど…。{br}では、消えた死体の中身はどこへ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:0FFE",
+   "jp": "それはこのきぐるみの下にある{br}おびただしいまでの血痕と、",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:1041",
+   "jp": "ルミノール液に反応しない{br}水跡らしきものが物語っています！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:1082",
+   "jp": "ど、どういうことですか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:10A1",
+   "jp": "そう！{br}犯人は強力な薬品を使って{br}被害者を溶かしてしまったのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:10E8",
+   "jp": "そ、そんなバカな！！{br}人体を溶かしてしまうほどの{br}薬品などこの学園にはありませんし、",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:1141",
+   "jp": "薬品を扱える者も限られます！{br}まさか、聖職者の方々の犯行と！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:118A",
+   "jp": "いえ、生徒の中でもその場所に居座り、{br}かつ薬品に対して精通している者が{br}一人だけいるです…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:11EB",
+   "jp": "ま、まさか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:1204",
+   "jp": "そう、犯人は…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:124D",
+   "jp": "あなたです！！　安倍マリア！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:1287",
+   "jp": "！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:12A7",
+   "jp": "動機は日々つのった{br}ストレスによる殺害ですね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:12F1",
+   "jp": "う、うぅ…。{br}あのきぐるみに会うたびに{br}耐え切れない怒りが込み上げて…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:1364",
+   "jp": "じゃあ、署に行こうか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:1387",
+   "jp": "で、これはなんのマネ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:13B9",
+   "jp": "昨日のサスペンスドラマ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "ｱｸｼﾞ&ﾙﾙ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:13ED",
+   "jp": "はぁ…、{br}あきれるくらい息ピッタリね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:1428",
+   "jp": "って！　勝手にメリーを殺すな！！{br}あと警部補じゃねぇ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:146B",
+   "jp": "まったく愚民アクジは{br}ノリが悪いですねー。{br}そんなんじゃ昇格できませんよー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:14BC",
+   "jp": "今のオレの身分にそんな制度はない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:14E9",
+   "jp": "リアルサスペンスを{br}やろうと思ってたですのに…。{br}これじゃ盛り上がらないのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:1548",
+   "jp": "（リアルサスペンスって…。{br}　あいつはいったい{br}　何をしようとしたんだ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:15AC",
+   "jp": "ところで、アクジ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:15C7",
+   "jp": "ん？　なんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:15E0",
+   "jp": "さっき言ってた人体を溶かす薬品…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:160D",
+   "jp": "ちょっと似たような効果が{br}あるものがあるから試してみない？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:1650",
+   "jp": "はぁ！？{br}そんなもんあるのかよ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:167D",
+   "jp": "この前ちょっと作ってみたの。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:169E",
+   "jp": "んな危険なもん試されてたまるか！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:16E0",
+   "jp": "アクジよ。ここは大人しく{br}特攻してくるが良いです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:1717",
+   "jp": "な！？{br}お前、オレに死ねって言うのかよ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:1746",
+   "jp": "マリアさんのご指名が入った以上、{br}いさぎよく散ってくるのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:17A4",
+   "jp": "あ、ルルちんでもいいわよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:17DA",
+   "jp": "ご指名が入ったぞルル！{br}よし、お前が逝け！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:1811",
+   "jp": "あ、アクジ警部補！{br}危険ごとに先行するのは{br}部下からと教えたはずなのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:1862",
+   "jp": "上司が部下を盾にするんですか！？{br}部下を守って死んでください！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:18A5",
+   "jp": "今ここで突入すれば{br}２階級特進にするですよ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:18D8",
+   "jp": "昇進より命が大事！！{br}とにかく遠慮します！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:1920",
+   "jp": "じゃあ二人仲よく一緒に飲んで？{br}ほら、グッと！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:196C",
+   "jp": "あ、{speed9}あ{speed1}、{speed9}あ{speed6}ああぁぁーーーー！！！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "ｱｸｼﾞ&ﾙﾙ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_040:19BC",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

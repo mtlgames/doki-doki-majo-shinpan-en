@@ -1,0 +1,159 @@
+{
+ "source": "_Data/Script/Chapter01/01/02_3_008.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/01/02_3_008:0016",
+   "jp": "太鼓がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_008:003D",
+   "jp": "あれ？　水瓶の中身が無くなってる…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_008:0066",
+   "jp": "お兄さん、それは太鼓の一種{br}だったらしいネ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_008:0097",
+   "jp": "ワタシてっきり水瓶だと{br}思ってたアルよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_008:00C4",
+   "jp": "しかも長いこと放置していたから{br}カビが生えていたね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_008:00FD",
+   "jp": "アレを見たときは、{br}さすがのワタシも正直驚いたネ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_008:0143",
+   "jp": "（ん？　待てよ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_008:015A",
+   "jp": "ってことは、オレがこの前来たときに{br}飲んだヤツは…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_008:0199",
+   "jp": "カビまみれだったネ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_008:01B2",
+   "jp": "{speed8}………{speed2}。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_008:01CB",
+   "jp": "イブ先生ーーーーーー！！！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_008:01ED",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_008:01FC",
+   "jp": "フフッ、冗談アルよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_008:0222",
+   "jp": "って、おい！{br}カビが生えたものを{br}商品として置くなよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_008:0265",
+   "jp": "ああ、それなら心配ないネ。{br}ワタシがちゃんと{br}タワシでゴシゴシ洗ったアルよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_008:02B6",
+   "jp": "だから、安心して買っていくね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/02_3_008:02DF",
+   "jp": "いらねーよ！！{br}（ってかタワシかよっ！）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

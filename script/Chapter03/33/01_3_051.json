@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter03/33/01_3_051.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/33/01_3_051:05C5",
+   "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}組み手のち散歩{color1}！？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/33/01_3_051:0606",
+   "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}素振りのち竹割り{color1}！？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/33/01_3_051:0649",
+   "jp": "（今日の天気は{speed8}………{speed2}{color2}晴れ{color1}か）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/33/01_3_051:067A",
+   "jp": "（今日の天気は{speed8}………{speed2}{color2}くもり{color1}か）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/33/01_3_051:06AD",
+   "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}休憩で一日が過ぎるでしょう{color1}！？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/33/01_3_051:06FA",
+   "jp": "（今日の天気は{speed8}………{speed2}{color2}雨{color1}か）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/33/01_3_051:0729",
+   "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}鉄下駄に注意{color1}！？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/33/01_3_051:0768",
+   "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}川歩きが出来るでしょう{color1}！？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

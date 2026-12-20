@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter05/30/01_3_010.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/30/01_3_010:0005",
+   "jp": "言いようのない{br}仮面が飾られている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/30/01_3_010:002E",
+   "jp": "あの仮面はいったい{br}何をかたどったものなんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

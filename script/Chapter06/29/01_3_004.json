@@ -1,0 +1,141 @@
+{
+ "source": "_Data/Script/Chapter06/29/01_3_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/29/01_3_004:000E",
+   "jp": "薬品をこぼした跡がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_004:002B",
+   "jp": "（いや、図書室だから違うのか）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_004:004E",
+   "jp": "紫色に焼けた跡がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_004:0069",
+   "jp": "これはやっぱ薬品だよな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_004:0088",
+   "jp": "（読みたい本を借りてこその、{br}　図書室なんじゃないのか…？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_004:00CD",
+   "jp": "床の上でハエが事切れている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_004:00EE",
+   "jp": "（運悪く見つかって本でたたかれたか、{br}　あるいは、{br}　運悪く本にはさまったか…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_004:0147",
+   "jp": "本が落ちている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_004:015C",
+   "jp": "（マナーの悪いヤツだな…、{br}　とりあえず、{br}　机の上にでも置いておくか）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_004:01A9",
+   "jp": "…ん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_004:01B4",
+   "jp": "『{color2}バキバキ害虫退治！{color1}{br}　この本で、目指せ害虫ゼロ！』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_004:01F1",
+   "jp": "置いてあった本の表紙に、{br}大きく書かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_004:0224",
+   "jp": "（ま、まさか司書さん{icon1}{icon2}）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_004:0243",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/29/01_3_004:0252",
+   "jp": "そっと戻しておこう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

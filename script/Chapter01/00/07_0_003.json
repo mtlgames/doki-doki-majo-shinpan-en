@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter01/00/07_0_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/07_0_003:000D",
+   "jp": "床に変わったところはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/07_0_003:0030",
+   "jp": "床にはなんと{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/07_0_003:0045",
+   "jp": "{speed8}………{speed2}なにもない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

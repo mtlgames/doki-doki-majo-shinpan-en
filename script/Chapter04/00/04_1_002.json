@@ -1,0 +1,123 @@
+{
+ "source": "_Data/Script/Chapter04/00/04_1_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/04_1_002:0068",
+   "jp": "『ようこそ！！　オカルト研究会へ』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_002:008F",
+   "jp": "なんだこれ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_002:00AD",
+   "jp": "うふふふ。それに気づいたのね。{br}どうそれ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_002:00DC",
+   "jp": "どうそれって、いわれてもな…{br}ただの勧誘だろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_002:0115",
+   "jp": "失礼ね！　ただの勧誘だと思ったら{br}大間違いなんだから！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_002:0150",
+   "jp": "この研究会は世界におおいに{br}貢献することになのよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_002:0187",
+   "jp": "その一員に、なれるんだから{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_002:01AB",
+   "jp": "そうか。がんばれ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_002:01D4",
+   "jp": "怪しい掲示はなさそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_002:01F9",
+   "jp": "（ん…？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_002:0208",
+   "jp": "『購買部にて店員募集中』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_002:0225",
+   "jp": "（おいおい…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/04_1_002:0240",
+   "jp": "（これ以上探して{br}　変なものを見つけたくないな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

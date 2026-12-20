@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter06/32/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/32/01_3_003:0016",
+   "jp": "{color2}粉入れ{color1}だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_003:0029",
+   "jp": "（せめて、{br}　もっとマトモな言い方をしよう）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_003:0065",
+   "jp": "{color2}ロケットランチャー{color1}だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_003:0084",
+   "jp": "（これをぶっ放したら、{br}　自分に被害が出るだけだぞ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_003:00C3",
+   "jp": "{color2}ピタゴラインヒキ{color1}だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_003:00E0",
+   "jp": "（このライン引きのメカニズムは、{br}　凄く複雑だ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_003:0117",
+   "jp": "そもそも、{br}メカニズムという単語の意味が{br}良くわかっていない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_003:015E",
+   "jp": "（街とかで若い女の人とかが、{br}　これにそっくりなモノを{br}　引きずって歩いてるよな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/32/01_3_003:01B7",
+   "jp": "…名前はわからないが。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

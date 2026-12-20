@@ -1,0 +1,114 @@
+{
+ "source": "_Data/Script/Chapter05/00/06_1_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/06_1_001:002E",
+   "jp": "食堂の椅子はなぜローラーが{br}ついていないのだろうか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_001:0067",
+   "jp": "ローラーの跡が床に残って{br}しまうからなのだろうか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_001:009E",
+   "jp": "それとも、どっかのアホ天使に{br}そんな面白道具を与えたら{br}危険極まりないからだろうか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_001:010B",
+   "jp": "ときにシモベよ。{br}一つ聞いてもよいですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_001:013A",
+   "jp": "なんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_001:0147",
+   "jp": "なぜにここの椅子はローラーが{br}ついていないのですかね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_001:0182",
+   "jp": "この建物で一番偉い愚民の部屋には{br}ローラーがついていたですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_001:01C5",
+   "jp": "（なんていうか、予想通りだな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_001:01EA",
+   "jp": "お前が求めている限り{br}ローラーつきの椅子は{br}来ないと思うぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_001:0231",
+   "jp": "？？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_001:0248",
+   "jp": "食堂の椅子だ。{br}座り心地はそんなに悪くない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/06_1_001:027D",
+   "jp": "もしローラーつきの椅子だったら、{br}今ごろこの部屋は地獄絵図に{br}なっていたのだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

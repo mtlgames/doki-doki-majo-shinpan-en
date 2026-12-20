@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter04/00/09_2_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/09_2_005:0034",
+   "jp": "駐車場のフェンスだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_005:004D",
+   "jp": "フェンスの向こうは{br}よく分からない建物がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_005:0088",
+   "jp": "向こう側へ行く出入り口はない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_005:00B1",
+   "jp": "フェンスでふさがれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/09_2_005:00D6",
+   "jp": "結構高いので登るのは難しそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

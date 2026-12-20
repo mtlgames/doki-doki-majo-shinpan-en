@@ -1,0 +1,36 @@
+{
+ "source": "_Data/ItemData/item_data03.dat",
+ "kind": "items",
+ "entries": [
+  {
+   "id": "ItemData/item_data03:000C",
+   "jp": "{color2}おまもり{color1}{nl}あやめが住む神社で買ったおまもり。{nl}まほが気に入っているようだ。",
+   "en": "",
+   "max": 0,
+   "box": "item_desc",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "icon type 8"
+  },
+  {
+   "id": "ItemData/item_data03:0060",
+   "jp": "{color2}あやめのおまもり{color1}{nl}ルルがあやめのカバンから引きちぎった{nl}おまもり。いい迷惑だ。",
+   "en": "",
+   "max": 0,
+   "box": "item_desc",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "icon type 8"
+  },
+  {
+   "id": "ItemData/item_data03:00B8",
+   "jp": "{color2}メイド姿の写真{color1}{nl}御堂あやめのメイド姿の写真。{nl}これさえあればどうにでもなるだろう。",
+   "en": "",
+   "max": 0,
+   "box": "item_desc",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "icon type 0"
+  }
+ ]
+}

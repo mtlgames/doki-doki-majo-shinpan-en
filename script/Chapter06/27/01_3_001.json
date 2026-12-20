@@ -1,0 +1,177 @@
+{
+ "source": "_Data/Script/Chapter06/27/01_3_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/27/01_3_001:0016",
+   "jp": "本日の天気は晴れだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_001:002F",
+   "jp": "…もしかしたらくもり？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_001:004A",
+   "jp": "実のところ、{br}晴れとくもりの境界線がわからない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_001:008F",
+   "jp": "遠くに飛行機が{br}飛んでいるのが見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_001:00BA",
+   "jp": "（でも、飛行機雲は出てないみたいだ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_001:00E7",
+   "jp": "遠くに紙飛行機が{br}飛んでいるのが見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_001:0114",
+   "jp": "ん？　紙飛行機？？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_001:012F",
+   "jp": "板のようなモノに乗っかって、{br}空を移動している人がいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_001:016C",
+   "jp": "そ、空でサーフィン？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_001:0185",
+   "jp": "（オレ、疲れてるのかな。{br}　それともアレは…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_001:01DA",
+   "jp": "空を見渡すと、{br}１つだけ段違いに大きい雲が{br}他の雲を取り込もうとしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_001:0229",
+   "jp": "雲が完全体になる…",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_001:0240",
+   "jp": "本日の天気は、{br}{color2}くもりのち完全体{color1}{br}といったところか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_001:0281",
+   "jp": "同じような薄さの雲が、{br}青空を隠さない程度に、{br}小数でただよっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_001:02CC",
+   "jp": "（雲が遠慮してるみたいだ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_001:02EB",
+   "jp": "本日の天気は、{br}{color2}くもりになったらスイマセン{color1}{br}といったところか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_001:0336",
+   "jp": "白く厚い雲がある。{br}雪が地面に降り積もったように、{br}何層もあるようにみえる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_001:0387",
+   "jp": "（バニラのカップアイスみたいだ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/27/01_3_001:03AC",
+   "jp": "本日の天気は、{br}{color2}晴れの日にアイスはいかがですか？{color1}{br}といったところか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

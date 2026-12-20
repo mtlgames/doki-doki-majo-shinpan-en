@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter05/00/07_2_010.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/07_2_010:000E",
+   "jp": "普通の蛇口だ。{br}ちゃんと水も出る。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_010:0039",
+   "jp": "蛇口を上に動かすと{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_010:0054",
+   "jp": "スポッ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_010:0061",
+   "jp": "と、蛇口が取れてしまう。{br}水を出してこの状態にしたら{br}もう止めようがない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_010:00B4",
+   "jp": "今はいいけれど、{br}冬になったらお湯も出てくれると{br}助かるんだけどな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

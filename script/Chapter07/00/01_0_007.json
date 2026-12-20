@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter07/00/01_0_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/00/01_0_007:0041",
+   "jp": "シモベ、気をつけるのですよ。{br}落とし穴があるかもしれません。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/01_0_007:0082",
+   "jp": "さすがにそれはないだろ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/01_0_007:00BD",
+   "jp": "床に変わったところはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/01_0_007:00E0",
+   "jp": "（落とし穴なんて…ないよな？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/01_0_007:0114",
+   "jp": "なにもないようですけど{br}気を付けて下さいね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/01_0_007:0153",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

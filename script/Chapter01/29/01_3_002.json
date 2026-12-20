@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter01/29/01_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/29/01_3_002:000B",
+   "jp": "天井には大きな{br}プロペラがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/29/01_3_002:0030",
+   "jp": "あれは換気扇なのか？{br}それとも巨大扇風機なのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/29/01_3_002:0069",
+   "jp": "（あのプロペラって、回るのか？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

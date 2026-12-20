@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter06/00/03_0_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/00/03_0_003:003D",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/03_0_003:0051",
+   "jp": "（まてよ？{br}　あいつらが全員魔女だとしたら…{br}　マリアもほんとに魔女って事か？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/03_0_003:00AA",
+   "jp": "半開きのドアから中の様子が見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/03_0_003:00D5",
+   "jp": "半開きのドアから中の様子が見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/03_0_003:00FC",
+   "jp": "（ちゃんと閉めろよな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/03_0_003:011D",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

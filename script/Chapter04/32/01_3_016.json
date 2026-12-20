@@ -1,0 +1,234 @@
+{
+ "source": "_Data/Script/Chapter04/32/01_3_016.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/32/01_3_016:0033",
+   "jp": "ソファーにぬいぐるみが置いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_016:005A",
+   "jp": "ジャマにはならないが、{br}抱き枕にもなりそうにないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_016:0097",
+   "jp": "よう、ねおぽけくん、{br}っとな{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_016:00BF",
+   "jp": "普段はどれだけ寝てるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter04/32/01_3_016:00DA",
+   "jp": "雑誌とか読むのか？",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter04/32/01_3_016:00ED",
+   "jp": "抱き枕になってみるか？",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter04/32/01_3_016:0108",
+   "jp": "お昼寝モードなところ悪いが、{br}普段はどれだけ寝てるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_016:0145",
+   "jp": "たいようがのぼっているじかんと{br}おなじくらいかニョ～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "ねおぽけｸﾝ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_016:0180",
+   "jp": "曖昧すぎてわかんねぇよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_016:019F",
+   "jp": "さめためでみないでニョ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "ねおぽけｸﾝ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_016:01BE",
+   "jp": "そ、そんな目してたか？{br}とりあえず寝るのが好きなんだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_016:01FB",
+   "jp": "おきっぱなしだと、{br}すぐにでんちぎれニョ～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "ねおぽけｸﾝ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_016:022C",
+   "jp": "…ますますわからん。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_016:0249",
+   "jp": "雑誌とかは読むのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_016:0262",
+   "jp": "むかしはあいどくしていた{br}ざっしがあったニョ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "ねおぽけｸﾝ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_016:0297",
+   "jp": "でもエッチすぎて、{br}ざっしじたいがれきしから{br}ほうむられちゃったニョ～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "ねおぽけｸﾝ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_016:02E4",
+   "jp": "ニョ～～～～！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "ねおぽけｸﾝ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_016:02FB",
+   "jp": "泣くなよ…。{br}だいたい、その雑誌が問題あるから{br}無くなっちまったんだろうが。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_016:034C",
+   "jp": "あと{color2}ネオジオフリーク{color1}も{br}好きだったニョ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "ねおぽけｸﾝ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_016:037D",
+   "jp": "（…それも過去形か）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_016:039A",
+   "jp": "あの…だな。{br}抱き枕になってみるか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_016:03C3",
+   "jp": "もっとかわいくてむねがおおきくて、{br}ナイスバディなひとがいいニョ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "ねおぽけｸﾝ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_016:040E",
+   "jp": "…その条件を満たしていたら、{br}男でもいいのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_016:0441",
+   "jp": "ウホはいやニョ！{br}おねえさんがいいニョ～！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "ねおぽけｸﾝ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/32/01_3_016:0470",
+   "jp": "…ま、そうだろうな。{br}聞いたオレが悪かった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

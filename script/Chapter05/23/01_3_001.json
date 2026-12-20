@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter05/23/01_3_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/23/01_3_001:0040",
+   "jp": "机の上はしっかりと磨かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/23/01_3_001:0065",
+   "jp": "図書委員が毎日掃除してんだろうな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/23/01_3_001:0090",
+   "jp": "朝のわずかな時間を使って{br}本を読みに来るやつがいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/23/01_3_001:00C9",
+   "jp": "早起きしてまで図書室に{br}来るやつもいるから{br}すごいもんだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/23/01_3_001:010E",
+   "jp": "昼休みになるとやっぱり{br}図書室を利用する{br}生徒でいっぱいになる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/23/01_3_001:0153",
+   "jp": "ひゃ、百科事典を読んでる{br}ヤツがいる…。{br}面白いのか？　あれって…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/23/01_3_001:01A2",
+   "jp": "放課後になっても{br}やっぱり読書好きな生徒が{br}図書室に来る。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/23/01_3_001:01E1",
+   "jp": "一日に何冊借りていくんだろうな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/23/01_3_001:020C",
+   "jp": "机も椅子もよく整頓されている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

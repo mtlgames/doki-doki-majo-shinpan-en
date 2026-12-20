@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter03/09/02_0_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/09/02_0_003:000E",
+   "jp": "ひんやりとしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/02_0_003:0027",
+   "jp": "（夏場とか気持ちいいだろうなぁ…{br}　でもそんなことをしたら{br}　変態扱いされるだろうな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/02_0_003:0088",
+   "jp": "逆パンダ見参！{br}とかかれている…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/02_0_003:00AF",
+   "jp": "（逆パンダが書いたのか…？{br}　んなワケねぇよな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/02_0_003:00EA",
+   "jp": "壁はキレイだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/02_0_003:00FD",
+   "jp": "（この学園って{br}　全体的にキレイだよなぁ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

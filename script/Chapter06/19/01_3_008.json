@@ -1,0 +1,132 @@
+{
+ "source": "_Data/Script/Chapter06/19/01_3_008.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/19/01_3_008:0016",
+   "jp": "この{color2}ホワイトキングチェスト{color1}には、{br}生活用品や救急箱などが入っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_008:0063",
+   "jp": "{color2}ホワイトキングチェスト{color1}…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_008:0086",
+   "jp": "自分が小さい時に、{br}この棚や向かいの棚に付けた{br}あだ名らしい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_008:00C9",
+   "jp": "（愛着のあるあだ名だけれど、{br}　センスは皆無だと思う）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_008:0104",
+   "jp": "…あと少し青っぽいしな、コレ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_008:0132",
+   "jp": "{color2}ホワイトキングチェスト{color1}などという、{br}センスゼロなあだ名の棚だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_008:0179",
+   "jp": "名前をつけたヤツの気が知れない。{br}正直、赤ん坊でもまともな愛称を{br}つけることだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_008:01D2",
+   "jp": "しかも青いし。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_008:01E5",
+   "jp": "（{speed8}………{speed2}自分で考えてて、{br}　なんかムカついてきた）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_008:0224",
+   "jp": "英語なんて知らなかったんだよ！{br}…今も知らないんだけれどな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_008:0269",
+   "jp": "特に何かを取り出す用はない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_008:028A",
+   "jp": "ゴミも大丈夫だしな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_008:02A7",
+   "jp": "特に何かを取り出す用はない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_008:02C8",
+   "jp": "体調は万全だ。{br}崖から落ちても、掛け声だけで{br}復帰できるぐらい元気だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

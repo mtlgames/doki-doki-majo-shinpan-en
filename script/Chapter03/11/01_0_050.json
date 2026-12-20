@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter03/11/01_0_050.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/11/01_0_050:000A",
+   "jp": "って、バカなことやってた内に{br}授業始まっちまうぜ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_050:0047",
+   "jp": "しょうがないわ。{br}つちのこの追及は次の機会ね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_050:007A",
+   "jp": "まだこだわるのかよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_050:009B",
+   "jp": "当然よ！{br}オカ研としての義務だもの！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/11/01_0_050:00C4",
+   "jp": "（つちのこは微妙にオカルトじゃない{br}　気がするのはオレの気のせいか…？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

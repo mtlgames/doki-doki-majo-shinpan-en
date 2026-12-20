@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter07/37/01_3_009.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/37/01_3_009:003D",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/37/01_3_009:0051",
+   "jp": "先に言っておくアルが、{br}プロペラは売り物じゃないアルよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/37/01_3_009:0092",
+   "jp": "お兄さんにだけ教えるけど{br}天井の格子はただの絵だったネ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/37/01_3_009:00D3",
+   "jp": "照明がなくても暗くないのは、{br}企業秘密だから教えられないヨ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/37/01_3_009:0118",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter03/26/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/26/01_3_003:000E",
+   "jp": "体育館の左右には２箇所ずづ{br}出入り口がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/26/01_3_003:003F",
+   "jp": "これはどの体育館も{br}共通なのだろうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/26/01_3_003:006E",
+   "jp": "ステージの横には体育の授業で使う{br}ボールやマットなどがしまわれている{br}小部屋らしきものがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/26/01_3_003:00D1",
+   "jp": "ついでに言うと演劇部の小道具や{br}衣装などもあの中に一緒に{br}入っていたりする。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/26/01_3_003:0126",
+   "jp": "用具室はステージとつながっていて{br}その中で準備とかをするそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/26/01_3_003:016B",
+   "jp": "主に演劇部が活用している。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

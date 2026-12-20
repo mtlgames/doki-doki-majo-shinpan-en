@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter04/00/15_0_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/15_0_005:0038",
+   "jp": "毎日掃除で窓を磨いてるだけあって、{br}窓はキレイだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/15_0_005:0077",
+   "jp": "窓サッシもキレイにされている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/15_0_005:00A0",
+   "jp": "掃除当番のやつ…なかなかやるな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/15_0_005:0117",
+   "jp": "ふむ、今日も良い天気だな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/15_0_005:0155",
+   "jp": "よく掃除されている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/15_0_005:018D",
+   "jp": "こういう丁寧な掃除は{br}是非、見習いたいものだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  }
+ ]
+}

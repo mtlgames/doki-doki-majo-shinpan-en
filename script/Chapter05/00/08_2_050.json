@@ -1,0 +1,132 @@
+{
+ "source": "_Data/Script/Chapter05/00/08_2_050.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/08_2_050:0009",
+   "jp": "れんげ、ゲームはもういいのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_050:0036",
+   "jp": "うにー、{color2}Ｘ帝王{color1}は卑怯なのです。{br}１０段階進化とはよそうがいなのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_050:0083",
+   "jp": "（１０段階って…{br}　どれだけしつこいんだ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_050:00B2",
+   "jp": "（それと同じボスを１０回も倒す{br}　こいつはこいつですごいけれど…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_050:00F9",
+   "jp": "まぁいいや。{br}片方食べてくれないか？{br}さすがに２人前はきつくて。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_050:0144",
+   "jp": "うみゅ、チーズケーキは{br}最大ヒットポイントを{br}上げるために必要なのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_050:0191",
+   "jp": "オレンジジュースは隣町に{br}行くために必要なアイテム{br}なのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_050:01DA",
+   "jp": "けど、たらこパスタは{br}使用用途がわからんので{br}うけとれんのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_050:021F",
+   "jp": "回復アイテムとして食っとけ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_050:0240",
+   "jp": "現在のれんげどんの{br}ヒットポイントはマックスなので、{br}その必要はないのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_050:0293",
+   "jp": "じゃあいつでも{br}回復できるように持ち歩け。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_050:02C8",
+   "jp": "うに、食べ物系の回復アイテムは、{br}使用期限を過ぎると{br}毒に早変わりなのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_050:0330",
+   "jp": "何の話だ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_050:033F",
+   "jp": "さぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

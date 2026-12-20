@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter05/08/03_1_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/08/03_1_006:000D",
+   "jp": "床は、わりとキレイにされている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/03_1_006:0036",
+   "jp": "昇降口の床は{br}ゴミ一つどころか砂一つない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/03_1_006:0065",
+   "jp": "なんだこの神技に近い{br}掃除のされかたは！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

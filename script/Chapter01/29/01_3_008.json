@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter01/29/01_3_008.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/29/01_3_008:000B",
+   "jp": "壁には異形の仮面がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/29/01_3_008:0028",
+   "jp": "どうひいき目に見たって{br}呪いの仮面にしか見えない…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/29/01_3_008:0065",
+   "jp": "それにしてもでかい仮面だな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/29/01_3_008:0086",
+   "jp": "こんな仮面をつけてるヤツがいるんなら{br}見てみたいな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

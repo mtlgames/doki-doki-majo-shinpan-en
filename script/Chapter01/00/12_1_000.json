@@ -1,0 +1,213 @@
+{
+ "source": "_Data/Script/Chapter01/00/12_1_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/12_1_000:0033",
+   "jp": "ここにも例の魔法陣があるな。{br}…一体なんのつもりやら。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/12_1_000:007B",
+   "jp": "お待たせ！　西村くん。{br}聞きたいことがあるって{br}言ってたみたいだけど、なに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "長南みなみ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/12_1_000:00D0",
+   "jp": "お前さ、{br}マリアと仲良かったよな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/12_1_000:00F7",
+   "jp": "マリア？　まあ、幼馴染だし、{br}ずっとクラスも一緒だったしね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "長南みなみ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/12_1_000:0138",
+   "jp": "{color2}腐れ縁{color1}ってやつよね。{br}で、マリアがどうかしたの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "長南みなみ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/12_1_000:0171",
+   "jp": "あいつ、最近おかしくないか？{br}オカルト話にも食いつかないし。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/12_1_000:01B2",
+   "jp": "まぁ元が変だから、{br}この場合普通っていうか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/12_1_000:01EB",
+   "jp": "あはははっ。言えてるー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "長南みなみ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/12_1_000:0208",
+   "jp": "で、お前なら{br}何か知ってるかと思ってな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/12_1_000:023B",
+   "jp": "それがさー、マリア最近{br}付き合いが悪いって言うか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "長南みなみ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/12_1_000:027A",
+   "jp": "そうそう！　ここだけの話だけどさ！{br}最近、毎晩出かけてるっぽいんだよね。{br}夜になると連絡取れないんだもん。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "長南みなみ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/12_1_000:02E9",
+   "jp": "出かけてる？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/12_1_000:02FA",
+   "jp": "ひょっとして男ができたのかも？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "長南みなみ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/12_1_000:0324",
+   "jp": "な～んて、{br}マリアに限ってそれはないよね～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "長南みなみ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/12_1_000:035B",
+   "jp": "あ…西村くん、{br}私が言ったってナイショだからね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "長南みなみ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/12_1_000:0394",
+   "jp": "ああ、わかってるって。{br}わざわざ悪かったな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/12_1_000:03CB",
+   "jp": "いいって別に。{br}それじゃ、そろそろ行くね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "長南みなみ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/12_1_000:0404",
+   "jp": "………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/12_1_000:0411",
+   "jp": "マリアのやつが毎晩出かけてる…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/12_1_000:0443",
+   "jp": "やはり安倍マリア！{br}これはますます怪しく{br}煮詰まって来たですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/12_1_000:048E",
+   "jp": "シモベよ、今日こそ{br}決着をつけるですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/12_1_000:04BB",
+   "jp": "それじゃ夜中に張り込みってワケか？{br}ま、仕方ねぇか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/12_1_000:04FE",
+   "jp": "ふふふふふ…{br}ついにこの時が来たですよー。{br}シモベよ！　あとは実行あるのみです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

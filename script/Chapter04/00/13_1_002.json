@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter04/00/13_1_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/13_1_002:0034",
+   "jp": "薬品や色々な瓶がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/13_1_002:0057",
+   "jp": "勝手に触ってはまずそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/13_1_002:007C",
+   "jp": "キレイに整頓されている。{br}さすがイブ先生だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/13_1_002:00B3",
+   "jp": "ジロジロ見るのは失礼だよな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

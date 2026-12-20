@@ -1,0 +1,321 @@
+{
+ "source": "_Data/Script/Chapter04/00/16_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/16_2_000:0021",
+   "jp": "しかし、この冴えない男が{br}こんな顔している時はなんだか良くない{br}ことが起こる予感がしますねぇー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/16_2_000:0086",
+   "jp": "ゆーま。急に呼び出して悪かったな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/16_2_000:00C8",
+   "jp": "どうしたんですか西村さん？{br}皆さんもお揃いで？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/16_2_000:0112",
+   "jp": "悪いわね。{br}こいつがＵＭＡの正体を{br}大発表してくれるっていうのよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/16_2_000:0170",
+   "jp": "ボクの正体…ですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/16_2_000:0189",
+   "jp": "お前の正体っていうか、{br}謎の怪物の正体っていうか…{br}まぁ一緒なんだけどな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/16_2_000:01F3",
+   "jp": "ええー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/16_2_000:021B",
+   "jp": "どういうことですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/16_2_000:0234",
+   "jp": "色々一致するんだよ。{br}怪物のケガとゆーまのケガとか{br}弱ってフラついていた時期とかな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/16_2_000:028D",
+   "jp": "でも、{br}それだけじゃ証拠にはなりませんよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/16_2_000:02BC",
+   "jp": "大体　怪物の正体を目撃した人だって{br}まだいないわけですし…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/16_2_000:02FD",
+   "jp": "一人だけいるよ…そこのれんげってのが{br}ハッキリと目撃して、{br}似顔絵まで描いてくれたんだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/16_2_000:035A",
+   "jp": "ほら、これはどっからどう見ても{br}お前じゃねーか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/16_2_000:03A6",
+   "jp": "うみゅ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/16_2_000:03CA",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/16_2_000:03D9",
+   "jp": "どうだ！{br}（さすがにれんげの信用度までは{br}　知らねーだろ！？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/16_2_000:0437",
+   "jp": "アクジさん！　でも、それだけじゃあ{br}まほたちみたいに{br}決定的な証拠にならないですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/16_2_000:0490",
+   "jp": "決定的な証拠か…あるさ。{br}ゆーまにも魔女と同じ印があった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/16_2_000:04CF",
+   "jp": "もっとも、違うって言うなら{br}調べられても平気だよな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/16_2_000:051F",
+   "jp": "西村さんらしくないですね…{br}それは、力ずくでもってことでしょう？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/16_2_000:0564",
+   "jp": "この時間帯なら人目もないからな。{br}お互いやりやすいだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/16_2_000:05A7",
+   "jp": "この辺りですか…。{br}西村さん、やっぱりあなたは{br}信用できる人だと思います。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/16_2_000:05FC",
+   "jp": "でも、ボクの願いに{br}応えられるかどうか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/16_2_000:0631",
+   "jp": "わがままですけど、{br}今度はあなたの強さを{br}見せてもらえませんか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/16_2_000:0676",
+   "jp": "願い…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/16_2_000:0689",
+   "jp": "…………っ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/16_2_000:0771",
+   "jp": "変身！？　耳と尻尾…{br}ゆーまちんって…狼男だったの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/16_2_000:07C5",
+   "jp": "おおっ！！　しゅ、しゅごい！{br}ななななな、なんと{br}体の大きさが２倍にぃぃぃいっ！！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/16_2_000:081E",
+   "jp": "いい加減なこといってんじゃねえ！{br}デカくなんかなってねえっつーの！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/16_2_000:087C",
+   "jp": "これはこれで…いいかも。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/16_2_000:08B0",
+   "jp": "あ、これならまほも怖くないです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/16_2_000:08EC",
+   "jp": "始めましょうか？{br}さっきの話、{br}勝負が終わったらお話します。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/16_2_000:092D",
+   "jp": "シンプルなのは嫌いじゃねーけどな。{br}間違ってるぞ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/16_2_000:0966",
+   "jp": "終わったらじゃなくて、{br}オレが勝てれば…だろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/16_2_000:09A3",
+   "jp": "行きますっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  }
+ ]
+}

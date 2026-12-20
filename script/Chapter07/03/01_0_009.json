@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter07/03/01_0_009.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/03/01_0_009:0016",
+   "jp": "誰もいないみたいだし、{br}そろそろ別の場所を探しましょ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/03/01_0_009:0051",
+   "jp": "ああ、そうだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/03/01_0_009:0070",
+   "jp": "…ところで、{br}なんで私の手を握ってるの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/03/01_0_009:009D",
+   "jp": "いや…、お前が勝手に{br}どこか行かないようにと思ってな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/03/01_0_009:00E2",
+   "jp": "なによ。信用ないわね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/03/01_0_009:00FF",
+   "jp": "ははっ、お前は前科が多すぎるんだよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/03/01_0_009:012E",
+   "jp": "まあいいわ。{br}さっ、行きましょ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/03/01_0_009:0163",
+   "jp": "おいおい。引っ張るなって。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/03/01_0_009:0193",
+   "jp": "ふふふっ、{br}急ぎなさいよっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  }
+ ]
+}

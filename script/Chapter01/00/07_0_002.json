@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter01/00/07_0_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/07_0_002:0025",
+   "jp": "ふつうの窓だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/07_0_002:003C",
+   "jp": "（ただ、オレはこの窓がふつうの窓では{br}　ないことを知っている………）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/07_0_002:0085",
+   "jp": "ガチャガチャ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/07_0_002:00A7",
+   "jp": "シモベ！{br}余計なことをしてないで{br}早く見るですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/07_0_002:00E2",
+   "jp": "開かない窓だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

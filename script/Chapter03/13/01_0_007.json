@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter03/13/01_0_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/13/01_0_007:000E",
+   "jp": "（いきなり忍者が出てきたら{br}　びっくりするだろうなぁ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_007:004F",
+   "jp": "水漏れしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_007:0064",
+   "jp": "（通るときは気をつけよう）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_007:0087",
+   "jp": "蛍光灯が明るく照らしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/13/01_0_007:00A8",
+   "jp": "（蛍光灯の寿命っていつなんだ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

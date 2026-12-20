@@ -1,0 +1,105 @@
+{
+ "source": "_Data/Script/Chapter00/24/01_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/24/01_2_000:0088",
+   "jp": "職員室に何か用ですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_000:00A3",
+   "jp": "いや…別に用はないけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_000:00CA",
+   "jp": "メガネっ娘ならいませんよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_000:00E9",
+   "jp": "そんなんじゃないっての！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_000:0121",
+   "jp": "先生はいないようですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_000:015B",
+   "jp": "おお！{br}没収されたゲーム機なんかを{br}回収するのですね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_000:0196",
+   "jp": "そんなことしに来たんじゃねぇよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_000:01C1",
+   "jp": "では何の用で来たのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_000:01E0",
+   "jp": "う…そうだよ！{br}用なんかないよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_000:0222",
+   "jp": "シモベよ…{br}いくら勉強できないからって{br}答案を盗み見とは{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/24/01_2_000:0263",
+   "jp": "そんなことするか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

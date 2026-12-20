@@ -1,0 +1,159 @@
+{
+ "source": "_Data/Script/Chapter02/00/03_1_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/00/03_1_005:0016",
+   "jp": "今日もいい天気だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/03_1_005:0041",
+   "jp": "アクジさん…。{br}今日もいい天気ですね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/03_1_005:0070",
+   "jp": "ああ、そうだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/03_1_005:0087",
+   "jp": "こういう時は、{br}紅茶の５回目が{br}飲みたくなりますね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/03_1_005:00C2",
+   "jp": "ああ、そうだな{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/03_1_005:00DA",
+   "jp": "って、５回目！？{br}なんだよその{color2}５回目{color1}って？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/03_1_005:0113",
+   "jp": "ティーパックの話ですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/03_1_005:0136",
+   "jp": "一度使ったティーパックを乾かして{br}もう一度使うんです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/03_1_005:0171",
+   "jp": "それを４回繰り返したものだから、{br}{color2}紅茶の５回目{color1}なんです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/03_1_005:01B2",
+   "jp": "そ、そうなのか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/03_1_005:01CF",
+   "jp": "今度アクジさんに{br}ごちそうしますね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/03_1_005:01F8",
+   "jp": "あ、ああ。{br}楽しみにしてるぞ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/03_1_005:0226",
+   "jp": "もうこんな時間か…。{br}まほ、そろそろ……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/03_1_005:025B",
+   "jp": "ちょっと急がないとダメそうなので、{br}まほは先に行きます！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/03_1_005:02A5",
+   "jp": "オレもそろそろ戻るか…。{br}（何か忘れてるような…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/03_1_005:0300",
+   "jp": "………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/03_1_005:0311",
+   "jp": "うりゃ！　とりゃ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  }
+ ]
+}

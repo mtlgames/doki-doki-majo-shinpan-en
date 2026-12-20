@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter01/20/01_3_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/20/01_3_007:0024",
+   "jp": "壁だ。{br}よく見るとあちこち{br}汚れている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_007:0055",
+   "jp": "ルルが書いたと思われる{br}落書きがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_007:0084",
+   "jp": "壁に気になるところはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_007:00A7",
+   "jp": "{color2}ノレル{color1}と書かれた机がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_007:00CA",
+   "jp": "……乗れる？{br}なんのことだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_007:00F8",
+   "jp": "おや、シモベよ…。{br}ルル様のサインに{br}見とれているのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_007:0139",
+   "jp": "（どうやら{color2}ルル{color1}と読むようだ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_007:016E",
+   "jp": "ルル画伯の作業場がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_007:0198",
+   "jp": "さてさて、{br}次はなにを書きましょうかねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/20/01_3_007:01C7",
+   "jp": "………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

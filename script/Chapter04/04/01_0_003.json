@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter04/04/01_0_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/04/01_0_003:0034",
+   "jp": "教室の窓からは校門が見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/01_0_003:0059",
+   "jp": "ＵＦＯ型の雲が浮かんでいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/01_0_003:007A",
+   "jp": "（マリア、惜しかったな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/01_0_003:009B",
+   "jp": "うかつに窓を調べると、{br}オレの冒険が終わってしまうので、{br}注意が必要だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/01_0_003:00EC",
+   "jp": "うかつに窓を調べると、{br}オレの冒険が終わってしまうので、{br}注意が必要だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/01_0_003:0139",
+   "jp": "（オレはちょい悪だから、{br}　何も起こらないと信じたい）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

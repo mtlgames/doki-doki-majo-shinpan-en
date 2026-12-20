@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter02/35/01_3_051.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/35/01_3_051:05C5",
+   "jp": "（今日の天気は{speed8}………{speed2}{color2}くもり{color1}か）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/35/01_3_051:05F8",
+   "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}フーフーしないでください。{br}　故障の危険があります{color1}！？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/35/01_3_051:065D",
+   "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}発熱注意、扇風機は必須{color1}！？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/35/01_3_051:06A6",
+   "jp": "（今日の天気は{speed8}………{speed2}{color2}晴れ{color1}か）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/35/01_3_051:06D7",
+   "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}身体を捻っての飛び出し注意{color1}！？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/35/01_3_051:0724",
+   "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}マイク、{br}　のち下ボタンとＡボタン{color1}！？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/35/01_3_051:0779",
+   "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}７００メガショック{color1}！？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/35/01_3_051:07BE",
+   "jp": "（今日の天気は{speed8}………{speed2}{color2}雨{color1}か）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

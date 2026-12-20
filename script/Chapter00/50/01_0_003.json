@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter00/50/01_0_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/50/01_0_003:0009",
+   "jp": "ふむ。{br}ルル様のおパンツに興味があると？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/50/01_0_003:0036",
+   "jp": "あるわけねぇだろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/50/01_0_003:004D",
+   "jp": "だったらさっさと{br}話しかけるがいいです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

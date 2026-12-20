@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter01/28/01_3_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/28/01_3_006:000E",
+   "jp": "防音効果があるカーテンだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_006:0031",
+   "jp": "カーテンの裏には{br}魔法陣が縫い付けられている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_006:0075",
+   "jp": "分厚いカーテンですねー。{br}暑苦しくてかなわんのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

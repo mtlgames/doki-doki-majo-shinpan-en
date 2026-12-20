@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter03/01/04_2_010.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/01/04_2_010:0012",
+   "jp": "場所は{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_010:0021",
+   "jp": "保健室、渡り廊下、くつ箱、{br}購買部、職員室、屋上、階段{br}の７箇所ね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/04_2_010:0070",
+   "jp": "早く調査をしに行きましょう！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter00/06/03_1_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/06/03_1_003:003D",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/06/03_1_003:0051",
+   "jp": "すのこがどうかした？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/06/03_1_003:006E",
+   "jp": "ここからは矢が飛び出して{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/06/03_1_003:008F",
+   "jp": "きたら危ないと思う。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/06/03_1_003:00AC",
+   "jp": "すのこなので{br}板のあいだに隙間がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/06/03_1_003:00DB",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

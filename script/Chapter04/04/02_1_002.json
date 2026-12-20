@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter04/04/02_1_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/04/02_1_002:000C",
+   "jp": "自動扉だったらよかったのに。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/02_1_002:002D",
+   "jp": "って、誰かが言ってたな。{br}そうなったら便利が{br}悪くなりそうだけれど。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/02_1_002:007A",
+   "jp": "（そういえばこの前{br}　扉のガラスを割ったヤツがいたな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/02_1_002:00B5",
+   "jp": "（誰だっけ…思いだせねぇぜ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/02_1_002:00DC",
+   "jp": "扉がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/02_1_002:00EB",
+   "jp": "特に壊れてはいない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

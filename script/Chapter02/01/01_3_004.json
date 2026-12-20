@@ -1,0 +1,240 @@
+{
+ "source": "_Data/Script/Chapter02/01/01_3_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/01/01_3_004:0034",
+   "jp": "ふ～む。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/01/01_3_004:004E",
+   "jp": "おお？　シモベよ！{br}何かわかったのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/01/01_3_004:007D",
+   "jp": "って、オレが分かるわけねぇだろが！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/01/01_3_004:00B2",
+   "jp": "（ここはまほに任せるか…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/01/01_3_004:00E2",
+   "jp": "アクジ！{br}さっさと次の場所へ行きますよっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/01/01_3_004:0111",
+   "jp": "お、おう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/01/01_3_004:01F3",
+   "jp": "ここの魔力の欠片は{br}かなりややこしかったな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/01/01_3_004:022A",
+   "jp": "そうですねー。{br}ルル様はもう疲れて{br}しまったのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/01/01_3_004:0267",
+   "jp": "ほら、まほさん。{br}さっさと回収するですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/01/01_3_004:02B1",
+   "jp": "はい、{br}任せてください。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/01/01_3_004:02DC",
+   "jp": "これは…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/01/01_3_004:02F8",
+   "jp": "魔力の結晶です。{br}といっても魔力の断片の結晶なので{br}{color2}魔力の欠片{color1}と言うべきですね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/01/01_3_004:0351",
+   "jp": "なるほど…。{br}こいつを集めていけば{br}いいわけだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/01/01_3_004:0392",
+   "jp": "はい、{br}そうです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/01/01_3_004:03C4",
+   "jp": "なにしてるですかー！{br}さっさと回収するですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/01/01_3_004:0485",
+   "jp": "あっ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/01/01_3_004:0498",
+   "jp": "ごめんなさい…。{br}また失敗しちゃいました。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/01/01_3_004:04C7",
+   "jp": "次はもうちょっと慎重に{br}やってみます。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/01/01_3_004:0511",
+   "jp": "あっ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/01/01_3_004:051E",
+   "jp": "なにが起こったんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/01/01_3_004:0541",
+   "jp": "まほがなにか失敗を{br}してしまったみたいです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/01/01_3_004:0572",
+   "jp": "そ、そうなのか…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/01/01_3_004:0589",
+   "jp": "はい……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/01/01_3_004:05AF",
+   "jp": "どうやら、{br}この光には何か法則のようなものが{br}あるようですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/01/01_3_004:05FA",
+   "jp": "まぁ、それがなんなのかは{br}ルル様には見当も{br}つきませんのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/01/01_3_004:0645",
+   "jp": "ったく……。{br}しかたない、その辺を{br}頭に入れつつやってみよう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

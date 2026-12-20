@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter06/00/04_1_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/00/04_1_003:003D",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/04_1_003:0051",
+   "jp": "ヒモなしバンジーなら{br}やめときなさいよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/04_1_003:0082",
+   "jp": "フェンスは{br}頑丈に取り付けられている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/04_1_003:00B1",
+   "jp": "フェンスの外は危険だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/04_1_003:00D0",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

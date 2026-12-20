@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter00/07/01_1_009.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/07/01_1_009:003D",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/07/01_1_009:0051",
+   "jp": "（昔、落とし穴を掘ろうとしてた{br}　やつがいたな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/07/01_1_009:008C",
+   "jp": "学園唯一の出入り口だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/07/01_1_009:00AB",
+   "jp": "学園の周りは歩道になっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/07/01_1_009:00D2",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

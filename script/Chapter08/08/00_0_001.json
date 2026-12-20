@@ -1,0 +1,321 @@
+{
+ "source": "_Data/Script/Chapter08/08/00_0_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter08/08/00_0_001:0005",
+   "jp": "そうだ、ルルに買ったんだっけ。{br}このまま忘れてたら{br}ルルに怒られてただろうな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_001:0081",
+   "jp": "ルル！　こんなとこにいたのか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_001:00B5",
+   "jp": "なんですか愚民よ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_001:00D0",
+   "jp": "ったく、そんな態度でいいのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_001:00F9",
+   "jp": "な、なんですと？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_001:010E",
+   "jp": "今日が何の日だか知ってるか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_001:0139",
+   "jp": "ひひひ、今日は{br}『{color2}麻宮アテナ{color1}』の誕生日なのですよ。{br}そんなことも知らないんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_001:0194",
+   "jp": "これだから愚民だというのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_001:01BB",
+   "jp": "…は？　誰だよ、それ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_001:01D6",
+   "jp": "そんなことも知らないんですかー？{br}ダメダメですよぉ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_001:020F",
+   "jp": "いや…それよりも、{br}オレはお前がそんな誰かの誕生日を{br}知っているほうが不思議だ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_001:026A",
+   "jp": "まったく、失礼ですねー。{br}ゲーオタから死ぬほど{br}聞かされて忘れられないのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_001:02C7",
+   "jp": "それで何の用ですか？{br}ルル様は忙しいのです！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_001:02FA",
+   "jp": "はいはい。{br}何に忙しいのか知らねぇけれど、{br}ほら、これやるよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_001:0345",
+   "jp": "ん？　なんですかこの丸っこいのは？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_001:036C",
+   "jp": "キャンディーだよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_001:038D",
+   "jp": "まさか…こ、これは{br}キャンディーという名の毒…！？{br}ルル様を暗殺しようというのですか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_001:03EC",
+   "jp": "なんでそうなるんだよ！{br}ったく、テレビの見すぎだっての。{br}今日はだな…ホワイトデーと{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_001:0453",
+   "jp": "しまった！！{br}忘れてたのですっ！{br}アクジ！　フェーブ豆１年分{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_001:049E",
+   "jp": "んなもんはねぇ！！{br}今、お前にやったキャンディーが{br}そのお返しだよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_001:04F3",
+   "jp": "キャンディーとは{br}これまたショボイですねぇ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_001:0526",
+   "jp": "ちなみにそのキャンディは{br}うまいって評判の店のヤツだぞ？{br}いらないなら、オレが食う。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_001:0585",
+   "jp": "誰が食べないと言ったですかー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_001:05AC",
+   "jp": "ったく、素直じゃねぇな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_001:05D1",
+   "jp": "もごもご…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_001:05EC",
+   "jp": "むむ…っ！！{br}こ、これは…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_001:0611",
+   "jp": "どうした？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_001:0626",
+   "jp": "おいしいのですー！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_001:063F",
+   "jp": "そうか。ならよかった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_001:0660",
+   "jp": "アクジのクセにやるのです！{br}さすがルル様のシモベなのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_001:06A3",
+   "jp": "ほめてんのか{br}けなしてるのかどっちだよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_001:06DA",
+   "jp": "もちろんほめてるのですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_001:06FB",
+   "jp": "（絶対そうは思えねぇ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_001:071C",
+   "jp": "ふむ…フェーブ豆以外にも{br}こんなにおいしい食べ物があったとは…{br}ルル様感激ですよぉ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter08/08/00_0_001:0777",
+   "jp": "（まっ、気に入ったみたいだし、{br}　よかったかな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

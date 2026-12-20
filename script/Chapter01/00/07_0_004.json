@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter01/00/07_0_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/07_0_004:0016",
+   "jp": "天井には顔の形をしたシミがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/07_0_004:003F",
+   "jp": "（なるべく見ないようにしよう…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

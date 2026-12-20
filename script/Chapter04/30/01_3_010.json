@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter04/30/01_3_010.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/30/01_3_010:0005",
+   "jp": "逆パンダが{br}スクリーンを見つめている…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_010:0032",
+   "jp": "なにも映ってないのに何やってんだ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

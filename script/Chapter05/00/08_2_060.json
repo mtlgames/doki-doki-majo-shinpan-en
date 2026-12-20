@@ -1,0 +1,876 @@
+{
+ "source": "_Data/Script/Chapter05/00/08_2_060.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/08_2_060:0016",
+   "jp": "ところで、あやめ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0031",
+   "jp": "何だ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:003C",
+   "jp": "こんなところで油売ってて{br}いいのか？{br}今バイト中だろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0077",
+   "jp": "む……、そうだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0098",
+   "jp": "おかえりなさいませ、ご主人さま。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:00BD",
+   "jp": "（……すごい早がわりだ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0168",
+   "jp": "追加のご注文やメニューに{br}ついて不明な点がございましたら{br}気がねなくお申し付けください。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:01C5",
+   "jp": "（心はすっかりメイドだな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:01E8",
+   "jp": "当館は全席禁煙となっております。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:020D",
+   "jp": "当館って……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0224",
+   "jp": "メイドさん！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0235",
+   "jp": "はい。{br}何でしょうか、ご主人さま。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:025C",
+   "jp": "いや、呼んでみただけ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0277",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0286",
+   "jp": "すみません、謝りますから{br}その震えるこぶしを{br}下げていただけますか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:02D7",
+   "jp": "メイドさん。{br}ちょっとメニューについて{br}聞きたいんだけれど。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0318",
+   "jp": "はい、何なりと。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:032D",
+   "jp": "この『いってらっしゃいまセット』{br}ってのはどういうものなんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0370",
+   "jp": "はい。そちらでは、{br}焼きたてのクロワッサン。{br}淹れたてブレンドコーヒー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:03BD",
+   "jp": "作りたてのミネストローネなど、{br}ご主人さまに朝の優雅なひと時を{br}過ごしていただくものです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:041C",
+   "jp": "なるほど。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:042B",
+   "jp": "って０が４つ！？{br}高すぎだろこれ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0452",
+   "jp": "はい。優雅に過ごして{br}いただくにはお財布も優雅で{br}温かくなければなりません。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:04A3",
+   "jp": "１食で財布が干からびる……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:04CC",
+   "jp": "メイドさん。{br}ちょっとメニューについて{br}聞きたいんだけれど。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:050D",
+   "jp": "はい、何なりと。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0522",
+   "jp": "どれについて聞こうか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0540",
+   "jp": "エレクトリックフレイムパフェ",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:055D",
+   "jp": "トロピカルドリームパフェ",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0576",
+   "jp": "ストロングベリーパフェ",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0591",
+   "jp": "この、{br}『エレクトリックフレイムパフェ』{br}ってのはどんなやつなんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:05DA",
+   "jp": "はい。そちらは毎日を{br}退屈に過ごしている{br}ご主人さまのためのパフェです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0627",
+   "jp": "主な原材料としては、{br}トウガラシ、トウバンジャン、からし、{br}わさび、タバスコ、キムチ等など、",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0688",
+   "jp": "ご主人さまのハートを熱く{br}ヒートさせるものでございます。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:06C5",
+   "jp": "心をヒートさせる前に{br}口の中がすごいことに{br}なりそうな気がするんだけど……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0716",
+   "jp": "というかそれは、はたして食べ物と{br}して成り立っているのかどうか{br}あやしいもんだな……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0775",
+   "jp": "この、{br}『トロピカルドリームパフェ』{br}ってのはどんなやつなんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:07BA",
+   "jp": "はい。そちらはこの世界に{br}飽きてしまい、夢の世界へ旅立ちたい{br}ご主人さまのためのパフェです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:081B",
+   "jp": "一口食べれば天国のような{br}世界が待っていること請け合いです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:085C",
+   "jp": "夢の世界って、どんな世界だよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:087F",
+   "jp": "実際、口にしましたご主人さまたちの{br}話によりますと、キレイな花畑と{br}川があったそうです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:08DC",
+   "jp": "さらに、橋の向こうからは{br}親しい方が呼んでいるとか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0915",
+   "jp": "ははは！{br}橋を渡りきったら永遠に夢の{br}住人になるとかな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0952",
+   "jp": "素晴らしい世界です。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:096B",
+   "jp": "それは臨死体験だろうが！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:098E",
+   "jp": "この『ストロングベリーパフェ』{br}ってのはどんなやつなんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:09CD",
+   "jp": "『ストロベリーパフェ』じゃなくて{br}『ストロングベリーパフェ』なのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0A16",
+   "jp": "はい。そちらはイチゴをこよなく{br}愛するご主人さまのためのパフェです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0A5F",
+   "jp": "絶対零度で冷凍させたイチゴを{br}１５個並べ、それを一つ一つ{br}食べていただくものです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0AB6",
+   "jp": "どこが『イチゴをこよなく愛するため』{br}なんだよ！　歯が砕けるだろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0AFD",
+   "jp": "愛があれば絶対零度ぐらい{br}噛み砕ける、というおもむきの{br}パフェなのでございます。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0B52",
+   "jp": "しかし、いまだそれを{br}成し遂げたご主人さまは{br}おりませんでしたが。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0B99",
+   "jp": "チャレンジャーがいたのか……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0BC3",
+   "jp": "メイドさん。{br}ちょっとメニューについて{br}聞きたいんだけど。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0C02",
+   "jp": "はい、何なりと。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0C17",
+   "jp": "どれについて聞こうか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0C35",
+   "jp": "口の中はコスモチャーハン",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0C4E",
+   "jp": "あなたの血のジュース",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0C63",
+   "jp": "聖なる杯",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0C70",
+   "jp": "何なんだ、この{br}『口の中はコスモチャーハン』{br}ってのは。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0CAD",
+   "jp": "はい。一口食べればたちまち口の中に{br}小宇宙が誕生してしまうほどの{br}衝撃のチャーハンでございます。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0D12",
+   "jp": "それはものすごく美味い{br}ってことなのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0D3F",
+   "jp": "いえ、必ずしもそうとは{br}限りません。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0D68",
+   "jp": "……つまりどういうことだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0D87",
+   "jp": "それは、食べてみてからの{br}お楽しみです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0DBB",
+   "jp": "『あなたの血のジュース』？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0DDA",
+   "jp": "はい。そちらはご主人さまの{br}血の色に見立てて作る{br}ジュースのことでございます。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0E2D",
+   "jp": "トマトジュースとかだろ？{br}別にそんな変な言い回しする{br}必要とかない気がするけど。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0E82",
+   "jp": "なにも赤色のジュースと{br}限ったことではありません。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0EB9",
+   "jp": "例えば、私の目の前におります{br}ご主人さまの場合、お持ちしますのは{br}メロンソーダになります。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0F18",
+   "jp": "オレの血は赤色だ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0F38",
+   "jp": "『聖なる杯』ってなに？{br}飲み物……じゃない気がするけど。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0F75",
+   "jp": "はい。そちらはドリンクでなく{br}ちょっとした催し物のような{br}ものでございます。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0FC6",
+   "jp": "催し物？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:0FD3",
+   "jp": "あちらにありますコップの中から{br}一つ選んでいただき水を入れて{br}飲んでいただく、というものです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:1036",
+   "jp": "？？{br}ただ水を入れて飲むだけだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:1078",
+   "jp": "とんでもございません！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:10C5",
+   "jp": "あの中で正解はただ一つ。{br}間違えたコップで水を飲みますと{br}たちまちご主人さまはガイコツに！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:1124",
+   "jp": "なんでそんな{br}カオスなコップが置いてあるんだ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:115F",
+   "jp": "だいたい何十分の一の確率を{br}当てて得することなんて{br}あるのかよ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:11A6",
+   "jp": "『強運』という名の称号を得ます。{br}ぜひ、やってみてください。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:11FE",
+   "jp": "やるか！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:121D",
+   "jp": "あーたん！{br}おみずをもってきたのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:124A",
+   "jp": "殺す気かっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:126A",
+   "jp": "うにー…。{br}あーたんはせっしょうなのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:12B0",
+   "jp": "……おしい……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:12C5",
+   "jp": "ボソッと怖いこと{br}言わないでくれ……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:1307",
+   "jp": "もう少しでしたね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:131E",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:1344",
+   "jp": "ご主人さま。{br}他のご主人さまがおよびですので{br}これで失礼させていただきます。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:1395",
+   "jp": "ああ、頑張れな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:13BA",
+   "jp": "はい。{br}では、ごゆっくりどうぞ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:13E9",
+   "jp": "…趣味って言っても{br}結構大変そうだよな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:142F",
+   "jp": "ん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:143C",
+   "jp": "…どっから入ってきたんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_060:1463",
+   "jp": "このメニューで{br}気になることはないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

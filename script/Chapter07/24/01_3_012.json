@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter07/24/01_3_012.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/24/01_3_012:0039",
+   "jp": "カギ置き場ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_012:0056",
+   "jp": "カギ置き場だ。{br}もう、用はない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_012:0086",
+   "jp": "カギ置き場に{br}変化はないようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_012:00AF",
+   "jp": "カギは基本的に{br}どこも開けっ放しなので{br}あまり必要性はない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_012:00F4",
+   "jp": "それにしてもカギの管理甘いよな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/24/01_3_012:011D",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

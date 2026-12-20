@@ -1,0 +1,177 @@
+{
+ "source": "_Data/Script/Chapter06/25/01_3_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/25/01_3_000:005A",
+   "jp": "ここはくつ箱ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/25/01_3_000:0090",
+   "jp": "ラブレターなんてありませんよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/25/01_3_000:00B3",
+   "jp": "ほっとけよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/25/01_3_000:00CA",
+   "jp": "まあまあ。{br}今度ルル様があげますよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/25/01_3_000:0101",
+   "jp": "オレが帰ろうと靴を取り出すと{br}靴いっぱいに画鋲が入っていた…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/25/01_3_000:0144",
+   "jp": "いや…、入ってないだろ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/25/01_3_000:016E",
+   "jp": "それはそうですが、{br}こういうイベントも{br}必要かと思ったのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/25/01_3_000:01CE",
+   "jp": "くつ箱になんの用ですかー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/25/01_3_000:01ED",
+   "jp": "なんで喧嘩ごしなんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/25/01_3_000:020E",
+   "jp": "いえいえー。{br}ルル様に靴がないとか{br}そんな理由ではないですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/25/01_3_000:02B9",
+   "jp": "…で、どこへ行けばいいんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/25/01_3_000:02E7",
+   "jp": "まあ、この時間に{br}いる場所がわかっているのは…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/25/01_3_000:0322",
+   "jp": "よし、次は{color2}巫女魔女{color1}でも{br}攻めてみましょうかねぇ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/25/01_3_000:035B",
+   "jp": "巫女ってことはあやめか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/25/01_3_000:037E",
+   "jp": "さあさあ、{br}思い出すまでは帰りませんよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/25/01_3_000:03DA",
+   "jp": "ゆーまとの思い出の場所…か。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/25/01_3_000:0408",
+   "jp": "根性で思い出すのですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/25/01_3_000:0427",
+   "jp": "根性ってお前……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/25/01_3_000:0444",
+   "jp": "さあさあ、{br}思い出すまでは帰れませんよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

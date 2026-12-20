@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter03/02/01_2_021.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/02/01_2_021:0019",
+   "jp": "怪音は一体どこから{br}聞こえてくるのかしら…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/02/01_2_021:0068",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/02/01_2_021:007D",
+   "jp": "何もないわね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/02/01_2_021:00B0",
+   "jp": "ここはどうやら違うみたい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  }
+ ]
+}

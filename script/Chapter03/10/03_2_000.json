@@ -1,0 +1,231 @@
+{
+ "source": "_Data/Script/Chapter03/10/03_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/10/03_2_000:001C",
+   "jp": "今日こそはまほと帰るぞ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/03_2_000:003F",
+   "jp": "シモベのストーカー劇には{br}もう飽きたのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/03_2_000:0072",
+   "jp": "はいはい…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/03_2_000:0089",
+   "jp": "なんですか？{br}ストーカーって認めるんですか？{br}まほさん、可愛いですからねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/03_2_000:00DE",
+   "jp": "ああ、まほは可愛いよな。{br}いつも一生懸命でさ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/03_2_000:011B",
+   "jp": "おおぉ！？{br}あ、あああ、愛の告白ですか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/03_2_000:014E",
+   "jp": "はぁ？　なに言って…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/03_2_000:0180",
+   "jp": "アクジさん…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/03_2_000:0193",
+   "jp": "なっ！？　うっ…、そう！{br}まほのその手に持っている{br}ポンポンが可愛いなって話をだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/03_2_000:01F8",
+   "jp": "あ、これですか？{br}ふさふさして気持ちいいんですよ！{br}アクジさんもさわってみますか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/03_2_000:0266",
+   "jp": "ち…面白くないですねー。{br}若い二人の青春が{br}見られると思ったんですけどねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/03_2_000:02D2",
+   "jp": "まほ、今日は一緒に帰れるか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/03_2_000:02FD",
+   "jp": "はいっ！{br}まほ、準備してきますねっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/03_2_000:0332",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/03_2_000:0341",
+   "jp": "ルル…お前ハメたな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/03_2_000:036B",
+   "jp": "なにを言ってるですかー。{br}ルル様は知らないのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/03_2_000:03AA",
+   "jp": "まぁいいや。{br}まほと一緒に帰れるんだしな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/03_2_000:03DF",
+   "jp": "まったくー、世話がやけますねぇ。{br}ルル様は先に帰ってやるとしますよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/03_2_000:042E",
+   "jp": "まぁ、今のうち甘酸っぱい{br}青春と言う果実を思う存分{br}堪能するが良いです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/03_2_000:0480",
+   "jp": "お、おいルル！！{br}…行っちまった。まぁいいか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/03_2_000:04F9",
+   "jp": "えへへ、一緒に帰るのって{br}ひさしぶりですね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/03_2_000:052E",
+   "jp": "そうだな。部活、大変じゃないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/03_2_000:055D",
+   "jp": "確かに大変な時もありますけど、{br}練習がとても楽しいので{br}大丈夫です！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/03_2_000:05A6",
+   "jp": "そうか。ならオレも安心だ。{br}でも、無理はするなよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/03_2_000:05E7",
+   "jp": "アクジさん、ありがとうございます！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter04/27/01_3_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/27/01_3_007:000E",
+   "jp": "床にそって伸びる壁だ。{br}床との境目にマツゲが書いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/27/01_3_007:004B",
+   "jp": "（…なんでマツゲ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/27/01_3_007:0064",
+   "jp": "よく見ると、{br}数値や長さの単位が書いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/27/01_3_007:0095",
+   "jp": "（なるほど、{br}　定規の目盛りみたいなものか）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/27/01_3_007:00C6",
+   "jp": "確かに長い定規は便利だろうけれど、{br}動かせないんじゃちょっとな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/27/01_3_007:0111",
+   "jp": "壁に、{br}時間が刻まれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/27/01_3_007:0132",
+   "jp": "（廊下のタイムでも測ったのだろう）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/27/01_3_007:0159",
+   "jp": "（オレの好きな廊下コースは、{br}　そこの角から階段の壁までだ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/27/01_3_007:019E",
+   "jp": "（壁はどうでもいいか）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

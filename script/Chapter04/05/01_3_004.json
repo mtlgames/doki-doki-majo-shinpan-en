@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter04/05/01_3_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/05/01_3_004:000E",
+   "jp": "雲の動きが速く見える。{br}…ような気がする。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/01_3_004:0041",
+   "jp": "とてもやわらかく{br}あたたかい日差しだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/01_3_004:006C",
+   "jp": "おまけに風が爽やかだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/01_3_004:008B",
+   "jp": "いい天気だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/05/01_3_004:009C",
+   "jp": "洗濯物がよく乾きそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

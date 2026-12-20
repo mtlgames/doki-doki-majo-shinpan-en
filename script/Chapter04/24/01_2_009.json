@@ -1,0 +1,618 @@
+{
+ "source": "_Data/Script/Chapter04/24/01_2_009.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/24/01_2_009:0043",
+   "jp": "ひょうたんが寝そべっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:0064",
+   "jp": "（ひょうたん？{br}　一体何に使うんだろう…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:0096",
+   "jp": "水筒として",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:00A1",
+   "jp": "ツボを刺激",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:00AC",
+   "jp": "ジャグリング",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:00BD",
+   "jp": "（誰かが水筒として使ってるのかな？{br}　それにしてはデカイな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:00FE",
+   "jp": "床の半分を埋め尽くすような大きさの、{br}ひょうたんがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:013B",
+   "jp": "（弁当のかわりにもなりそうだな…{br}　それでも余るか）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:017C",
+   "jp": "（いわゆる、{br}　ツボを刺激して肩こり解消！{br}　みたいなモノか？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:01C1",
+   "jp": "ツボ押し用のひょうたんがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:01E4",
+   "jp": "（…変わった趣味だな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:0207",
+   "jp": "どれどれ…",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:0216",
+   "jp": "お手玉の要領で、{br}ひょうたんを回してみる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:0245",
+   "jp": "（２個…３個…{br}　お、結構いけそうだ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:0278",
+   "jp": "床の半分を埋め尽くすような大きさの、{br}ひょうたんがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:02B5",
+   "jp": "（ジャマとは思わないのだろうか…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:02E0",
+   "jp": "{color2}肩こり{color1}、{br}{color2}胃もたれ{color1}、{br}{color2}イビキ{color1}に効くひょうたんがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:0325",
+   "jp": "（言い放題だな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:033E",
+   "jp": "（２個…３個…{br}　４個…５個…{br}　…オレって才能あるかも！？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:0384",
+   "jp": "ここはもう２個追加だ！",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:039B",
+   "jp": "１個増やしてみるかな",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:03B0",
+   "jp": "飽きた",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:03BB",
+   "jp": "追加できた…{br}（これで６個か、まだまだかな？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:03F1",
+   "jp": "ここはもう２個追加だ！",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:0408",
+   "jp": "１個増やしてみるかな",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:041D",
+   "jp": "飽きた",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:0428",
+   "jp": "追加できた…{br}（これで７個か、まだまだかな？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:045E",
+   "jp": "ここはもう２個追加だ！",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:0475",
+   "jp": "１個増やしてみるかな",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:048A",
+   "jp": "飽きた",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:0495",
+   "jp": "９個…{br}リズムに乗ってきたぜ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:04BB",
+   "jp": "ここはもう２個追加だ！",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:04D2",
+   "jp": "１個増やしてみるかな",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:04E7",
+   "jp": "飽きた",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:04F2",
+   "jp": "１０個…{br}とうとう大台に乗っかったな！{br}これで就職先は安定だ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:0535",
+   "jp": "（…善人にならなければ、{br}　なんでもいいんだけれど）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:0571",
+   "jp": "ここはもう２個追加だ！",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:0588",
+   "jp": "１個増やしてみるかな",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:059D",
+   "jp": "飽きた",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:05A8",
+   "jp": "１２個…{br}これだけ回せば十分じゃねえか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:05D8",
+   "jp": "おもいきって３個追加だ！",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:05F1",
+   "jp": "１個だけ増やそう",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:0602",
+   "jp": "さすがに飽きた",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:0615",
+   "jp": "１４個に減らしてみた…{br}けれども一片の悔いもない！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:064F",
+   "jp": "もう一回３個追加だ！",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:0664",
+   "jp": "もう１個減らしてみよう！",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:067D",
+   "jp": "さすがに飽きた",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:0690",
+   "jp": "うぉっうぉっうぉっうぉっ！{br}次は！？　次はどうする！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:06CE",
+   "jp": "ここは１個追加だ！",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:06E1",
+   "jp": "１個減らしてみよう",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:06F4",
+   "jp": "さすがに飽きた",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:0707",
+   "jp": "１７個！！{br}次は…もうひょうたんがない！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:0736",
+   "jp": "やったー！{br}オレは成し遂げたぞー！{br}…ん！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:0767",
+   "jp": "１７個のひょうたんを{br}意のままに操るオレの耳に、{br}どこからか歌声が流れ込んできた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:07BE",
+   "jp": "♪１、２！　１、２！{br}　ラ・ブ・リー{br}　ア・ブ・ラ！♪",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:07FD",
+   "jp": "オレを祝福してくれてるのか…！{br}ありがとう！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:0830",
+   "jp": "でもオレはアブラじゃなくてアクジだ！{br}そこんとこぶっこんでヨロシク！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:0879",
+   "jp": "♪１、２！　１、２！{br}　ラ・ブ・リー{br}　ア・ブ・ラ！♪…………",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:08C9",
+   "jp": "（くっ…{br}　失敗した…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:08EA",
+   "jp": "（これ位でやめておこう。{br}　失敗すると恥ずかしいしな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:0929",
+   "jp": "１７個のひょうたんがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:0948",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:0957",
+   "jp": "（ラ・ブ・リー{br}　ア・ク・ジ！）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:097C",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/24/01_2_009:098B",
+   "jp": "（なんだか、{br}　恥ずかしくなった）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

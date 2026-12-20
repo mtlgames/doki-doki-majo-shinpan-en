@@ -1,0 +1,303 @@
+{
+ "source": "_Data/Script/Chapter07/99/00_0_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/99/00_0_007:000F",
+   "jp": "　　　　　　～十数年前～",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_007:004E",
+   "jp": "うぇ～ん、痛いよぅ、{br}死んじゃうよぅ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "男の子",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_007:007B",
+   "jp": "どうしたの？　男の子なんだから、{br}いつまでもそんなふうに{br}泣いてちゃダメでしょう？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "女の子",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_007:00D2",
+   "jp": "…ひぐっ、でも…でも、痛いよぅ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "男の子",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_007:00F9",
+   "jp": "仕方ないわね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "女の子",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_007:0126",
+   "jp": "ほら、もう痛くないでしょう？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "女の子",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_007:0147",
+   "jp": "ふぇ…あ、あれ？{br}スゴイや、魔法みたい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "男の子",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_007:0174",
+   "jp": "魔法？　だったら、{br}このことはみんなには内緒よ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "女の子",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_007:01A9",
+   "jp": "うん！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "男の子",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_007:01B4",
+   "jp": "それじゃ、お姉ちゃんは{br}そろそろ行かなくちゃならないんだけど{br}…君は一人で、ちゃんと帰れるかな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "女の子",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_007:0219",
+   "jp": "う、うん…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "男の子",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_007:022A",
+   "jp": "どうしたの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "女の子",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_007:023B",
+   "jp": "あのね…お姉ちゃん。{br}…大きくなったら、{br}ボクと結婚してくれる？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "男の子",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_007:0280",
+   "jp": "えっ…！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "女の子",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_007:028F",
+   "jp": "だって、魔法が使えるなんて{br}すっごくカッコイイでしょ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "男の子",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_007:02CA",
+   "jp": "うふふ、そうね。{br}もし、君が格好いい男の子に{br}なってくれるなら考えてみようかな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "女の子",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_007:031F",
+   "jp": "ホント！？　えへへへ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "男の子",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_007:033A",
+   "jp": "でもね。いつまでも泣き虫クンじゃ、{br}なかなか格好よくなんて{br}なれないんじゃないかな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "女の子",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_007:0393",
+   "jp": "お姉ちゃんはね。{br}ちょっと悪いことしちゃうくらい{br}元気な方が格好いいと思うの。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "女の子",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_007:03E6",
+   "jp": "うん！　ボク頑張るよ。{br}カッコよくなって待ってるから{br}絶対会いに来てね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "男の子",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_007:0433",
+   "jp": "約束だよ？　魔法使いのお姉ちゃん！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "男の子",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_007:045A",
+   "jp": "うふふふ。{br}魔法使いのお姉ちゃんか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "女の子",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_007:0499",
+   "jp": "こうして、オレの{br}魔女探しは終わりを迎えた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_007:04CA",
+   "jp": "イブ先生がこの人間界に帰ってくる日が{br}いつになるのか、それはわからない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_007:0517",
+   "jp": "でも、必ず戻って来てくれる。{br}そんな不思議な確信があった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_007:0556",
+   "jp": "なぜなら、イブ先生は何年も前の…{br}しかも小生意気なガキとの約束を、{br}ちゃんと守ってくれたからだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_007:05C1",
+   "jp": "季節は巡り…春。{br}ふと気付けば、毎日のように{br}海岸に足が向いている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_007:060A",
+   "jp": "オレとイブ先生の約束の場所{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_007:062F",
+   "jp": "バカだよな…オレは。{br}今ごろ気付くなんてな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_007:0662",
+   "jp": "どうしたの、泣き虫クン？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "？？？",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_007:067F",
+   "jp": "そんな顔してたら、{br}せっかく格好よくなったのに台無しよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "？？？",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_007:06BC",
+   "jp": "潮騒の音に乗って響く懐かしい声。{br}顔を上げると、そこには{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_007:0716",
+   "jp": "…ただいま。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  }
+ ]
+}

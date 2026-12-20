@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter03/34/01_2_016.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/34/01_2_016:000D",
+   "jp": "サバ缶がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/34/01_2_016:0020",
+   "jp": "そして、イワシ缶もある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/34/01_2_016:0041",
+   "jp": "ご飯のおかずにする予定{br}だったものだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

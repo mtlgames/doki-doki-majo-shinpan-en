@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter03/10/01_2_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/10/01_2_001:000E",
+   "jp": "視線を感じる…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/01_2_001:0023",
+   "jp": "（もしかして、オレに対してか！？{br}　んなワケないか…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/01_2_001:0062",
+   "jp": "時計が見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/01_2_001:0075",
+   "jp": "今、何時だ…？{br}くそ…見えないな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/01_2_001:00A2",
+   "jp": "専門教室の校舎だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/01_2_001:00B9",
+   "jp": "図書室や理科室の窓に{br}人影が見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

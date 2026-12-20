@@ -1,0 +1,186 @@
+{
+ "source": "_Data/Script/Chapter01/01/01_3_008.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/01/01_3_008:0039",
+   "jp": "アクジよ。{br}これはいったい何なのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_008:0066",
+   "jp": "中に水が入っているから{br}水瓶なんじゃないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_008:0097",
+   "jp": "亀？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_008:00A0",
+   "jp": "違うよ、生き物じゃない{color2}かめ{color1}だよ。{br}ほら、水瓶座とか言うだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_008:0100",
+   "jp": "なるほど！！{br}その{color2}かめ{color1}ですか！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_008:0140",
+   "jp": "ときにアクジよ。{br}{color2}みずがめざ{color1}とはなんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_008:0175",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_008:0195",
+   "jp": "この瓶、大量に水が入ってるな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_008:01C0",
+   "jp": "飲みたければ、{br}飲んでもいいアルよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_008:01E9",
+   "jp": "本当か？　{br}今のどが渇いてて、ちょうど{br}水が飲みたかったんだよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_008:0230",
+   "jp": "ゴクッゴクッ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_008:0243",
+   "jp": "……………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_008:0254",
+   "jp": "うゎっ！{br}しょっぱいぞこれ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_008:027B",
+   "jp": "海水なんだから{br}しょっぱいのは当然ネ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_008:02A6",
+   "jp": "海水って…。{br}お前そんなもの飲ませるなよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_008:02DD",
+   "jp": "飲ませてなんかいないアルよ。{br}お兄さんは飲みたいから飲んだ。{br}ただそれだけネ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_008:0330",
+   "jp": "ああ、ちなみに{br}これは何だ？　と聞かれていたら、{br}ワタシは{color2}海水{color1}と答えていたアルよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_008:038B",
+   "jp": "先入観にとらわれて、{br}ちゃんと確認を取らなかった{br}お兄さんが悪いネ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_008:03DA",
+   "jp": "（くそっ、反論できない……）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/01/01_3_008:03FF",
+   "jp": "海水の入った水瓶がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

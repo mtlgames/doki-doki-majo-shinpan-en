@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter01/27/01_3_008.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/27/01_3_008:0024",
+   "jp": "窓は意外とキレイにされている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/27/01_3_008:004B",
+   "jp": "グラウンドを{br}走っている生徒が見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/27/01_3_008:0076",
+   "jp": "…なんで制服で走ってるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/27/01_3_008:009B",
+   "jp": "窓からチア部が{br}練習をしている姿が見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/27/01_3_008:00CE",
+   "jp": "チア部がグラウンドで練習をしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/27/01_3_008:0108",
+   "jp": "おお、絶景ですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/27/01_3_008:013C",
+   "jp": "オナゴが一人もいやしませんですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/27/01_3_008:016B",
+   "jp": "シモベ！{br}ルル様のために、{br}オナゴを今すぐ用意しなさい！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/27/01_3_008:01AE",
+   "jp": "無茶言うな！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter07/37/02_3_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/37/02_3_007:003D",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/37/02_3_007:0051",
+   "jp": "普通の武器で天使と戦うのは{br}あまりおすすめしないヨ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/37/02_3_007:008E",
+   "jp": "ミリタリー系の方がよかったアルか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/37/02_3_007:00B9",
+   "jp": "大きい声じゃ言えないアルが{br}ミサイルなんかも用意できるヨ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/37/02_3_007:00FC",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

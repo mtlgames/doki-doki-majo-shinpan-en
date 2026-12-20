@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter05/00/05_0_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/05_0_004:000E",
+   "jp": "空はとても良い天気だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_004:0029",
+   "jp": "やっぱりこんな日は{br}のんびり空をながめながら{br}寝るのにかぎるだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_004:0076",
+   "jp": "雲と雲が重なって{br}なんだか面白い形になっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_004:00AB",
+   "jp": "大自然を感じた今日この頃…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_004:00E0",
+   "jp": "はぁ、鳥はいいですねー。{br}自由に大空を飛び回ることができて。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/05_0_004:0121",
+   "jp": "（お前も似たようなもんだろ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

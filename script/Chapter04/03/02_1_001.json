@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter04/03/02_1_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/03/02_1_001:0034",
+   "jp": "今日はいつもより掲示物が多い。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/02_1_001:005B",
+   "jp": "『購買部からのお知らせアル』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/02_1_001:007C",
+   "jp": "今、購買部では{color2}牛乳パン{color1}を買うと{br}ポイントシールがついてくるネ。{br}そのポイントシールを集めると{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/02_1_001:00E5",
+   "jp": "な、な、なんとスペシャルなものを{br}プレゼントするネ！{br}詳細は購買部までくるネ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/02_1_001:013A",
+   "jp": "（スペシャルなプレゼント{br}　ってなんだろう？{br}　まぁオレは興味がないな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/02_1_001:018B",
+   "jp": "掲示板には色々な{br}掲示物が貼ってあるが、{br}他に気になるものはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/02_1_001:01D6",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/02_1_001:01E9",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/02_1_001:01FC",
+   "jp": "何もありませんよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

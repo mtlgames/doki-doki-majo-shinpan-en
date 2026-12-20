@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter02/27/01_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/27/01_3_002:000E",
+   "jp": "窓はピカピカに磨かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/27/01_3_002:0033",
+   "jp": "窓からは体育館が見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/27/01_3_002:0054",
+   "jp": "そういえば、あの謎のおっさんは{br}一体誰だったんだろうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

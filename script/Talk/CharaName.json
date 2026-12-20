@@ -1,0 +1,666 @@
+{
+ "source": "_Data/Talk/CharaName.dat",
+ "kind": "chara_names",
+ "entries": [
+  {
+   "id": "Talk/CharaName:0002",
+   "jp": "西村アクジ",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 1"
+  },
+  {
+   "id": "Talk/CharaName:0013",
+   "jp": "天使ルル",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 2"
+  },
+  {
+   "id": "Talk/CharaName:0022",
+   "jp": "赤井まほ",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 3"
+  },
+  {
+   "id": "Talk/CharaName:0031",
+   "jp": "安倍マリア",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 4"
+  },
+  {
+   "id": "Talk/CharaName:0042",
+   "jp": "小田れんげ",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 5"
+  },
+  {
+   "id": "Talk/CharaName:0053",
+   "jp": "御堂あやめ",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 6"
+  },
+  {
+   "id": "Talk/CharaName:0064",
+   "jp": "望月ゆーま",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 7"
+  },
+  {
+   "id": "Talk/CharaName:0075",
+   "jp": "綿引メリー",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 8"
+  },
+  {
+   "id": "Talk/CharaName:0086",
+   "jp": "聖夜イブ",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 9"
+  },
+  {
+   "id": "Talk/CharaName:0095",
+   "jp": "聖夜ノエル",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 10"
+  },
+  {
+   "id": "Talk/CharaName:00A6",
+   "jp": "司書の先生",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 11"
+  },
+  {
+   "id": "Talk/CharaName:00B7",
+   "jp": "大天使",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 12"
+  },
+  {
+   "id": "Talk/CharaName:00C4",
+   "jp": "少女",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 13"
+  },
+  {
+   "id": "Talk/CharaName:00CF",
+   "jp": "？？？",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 14"
+  },
+  {
+   "id": "Talk/CharaName:00DC",
+   "jp": "声",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 15"
+  },
+  {
+   "id": "Talk/CharaName:00E5",
+   "jp": "チア部員",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 16"
+  },
+  {
+   "id": "Talk/CharaName:00F4",
+   "jp": "紫仔ゆかり",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 17"
+  },
+  {
+   "id": "Talk/CharaName:0105",
+   "jp": "代千ちよ",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 18"
+  },
+  {
+   "id": "Talk/CharaName:0114",
+   "jp": "おっちゃん",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 19"
+  },
+  {
+   "id": "Talk/CharaName:0125",
+   "jp": "おばちゃん",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 20"
+  },
+  {
+   "id": "Talk/CharaName:0136",
+   "jp": "少女",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 21"
+  },
+  {
+   "id": "Talk/CharaName:0141",
+   "jp": "少年",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 22"
+  },
+  {
+   "id": "Talk/CharaName:014C",
+   "jp": "ねこ",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 23"
+  },
+  {
+   "id": "Talk/CharaName:0157",
+   "jp": "こねこ",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 24"
+  },
+  {
+   "id": "Talk/CharaName:0164",
+   "jp": "女子生徒",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 25"
+  },
+  {
+   "id": "Talk/CharaName:0173",
+   "jp": "狩枝えりか",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 26"
+  },
+  {
+   "id": "Talk/CharaName:0184",
+   "jp": "浪丘オミナ",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 27"
+  },
+  {
+   "id": "Talk/CharaName:0195",
+   "jp": "購買部店員",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 28"
+  },
+  {
+   "id": "Talk/CharaName:01A6",
+   "jp": "校内放送",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 29"
+  },
+  {
+   "id": "Talk/CharaName:01B5",
+   "jp": "ウェイター",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 30"
+  },
+  {
+   "id": "Talk/CharaName:01C6",
+   "jp": "ｱｸｼﾞ&ﾙﾙ",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 31"
+  },
+  {
+   "id": "Talk/CharaName:01D4",
+   "jp": "ｱｸｼﾞ&まほ",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 32"
+  },
+  {
+   "id": "Talk/CharaName:01E4",
+   "jp": "ｱｸｼﾞ&ﾏﾘｱ",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 33"
+  },
+  {
+   "id": "Talk/CharaName:01F3",
+   "jp": "れんげまほ",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 34"
+  },
+  {
+   "id": "Talk/CharaName:0204",
+   "jp": "長南みなみ",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 35"
+  },
+  {
+   "id": "Talk/CharaName:0215",
+   "jp": "柾楽マサル",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 36"
+  },
+  {
+   "id": "Talk/CharaName:0226",
+   "jp": "男子生徒",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 37"
+  },
+  {
+   "id": "Talk/CharaName:0235",
+   "jp": "男子生徒Ａ",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 38"
+  },
+  {
+   "id": "Talk/CharaName:0246",
+   "jp": "男子生徒Ｂ",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 39"
+  },
+  {
+   "id": "Talk/CharaName:0257",
+   "jp": "みんな",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 40"
+  },
+  {
+   "id": "Talk/CharaName:0264",
+   "jp": "逆パンダ",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 41"
+  },
+  {
+   "id": "Talk/CharaName:0273",
+   "jp": "ねおぽけｸﾝ",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 42"
+  },
+  {
+   "id": "Talk/CharaName:0284",
+   "jp": "マッドマン",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 43"
+  },
+  {
+   "id": "Talk/CharaName:0295",
+   "jp": "綿引メリー",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 44"
+  },
+  {
+   "id": "Talk/CharaName:02A6",
+   "jp": "男の子",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 45"
+  },
+  {
+   "id": "Talk/CharaName:02B3",
+   "jp": "女の子",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 46"
+  },
+  {
+   "id": "Talk/CharaName:02C0",
+   "jp": "？？？",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 47"
+  },
+  {
+   "id": "Talk/CharaName:02CD",
+   "jp": "？？？",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 48"
+  },
+  {
+   "id": "Talk/CharaName:02DA",
+   "jp": "黒アクジ",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 49"
+  },
+  {
+   "id": "Talk/CharaName:02E9",
+   "jp": "白アクジ",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 50"
+  },
+  {
+   "id": "Talk/CharaName:02F8",
+   "jp": "？？？",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 51"
+  },
+  {
+   "id": "Talk/CharaName:0305",
+   "jp": "声",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 52"
+  },
+  {
+   "id": "Talk/CharaName:030E",
+   "jp": "？？？",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 53"
+  },
+  {
+   "id": "Talk/CharaName:031B",
+   "jp": "声",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 54"
+  },
+  {
+   "id": "Talk/CharaName:0324",
+   "jp": "声",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 55"
+  },
+  {
+   "id": "Talk/CharaName:032D",
+   "jp": "声",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 56"
+  },
+  {
+   "id": "Talk/CharaName:0336",
+   "jp": "声",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 57"
+  },
+  {
+   "id": "Talk/CharaName:033F",
+   "jp": "声",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 58"
+  },
+  {
+   "id": "Talk/CharaName:0348",
+   "jp": "ゲーム機",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 59"
+  },
+  {
+   "id": "Talk/CharaName:0357",
+   "jp": "声",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 60"
+  },
+  {
+   "id": "Talk/CharaName:0360",
+   "jp": "小アクジ",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 61"
+  },
+  {
+   "id": "Talk/CharaName:036F",
+   "jp": "声",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 62"
+  },
+  {
+   "id": "Talk/CharaName:0378",
+   "jp": "声",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 63"
+  },
+  {
+   "id": "Talk/CharaName:0381",
+   "jp": "声",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 64"
+  },
+  {
+   "id": "Talk/CharaName:038A",
+   "jp": "？？？",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 65"
+  },
+  {
+   "id": "Talk/CharaName:0397",
+   "jp": "山田喜一郎",
+   "en": "",
+   "max": 31,
+   "box": "name",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "speaker id 66"
+  }
+ ]
+}

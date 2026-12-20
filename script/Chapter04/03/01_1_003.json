@@ -1,0 +1,213 @@
+{
+ "source": "_Data/Script/Chapter04/03/01_1_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/03/01_1_003:0034",
+   "jp": "オレの使っているくつ箱がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/01_1_003:005B",
+   "jp": "（学園物のドラマなんかだと{br}　くつ箱を開くとラブレターとかが{br}　出てくるよな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/01_1_003:00AE",
+   "jp": "（まっ、そんなベタな展開は{br}　あるわけねぇか。{br}　…と言いつつこっそり確認…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/01_1_003:0101",
+   "jp": "ヒラヒラ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/01_1_003:0110",
+   "jp": "手紙のような紙きれが{br}オレの足元に舞い降りた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/01_1_003:0143",
+   "jp": "ん？　こ、これは！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/01_1_003:0169",
+   "jp": "シモベよ。足元に何か落ちましたよ。{br}…お！　これは手紙ですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/01_1_003:01AE",
+   "jp": "ちょっ！　おまっ！{br}いつのまに戻ってきたんだ！？{br}そして勝手に開けんな！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/01_1_003:01FB",
+   "jp": "なになに…アクジさまへ、{br}あなたを見たその日から{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/01_1_003:023C",
+   "jp": "ををっ！！　こ、これはっ！！{br}もしやラブレターというやつでは{br}ないのですか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/01_1_003:028F",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/01_1_003:02A4",
+   "jp": "コホン！　では続きを{icon1}{icon0}{icon0}{br}ちょっと変な人だと思いました。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/01_1_003:02E9",
+   "jp": "…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/01_1_003:02F2",
+   "jp": "見かけたときはいつも独り言を{br}言っているようなので{br}まわりから見るととても変な人に{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/01_1_003:034D",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/01_1_003:035C",
+   "jp": "見えます！！！{br}なので忠告文として{br}受けとってください。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/01_1_003:0399",
+   "jp": "なんだこれ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/01_1_003:03B2",
+   "jp": "シモベよ！　意味もなく独り言は{br}{color2}危ない人{color1}ですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/01_1_003:03EB",
+   "jp": "オマエのせいだろ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/01_1_003:0412",
+   "jp": "忠告文は{br}丁重に破り捨てることにしよう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/01_1_003:0443",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/01_1_003:0456",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/01_1_003:0469",
+   "jp": "何もありませんよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,1239 @@
+{
+ "source": "_Data/Script/Trial/6_0.dat",
+ "kind": "trial",
+ "entries": [
+  {
+   "id": "Trial/6_0:0:0011",
+   "jp": "どうしたの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:0:0024",
+   "jp": "ふふ・・・どうしたのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:1:0011",
+   "jp": "あらあら。{br}ちゃんと探してくれてるのね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:1:0040",
+   "jp": "あらあら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:2:000E",
+   "jp": "どう？{br}先生は魔女なのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:2:0033",
+   "jp": "どう？　なにかあったかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:3:0011",
+   "jp": "うふふふ。西村クンったら。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:3:0032",
+   "jp": "うふふ・・{br}先生を・・・楽しませてね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:4:000F",
+   "jp": "先生、恥ずかしいわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:4:002A",
+   "jp": "なんだか恥ずかしいわね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:4:0049",
+   "jp": "恥ずかしくて{br}体が熱くなってきたわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:5:000F",
+   "jp": "ん？{br}それはダメよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:5:002A",
+   "jp": "あら・・・？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:5:003D",
+   "jp": "なにかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:6:0011",
+   "jp": "もう・・・。{br}やめてよ・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:6:0036",
+   "jp": "そこはダ・メ・よ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:7:000F",
+   "jp": "いいのかしら。{br}先生にそんなことして？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:7:003C",
+   "jp": "先生にそんなことしないで・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:7:0063",
+   "jp": "先生・・・{br}このままじゃ幻滅しちゃうわよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:8:0010",
+   "jp": "魔女なんか知らないわよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:8:002F",
+   "jp": "西村クン・・・。{br}先生をガッカリさせないで？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:8:0062",
+   "jp": "西村クン・・・。{br}先生を悲しませないで？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:8:0091",
+   "jp": "そんなことしちゃダメよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:9:0010",
+   "jp": "ダメって言ってるでしょう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:9:0031",
+   "jp": "先生だって怒ることはあるのよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:9:0056",
+   "jp": "女性には優しくしないとダメよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:9:007B",
+   "jp": "先生も、怒る時はあるのよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:10:0012",
+   "jp": "あら？{br}先生・・・その触り方、好きよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:10:003F",
+   "jp": "あら、そこになにかあるのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:10:0066",
+   "jp": "あら？{br}そんなふうに触るのね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:11:0011",
+   "jp": "うふふ・・。西村クン、{br}そこに・・・なにかあるのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:11:0050",
+   "jp": "うふふ・・・。{br}西村クン、優しくしてね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:12:000F",
+   "jp": "好きなだけ調べるといいわ・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:12:0036",
+   "jp": "どう？{br}先生の体は？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:12:0051",
+   "jp": "ふふ・・・{br}期待しちゃってもいいのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:13:000E",
+   "jp": "そこを触られると先生・・・{br}困っちゃうわ・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:13:0045",
+   "jp": "なにも・・・ないわよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:14:000F",
+   "jp": "西村クン・・・？{br}どうしちゃったの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:14:003A",
+   "jp": "西村クン？{br}なにか見つけたのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:14:0065",
+   "jp": "西村クン・・・？{br}そこはダ・メ・よ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:15:000F",
+   "jp": "なんだか西村クン怖いわ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:15:002E",
+   "jp": "あン・・・。{br}もう少し優しくして？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:15:0057",
+   "jp": "ちょっと、怖いわよ・・？{br}もっと紳士的にできないのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:16:000F",
+   "jp": "まぁ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:16:001E",
+   "jp": "あン！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:16:002B",
+   "jp": "あら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:17:000F",
+   "jp": "触られると{br}先生、はずかしいわ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:17:0036",
+   "jp": "そこはダメよ？{br}だって、恥ずかしいんだもの。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:17:0069",
+   "jp": "恥ずかしいんだけど・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:18:000F",
+   "jp": "うふふ・・{br}もっと触ってもいいのよ・・？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:18:003E",
+   "jp": "先生・・・ドキドキしてきちゃったわ。{br}責任・・・取ってくれるわね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:18:0087",
+   "jp": "先生・・・感じてきちゃったわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:19:000E",
+   "jp": "印はそこにあるの・・？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:19:002B",
+   "jp": "あン・・・。{br}やめて・・・？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:20:000F",
+   "jp": "もうっ・・・{br}そろそろやめてくれない？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:20:003C",
+   "jp": "やめてくれないかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:20:0059",
+   "jp": "やめて欲しいわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:21:0012",
+   "jp": "先生、本当に{br}嫌がってるのよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:21:0037",
+   "jp": "先生の気持ち・・・{br}わかってくれないのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:21:006C",
+   "jp": "先生の今の気持ち・・・{br}わかってるのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:22:000F",
+   "jp": "見てるだけじゃ先生が魔女だって{br}わからないんじゃない？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:22:004C",
+   "jp": "見てもなにもわからないわよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:22:006F",
+   "jp": "見てるだけで何かわかるのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:23:0011",
+   "jp": "心配ないわよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:23:0026",
+   "jp": "触ってもいいのよ・・・？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:24:000E",
+   "jp": "あら、西村クン{br}どこ見てるのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:24:0039",
+   "jp": "そんなに見られると・・・{br}先生、恥ずかしいわ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:25:0012",
+   "jp": "どうしちゃったのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:25:0031",
+   "jp": "どうしたの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:25:0044",
+   "jp": "なにかあったのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:26:000E",
+   "jp": "西村クン・・・。{br}目がいやらしいわよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:26:003B",
+   "jp": "いつもの西村クンはどうしたのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:27:0012",
+   "jp": "はやく印を見つけなくていいのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:27:003D",
+   "jp": "・・・お・こ・る・わ・よ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:27:005E",
+   "jp": "そんな目で見ないで・・？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:28:0012",
+   "jp": "どうしたの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:28:0025",
+   "jp": "ほら・・・ちゃんと探して？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:28:0046",
+   "jp": "先生の体・・・{br}触りたくないのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:29:0011",
+   "jp": "感じてきちゃったの・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:29:0032",
+   "jp": "もう・・・{br}困ったわ・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:30:000F",
+   "jp": "ふふ・・・先生・・・{br}熱くなってきちゃったわ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:30:0044",
+   "jp": "そこ・・・{br}なにかあるのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:30:006B",
+   "jp": "あン・・・！{br}もっと優しくして・・・？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:31:000F",
+   "jp": "西村クンなにしてるの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:31:002C",
+   "jp": "どこを調べてるのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:31:004B",
+   "jp": "なにをしてるのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:32:000F",
+   "jp": "西村クンらしくない行動ね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:32:0030",
+   "jp": "いつもの西村クンらしくないわ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:32:0055",
+   "jp": "先生・・・{br}ちょっと怒っちゃうわよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:33:000F",
+   "jp": "何もないなら{br}終わりにしてくれないかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:33:0040",
+   "jp": "西村クンって・・・{br}そんな子だったかしら・・・？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:33:0077",
+   "jp": "もう終わりにしてほしいわ・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:34:0011",
+   "jp": "あン！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:34:001E",
+   "jp": "きゃっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:35:0011",
+   "jp": "くすぐったいわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:35:0028",
+   "jp": "ふふ・・・！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:36:0012",
+   "jp": "先生どうしちゃったのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:36:0035",
+   "jp": "どうしちゃったのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:36:0054",
+   "jp": "先生・・・感じてきちゃったわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:37:0011",
+   "jp": "もうっ・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:37:0026",
+   "jp": "ん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:38:000F",
+   "jp": "もっと楽しませてちょうだい・・{br}・・ね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:38:003E",
+   "jp": "一人で楽しんじゃダ・メ・よ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:38:0061",
+   "jp": "先生・・・{br}楽しくないわよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:39:000F",
+   "jp": "先生・・・{br}期待にはこたえてあげられないわ・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:39:0046",
+   "jp": "先生と・・・{br}どんなことがしたいのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:39:0077",
+   "jp": "なにがしたいのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:40:000E",
+   "jp": "きゅうに態度を変えられちゃ・・・{br}先生困っちゃうわ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:40:0049",
+   "jp": "先生を困らせたいのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:41:0011",
+   "jp": "どうしたの・・・？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:41:002A",
+   "jp": "ふふ・・・どうしたのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:42:0011",
+   "jp": "あら？{br}どうしましょう、うふふ・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:42:003E",
+   "jp": "あら？　なにかあったの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:43:0011",
+   "jp": "あら、可愛い顔して・・・{br}ふふ・・・もう少し近くで見せて？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:43:0052",
+   "jp": "あら、遠慮しないで近くで{br}その笑顔を見せてくれるかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:44:000E",
+   "jp": "なに、にやにやしてるのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:44:0033",
+   "jp": "一瞬ドキっとしちゃったわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:45:000F",
+   "jp": "先生の顔になにかついているかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:45:0038",
+   "jp": "ふふ・・・{br}もっと近くで見てもいいのよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:45:0067",
+   "jp": "遠慮しないで{br}好きなだけ調べていいのよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:46:000E",
+   "jp": "そんなに見て、どうしたの・・・？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:46:0035",
+   "jp": "そんなに見つめられちゃ・・・{br}先生・・・本気にしちゃうわよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:47:000E",
+   "jp": "先生の服に興味があるのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:47:0033",
+   "jp": "そんな目で見ないでくれないかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:48:000F",
+   "jp": "この服、可愛いでしょう？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:48:002E",
+   "jp": "この服・・・動きやすくて好きなのよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:48:0059",
+   "jp": "この服、先生に似合うかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:49:000E",
+   "jp": "・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:49:001D",
+   "jp": "なにしてるの・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:50:0014",
+   "jp": "あら！？　西村クンはいけない子ね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:50:003D",
+   "jp": "そんなとこ触っちゃダメでしょ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:51:0018",
+   "jp": "先生・・・がっがりだわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:51:0037",
+   "jp": "西村クンそれは{br}先生ゆるせないわ・・・。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:52:0014",
+   "jp": "あら？　もう終わり・・？{br}先生、まだまだ満足してないわよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:53:0014",
+   "jp": "うふふっ、先生の正体{br}バレちゃったみたいね・・？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:54:000B",
+   "jp": "（これが魔女の印・・か？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Trial/6_0:55:000B",
+   "jp": "（息を吹きかけてる場合じゃないぞ。{br}　さっさとタッチしようぜ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

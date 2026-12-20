@@ -1,0 +1,159 @@
+{
+ "source": "_Data/Script/Chapter03/31/01_3_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/31/01_3_001:0024",
+   "jp": "専門教室校舎が見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_001:003F",
+   "jp": "この距離だと教室の{br}中までは見えないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_001:0070",
+   "jp": "校舎の壁は白一色で{br}見ていて少し気持ちがいい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_001:00B4",
+   "jp": "どうしたの？{br}校舎をじっと見て。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_001:00D9",
+   "jp": "いや、何となく見てただけ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_001:00FE",
+   "jp": "相当暇なのね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_001:0111",
+   "jp": "ほっとけ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_001:013B",
+   "jp": "西村クン！{br}屋上からスナイパーに{br}狙われているわよ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_001:0176",
+   "jp": "物かげに隠れろ紫仔！{br}あとＰＳＧ１を貸してくれ！{br}オレが迎え撃ってやる！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_001:01CB",
+   "jp": "意外とノリがいいのね西村クン。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_001:01EE",
+   "jp": "そいつはどーも。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_001:0218",
+   "jp": "昼間ＭＳＧ１",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_001:022D",
+   "jp": "昼間ＭＳＧ２",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_001:0242",
+   "jp": "昼間ＭＳＧ３",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_001:025E",
+   "jp": "夜ＭＳＧ１",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_001:0271",
+   "jp": "夜ＭＳＧ２",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_001:0284",
+   "jp": "夜ＭＳＧ３",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

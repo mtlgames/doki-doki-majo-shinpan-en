@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter05/08/01_0_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/08/01_0_002:000C",
+   "jp": "教室の床はショック吸収と{br}防音対策、傷がつきにくい{br}素材でできている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_002:0057",
+   "jp": "確か素材の名前は…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_002:0070",
+   "jp": "って、オレが知ってるわけないか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_002:00B1",
+   "jp": "床には一つの紙くずが落ちている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_002:00D6",
+   "jp": "ん？　なんか書いてある？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_002:00F6",
+   "jp": "なになに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_002:0105",
+   "jp": "『バーカ』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_002:0118",
+   "jp": "ふざけるなコノヤロォ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/01_0_002:013D",
+   "jp": "教室の床に特に目立ったものはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter07/25/01_3_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/25/01_3_007:0039",
+   "jp": "２階ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/25/01_3_007:0050",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/25/01_3_007:0064",
+   "jp": "パッと見て２階にも{br}変化はなさそうだけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/25/01_3_007:009B",
+   "jp": "パッと見て２階にも{br}変化はなさそうだけれど…",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/25/01_3_007:00CC",
+   "jp": "気をつけるにこしたことはないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/25/01_3_007:00F5",
+   "jp": "２階にはガーディアンが{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/25/01_3_007:0114",
+   "jp": "いないことを祈ろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/25/01_3_007:0131",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter03/00/01_0_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/01_0_007:000E",
+   "jp": "他人の机には{br}あまり触れないでおこう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_007:0051",
+   "jp": "そんなことしてないで{br}早く魔女容疑者の真相を{br}暴くのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_007:0094",
+   "jp": "あ、ああ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_007:00CD",
+   "jp": "ほら、アクジ！{br}余計なことしてないで{br}早く御堂さんに話しかけなさい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_007:0116",
+   "jp": "分かってるって…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

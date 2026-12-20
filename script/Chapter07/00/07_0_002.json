@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter07/00/07_0_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/00/07_0_002:0034",
+   "jp": "ボードに貼り付けられた{br}プリントはなぜか文字化けだらけだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_002:0077",
+   "jp": "～取扱説明書～{br}智の迷宮は魔力で創って{br}巫力で動かす物です。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_002:00B8",
+   "jp": "あなたは魔力をお持ちですか？{br}お持ちでないなら、魔女に{br}協力を頼んではいかがでしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_002:0115",
+   "jp": "あなたは巫力をお持ちですか？{br}お持ちでないなら、天使に{br}協力を頼んではいかがでしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_002:0172",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_002:018C",
+   "jp": "プリントは智の迷宮の影響か{br}文字がばらばらになっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_002:01CD",
+   "jp": "…読めねぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_002:01E2",
+   "jp": "『かちけぬつょえう』{br}と、書かれている？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/07_0_002:0213",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

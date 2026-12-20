@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter05/00/07_2_013.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/07_2_013:0025",
+   "jp": "床はわりとキレイにされているが、{br}一点だけ気になることがあった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_013:006A",
+   "jp": "何で床に穴あいてるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_013:0094",
+   "jp": "ああそれ？{br}この前、ちょっと薬品を{br}こぼしちゃってね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_013:00CF",
+   "jp": "一体なにをこぼせば{br}床が溶けるんだ……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_013:010A",
+   "jp": "（床を溶かすほどの薬品……。{br}　人に当たったら{br}　とんでもないことに……）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_013:015D",
+   "jp": "（こうならないように注意しよう……）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

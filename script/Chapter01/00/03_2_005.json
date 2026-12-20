@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter01/00/03_2_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/03_2_005:000D",
+   "jp": "天井には新品の蛍光灯が{br}つけられている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_2_005:003E",
+   "jp": "天井に気になるところはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

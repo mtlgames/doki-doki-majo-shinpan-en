@@ -1,0 +1,46 @@
+{
+ "source": "_Data/ItemData/item_data05.dat",
+ "kind": "items",
+ "entries": [
+  {
+   "id": "ItemData/item_data05:000C",
+   "jp": "{color2}綿引メリーの写真{color1}{nl}昇降口で撮った綿引メリーの写真だ。{nl}…違和感がある。",
+   "en": "",
+   "max": 0,
+   "box": "item_desc",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "icon type 0"
+  },
+  {
+   "id": "ItemData/item_data05:005C",
+   "jp": "{color2}綿引メリーの写真{color1}{nl}プールで撮った綿引メリーの写真だ。{nl}確かに水に濡れていないように見える。",
+   "en": "",
+   "max": 0,
+   "box": "item_desc",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "icon type 0"
+  },
+  {
+   "id": "ItemData/item_data05:00C0",
+   "jp": "{color2}綿引メリーの写真{color1}{nl}食堂で撮った綿引メリーの写真だ。{nl}こっちの写真ではつゆが掛かっている。",
+   "en": "",
+   "max": 0,
+   "box": "item_desc",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "icon type 0"
+  },
+  {
+   "id": "ItemData/item_data05:0122",
+   "jp": "{color2}にんじん{color1}{nl}新鮮な人参。",
+   "en": "",
+   "max": 0,
+   "box": "item_desc",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "icon type 8"
+  }
+ ]
+}

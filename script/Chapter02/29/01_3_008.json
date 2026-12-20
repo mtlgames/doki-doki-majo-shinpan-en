@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter02/29/01_3_008.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/29/01_3_008:000E",
+   "jp": "窓はピカピカになっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/29/01_3_008:0031",
+   "jp": "他の教室の窓より厚めな気がする…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/29/01_3_008:0058",
+   "jp": "まさか、防弾ガラス！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/29/01_3_008:0073",
+   "jp": "って、そんなわけないか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/29/01_3_008:0096",
+   "jp": "グラウンドを走っている生徒が見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/29/01_3_008:00BF",
+   "jp": "なんで一人で走ってるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

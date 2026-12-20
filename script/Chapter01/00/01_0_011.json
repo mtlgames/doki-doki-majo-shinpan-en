@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter01/00/01_0_011.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/01_0_011:001A",
+   "jp": "先生の顔になにかついてる？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/01_0_011:0044",
+   "jp": "赤くなっちゃう…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "source": "_Data/Script/Chapter05/00/03_1_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/03_1_004:000E",
+   "jp": "壁がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_004:001D",
+   "jp": "他に気にすることは{br}あまりないだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_004:004C",
+   "jp": "壁には焦げたように黒い点が{br}できている場所がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_004:0083",
+   "jp": "誰がやったんだろうか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_004:00A4",
+   "jp": "壁には何か書かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_004:00C1",
+   "jp": "『６３２１４６３２１４＋ＡＣ』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_004:00E4",
+   "jp": "何かの暗号だろうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

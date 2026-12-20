@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter02/00/03_1_013.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/00/03_1_013:0025",
+   "jp": "れんげはゲームのことしか{br}考えていないようだ……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/03_1_013:0060",
+   "jp": "（こいつ…、本当に魔女なんだよな？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/00/03_1_013:008D",
+   "jp": "れんげはゲームに没頭している。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

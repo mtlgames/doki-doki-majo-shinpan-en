@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter05/29/01_3_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/29/01_3_007:000D",
+   "jp": "いつもと何の変わり映えもしない{br}体育館の照明だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/29/01_3_007:0046",
+   "jp": "照明は体育館を{br}明るく照らしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

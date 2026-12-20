@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter05/23/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/23/01_3_003:000D",
+   "jp": "図書室の蛍光灯は{br}他の教室よりも少し光が強い気がする。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/23/01_3_003:0048",
+   "jp": "きっと暗さで目を悪くさせまい{br}と言う図書室の配慮なのだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/23/01_3_003:008D",
+   "jp": "天井も壁もよく光を{br}反射させている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/23/01_3_003:00B6",
+   "jp": "これも生徒の目を気遣った{br}作りなのだろうか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

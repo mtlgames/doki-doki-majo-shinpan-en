@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter03/07/01_2_020.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/07/01_2_020:000C",
+   "jp": "別に変わったところはないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/07/01_2_020:0034",
+   "jp": "異常なし…っと。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/07/01_2_020:0050",
+   "jp": "怪し……っくはないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

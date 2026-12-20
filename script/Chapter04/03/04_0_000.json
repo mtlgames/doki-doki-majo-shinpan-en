@@ -1,0 +1,96 @@
+{
+ "source": "_Data/Script/Chapter04/03/04_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/03/04_0_000:0027",
+   "jp": "ありがとネ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/04_0_000:0046",
+   "jp": "ん？　今のは…あやめ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/04_0_000:0063",
+   "jp": "んん？　そこのお兄さん、{br}牛乳パンならもうないアルよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/04_0_000:009E",
+   "jp": "牛乳パン？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/04_0_000:00B3",
+   "jp": "知らないアルね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/04_0_000:00CC",
+   "jp": "あ、ああ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/04_0_000:00DD",
+   "jp": "何か欲しいアルか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/04_0_000:00F4",
+   "jp": "別に…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/04_0_000:0101",
+   "jp": "客じゃないなら{br}とっとと帰るネ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "購買部店員",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/03/04_0_000:0126",
+   "jp": "あやめ…なに買ってたんだ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

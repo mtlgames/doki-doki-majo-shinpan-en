@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter01/00/02_1_008.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/02_1_008:001C",
+   "jp": "床にはシャーペンの芯や{br}消しゴムのカスなどが落ちている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_008:005D",
+   "jp": "おっ！？{br}５００円が落ちてるな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_008:0082",
+   "jp": "って、これ両面が同じ絵じゃねぇか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_008:00CD",
+   "jp": "おや？{br}こんなところに画びょうが…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_008:00FC",
+   "jp": "仕方ない、ここはルル様が{br}片付けておいてやるです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

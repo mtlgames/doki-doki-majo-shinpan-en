@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter05/06/01_2_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/06/01_2_004:0005",
+   "jp": "１階の廊下。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/06/01_2_004:0016",
+   "jp": "特に誰もいない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

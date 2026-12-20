@@ -1,0 +1,168 @@
+{
+ "source": "_Data/Script/Chapter01/00/03_4_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/03_4_000:0009",
+   "jp": "まほ、調子はどうなんだ？{br}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_4_000:0035",
+   "jp": "はい。まほはすっかり元気です！{br}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_4_000:005A",
+   "jp": "それならいいけれど…{br}はしゃぎ過ぎてまた倒れたりするなよ。{br}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_4_000:00B2",
+   "jp": "えへへへ。{br}…アクジさんが{br}助けてくれたんですよね？{br}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_4_000:00ED",
+   "jp": "オレは保健室に連れて行っただけだ。{br}色々してくれたのはイブ先生だろ？{br}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_4_000:014F",
+   "jp": "そっか…。{br}アクジさん、ありがとうございました！{br}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_4_000:0186",
+   "jp": "いや、だからオレじゃなくてだな…。{br}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_4_000:01AF",
+   "jp": "はい！　あとで先生にも{br}お礼を言っておきますね。えへへへ。{br}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_4_000:01F0",
+   "jp": "おう！{br}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_4_000:0214",
+   "jp": "あの…まほの机に{br}お札が貼られていたんですよね？{br}やっぱり、それが原因でしょうか？{br}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_4_000:026D",
+   "jp": "さぁな。ただルルのヤツは、{br}お札とかお守りは魔力と{br}ぶつかるとかなんとか言ってたな。{br}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_4_000:02C8",
+   "jp": "…そうすると、{br}やっぱり魔女の仕業なのでしょうか？{br}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_4_000:0301",
+   "jp": "ルルさんは、まほが狙われてるって{br}言ってたみたいですけど…。{br}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_4_000:0344",
+   "jp": "ま、なんでも思いつきで{br}発言するヤツだからな。{br}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_4_000:0379",
+   "jp": "呪いって話もどこまで{br}信用していいのやら。ん？{br}お前って意外と怖がらないんだな？{br}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_4_000:03E7",
+   "jp": "えへへ。{br}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_4_000:03F6",
+   "jp": "なんだよ？{br}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/03_4_000:0407",
+   "jp": "えへへ、なんでもないですっ！{br}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  }
+ ]
+}

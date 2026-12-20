@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter01/00/09_0_008.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/09_0_008:000D",
+   "jp": "窓口がある。{br}オレはここが使われているところを{br}見たことはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/09_0_008:0056",
+   "jp": "窓口には誰もいないようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

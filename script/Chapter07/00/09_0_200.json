@@ -1,0 +1,843 @@
+{
+ "source": "_Data/Script/Chapter07/00/09_0_200.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/00/09_0_200:0047",
+   "jp": "ようやく追いついたぞ。{br}久しぶりだな、大天使さま？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:0088",
+   "jp": "くすっ。西村アクジ…。まさか人の身で{br}ありながら迷宮を越え、ここまで{br}来るとは思いもしませんでした。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "大天使",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:00F1",
+   "jp": "それだけは褒めてあげましょう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "大天使",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:0114",
+   "jp": "褒め言葉なんかよりも、{br}何かご褒美をもらいたいもんだ。{br}そうだな…例えば、計画中止とかな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:0179",
+   "jp": "黙りなさい。{br}…警告はしたつもりですが、{br}理解できなかったようですね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "大天使",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:01C4",
+   "jp": "あんたこそ、大天使の演技は{br}そこまでで十分だよ。{br}どうせ司書さんの時の方が地だろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:0248",
+   "jp": "西村クンの言う通りね。{br}先生もこんなところで{br}演技をする必要はないと思うわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:02C2",
+   "jp": "イブっ！？{br}そう…やはりあなたでしたか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "大天使",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:031C",
+   "jp": "もう！{br}そんな呼び方しなくてもいいじゃない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:0353",
+   "jp": "知らない仲じゃないんだし、{br}そんな他人行儀な{br}関係じゃないでしょう？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:03A0",
+   "jp": "ど、ど、どんな関係なんだ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:03D8",
+   "jp": "ただの姉妹ですよ？{br}…愚かな愚民のシモベよ、{br}何を想像してるのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:043A",
+   "jp": "姉妹！？　イブ先生は大天使さんの…{br}お姉さんだったんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:0492",
+   "jp": "それじゃ、なに？{br}イブ先生まで天使っていうワケ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:04E4",
+   "jp": "うふふふ。そういえば、あなたたちには{br}まだ言ってなかったわね。{br}ノエル…私の妹よ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:0549",
+   "jp": "…あら？　どうして西村クンは{br}あまり驚かないのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:0584",
+   "jp": "いや、あっち方面の想像した後だと、{br}大した話じゃない気がする…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:05F2",
+   "jp": "なるほどね。それで、ここまで{br}たどり着けた理由にも納得がいったわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:0662",
+   "jp": "残念、は・ず・れ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:0679",
+   "jp": "ここまでたどり着いたのは、{br}全て西村クンたちの力よ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:06B8",
+   "jp": "折角、予想してくれたのに…{br}期待を裏切っちゃったのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:0724",
+   "jp": "そうね。期待は{br}裏切られてばかりだったわ…でも、{br}悪いことばかりじゃなかったの。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:077F",
+   "jp": "西村アクジ…この男の予想外の活躍は、{br}私に強い魔力を与えてくれたわ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:07C8",
+   "jp": "おいおい、またオレのせいかよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:0814",
+   "jp": "元々はボクたちの力でもあるんです！{br}西村さんだけのせいじゃありませんよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:0878",
+   "jp": "…同感だ。分不相応な力を手に入れて、{br}のぼせ上がる方が悪い！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:08E2",
+   "jp": "分不相応かどうかは、すぐにわかるわ。{br}天使界を支配した後は手始めに、{br}魔女界に侵攻するの！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:0941",
+   "jp": "魔女を管理すると同時に、{br}さらに強力な魔力を手に入れる…。{br}合理的な方法でしょう？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:09C1",
+   "jp": "確かに、自分にとっては{br}限りなく合理的な話なのだろうな…。{br}それで神にでもなったつもりか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:0A4F",
+   "jp": "違うわ！　私は神を超えてみせる。{br}そうすれば、全てが{br}私の手の中で管理される。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:0AA2",
+   "jp": "今以上に調和に満ちた世界になるもの！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:0AD1",
+   "jp": "私は…私の力を！{br}正しさを証明してみせる！！{br}絶対に認めさせてみせるわッ！！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:0B51",
+   "jp": "…けっ、下っ端天使が…{br}寝言は寝て言えっての！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:0B9F",
+   "jp": "あら？　熾天使が魔力を得て、{br}禁呪で作られた要塞もあるのよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:0BE0",
+   "jp": "これだけの戦力…{br}あの子の話も{br}まんざら嘘じゃないのよね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:0C3A",
+   "jp": "熾天使…ですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:0C66",
+   "jp": "そうよ？　この子の階位は熾天使…{br}天使の最高位で、{br}神様に最も近い存在ね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:0CDE",
+   "jp": "よくもまぁ…{br}抜け抜けと言えたものね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:0D11",
+   "jp": "姉さんこそ、私よりも{br}強い権限を持っているくせに！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:0D75",
+   "jp": "ちょっと待ってよ！{br}熾天使って…{br}そんなに大ごとだったワケ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:0DB8",
+   "jp": "アクジもルルちんも{br}{color2}大天使{color1}って言ってたじゃない！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:0E0A",
+   "jp": "そうです。ルル様のような{br}一般天使ごときには、あの辺は全部{br}大天使さまなのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:0E6D",
+   "jp": "いちいち覚えるのも面倒ですからねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:0E96",
+   "jp": "今さら何天使でもいいだろ？{br}お偉い天使さまなんて、{br}みんな一緒だって！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:0EFC",
+   "jp": "全然、違うわよ！{br}大天使と熾天使って言ったら、{br}７つも階級が違うのよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:0F47",
+   "jp": "どれだけレベルが{br}違うと思ってるのよ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:0F8F",
+   "jp": "うに～…７階級とは、{br}怒～ＩＫＡＲＩ～のクラーク少佐と{br}大将くらい差があるのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:0FEE",
+   "jp": "ちなみに相棒のラルフは{br}大佐なのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:1032",
+   "jp": "あの、まほにはどちらの例え話も{br}よくわかりませんでした…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:1075",
+   "jp": "気にする必要なんてねーよ。{br}どうせ小難しい言葉を並べたところで{br}弱くなってくれるわけじゃねぇだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:10F3",
+   "jp": "あー！！　もういいわよっ！{br}ここまで来たら、神様だって何だって{br}相手になってやろうじゃないの！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:1185",
+   "jp": "くすっ。相変わらずね。{br}いつも自分を省みない優しさに囲まれて{br}…姉さん自身もそうよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:11E4",
+   "jp": "どんな高い地位にあろうと、{br}自分を飾らず自由に生きてける…{br}そんな強さを持っているの！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:126C",
+   "jp": "あら、私だって好きな子と{br}やりまくってるわけじゃないわよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:12AB",
+   "jp": "ハメられてばかりじゃないし。{br}ねえ、西村クン？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:12E2",
+   "jp": "『{color2}好きなこと{color1}』と{br}『{color2}ハメ外してばかりじゃない{color1}』だろ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:1325",
+   "jp": "それにいちいちオレに振るなって。{br}誤解されたらどうするんだよ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:1393",
+   "jp": "なるほど…それじゃ、天使界の決定で{br}姉さんが差し向けられた…。{br}そういうことなのね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:1415",
+   "jp": "ふぅ…、相変わらずね。{br}残念だけど、それもハズレ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:1450",
+   "jp": "すぐに思い詰める悪い癖は、{br}早く直さないと後が大変よ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:14B4",
+   "jp": "違う？{br}それなら、どうして姉さんが…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:1508",
+   "jp": "まだわからないかしら？　うふふふ。{br}あなたと同じ…命令違反よ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:1578",
+   "jp": "まさか。私を止める、それだけの為に？{br}…ふざけないで！　自分の立場を{br}知らないわけじゃないでしょう！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:15E3",
+   "jp": "なぜ、どうして、そう簡単に{br}割り切れるっていうのッ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:164B",
+   "jp": "うふふ。自分勝手だからかしら？{br}でもね。自分で決めた結果だもの、{br}後悔だけはしなくて済むと思うの。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:16B2",
+   "jp": "だって、私たちは{br}２人っきりの姉妹じゃない？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:16FA",
+   "jp": "ノエルさんの気持ちは、{br}まほにはわかりません。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:1733",
+   "jp": "…でも、いつも見ててくれる人、{br}想ってくれる人が{br}ちゃんといるじゃないですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:178A",
+   "jp": "まほは、それはとても{br}素敵なことだと思うんです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:17EC",
+   "jp": "それが嫌なの！　私が神を超える{br}存在になっても変わらない、{br}そういう態度が私を苛立たせるのよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:1855",
+   "jp": "いいわ…それなら今ここで、{br}姉さんに頼らなくてもいいってことを…",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:189A",
+   "jp": "姉さんを超えたことを{br}認めさせればいいんですもの！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜ノエル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:18D5",
+   "jp": "逆ギレだか居直りだかしらないけど、{br}天使でも姉妹ってのは大変なんだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:194B",
+   "jp": "怒らせるつもりはなかったんだけど。{br}先生、何かいけないこと{br}言ったのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:199C",
+   "jp": "別に悪くねえよ！{br}どう考えても{br}イブ先生の方が正論だからな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:19F4",
+   "jp": "うみゅみゅ。{br}長いムービーシーンが終わって、{br}ようやくラスボス戦なのですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:1A51",
+   "jp": "どちらにしても、クライマックスは{br}見ているだけでも楽しいものですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:1AB5",
+   "jp": "なにしてるのですかー！{br}ゲーオタの手も{br}借りたいくらいの相手なんですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:1B02",
+   "jp": "ボケっとしてたら天国逝きですから、{br}ゲーオタも戦うのですよっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:1B5E",
+   "jp": "うに？　コマンドは防御しか{br}できんのですが、それでいいなら、{br}れんげどんもやるのですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:1BD6",
+   "jp": "ふむ…そこまで強い相手なら、{br}いっそ清々しいよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:1C26",
+   "jp": "そうね！　オカルトの親玉みたいなのと{br}戦って死ねるなら、私だって本望よ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:1C90",
+   "jp": "ダメですよ！　みんな一緒に…{br}無事に帰るって決めたんです！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:1CEC",
+   "jp": "ちっ…。勝てば正義ってんなら、{br}勝ちゃいいんだろうがよぉ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:1D46",
+   "jp": "大丈夫。きっと勝てるわよ？{br}だって西村クンたちは、あの子には{br}ない力を持っているんですもの！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:1DBE",
+   "jp": "はいっ！{br}まほの知っているアクジさんなら、{br}絶対に負けたりしないです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:1E0D",
+   "jp": "アクジさん！　ふぁいとですっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:1E32",
+   "jp": "どっちが正しいか…{br}まずは勝って証明してやるさ！{br}行くぞっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:1E92",
+   "jp": "ほれ、アクジ！{br}とっとと行きますよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:1EBD",
+   "jp": "ん…あ、あぁ…。{br}もうちょっと心の準備をだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:1F0D",
+   "jp": "ちょっと！！{br}ここにきて怖気づいたってワケ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:1F40",
+   "jp": "そ、そんなんじゃねぇよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/00/09_0_200:1F78",
+   "jp": "アクジさん、ふぁいとですっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  }
+ ]
+}

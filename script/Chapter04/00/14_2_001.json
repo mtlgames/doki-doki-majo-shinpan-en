@@ -1,0 +1,105 @@
+{
+ "source": "_Data/Script/Chapter04/00/14_2_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/14_2_001:002F",
+   "jp": "うふふ、ありがとう西村クン。{br}私の代わりに看病をしてくれたのね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_001:0074",
+   "jp": "いや、汗拭いただけだから{br}そんなたいしたことしてないぜ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_001:00B7",
+   "jp": "じゃあ、お礼に先生が{br}西村クンを脱がせてあげるわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_001:00EE",
+   "jp": "なんでそうなるんだよ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_001:0111",
+   "jp": "あら？　違ったのかしら。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_001:012E",
+   "jp": "はぁ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_001:0149",
+   "jp": "そろそろ遅くなってきたし、{br}望月クンは先生に任せて{br}西村クンは帰りなさい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_001:019E",
+   "jp": "それとも先生のところに{br}泊まっていく？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_001:01C9",
+   "jp": "速やかに帰るからいい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_001:01EA",
+   "jp": "そう、残念ね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/14_2_001:0205",
+   "jp": "（あとのことは先生に任せて、{br}　オレは帰るとするかな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

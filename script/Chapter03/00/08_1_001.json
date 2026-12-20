@@ -1,0 +1,159 @@
+{
+ "source": "_Data/Script/Chapter03/00/08_1_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/08_1_001:0010",
+   "jp": "さすがに家が神社というだけあって{br}しっかりとお守りは付けているようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_001:005B",
+   "jp": "でも、待てよ…？{br}何か違和感がある気がする…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_001:008E",
+   "jp": "実際に手に取ってみて{br}それがなにだったのかを理解した。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_001:00C9",
+   "jp": "同じお守りだけれど、{br}まほにあげたものと違うのは{br}中身がないということ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_001:011A",
+   "jp": "なんだ、これ？{br}このお守り、中身が入ってないぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_001:015C",
+   "jp": "たぶん初期不良かなにかでしょうねー。{br}最近、はやってるので気にする必要は{br}ないですよ。よくある、よくある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_001:01E6",
+   "jp": "待ってください。{br}それってやっぱりおかしいと思います。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_001:0221",
+   "jp": "巫女さんって神社のプロですよね？{br}気が付かないなんてこと、{br}あるんでしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_001:028B",
+   "jp": "そうね、{br}アクジでも気付いたくらいだもんね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_001:02C0",
+   "jp": "まさか、わざと中身を{br}抜いていたっていうのか？{br}どこかで聞いた話だな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_001:0324",
+   "jp": "ふふふふふ。{br}これは大きな証拠になりそうですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_001:036F",
+   "jp": "ブチィッ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_001:037E",
+   "jp": "うわっ！{br}な、なにしてんだよ！{br}この駄天使！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_001:03C8",
+   "jp": "…完全にヒモが切れちゃいましたね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_001:0408",
+   "jp": "大丈夫です！　恐らくこうしておけば、{br}きっと落としたと思いますよ。{br}…たぶん。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_001:0465",
+   "jp": "まぁ、元に戻るわけもないし…{br}もらっておくか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_001:04B6",
+   "jp": "{color2}あやめのお守り{color1}を手に入れた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

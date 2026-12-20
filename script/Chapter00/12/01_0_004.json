@@ -1,0 +1,114 @@
+{
+ "source": "_Data/Script/Chapter00/12/01_0_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/12/01_0_004:0041",
+   "jp": "あ、アクジ！　あれを見るのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/12/01_0_004:006A",
+   "jp": "ん？　天井のシミ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/12/01_0_004:0081",
+   "jp": "か、顔が前より{br}大きくなってるのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/12/01_0_004:00AE",
+   "jp": "そうだな。{br}ちゃんと補修してもらわないとな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/12/01_0_004:00E5",
+   "jp": "そんなんじゃだめですよ！{br}お祓い！　お祓いしかありません！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/12/01_0_004:0124",
+   "jp": "大げさだな。{br}そこまで言うなら{br}あとで塩でもふっとくよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/12/01_0_004:016B",
+   "jp": "きっとですよぉ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/12/01_0_004:018E",
+   "jp": "人の顔のシミ（成長中）がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/12/01_0_004:01BC",
+   "jp": "テンジョウ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/12/01_0_004:01CF",
+   "jp": "テンジョウ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/12/01_0_004:01E2",
+   "jp": "テンジョウ",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/12/01_0_004:01F5",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

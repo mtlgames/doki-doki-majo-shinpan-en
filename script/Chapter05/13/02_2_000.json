@@ -1,0 +1,285 @@
+{
+ "source": "_Data/Script/Chapter05/13/02_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/13/02_2_000:002A",
+   "jp": "アクジ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/13/02_2_000:003B",
+   "jp": "なんだよ？{br}また図書室のオバケの話か？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/13/02_2_000:006C",
+   "jp": "わかってるじゃない！{br}さぁ、聞き込み調査しに行くわよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/13/02_2_000:00A7",
+   "jp": "げ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/13/02_2_000:00BC",
+   "jp": "逃がさないわよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/13/02_2_000:00D1",
+   "jp": "くそ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/13/02_2_000:010E",
+   "jp": "それで、{br}その時の状況ってどうだったの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/13/02_2_000:015D",
+   "jp": "どうもこうもないですよー！{br}放課後、図書室に行ったら{br}いたんですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "狩枝えりか",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/13/02_2_000:01A8",
+   "jp": "そうなんですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "浪丘オミナ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/13/02_2_000:01BD",
+   "jp": "どんなオバケだったの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/13/02_2_000:01D8",
+   "jp": "白くて大きくて…{br}ばさーっ！　って感じですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "狩枝えりか",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/13/02_2_000:0222",
+   "jp": "そうそう！{br}いかにもオバケーって感じで…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "浪丘オミナ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/13/02_2_000:0268",
+   "jp": "怖くてすぐ逃げちゃったんですけど、{br}確かめようともう１回、図書室に{br}行ったらいなかったんですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "狩枝えりか",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/13/02_2_000:02CF",
+   "jp": "へぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/13/02_2_000:02F1",
+   "jp": "先輩たちも気をつけてください。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "浪丘オミナ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/13/02_2_000:0314",
+   "jp": "わかったわ。{br}貴重な話、ありがとね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/13/02_2_000:0344",
+   "jp": "それで何かわかったのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/13/02_2_000:036F",
+   "jp": "まだ情報が足りないわ！{br}私はもう少し調査してくるから{br}そっちもよろしくね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/13/02_2_000:03CD",
+   "jp": "はぁ！？{br}よろしくって…ちょっと待て！{br}勝手に任せるなよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/13/02_2_000:0412",
+   "jp": "……ったく。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/13/02_2_000:0423",
+   "jp": "くすっ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/13/02_2_000:0430",
+   "jp": "ん…司書さん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/13/02_2_000:045B",
+   "jp": "正解よ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/13/02_2_000:0468",
+   "jp": "なんだよ、笑いにきたのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/13/02_2_000:048D",
+   "jp": "違うわ。{br}オバケ騒動で迷惑しているのよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/13/02_2_000:04BA",
+   "jp": "あなたたちみたいなのが{br}図書室に聞き込みにやってくるの。{br}だからやめてくれない？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/13/02_2_000:0513",
+   "jp": "そう言われてもな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/13/02_2_000:0532",
+   "jp": "くすっ。{br}そういうことだから、警告はしたわよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/13/02_2_000:0565",
+   "jp": "警告？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/13/02_2_000:0576",
+   "jp": "わかったなら{br}もう調べなくていいでしょ？{br}じゃあね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/13/02_2_000:05C4",
+   "jp": "どういうことだ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

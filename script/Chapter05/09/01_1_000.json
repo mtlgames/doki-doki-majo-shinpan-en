@@ -1,0 +1,440 @@
+{
+ "source": "_Data/Script/Chapter05/09/01_1_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/09/01_1_000:0019",
+   "jp": "たまには本でも読んでみるか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:004B",
+   "jp": "うぅ、気持ち悪いのですー…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:0070",
+   "jp": "何がだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:0083",
+   "jp": "シモベが本を読むだなんて{br}ルル様には信じられないのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:00C2",
+   "jp": "オレだってたまには読むぜ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:00E7",
+   "jp": "ここは邪悪ゆえルル様はグラウンドで{br}ナマ足を拝んでくるのですよぉ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:013C",
+   "jp": "さて、うるさい天使も{br}いなくなったし何を読もうか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:0182",
+   "jp": "あら？　珍しいわね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:019B",
+   "jp": "司書さんまでそんなこと言うのか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:01C8",
+   "jp": "くすっ…。意外だっただけよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:01E9",
+   "jp": "じゃあ、オレは本を探すから行くぜ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:0210",
+   "jp": "どうぞご自由に。{br}ただしここでは静かにね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:023F",
+   "jp": "はいはい…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:025E",
+   "jp": "さて…どの本にしようか…？{br}…適当に手に取ってみるかな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:02A0",
+   "jp": "こ、これは…！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:02B5",
+   "jp": "オレは{br}『{color2}季刊・学園天国！ハイソックス特集{color1}』{br}を手に取った。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:02FA",
+   "jp": "せ、世界にはこ、こんな本があるのか！{br}ここでこれを見ないのは男じゃねぇ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:0347",
+   "jp": "くそ…でも…。{br}見たい…非常にみ、見たいけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:037E",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:03A7",
+   "jp": "（見ちゃえばいいじゃん。{br}　だって見たいんだろ？{br}　他に理由がいるかよ、なぁ兄弟？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "黒アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:0418",
+   "jp": "（ダメだ！　それを見たら{br}　また今以上に変態扱いされるよ！）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "白アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:0471",
+   "jp": "（変態…？　上等だぜ！！）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "黒アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:0490",
+   "jp": "（ちょい悪ってのはな、{br}　それくらいダーティーな方が{br}　ちょうどいいんだよ！）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "黒アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:04FB",
+   "jp": "（そ、そんなことをしたら{br}　かわいいまほが悲しむよ！）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "白アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:0536",
+   "jp": "オレは…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:0547",
+   "jp": "黒アクジに賛成",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:0556",
+   "jp": "白アクジに賛成",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:058A",
+   "jp": "ぱらっ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:0599",
+   "jp": "へぇ…ハイソックスの{br}世界は奥が深いな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:05C8",
+   "jp": "おっ、これなんか{br}まほに似合いそうだな！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:0606",
+   "jp": "オレは理性という名の手綱を取り{br}必死で我慢した！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:0651",
+   "jp": "どれくらいの時間が経ったろう…{br}例の季刊紙を握ったまま時が経過した。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:06B0",
+   "jp": "やがて…白アクジの勝利が確定した。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:06EC",
+   "jp": "西村クン？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:06FF",
+   "jp": "…うわぁ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:0716",
+   "jp": "あなた、なんて本を持ってるの！？{br}そんなものを図書室に{br}持ち込まないで。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:0763",
+   "jp": "ご、誤解だ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:0776",
+   "jp": "そんなものが{br}ここにあるわけないでしょう？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:07A5",
+   "jp": "だ、だからそれを見つけたから{br}司書さんに持っていこうと{icon1}{icon0}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:07EC",
+   "jp": "言い訳は必要ありません。{br}それを渡しなさい。{br}私が処分しておきます。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:0835",
+   "jp": "ほらよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:0848",
+   "jp": "やけに素直に渡すのね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:0863",
+   "jp": "オレのじゃないからな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:087E",
+   "jp": "ふぅん…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:088D",
+   "jp": "（う、疑われてるな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:08A8",
+   "jp": "じゃ、じゃあオレはもう行くぜ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:08D1",
+   "jp": "今後一切、こういった本の{br}持込を禁止します。{br}わかりましたね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "司書の先生",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/09/01_1_000:0914",
+   "jp": "だからオレのじゃねぇって！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

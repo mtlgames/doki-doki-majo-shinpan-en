@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter07/28/01_3_051.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/28/01_3_051:00E8",
+   "jp": "誰もいませんねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/28/01_3_051:011A",
+   "jp": "だれもいないみたいですね…{br}どこへ行ってしまったんでしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/28/01_3_051:0178",
+   "jp": "いないみたいね。{br}さっさと次の場所へ行きましょう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/28/01_3_051:01CA",
+   "jp": "ところであーたんは{br}何をおさがしなのですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/28/01_3_051:0218",
+   "jp": "ここにはいないようだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/28/01_3_051:0250",
+   "jp": "いませんね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/28/01_3_051:0284",
+   "jp": "誰もいないみたいですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/28/01_3_051:02BC",
+   "jp": "…ったく…どこ行きやがった…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/28/01_3_051:02FA",
+   "jp": "どこへ行っちゃったのかしら？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "聖夜イブ",
+   "status": "untranslated"
+  }
+ ]
+}

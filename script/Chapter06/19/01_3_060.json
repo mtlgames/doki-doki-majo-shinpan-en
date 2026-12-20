@@ -1,0 +1,582 @@
+{
+ "source": "_Data/Script/Chapter06/19/01_3_060.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/19/01_3_060:0038",
+   "jp": "さて、次は何をするか{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:005B",
+   "jp": "ん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:0071",
+   "jp": "なんなんだ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:00EF",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:0100",
+   "jp": "……………………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:0119",
+   "jp": "ワケがわからん…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:0136",
+   "jp": "呆気に取られながら、{br}その場に座ってみる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:0165",
+   "jp": "……………………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:017C",
+   "jp": "そこでさらに、{br}ワケのわからない物体を目にした。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:01B1",
+   "jp": "というか、目が合ってしまった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:01D4",
+   "jp": "（…植木鉢の上に光る人形がいる。{br}　この容姿は見覚えがある。{br}　ありすぎる）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:0225",
+   "jp": "よっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:0230",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:023F",
+   "jp": "ムシすんなや～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:0258",
+   "jp": "んでもって、{br}当たり前のように喋るなよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:029A",
+   "jp": "感動の瞬間で{br}放置プレイされるとは思わんかったわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:02D5",
+   "jp": "幻が見えたときは、{br}一旦頭をリフレッシュさせるのが{br}吉だと思ってな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:031E",
+   "jp": "{speed8}………{speed2}どうやら、{br}まだリフレッシュ出来てないみたいだ。{br}出直そう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:036D",
+   "jp": "まてまて！{br}色んな現象目にしとるクセに、{br}オレは無視なんかい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:03B4",
+   "jp": "てか一体なんなんだよ？{br}この木から出てきたのは{br}なんとなくわかるけれども…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:0405",
+   "jp": "オッス！{br}オレ木の魂！{br}いっちょやってみっか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:043C",
+   "jp": "何にもやらん！{br}んで…木の魂？{br}また変なのが出てきたもんだ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:047F",
+   "jp": "アクジはんの人生よりは{br}全然マシやと思うけどな～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:04B6",
+   "jp": "…悪かったな。{br}いや、そもそもそっちの方が変だろ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:04EF",
+   "jp": "まぁおちつけ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:0502",
+   "jp": "…お前は偉く落ち着いてるな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:0523",
+   "jp": "だってオレ、{br}ずーっとここにおったし。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:054E",
+   "jp": "アクジはんは{br}オレのこういう姿を初めて見るから、{br}びっくりするやろうけど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:059F",
+   "jp": "…そうか。{br}まぁ、そうなんだろうな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:05C8",
+   "jp": "こんなん普通はでけへん事やろうけど、{br}なんかアクジはんの回りが{br}賑やかになってから、",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:0621",
+   "jp": "普段の生活に必要のない行動も{br}できるようになったんや。{br}で、出てこれそうやったから以下略。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:0684",
+   "jp": "むしろ、最後以外は{br}ほとんど略されてるじゃねえか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:06BD",
+   "jp": "そんなん気にしてたら、{br}立派なちょい悪になられへんで～？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:06FA",
+   "jp": "うるせぇ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:070D",
+   "jp": "そういや、{br}なんでオレの姿なんだ？{br}勝手にパクるなよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:0748",
+   "jp": "アクジはん…。{br}もっとニヒルなキャラやったんと{br}ちゃうんかいな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:078F",
+   "jp": "ほら、よくあるやん？{br}{color2}保護者に姿だけは似せてみました{color1}{br}ってやつ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:07D8",
+   "jp": "勝手に保護者にするなよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:07F7",
+   "jp": "水くれたやん。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:080E",
+   "jp": "そりゃ乾いてたからな。{br}それに植物に水は必須だろ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:0845",
+   "jp": "害虫とってくれたやん。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:0864",
+   "jp": "そりゃ喰われちまうからな。{br}ほっといたら大変だろ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:089B",
+   "jp": "ほら、保護者。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:08AE",
+   "jp": "…ま、まぁな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:08CC",
+   "jp": "なんでそんなしゃべり方なんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:08EF",
+   "jp": "お隣さんの喋り方を{br}マネてるだけやで。{br}一番覚えやすかったわ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:0932",
+   "jp": "そうか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:0945",
+   "jp": "って、{br}そんなにお隣さんの声はデカくねぇぞ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:0976",
+   "jp": "魂なめんな？{br}それぐらい聞こえるわ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:099F",
+   "jp": "（………常識が通じないのか）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:09C4",
+   "jp": "天使とか魔女とかって知ってるか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:09E9",
+   "jp": "は！？{br}そんなんおるワケないやん！{br}アクジはん冗談もほどほどにしぃ～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:0A34",
+   "jp": "そうか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:0A43",
+   "jp": "（…オレもちょい前まで、{br}　こんな状態だったのか）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:0A7E",
+   "jp": "他の姿にも変われるのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:0A9B",
+   "jp": "それが出来ると思ったんやけど…。{br}どんなけ頑張っても{br}他の姿になられへんのや…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:0AF0",
+   "jp": "残念だったな。{br}…{color2}どんなけ{color1}？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:0B15",
+   "jp": "いや、結構頑張ってるで？{br}魂なりに１００％中の１００％{br}頑張ってるつもりやで～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:0B6A",
+   "jp": "…そうじゃなくて、{br}{color2}どんなけ{color1}ってどういう意味だ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:0BA3",
+   "jp": "いや、言葉どおりやがな。{br}{color2}どれだけ{color1}って単語が{br}ちょっと訛ってるだけや。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:0BF2",
+   "jp": "{color2}どんなに{color1}でもないのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:0C11",
+   "jp": "いや、{br}違うってゆうか合ってるってゆうか…。{br}気にせんでええて！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:0C56",
+   "jp": "わかった。{br}ま、ともかくオレの格好で{br}変なことするなよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/19/01_3_060:0C93",
+   "jp": "へーい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

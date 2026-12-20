@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter07/25/01_3_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/25/01_3_005:0039",
+   "jp": "壁ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/25/01_3_005:004E",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/25/01_3_005:0062",
+   "jp": "いつもの見慣れた壁だ。{br}なにか変わっている様子はない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/25/01_3_005:00A1",
+   "jp": "いつもの見慣れた壁だ。{br}なにか変わっている様子はない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/25/01_3_005:00DC",
+   "jp": "智の迷宮の影響はなさそうだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/25/01_3_005:0103",
+   "jp": "智の迷宮の影響はなさそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/25/01_3_005:0124",
+   "jp": "あのマユは特別に{br}用意されてたってことか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/25/01_3_005:0159",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

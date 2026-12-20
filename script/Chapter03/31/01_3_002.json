@@ -1,0 +1,141 @@
+{
+ "source": "_Data/Script/Chapter03/31/01_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/31/01_3_002:0024",
+   "jp": "ボールの弾む音と{br}シューズが床をこする{br}音が聞こえてくる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_002:0063",
+   "jp": "おそらく中ではバスケットを{br}やっている生徒がいるのだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_002:00A6",
+   "jp": "うちの学園は運動部が多数{br}あるけれど、確かすでに地区予選を{br}突破していたのは…、",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_002:00FB",
+   "jp": "野球部、サッカー部、バレーボール部{br}卓球部とバトミントン部だったか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_002:0144",
+   "jp": "そう思うとうちの学園って{br}けっこう強いんだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_002:0188",
+   "jp": "やっぱり西村クンは{br}運動部に入らないの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_002:01B5",
+   "jp": "ちょい悪に束縛はいらないのさ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_002:01DE",
+   "jp": "面倒くさいだけなんじゃないの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "紫仔ゆかり",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_002:0201",
+   "jp": "ご名答。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_002:0227",
+   "jp": "昼間ＭＳＧ１",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_002:023C",
+   "jp": "昼間ＭＳＧ２",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_002:0251",
+   "jp": "昼間ＭＳＧ３",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_002:026D",
+   "jp": "夜ＭＳＧ１",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_002:0280",
+   "jp": "夜ＭＳＧ２",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/31/01_3_002:0293",
+   "jp": "夜ＭＳＧ３",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

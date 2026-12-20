@@ -1,0 +1,69 @@
+{
+ "source": "_Data/Script/Chapter04/27/01_3_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/27/01_3_004:000E",
+   "jp": "（天井はどうでもよさそうだ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/27/01_3_004:0035",
+   "jp": "天井に画鋲が刺さっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/27/01_3_004:0054",
+   "jp": "（どうやったらそこに刺せるんだ？{br}　色んな意味で）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/27/01_3_004:008F",
+   "jp": "走り幅跳びのジャマをする天井だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/27/01_3_004:00B4",
+   "jp": "（そもそも、{br}　天井を意識するような跳び方じゃ、{br}　飛距離の天井にぶつかる一方だ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/27/01_3_004:010B",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/27/01_3_004:011A",
+   "jp": "…今のまとめ方は無理やりすぎたか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter01/03/05_2_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/03/05_2_002:0005",
+   "jp": "扉がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/03/05_2_002:0014",
+   "jp": "別に壊れていたりしない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,276 @@
+{
+ "source": "_Data/Script/Chapter01/00/11_4_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/11_4_000:0025",
+   "jp": "それでは、さっそく{br}個人情報の漏洩大会を開催するですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/11_4_000:0066",
+   "jp": "人聞きの悪い言い方するなよ…{br}ええっと{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/11_4_000:009F",
+   "jp": "『安倍マリア：３{icon2}Ａのクラス委員長{br}　成績は常にトップ{br}　部活はオカルト研究会に所属。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/11_4_000:00FA",
+   "jp": "　家庭は中流、父親は中流商社の係長{br}　母親もいたって普通の専業主婦』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/11_4_000:0143",
+   "jp": "…とりあえず、こんな感じだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/11_4_000:0177",
+   "jp": "おや？　肝心なものがないですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/11_4_000:01A2",
+   "jp": "色とか柄とかサイズとか、{br}マリアさんの内面が分かる物は{br}調べてないのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/11_4_000:01F3",
+   "jp": "必要あるのかよっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/11_4_000:0212",
+   "jp": "まぁ、今回はいいとしましょうか。{br}それにしても、{br}随分こじんまりした調査ですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/11_4_000:026F",
+   "jp": "いいですか？{br}学生と変態を天秤にかけているうちは、{br}立派なシモベにはなれないですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/11_4_000:02CA",
+   "jp": "いや、変態の方はとらねぇから！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/11_4_000:02ED",
+   "jp": "それでマリアのことなんだけれど{br}成績と趣味以外はあまり{br}目立ったところもねぇし、普通だろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/11_4_000:0352",
+   "jp": "いやいやー。ここまで来ると、{br}普通すぎて逆に不自然ですね。{br}見れば見るほど怪しいですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/11_4_000:03B1",
+   "jp": "例えば、マリアさんの家族の写真！{br}父親の頭にさえ、{br}不自然さを感じてきましたですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/11_4_000:0410",
+   "jp": "お前、見ず知らずの相手に{br}うらみでもあるのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/11_4_000:045A",
+   "jp": "そうです、ルルさん！{br}それは失礼ですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/11_4_000:0487",
+   "jp": "まほは見た目が{br}すべてじゃないと思います！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/11_4_000:04C0",
+   "jp": "マリアさんのお父さんの{br}{color2}毛さん{color1}ふぁいと！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/11_4_000:04F1",
+   "jp": "まほ…。{br}お前、結構すごいこと言ってるぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/11_4_000:0537",
+   "jp": "まぁ、そっちはおいおい{br}確かめてやるとするですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/11_4_000:056E",
+   "jp": "それで、魔法陣の方はどうだったんだ？{br}なにかわかったのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/11_4_000:05C8",
+   "jp": "ごめんなさい、ダメでした。{br}やっぱり、だれも見てないうちに{br}描かれてたみたいです…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/11_4_000:0638",
+   "jp": "困りましたねー。{br}それでは調べようがありませんよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/11_4_000:0675",
+   "jp": "いや、この場合逆にわかりやすいだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/11_4_000:06B9",
+   "jp": "どういうことですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/11_4_000:06D2",
+   "jp": "人前で、魔法で描かれたりしたら{br}お手上げだけどな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/11_4_000:0709",
+   "jp": "魔法陣を描かれたのを{br}見たヤツがいない…つまり、それは{br}多分、人のいない時間ってことだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/11_4_000:0772",
+   "jp": "わかりました！{br}みんなが帰ったあと{br}夜から朝までの間ということですね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/11_4_000:07D8",
+   "jp": "なるほど！{br}ふふん、それならば話は早いです。{br}夜に張り込めばいいですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/11_4_000:0825",
+   "jp": "魔女かどうかは知らないが、{br}これで犯人は捕まえられそうだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

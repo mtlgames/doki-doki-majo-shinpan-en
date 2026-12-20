@@ -1,0 +1,69 @@
+{
+ "source": "_Data/Script/Chapter05/21/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/21/01_3_003:000D",
+   "jp": "こっちのくつ箱は{br}隣のクラスのヤツだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/21/01_3_003:003C",
+   "jp": "隣のクラスのくつ箱を見てみる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/21/01_3_003:005F",
+   "jp": "『○リー・ボ○ー○』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/21/01_3_003:0078",
+   "jp": "『○ン○ィ・○ガー○』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/21/01_3_003:0093",
+   "jp": "『ジョー○』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/21/01_3_003:00A4",
+   "jp": "『ブ○○・マ○ー』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/21/01_3_003:00BB",
+   "jp": "…名前の部分がかすれてて{br}はっきりと見えないけれど、{br}たぶん狼組だと思われる…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

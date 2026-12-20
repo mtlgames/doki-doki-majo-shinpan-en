@@ -1,0 +1,411 @@
+{
+ "source": "_Data/Script/Chapter03/20/01_3_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/20/01_3_001:004D",
+   "jp": "バッグから教科書やら筆記用具やら{br}取り出している生徒が目につく。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:0092",
+   "jp": "次の授業の準備をしているのだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:00B9",
+   "jp": "ま、ちょい悪のオレには{br}関係ないけれどな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:00EC",
+   "jp": "机の上はみんなキレイだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:0109",
+   "jp": "毎日掃除しているからだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:012E",
+   "jp": "机の中が空っぽの席が結構ある",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:014F",
+   "jp": "おそらく教科書とか持ち帰って{br}勉強しているのだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:0188",
+   "jp": "オレの机の中は{br}いっぱいいっぱいだけれどな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:01C4",
+   "jp": "教室には弁当箱や買ってきたパンで{br}昼食を取っている生徒の姿がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:020B",
+   "jp": "見ていたら腹が減ってきた…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:0230",
+   "jp": "もう昼飯時なのか、{br}机の上に弁当が広げられていく。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:026B",
+   "jp": "机の中になにか食べ物がないか{br}確認してみる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:029C",
+   "jp": "…入っているのは教科書のみだった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:02CE",
+   "jp": "教室には生徒の姿が見ない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:02ED",
+   "jp": "下校時刻が過ぎているのだから{br}当たり前なのだけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:032C",
+   "jp": "オレたちがいつもお世話に{br}なっている椅子だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:035D",
+   "jp": "そう思うと感慨深い…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:037C",
+   "jp": "机の中を空っぽにしている{br}生徒がいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:03A7",
+   "jp": "おそらく家に帰って勉強するために{br}持ち帰っているんだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:03FD",
+   "jp": "ほら、アクジ！{br}さっさと次の授業の{br}準備をしちゃいなさいよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:043E",
+   "jp": "久しぶりに委員長パワー全開か…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:0469",
+   "jp": "私の目の黒いうちは{br}サボらせたりさせないんだから{br}覚悟することね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:04B0",
+   "jp": "（今すぐ逃げ出した方が{br}　良さそうか…？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:04EC",
+   "jp": "マリア！{br}伝説のオーパーツを見つけたぞ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:0528",
+   "jp": "どれどれ！？{br}早く見せなさいよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:054D",
+   "jp": "見よ！　この緑のオーパーツを！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:0578",
+   "jp": "ただのカビパンじゃない！{br}それのどこがオーパーツなのよ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:05B7",
+   "jp": "古い物って点では{br}同じなんだけれどな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:05FE",
+   "jp": "ちゃんと教科書全部持ち帰って{br}家で勉強しなさいよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:0635",
+   "jp": "残念だったなマリア！{br}オレは教科書を持って{br}帰らない主義なんだ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:0682",
+   "jp": "あんた、この先大丈夫なの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:06A1",
+   "jp": "まっ、なるようになるさ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:06D8",
+   "jp": "ねぇ、アクジ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:06EB",
+   "jp": "なんだよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:0700",
+   "jp": "あんたの机に成績向上の{br}魔法陣を書いてあげよっか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:0737",
+   "jp": "断る。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:0748",
+   "jp": "なんで即答なのよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:075F",
+   "jp": "お前の魔法陣に{br}いい思い出がないからな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:078C",
+   "jp": "あとオレにそんなもの必要ない！{br}もとい関係ない！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:07C7",
+   "jp": "はぁ、さすがアクジって感じね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:07FE",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:080D",
+   "jp": "どうしたマリア？{br}机なんかじっと見て。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:083E",
+   "jp": "私はこの３年間でどれくらい{br}成長したのか測っていたのよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:087B",
+   "jp": "安心しろ。{br}お前は小学校のときから{br}何一つ変わってないから！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/20/01_3_001:08C2",
+   "jp": "私が言ってるのは外面的な話であって{br}内面的な話じゃないわよ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  }
+ ]
+}

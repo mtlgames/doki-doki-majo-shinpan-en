@@ -1,0 +1,105 @@
+{
+ "source": "_Data/Script/Chapter00/14/01_1_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/14/01_1_000:0026",
+   "jp": "あふ、あふぅぅぅ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "柾楽マサル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/14/01_1_000:0043",
+   "jp": "よう、マサルじゃねぇか。{br}グラウンドにいるなんて珍しいな。{br}どうしたんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/14/01_1_000:0098",
+   "jp": "あ、アクジ君。{br}君こそ最近チア部の追っかけをしてる{br}みたいだけど、どうしたんだい？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "柾楽マサル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/14/01_1_000:00F3",
+   "jp": "な！？{br}お、追っかけなんてしてねぇっての！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/14/01_1_000:0122",
+   "jp": "ま、まぁオレも色々忙しいんだよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/14/01_1_000:0147",
+   "jp": "あふ……、あふ……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "柾楽マサル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/14/01_1_000:016E",
+   "jp": "相変わらず変なヤツだな。{br}…ま、いつものことか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/14/01_1_000:01CE",
+   "jp": "シモベよ、それにしても{br}さっきの男は一体何者なのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/14/01_1_000:020F",
+   "jp": "ん？　ああ、マサルか。{br}ちょっと変わったヤツだけど{br}悪いヤツじゃねぇよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/14/01_1_000:0262",
+   "jp": "まぁルル様は男どもには{br}興味がないので{br}どうでもいいんですがねぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/14/01_1_000:02AD",
+   "jp": "じゃあ聞くなっての！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

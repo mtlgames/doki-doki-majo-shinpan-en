@@ -1,0 +1,249 @@
+{
+ "source": "_Data/Script/Chapter00/08/04_1_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/08/04_1_000:001E",
+   "jp": "そっか…やっぱりあの手を使うしか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/04_1_000:0047",
+   "jp": "マリア！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/04_1_000:005A",
+   "jp": "！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/04_1_000:0071",
+   "jp": "あ！　おい！！　なんで逃げる！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/04_1_000:00A7",
+   "jp": "あんたが追ってくるからよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/04_1_000:00DD",
+   "jp": "アクジ！　根性なのです！{br}あの夕日に向かって走るのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/04_1_000:011A",
+   "jp": "夕日なんて出てないだろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/04_1_000:013D",
+   "jp": "心にある夕日に向かうんです！{br}まさに青春なのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/04_1_000:0174",
+   "jp": "無茶苦茶だろっ！　この！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/04_1_000:01B0",
+   "jp": "きゃ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/04_1_000:01BD",
+   "jp": "は～、やっと捕まえた…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/04_1_000:01E0",
+   "jp": "ちょ、ちょっと放しなさいよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/04_1_000:021C",
+   "jp": "逃げる女を追うなんて…{br}アクジも悪よのぅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/04_1_000:0255",
+   "jp": "マリア、お前一体なにしてるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/04_1_000:0287",
+   "jp": "し、知らないわ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/04_1_000:029C",
+   "jp": "一人でブツブツ言いながら{br}学園内を走りまわってるだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/04_1_000:02DD",
+   "jp": "…ひ、秘密よ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/04_1_000:02FE",
+   "jp": "あ、おい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/04_1_000:031E",
+   "jp": "アクジがしっかり捕まえておかないから{br}逃げられちゃったじゃないですか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/04_1_000:0369",
+   "jp": "なら、お前もちょっとは手伝えよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/04_1_000:0394",
+   "jp": "手伝いならしたじゃないですかー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/04_1_000:03B9",
+   "jp": "変な応援しかしてないだろっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/04_1_000:03E0",
+   "jp": "贅沢ですねー。{br}ルル様に手伝って欲しければ{br}フェーブ豆１年分献上するのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/04_1_000:0431",
+   "jp": "じゃあ、この先１年間、{br}フェーブ豆は食べさせないからな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/04_1_000:0474",
+   "jp": "鬼！　悪魔！　外道！！　変態っ！！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/04_1_000:049D",
+   "jp": "なんとでも言え。{br}ただし最後のはなしだ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/04_1_000:04D0",
+   "jp": "このぉ、バカアクジ～～～！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

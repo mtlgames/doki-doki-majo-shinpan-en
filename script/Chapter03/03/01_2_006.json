@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter03/03/01_2_006.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/03/01_2_006:0023",
+   "jp": "マリアが言ってんのは{br}奥の道の近くにある{br}くぼみのことなのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/03/01_2_006:0079",
+   "jp": "蛍光灯の光が{br}廊下を照らしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/03/01_2_006:00A7",
+   "jp": "ここはもういいだろう。{br}他を探そう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

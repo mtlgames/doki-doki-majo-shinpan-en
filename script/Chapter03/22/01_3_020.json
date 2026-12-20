@@ -1,0 +1,312 @@
+{
+ "source": "_Data/Script/Chapter03/22/01_3_020.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/22/01_3_020:0021",
+   "jp": "あ！　ストーカーセンパイだ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/22/01_3_020:0042",
+   "jp": "誰がストーカーだ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/22/01_3_020:005B",
+   "jp": "まほのうわばき窃盗罪に、{br}まほの下着強奪罪！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/22/01_3_020:008C",
+   "jp": "これ以上罪を重ねる前に{br}自首してください！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/22/01_3_020:00BB",
+   "jp": "オレは無実だ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/22/01_3_020:00D6",
+   "jp": "冗談ですよ～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/22/01_3_020:00E9",
+   "jp": "…ったく。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/22/01_3_020:00FE",
+   "jp": "でも、においは嗅いでるんですよね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/22/01_3_020:0125",
+   "jp": "嗅がねぇよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/22/01_3_020:013E",
+   "jp": "冗談ですよ～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/22/01_3_020:0151",
+   "jp": "はぁ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/22/01_3_020:0164",
+   "jp": "西村センパイはこんなところで{br}なにしてるんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/22/01_3_020:019B",
+   "jp": "いや、別に何もしてない。{br}ただぶらぶらしてるだけだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/22/01_3_020:01DA",
+   "jp": "暇な人ですね～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/22/01_3_020:01EF",
+   "jp": "ほっとけ。{br}ちよちゃんはなにしてんだよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/22/01_3_020:0222",
+   "jp": "あたしは教室に{br}戻る途中だったんですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/22/01_3_020:024F",
+   "jp": "そうか、引き止めて悪かったな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/22/01_3_020:0278",
+   "jp": "それでは、またどこかで会いましょう{br}ストーカーセンパイ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/22/01_3_020:02BF",
+   "jp": "だから違うっての！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/22/01_3_020:02EC",
+   "jp": "あ、またストーカーセンパイがいる！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/22/01_3_020:0313",
+   "jp": "だから誰がストーカーだ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/22/01_3_020:033E",
+   "jp": "冗談ですよ～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/22/01_3_020:0351",
+   "jp": "…ったく。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/22/01_3_020:0366",
+   "jp": "でもセンパイがまほの物を{br}漁らないか見張ってなくちゃ{br}ダメですね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/22/01_3_020:03AD",
+   "jp": "…好きにしてくれ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/22/01_3_020:03D6",
+   "jp": "あんまりストーキングばかりしてますと{br}本当に捕まっちゃいますよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/22/01_3_020:041B",
+   "jp": "だから誰もストーキング{br}してねぇっての！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/22/01_3_020:0450",
+   "jp": "冗談ですよ～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/22/01_3_020:0463",
+   "jp": "はぁ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/22/01_3_020:0476",
+   "jp": "じゃあセンパイ。{br}あたし失礼しますね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/22/01_3_020:04A1",
+   "jp": "ん？　ああ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/22/01_3_020:04B8",
+   "jp": "あんまりまほのくつのにおいとか{br}嗅いじゃだめですよ～？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "代千ちよ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/22/01_3_020:04F3",
+   "jp": "だから嗅がねぇっての！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/22/01_3_020:051A",
+   "jp": "…ったく。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

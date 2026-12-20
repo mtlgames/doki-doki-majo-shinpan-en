@@ -1,0 +1,150 @@
+{
+ "source": "_Data/Script/Chapter03/00/01_0_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/01_0_005:001D",
+   "jp": "学校の壁には意外と{br}ラクガキが多いもの。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_005:004A",
+   "jp": "この教室にも例外じゃないけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_005:0071",
+   "jp": "『この大天使様が愚民どもを{br}　導いてやるですよー』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_005:00A8",
+   "jp": "このラクガキ犯は{br}絶対に部外者だな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_005:00D3",
+   "jp": "というより、犯人確定か。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_005:00F4",
+   "jp": "どこかのアホが書いた{br}ラクガキがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_005:011F",
+   "jp": "あとでとっちめておこう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_005:0143",
+   "jp": "よ、よう。{br}お前御堂あやめだよな？{br}オレは西村アクジってちょい悪{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_005:019A",
+   "jp": "…なんであんた壁に話しかけてるの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_005:01C1",
+   "jp": "いや、ちょっとした予行練習をだな…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_005:01F0",
+   "jp": "そんな練習にもならないことしても{br}意味ないんだから、早く御堂さんに{br}声かけなさいよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_005:0249",
+   "jp": "あぁ…、わかってるって。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_005:0290",
+   "jp": "壁なんか見つめて{br}どうしたのですかシモベよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_005:02C1",
+   "jp": "いや、誰かさんが描いたサインだか{br}ラクガキだかわかんねぇものを{br}どうしようかと思ってな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_005:0324",
+   "jp": "そんなことはどうでもいいですから、{br}早くあの魔女容疑者に{br}話しかけるのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/01_0_005:0383",
+   "jp": "逃げやがった…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

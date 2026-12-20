@@ -1,0 +1,216 @@
+{
+ "source": "_Data/Script/Chapter03/33/01_3_015.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/33/01_3_015:0033",
+   "jp": "テレビに寄り添うような形で、{br}虫のようなぬいぐるみが置いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/33/01_3_015:0078",
+   "jp": "変なぬいぐるみだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/33/01_3_015:0097",
+   "jp": "よう、ねおぽけくん、{br}っとな{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/33/01_3_015:00BF",
+   "jp": "テレビは好きか？",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/3"
+  },
+  {
+   "id": "Chapter03/33/01_3_015:00D0",
+   "jp": "ラジオは好きか？",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/3"
+  },
+  {
+   "id": "Chapter03/33/01_3_015:00E1",
+   "jp": "ゲームは好きか？",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 3/3"
+  },
+  {
+   "id": "Chapter03/33/01_3_015:00F6",
+   "jp": "テレビが好きだから、{br}そんな変なところにいるのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/33/01_3_015:012D",
+   "jp": "そんなにすきじゃないニョ。{br}けどキレイなおねえさんが{br}いっぱいみれるのはすばらしいニョ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "ねおぽけｸﾝ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/33/01_3_015:018E",
+   "jp": "なるほどな。{br}テレビの使い方はみな同じってことか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/33/01_3_015:01C5",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/33/01_3_015:01D4",
+   "jp": "（…同意してしまった）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/33/01_3_015:01F3",
+   "jp": "ラジオは好きか？{br}そもそも、ラジオってわかるか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/33/01_3_015:0228",
+   "jp": "わかるニョ！{br}すきニョ！{br}すごくいやされるニョ～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "ねおぽけｸﾝ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/33/01_3_015:025F",
+   "jp": "お、ちゃんとした趣味があるんだな。{br}どんなの聞くんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/33/01_3_015:029A",
+   "jp": "{color2}がちゃがちゃきゅ～っと{color1}ニョ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "ねおぽけｸﾝ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/33/01_3_015:02C3",
+   "jp": "ん？{br}なんだそれ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/33/01_3_015:02DA",
+   "jp": "{color2}がちゃがちゃきゅ～っと{color1}だニョ！{br}いやされてもえもえだニョ～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "ねおぽけｸﾝ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/33/01_3_015:031F",
+   "jp": "そ、そうか…。{br}（趣味は合いそうにないな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/33/01_3_015:0352",
+   "jp": "やっぱり{color2}ねおぽけくん{color1}は{br}ゲームが好きなのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/33/01_3_015:0387",
+   "jp": "すき…というかいきがいだったニョ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "ねおぽけｸﾝ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/33/01_3_015:03AE",
+   "jp": "そうか…{br}ってなんで過去形なんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/33/01_3_015:03D5",
+   "jp": "じだいのながれに{br}ついていけなかったんだニョ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "ねおぽけｸﾝ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/33/01_3_015:040A",
+   "jp": "{speed8}………{speed2}良く判らないが、{br}苦労してんだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

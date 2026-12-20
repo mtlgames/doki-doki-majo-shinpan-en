@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter05/06/01_2_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/06/01_2_001:0005",
+   "jp": "学園窓口だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/06/01_2_001:0016",
+   "jp": "中に入ったことはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

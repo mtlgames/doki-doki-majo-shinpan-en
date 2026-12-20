@@ -1,0 +1,159 @@
+{
+ "source": "_Data/Script/Chapter03/00/08_1_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/08_1_002:0016",
+   "jp": "それで、あいつは一体{br}なにを読んでいたんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_002:0054",
+   "jp": "{color2}サクラ姫と８つの桃{color1}…。{br}わぁ、すっごくかわいい本ですね！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_002:00B2",
+   "jp": "人は見かけによらないって{br}本当なのね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_002:00DF",
+   "jp": "（お前がそれを言うのかよ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_002:011B",
+   "jp": "なによ、アクジ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_002:0132",
+   "jp": "なにも言ってねえだろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_002:0164",
+   "jp": "しかし、そんな物では{br}なんの証拠にもなりゃしませんねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_002:01B5",
+   "jp": "もっと怪しい物を探すか{br}捏造すべきですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_002:01E6",
+   "jp": "あやめのバッグの中も探せって{br}言いたいんだろうけれど、{br}さすがにそれは犯罪だろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_002:0252",
+   "jp": "だから、そうならないように{br}委員長である私がついてるんじゃない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_002:02AE",
+   "jp": "ほら、委員長のお墨付きよ。{br}早く調べちゃいなさいよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_002:02FE",
+   "jp": "今なら、もれなく{br}天使の保証もついてきますですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_002:0337",
+   "jp": "だから、{br}それがなんの保証になるんだよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_002:037F",
+   "jp": "でも本当に調べてしまって{br}いいんでしょうか？{br}なんだか、あやめさんに悪いです…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_002:03D4",
+   "jp": "しかしまぁ…{br}疑ってることに違いはないし、{br}後ろめたいのは一緒だな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_002:041D",
+   "jp": "だったら、やって後悔してやるよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/08_1_002:0456",
+   "jp": "あやめが{color2}サクラ姫と８つの桃{color1}…。{br}なんかイメージと{br}だいぶかけ離れた本だな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

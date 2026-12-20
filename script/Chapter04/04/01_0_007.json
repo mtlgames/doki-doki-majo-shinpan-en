@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter04/04/01_0_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/04/01_0_007:0034",
+   "jp": "壁に備え付けられている{br}スピーカーから{br}校内放送が聞こえてくる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/01_0_007:0079",
+   "jp": "どうやら生徒が{br}呼び出されているようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/01_0_007:00AA",
+   "jp": "授業中、スピーカーから流れる{br}チャイムの音が{br}待ち遠しくて仕方がない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/01_0_007:00F9",
+   "jp": "壁に備え付けられたスピーカーがある。{br}特に問題はなさそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/01_0_007:013E",
+   "jp": "（特に何もないのに{br}　ずっと見ているのも退屈だな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

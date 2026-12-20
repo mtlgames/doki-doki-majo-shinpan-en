@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter01/00/10_2_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/10_2_005:0025",
+   "jp": "窓がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/10_2_005:0038",
+   "jp": "どうやら、開けることが{br}出来ない種類のようだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/10_2_005:006F",
+   "jp": "開けられない窓がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

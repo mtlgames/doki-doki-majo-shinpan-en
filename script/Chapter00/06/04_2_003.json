@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter00/06/04_2_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/06/04_2_003:003D",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/06/04_2_003:0051",
+   "jp": "黒板になにかあるの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/06/04_2_003:006E",
+   "jp": "黒板は掃除された後なので{br}キレイなはずなのだけれど{br}すでにラクガキされている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/06/04_2_003:00C5",
+   "jp": "猫っぽい絵が描かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/06/04_2_003:00E8",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

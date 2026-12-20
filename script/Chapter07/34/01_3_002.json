@@ -1,0 +1,69 @@
+{
+ "source": "_Data/Script/Chapter07/34/01_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/34/01_3_002:0039",
+   "jp": "空ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/34/01_3_002:004E",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/34/01_3_002:0062",
+   "jp": "空は夜にもかかわらず{br}明るいままだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/34/01_3_002:008F",
+   "jp": "たしかあの辺りには{br}ビルがあったはずだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/34/01_3_002:00C2",
+   "jp": "空間的に隔離されてるってことは{br}空にも境界線があるんだろうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/34/01_3_002:0105",
+   "jp": "こんなこと考えても仕方ないな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/34/01_3_002:012E",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

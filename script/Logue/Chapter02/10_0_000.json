@@ -1,0 +1,510 @@
+{
+ "source": "_Data/Script/Logue/Chapter02/10_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Logue/Chapter02/10_0_000:001B",
+   "jp": "むー、れんげどんは{br}本当に魔女だったのですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:0056",
+   "jp": "みゅぅ…。そういえば昔、{br}母上がそんなこと言っていたような…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:0099",
+   "jp": "とにかく、その印が{br}お前が魔女だっていう証拠だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:00E9",
+   "jp": "おっと！{br}まだ安心してはいけませんよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:0116",
+   "jp": "思い立ったらすぐ行動！！{br}余計なクレームをつけられる前に{br}契約を済ませるのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:0190",
+   "jp": "そういえばまだ{br}名前を言ってなかったな。{br}オレは西村アクジだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:01EF",
+   "jp": "じゃあ略してねおぽけくんなのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:0218",
+   "jp": "共通点がゼロだろうが！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:023D",
+   "jp": "うみゅぅ。…では、{br}あーたんと呼ばせてもらうのですー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:0278",
+   "jp": "あーたん…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:02A0",
+   "jp": "れんげさん、{br}よろしくお願いしますね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:02E2",
+   "jp": "ふふ、よろしくね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:0310",
+   "jp": "シクヨロですねぇー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:0340",
+   "jp": "こちらこそよろしくなのですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:0365",
+   "jp": "これから一緒に{br}手伝ってもらうことになるけれど、{br}本当にいいのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:03B6",
+   "jp": "ねおぽ{icon1}{icon2}じゃなくてあーたん、{br}別にかまわんとですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:03F1",
+   "jp": "そのかわりあーたんも{br}れんげどんに協力するのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:042E",
+   "jp": "いいけど…なにをだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:044D",
+   "jp": "もちゲームなのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:0466",
+   "jp": "二人同時プレイでないと{br}真のエンディングが{br}見れない仕様なのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:04B1",
+   "jp": "それくらいならいいけどさ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:04D8",
+   "jp": "いままでは両手で{br}２つのパッドを持って{br}２Ｐも操作していたのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:051F",
+   "jp": "さすがに１７７面の{br}クリスタル面が{br}手ごわすぎるのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:0564",
+   "jp": "そんなに面があるのかよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:058D",
+   "jp": "にー。{br}持ちつ持たれつなのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:05B4",
+   "jp": "えらい取引を{br}してしまったような気がする…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:060D",
+   "jp": "おまえ…{br}ずいぶんいっぱい持ってきたな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:0640",
+   "jp": "ゲームはれんげどんの命なのです。{br}えいしょ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:0680",
+   "jp": "ちょっとまて、{br}そのでかいコントローラーはなんだ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:06C3",
+   "jp": "れんげどんはこれでやらないと{br}気分でないのですよー。{br}なんてったって{color2}ゲーム戦士{color1}ですから！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:0724",
+   "jp": "もってかえれ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:0750",
+   "jp": "あーーーーーーーーっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:0782",
+   "jp": "どうしたんですか！？{br}ルルさん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:07C4",
+   "jp": "たいへんです！{br}ルル様の{color2}イブローニュ{color1}が{br}ひとつもありゃしないのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:081B",
+   "jp": "冷蔵庫にいっぱい入れておいたのに、{br}風呂上りの一杯がぁああ！！{br}びええええ～！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:0889",
+   "jp": "…イブローニュってなんでしょう？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:08AE",
+   "jp": "ああ、ビールか。{br}あれはな、全部ゲーム屋の{br}オヤジにやったんだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:08FD",
+   "jp": "あ！　○○○って、{br}ビールのことだったんですね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:0949",
+   "jp": "こーのー{br}ばーちーあーたーりーもーのーがー！！{br}今度こそ善人にしてやるです！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:09A0",
+   "jp": "うわ！　やめろルル！{br}解決したんだからいいじゃねーか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:09F2",
+   "jp": "まほたん、{br}そこはギリジャンじゃないと{br}対岸にいけないのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:0A3F",
+   "jp": "いきますよー！　せーの！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:0A7B",
+   "jp": "ジャンプ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "れんげまほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:0AA9",
+   "jp": "ひゃあ！{br}方向転換できません～！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:0AD0",
+   "jp": "あ…やられた…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:0B00",
+   "jp": "うに、このゲームは{br}あの有名アクションゲームと違って、{br}ジャンプ後には一切動かせないのです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:0B61",
+   "jp": "ジャンプする前から定規で測って{br}飛べる幅を確認するべきなのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:0BBF",
+   "jp": "ほえほえほえほえ…{br}わ、わかりません……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:0BF2",
+   "jp": "まほ、オレにも{br}一機やらせてみてくれよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:0C36",
+   "jp": "む！！！{br}あーたんはギリジャン自体を{br}理解してないじゃないですか！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:0C7F",
+   "jp": "ギリジャンってなんなんだよー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:0CA8",
+   "jp": "しょうがないですねえ、{br}ではゲーム史における{br}ジャンプの歴史から始めるですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:0CFD",
+   "jp": "うわ…またはじまった！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:0D2F",
+   "jp": "…よ、よろしくお願いします…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:0D69",
+   "jp": "アルファ電子制作の{br}{color2}ジャンプバグ（１９８１）{color1}は{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter02/10_0_000:0DA5",
+   "jp": "横スクロールしながらの{br}ジャンプアクションとしては{br}史上初のゲームでしてぇ{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  }
+ ]
+}

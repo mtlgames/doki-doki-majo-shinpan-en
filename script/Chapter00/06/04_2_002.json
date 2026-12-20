@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter00/06/04_2_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/06/04_2_002:003B",
+   "jp": "たしかに、情報収集に{br}駆け回ってるマリアには{br}活動場所なんて関係ないか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/06/04_2_002:008E",
+   "jp": "（マリアのやつ…{br}　顔は笑っているけれど{br}　相当怒ってるみたいだな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/06/04_2_002:00DD",
+   "jp": "どうかしたの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/06/04_2_002:00F4",
+   "jp": "なにか用？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/06/04_2_002:0107",
+   "jp": "帰宅部はとっとと帰りなさいよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/06/04_2_002:012E",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

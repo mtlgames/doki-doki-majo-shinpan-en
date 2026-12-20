@@ -1,0 +1,294 @@
+{
+ "source": "_Data/Script/Chapter05/00/07_2_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/07_2_003:0055",
+   "jp": "Ｃは炭素。{br}Ｆはフッ素。{br}Ｈは水素。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_003:007E",
+   "jp": "この辺は{br}覚えてるんだけれどな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_003:00AC",
+   "jp": "Ｒｅ：レニウム。{br}Ｄｓ：ダームスタチウム。{br}Ｕｕｏ：ウンウンオクチウム。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_003:00F9",
+   "jp": "何の呪文だこれは…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_003:0116",
+   "jp": "元素記号の中でも一般的に{br}知られていないものは{br}意外とたくさんあるものだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_003:0169",
+   "jp": "{speed1}Ｈ　：水素{br}Ｈｅ：ヘリウム{br}Ｌｉ：リチウム",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_003:019C",
+   "jp": "{speed1}Ｂｅ：ベリリウム{br}Ｂ　：ホウ素{br}Ｃ　：炭素",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_003:01CF",
+   "jp": "{speed1}Ｎ　：窒素{br}Ｏ　：酸素{br}Ｆ　：フッ素",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_003:01FC",
+   "jp": "{speed1}Ｎｅ：ネオン{br}Ｎａ：ナトリウム{br}Ｍｇ：マグネシウム",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_003:0237",
+   "jp": "{speed1}Ａｌ：アルミニウム{br}Ｓｉ：ケイ素{br}Ｐ　：リン",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_003:026C",
+   "jp": "{speed1}Ｓ　：硫黄{br}Ｃｌ：塩素{br}Ａｒ：アルゴン",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_003:029B",
+   "jp": "{speed1}Ｋ　：カリウム{br}Ｃａ：カルシウム",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_003:02C4",
+   "jp": "なるほど、こう読んでいくと{br}まほがいってた通りに聞こえてくるな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_003:0330",
+   "jp": "アクジよ！　これを見るのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_003:0357",
+   "jp": "うん？　どれだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_003:0372",
+   "jp": "ここに書かれている{br}『Ｌｕ』という文字を！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_003:03A1",
+   "jp": "これはルル様をあがめ{br}表す記号なのでは{br}ないかと思うのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_003:03E4",
+   "jp": "ありえないからな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_003:0401",
+   "jp": "なるほどー、ルル様から流れ出た{br}エネルギーが今もこの世界に{br}広がっているということですね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_003:0466",
+   "jp": "それを取り込んだ人間は{br}ルル様のように、清く正しく{br}美しい善人になると！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_003:04B3",
+   "jp": "安心しろ。{br}そんな悪魔的元素は{br}一片たりとも存在しない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_003:050B",
+   "jp": "あと少しすればこの世界は{br}ルル様で満ちるのですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_003:0544",
+   "jp": "いやすぎるぞ、そんな世界…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_003:0592",
+   "jp": "水兵リーベ僕の船、{br}七曲がりシップスクラークか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_003:05C7",
+   "jp": "ま、まほ…？{br}どうしたんだ？　何かの呪文か？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_003:05FE",
+   "jp": "違いますよ。{br}これは元素記号の覚え方なんです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_003:0631",
+   "jp": "へぇ、そんな覚え方があったのか。{br}ちなみに水兵ってなんの記号だ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_003:067C",
+   "jp": "水兵の水は水素、兵はヘリウムです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_003:06A3",
+   "jp": "なるほど、語呂合わせか。{br}そういう風に考えれば{br}けっこう覚えられるな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_003:06F4",
+   "jp": "アクジさんも{br}覚えてみてはどうですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_003:071F",
+   "jp": "うっ…、{br}脳内メモリーに余裕があれば{br}考えておく…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_003:0773",
+   "jp": "詳しい内容はここに{br}載っていますから見てください。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  }
+ ]
+}

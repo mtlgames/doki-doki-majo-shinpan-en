@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter05/10/01_0_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/10/01_0_001:000E",
+   "jp": "学園窓口だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/01_0_001:001F",
+   "jp": "中に入ったことはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/01_0_001:003E",
+   "jp": "学園窓口がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/01_0_001:0053",
+   "jp": "中をのぞくと事務の人たちが{br}慌しく走り回っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/01_0_001:008A",
+   "jp": "初めて中の人を見た気がする…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/01_0_001:00B1",
+   "jp": "学園窓口の前に小さな掲示板の{br}ようなものが置いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/01_0_001:00EC",
+   "jp": "『ただいま鎖国中』",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/10/01_0_001:0103",
+   "jp": "いや、意味が違うだろ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

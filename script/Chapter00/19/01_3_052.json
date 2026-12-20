@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter00/19/01_3_052.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/19/01_3_052:05C5",
+   "jp": "（{color2}ラムカレー{color1}か。{br}　にしても、凄く赤いなコレ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/19/01_3_052:0600",
+   "jp": "（{color2}サバカレー{color1}か。{br}　この前食べた時はうまかったな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/19/01_3_052:063F",
+   "jp": "（{color2}エビカレー{color1}か。{br}　…具はエビだけみたいだな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/19/01_3_052:067A",
+   "jp": "（{color2}味噌カレー{color1}か。{br}　似た感じのカレーを昔食べたな…。{br}　結構うまかった）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/19/01_3_052:06CF",
+   "jp": "（{color2}鍋カレー{color1}か。{br}　は、白菜入れるのか！？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/19/01_3_052:0706",
+   "jp": "（{color2}デンキカレー{color1}か。{br}　ルーを２種類作らないとダメなのか）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/19/01_3_052:074B",
+   "jp": "（{color2}モヤシカレー{color1}か。{br}　モヤシ以外にも具があってよかった。{br}　…肉は入れないみたいだな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/19/01_3_052:07AE",
+   "jp": "（{color2}とんこつカレー{color1}か。{br}　見た目が豚の角煮に似ている。{br}　…こりゃ１皿じゃ済まねぇな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

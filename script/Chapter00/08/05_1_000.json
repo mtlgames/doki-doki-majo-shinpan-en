@@ -1,0 +1,285 @@
+{
+ "source": "_Data/Script/Chapter00/08/05_1_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/08/05_1_000:001F",
+   "jp": "ええ。それはもちろん{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "声",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/05_1_000:003C",
+   "jp": "ん？　マリアの声…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/05_1_000:0062",
+   "jp": "密談ですか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/05_1_000:0075",
+   "jp": "違うだろ。{br}密談ならこんなところではしない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/05_1_000:00B0",
+   "jp": "ならば裏取引なのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/05_1_000:00CD",
+   "jp": "お前はなんでそう裏の世界に{br}持っていきたがるんだよ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/05_1_000:010E",
+   "jp": "ルル様は退屈なのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/05_1_000:012D",
+   "jp": "そうか、退屈なのか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/05_1_000:015D",
+   "jp": "あれ？　西村じゃない。{br}丁度いいところにいたわね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/05_1_000:0198",
+   "jp": "なんだ？　その大量のプリントは？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/05_1_000:01C3",
+   "jp": "こっち来てちょっと手伝いなさいよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/05_1_000:01F8",
+   "jp": "で…なんでオレ、手伝わされてるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/05_1_000:022E",
+   "jp": "オカ研の部室獲得のためよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/05_1_000:024D",
+   "jp": "部室？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/05_1_000:025E",
+   "jp": "そうよ。{br}部室を手に入れるために{br}先生のご機嫌取りってワケ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/05_1_000:02BA",
+   "jp": "先生に袖の下を{br}握らせたりはしてないのですかねぇ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/05_1_000:02F1",
+   "jp": "ふーん。{br}部室１個手に入れるのも大変なんだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/05_1_000:033B",
+   "jp": "ええ。色々な部に行って裏取引{icon1}{icon0}{br}じゃなかった！　お願いをしたり{br}先生の手伝いをしたり…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/05_1_000:039A",
+   "jp": "だからあんなに走りまわってたんだな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/05_1_000:03C9",
+   "jp": "そうよ！{br}小細工なしじゃ部員の少ない部には{br}部室なんて与えられないもの！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/05_1_000:041C",
+   "jp": "与えられないなら奪う{icon1}{icon0}{br}じゃなかった、お願いするまでよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/05_1_000:045B",
+   "jp": "…おい、これ終わったぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/05_1_000:0482",
+   "jp": "これで部室は{br}ゲットしたも同然ね！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/05_1_000:04AB",
+   "jp": "そうか…まぁ、よかったな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/05_1_000:04D0",
+   "jp": "ありがと、西村。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/05_1_000:0500",
+   "jp": "まったく、つまらないオチでしたねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/05_1_000:0529",
+   "jp": "そうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/05_1_000:0540",
+   "jp": "そうですよー。{br}もっと、こう…悪の巨大組織があって、{br}この学園がその組織と裏取引を{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/05_1_000:059B",
+   "jp": "お前はテレビの見すぎだ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/05_1_000:05BE",
+   "jp": "ルル様は刺激が欲しいのです！！{br}シモベよ！{br}裏組織を探しに行くのですー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/08/05_1_000:060B",
+   "jp": "オレにとっちゃお前の存在だけで{br}十分、刺激的すぎるわ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

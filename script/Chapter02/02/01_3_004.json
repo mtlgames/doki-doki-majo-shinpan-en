@@ -1,0 +1,159 @@
+{
+ "source": "_Data/Script/Chapter02/02/01_3_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter02/02/01_3_004:0034",
+   "jp": "ふ～む。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/02/01_3_004:004E",
+   "jp": "おお？　シモベよ！{br}何かわかったのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/02/01_3_004:007D",
+   "jp": "って、オレが分かるわけねぇだろが！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/02/01_3_004:00B2",
+   "jp": "（ここはまほに任せるか…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/02/01_3_004:00E2",
+   "jp": "アクジ！{br}さっさと次の場所へ行きますよっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/02/01_3_004:0111",
+   "jp": "お、おう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/02/01_3_004:01A4",
+   "jp": "あれ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/02/01_3_004:01B1",
+   "jp": "まほ、どうかしたのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/02/01_3_004:01CC",
+   "jp": "今、少しですが{br}魔力を感じました。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/02/01_3_004:01F3",
+   "jp": "もしかしたら、この部屋に{br}魔力の痕跡があるのかもしれません。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/02/01_3_004:0257",
+   "jp": "アクジさん…。{br}ここからだと{br}少ししか魔力を感じられません。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/02/01_3_004:02B7",
+   "jp": "アクジさん。{br}感じられる魔力が弱くなりました。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/02/01_3_004:02EA",
+   "jp": "どうやら、{br}離れてしまったようです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/02/01_3_004:0332",
+   "jp": "アクジさん…。{br}この辺りは全然{br}魔力が感じられません…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/02/01_3_004:036F",
+   "jp": "どうやら、魔力を持ったものから{br}かなり離れてしまったみたいですね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/02/01_3_004:03D5",
+   "jp": "アクジさん！{br}早く取りましょう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter02/02/01_3_004:0419",
+   "jp": "アクジさん、{br}もうここは大丈夫です！{br}次の場所に行きましょう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter01/13/01_1_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/13/01_1_001:000D",
+   "jp": "体育倉庫だ。{br}まほはここから登校している。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/13/01_1_001:0040",
+   "jp": "体育倉庫に{br}変わったところはなさそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter03/00/07_2_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/07_2_005:0016",
+   "jp": "隣のくつ箱に比べると{br}やたらとキレイに見えてしまう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/07_2_005:0053",
+   "jp": "願わくば{br}こちらはいつまでも{br}無事であってほしい…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

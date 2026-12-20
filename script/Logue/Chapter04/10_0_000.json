@@ -1,0 +1,510 @@
+{
+ "source": "_Data/Script/Logue/Chapter04/10_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Logue/Chapter04/10_0_000:002A",
+   "jp": "これは完璧な証拠ですよー。{br}魔女確定です！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:0070",
+   "jp": "いえ、だからボクは{br}魔女じゃありませんってば。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:00BA",
+   "jp": "うぬぬぬー。{br}この期に及んで、まだ言いますかー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:00EF",
+   "jp": "それでは、魔女じゃなければ{br}何だと言うつもりですか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:0141",
+   "jp": "狼男じゃないでしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:0175",
+   "jp": "はい。さっきから{br}言おうとしていたんですけど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:01C5",
+   "jp": "…確かに、冷静に{br}話を聞ける状況ではなかったな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:0212",
+   "jp": "それはつまり、{br}どういうことになるのでしょーか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:025E",
+   "jp": "調べ損。{br}ちなみに私もちゃんと{br}『狼男』って言ったわよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:02B6",
+   "jp": "うに！　れんげどんもなのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:02F2",
+   "jp": "きーっ！　なんですかっ、{br}ゲーオタまでこのルル様を{br}バカにするですかー！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:0363",
+   "jp": "そうだ、約束でしたね。{br}全てお話します。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:03A7",
+   "jp": "むきーっ。{br}ルル様は何も悪くないのですよー！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:03F1",
+   "jp": "！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:03FA",
+   "jp": "すまん、まほ。そのウルサイの{br}押さえといてくれねーか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:0450",
+   "jp": "は、はいっ！　がんばりますっ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:048E",
+   "jp": "あの…いいですか？{br}なるべく手短にお話しますね。{br}彼女、大変そうだから…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:04F4",
+   "jp": "仕方ないかぁ。{br}このマリア様としては{br}色々聞きたいトコロなんだけどね～。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:055C",
+   "jp": "ボクには…ボクの一族には代々、{br}この土地や人々を護るという{br}使命が与えられているんです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:05B9",
+   "jp": "護る？{br}その相手っていうのは{br}オレたちも見た…アレのことか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:05FE",
+   "jp": "はい。あれは魔物の一種で、{br}たまに街に張られた結界を通過しては、{br}人に害を与える危険な存在です。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:067A",
+   "jp": "以前はボク一人で倒せたのですが、{br}最近は魔物の数が{br}多くなってしまって{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:06E0",
+   "jp": "西村さん、お願いします！{br}あなたたちの力を{br}貸してもらえませんか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:0727",
+   "jp": "力を貸せって言われてもなぁ…{br}マリアなんかは興味深々って{br}とこだろーけれど。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:078F",
+   "jp": "まほは賛成です！{br}ゆーまさんは頑張ってます。{br}応援してあげたいですっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:07F1",
+   "jp": "あたしも賛成…だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:081F",
+   "jp": "ルル様としてはですねー。目には目を、{br}歯茎には歯茎を！　ギブアンドテイクが{br}ひじょーに望ましいですねぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:08A3",
+   "jp": "交換条件ということか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:08D9",
+   "jp": "んふふふふー、{br}アクジが力を貸す代わりにですねー…",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:092B",
+   "jp": "はい。{br}…それくらいなら喜んで。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:0967",
+   "jp": "どこかの誰かさんと違って、{br}聞き分けがいいですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:09B7",
+   "jp": "それにプラスして契約金として{br}{color2}フェーブ豆{color1}と{color2}イブローニュ{color1}を一年分！{br}それとそれと{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:0A31",
+   "jp": "え！？　ええと{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:0A5F",
+   "jp": "心配しないで。{br}後半のは無視しちゃってもいいわよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:0AAD",
+   "jp": "それでは協力してくれるんですか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:0AD4",
+   "jp": "まぁな！　決定権はオレじゃなくて、{br}そこのアホ天使が持ってるし、{br}しかたねーだろ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:0B46",
+   "jp": "アクジさん、やっぱり優しいですっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:0B84",
+   "jp": "それでは行きますですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:0BEB",
+   "jp": "これで契約は完了なのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:0C29",
+   "jp": "ふーん、契約できるのって、{br}魔女だけじゃなかったんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:0C7B",
+   "jp": "大いなるルル様の威光の前では{br}不可能などありえません。不思議なもの{br}ならルル様におまかせなのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:0CE2",
+   "jp": "じゃあ、今日からオレたちが交代で{br}見回るとするか。ゆーま。とりあえず{br}お前はしばらくゆっくりしてろ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:0D66",
+   "jp": "はい、ありがとうございます。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:0D87",
+   "jp": "順番はどうするか…ん？{br}あやめはどうした？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:0DCD",
+   "jp": "あやめさんなら、{br}ゆーまさんの絵を大事そうに{br}持って帰っちゃいましたよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:0E31",
+   "jp": "ええー！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:0E57",
+   "jp": "そういえばゲーオタもいませんねー？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:0E95",
+   "jp": "れんげさんは{br}バッテリーが切れるとか言って…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:0EDF",
+   "jp": "帰ったワケね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:0EF4",
+   "jp": "ったく、自由すぎるぞ{br}あいつら…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:0F32",
+   "jp": "ふぅ…、しょうがないわね。{br}とりあえず今日のところは、{br}私たちで見回りましょ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:0FA0",
+   "jp": "はいっ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:0FAF",
+   "jp": "あ～、やってらんねぇ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:0FE3",
+   "jp": "ほらアクジ、さっさと行くわよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:1021",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter04/10_0_000:1047",
+   "jp": "一人じゃないってことも、{br}きっと強さなんですね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  }
+ ]
+}

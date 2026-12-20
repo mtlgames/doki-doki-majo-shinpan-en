@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter01/00/05_3_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/05_3_001:0020",
+   "jp": "ところで、シモベよ。{br}とられた荷物はどうするつもりですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_001:005F",
+   "jp": "ん～、マリアのやつ{br}なぜか怒ってたからな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_001:008E",
+   "jp": "とりあえず、マリアの機嫌が直った頃に{br}返してもらいに行こうと思う。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_001:00DF",
+   "jp": "まぁ、それが妥当な{br}ところですかねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/05_3_001:0129",
+   "jp": "こんなところに長居しても{br}時間のムダです。{br}さっさと移動するですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

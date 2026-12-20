@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter05/08/02_1_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/08/02_1_002:000E",
+   "jp": "フェンスはしっかり{br}固定されていて、{br}壊れている部分はない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/02_1_002:0053",
+   "jp": "下を見ると、地面が{br}かなり遠くに感じる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/02_1_002:0080",
+   "jp": "ここから落ちたら…{br}と、思うとぞっとする。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/02_1_002:00B3",
+   "jp": "相合傘と二人の名前が書かれている{br}鍵がフェンスにかけられている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/08/02_1_002:00F8",
+   "jp": "両想いになる{br}おまじないかなにかか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

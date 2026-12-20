@@ -1,0 +1,132 @@
+{
+ "source": "_Data/Script/Chapter05/11/01_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/11/01_0_000:0026",
+   "jp": "いや～、また会ったねアクジ君。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "柾楽マサル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/11/01_0_000:0049",
+   "jp": "う、またか。しつこいヤツだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/11/01_0_000:0085",
+   "jp": "ま、またトンチカを持ってるですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/11/01_0_000:00AC",
+   "jp": "トンカチだよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/11/01_0_000:00D6",
+   "jp": "あふ、あふ、この前は失敗したけど、{br}今日は手加減するから大丈夫だぁい！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "柾楽マサル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/11/01_0_000:0128",
+   "jp": "ポカッ！　ポカッ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/11/01_0_000:014C",
+   "jp": "ふら、ふら、ふら……ううぅ…。{br}おお！　幼天使！　ルルちゃん！{br}ルルちゃんがはっきり見える！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "柾楽マサル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/11/01_0_000:01AF",
+   "jp": "なに！　お前ルルが見えるのかよ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/11/01_0_000:0204",
+   "jp": "天界に逝きかけてる人間には{br}天使の姿が見えるようですねぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/11/01_0_000:0243",
+   "jp": "ルルちゃん！{br}ボクちんの家においでよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "柾楽マサル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/11/01_0_000:026E",
+   "jp": "キミにぴったりな{br}可愛いお人形さんの服があるんだ！{br}きっと似合うよ…げへへへ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "柾楽マサル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/11/01_0_000:02D8",
+   "jp": "お、お断りしますですよ！！{br}いきますですよシモベよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/11/01_0_000:0311",
+   "jp": "じゃあなマサル。{br}今日のことは誰にも言うなよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/11/01_0_000:0347",
+   "jp": "あふ、待ってよぉ～！{br}あふっ、あ…足がもつれて…{br}ルルちゃああぁぁぁん！！！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "柾楽マサル",
+   "status": "untranslated"
+  }
+ ]
+}

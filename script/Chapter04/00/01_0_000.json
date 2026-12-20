@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter04/00/01_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/01_0_000:002A",
+   "jp": "ぷいっ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/01_0_000:0045",
+   "jp": "おい、マリア！{br}委員長さまはまだご機嫌ナナメか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/01_0_000:008D",
+   "jp": "まーったく、{br}アクジがダメ出しばかりするから{br}こんなことになるですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/01_0_000:00DA",
+   "jp": "話すら聞かなかったヤツも{br}いるんだけれどな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/01_0_000:0117",
+   "jp": "それにしても居心地が悪いな。{br}ちょっとフラつくか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

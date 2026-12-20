@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter03/15/01_1_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/15/01_1_003:0029",
+   "jp": "これからもずっと{br}使っていけるように{br}大切にするのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/15/01_1_003:008B",
+   "jp": "れんげどんは用が{br}あるのでこれで{br}失礼するのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/15/01_1_003:00C4",
+   "jp": "ああ、音楽を聴くのはいいけれど{br}音が聞こえないから{br}注意して歩けよな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/15/01_1_003:0126",
+   "jp": "ゲームで鍛えているので{br}こんなのは朝飯前なのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  }
+ ]
+}

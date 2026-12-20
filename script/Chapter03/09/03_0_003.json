@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter03/09/03_0_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/09/03_0_003:000E",
+   "jp": "（ん？　よく見ると{br}　薄っすらと傷がついている）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/03_0_003:0047",
+   "jp": "（そういえば、{br}　この上に乗ったやつがいたっけ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/03_0_003:0082",
+   "jp": "他の人のくつ箱だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/09/03_0_003:0099",
+   "jp": "（オレのくつ箱はどこだっけ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter05/00/07_2_012.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/07_2_012:000E",
+   "jp": "掃除がされたばかりなのか、{br}机はゴミどころかほこり一つない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_012:0053",
+   "jp": "机は隅々までキレイにされている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_012:007C",
+   "jp": "いつも何か妙な液体がこぼれている{br}理科室の机も、なぜか今日は{br}キレイになっている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_012:00D3",
+   "jp": "これが嵐の前の静けさでは{br}ないことを祈ろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

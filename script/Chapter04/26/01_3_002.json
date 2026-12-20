@@ -1,0 +1,105 @@
+{
+ "source": "_Data/Script/Chapter04/26/01_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/26/01_3_002:0010",
+   "jp": "あちらに見えますのが、{br}時計塔でございます。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/26/01_3_002:0041",
+   "jp": "（時計塔では、{br}　さまざまな催しが行われ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/26/01_3_002:0072",
+   "jp": "（…と案内できるほど、{br}　時計塔について詳しくないんだよな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/26/01_3_002:00B7",
+   "jp": "芝生部分には誰もいなさそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/26/01_3_002:00DA",
+   "jp": "…寝心地がよさそうだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/26/01_3_002:00F9",
+   "jp": "{color2}灯台{color1}だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/26/01_3_002:010A",
+   "jp": "違う違う、{br}アレは時計塔だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/26/01_3_002:012F",
+   "jp": "{color2}耳かきの新型{color1}だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/26/01_3_002:0148",
+   "jp": "違う違う、{br}アレは時計塔だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/26/01_3_002:016D",
+   "jp": "トイレでの掃除用具{br}{color2}スッポン{color1}だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/26/01_3_002:0196",
+   "jp": "違う違う、{br}アレは時計塔と芝生だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

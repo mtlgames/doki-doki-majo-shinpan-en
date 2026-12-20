@@ -1,0 +1,438 @@
+{
+ "source": "_Data/Script/Chapter05/00/07_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/07_2_000:0052",
+   "jp": "こうして、シモベはメリーさんに{br}食事をふるまったのでした。{br}めでたしめでたし。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:00BC",
+   "jp": "ええと、メリーさんをなだめて、{br}お昼ご飯をあげたという事でしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:011C",
+   "jp": "どうせそんなことだろうと思ったわ。{br}結局、何も聞いてないってことよね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:0167",
+   "jp": "そういう状況じゃなかったんだよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:01A9",
+   "jp": "そういえば、この前の…{br}プールの後はどうだったんですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:01EA",
+   "jp": "変わったことは特になし。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:0222",
+   "jp": "一応写真も撮ってあるです。{br}これはルル様が仕事をしていた{br}重要な証拠ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:028C",
+   "jp": "うに？{br}れんげどんの妖怪写真は{br}仕事の証拠にならんのですかに？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:02CF",
+   "jp": "なるかよ！　だいたい、{br}それはゲームの話だろうが！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:0310",
+   "jp": "うに～…こうなったら{br}もっと写真を集めてあーたんを{br}見返すですよ…（ブツブツ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:037A",
+   "jp": "…そうですか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:038D",
+   "jp": "お前、随分気にしてるみたいだけれど、{br}なにかあったのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:03D4",
+   "jp": "ええ。{br}ボクが後を付けた時に一度、{br}逃げられているんです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:0413",
+   "jp": "だから、きっと{br}なにかあると思っていたのですが…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:044E",
+   "jp": "ちょっと待て！{br}ゆーまの尾行をかわすなんて、{br}ただごとじゃないぞ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:04AE",
+   "jp": "これは、ただの変態では{br}すまされない話ですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:04E3",
+   "jp": "本当に魔女の可能性があるって事か…。{br}あやめはどう思う？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:053B",
+   "jp": "…か、かわいいと思う。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:0571",
+   "jp": "あの、そういう話ではないのですが…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:059E",
+   "jp": "マリア。お前、さっきから{br}黙りっぱなしだけれど、{br}どうした？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:05F6",
+   "jp": "この写真、ちょっと変なのよね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:0630",
+   "jp": "な、なんですかっ。{br}ルル様は仕事をごまかしてなんか、{br}い、いないですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:0694",
+   "jp": "そうじゃなくて！{br}きぐるみの足元が濡れてないのよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:06D1",
+   "jp": "本来ならナメクジの通ったあと{br}みたいになってるはずでしょ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:072B",
+   "jp": "あ、本当です。{br}プールから上がったばかりなのに、{br}どうしてでしょうか…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:078F",
+   "jp": "別のきぐるみに{br}着替えたんじゃないですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:07C2",
+   "jp": "いや、着替えてるほどの{br}時間はなかったはずだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:07F5",
+   "jp": "しかし、お前そんなことに{br}よく気づいたな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:083B",
+   "jp": "さすがは足元を見る女！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:086D",
+   "jp": "なんだか嫌な言い方するわね…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:08A7",
+   "jp": "そうそう！{br}食堂の時の写真もありましたね。{br}決定的瞬間というやつですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:090D",
+   "jp": "れんげどんの写真も{br}決定的瞬間を捉えたのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:0942",
+   "jp": "そっちはいいんだよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:0961",
+   "jp": "うぅぅ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:0978",
+   "jp": "それでルルの方の写真だけれど、{br}転んだ時と…起きたあとか。{br}いつの間に撮ったんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:09E0",
+   "jp": "あの、アクジさん…{br}この写真もおかしいです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:0A28",
+   "jp": "どれどれ？{br}…ふぅん。うどんのつゆのことね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:0A70",
+   "jp": "写真を見ると転んだとき、{br}確かにかかってるんです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:0AA7",
+   "jp": "それにしちゃ、{br}起きたときには汚れていないな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:0AF7",
+   "jp": "これはまさしくスクープですね？{br}ルル様の才能に感謝するがいいですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:0B40",
+   "jp": "（ただの偶然だろうが…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:0B74",
+   "jp": "ルル様の活躍を{br}ムダにしてはいけません！{br}さっそく調べるですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:0BD2",
+   "jp": "まほたちは、{br}メリーさんのクラスメートに{br}話を聞いてみますね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:0C15",
+   "jp": "すると、直接話すのは{br}オレの役目ってわけか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:0C5F",
+   "jp": "彼女に好かれているのは{br}西村さんだけです。{br}お願いできますか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:0CA6",
+   "jp": "やってはみるけれど期待はするなよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:0CF5",
+   "jp": "{color2}メリーの写真２{color1}を手に入れた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/07_2_000:0D4A",
+   "jp": "{color2}メリーの写真３{color1}を手に入れた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

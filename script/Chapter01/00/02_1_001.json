@@ -1,0 +1,231 @@
+{
+ "source": "_Data/Script/Chapter01/00/02_1_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/00/02_1_001:000C",
+   "jp": "ん！？　なんだこりゃ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_001:0038",
+   "jp": "どうしたですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_001:004D",
+   "jp": "ここ、まほの机だよな…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_001:00AD",
+   "jp": "その机には意味のわからない文字が{br}書き散らされていた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_001:00E8",
+   "jp": "さらにその上に{br}お札が何枚も貼られている。{br}これは{icon1}{icon2}これは、まるで呪いだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_001:013D",
+   "jp": "これはなかなか手が込んでますねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_001:0164",
+   "jp": "なにか知ってるのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_001:017D",
+   "jp": "こんな風にお札が貼られた物なら{br}見たことがあるのですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_001:01BA",
+   "jp": "そのときはバイクでしたが…{br}まぁ似たような物でしょう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_001:01F5",
+   "jp": "ブッこんでくんで夜露死苦ぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_001:021A",
+   "jp": "どう考えてもそれは別物だぞ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_001:0241",
+   "jp": "天使の言うことだからと言って{br}なんでも真に受けてはいけません。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_001:0284",
+   "jp": "いつかとんでもない{br}目に会うのですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_001:02B1",
+   "jp": "お前に会った時点で{br}手遅れな気もするけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_001:02E8",
+   "jp": "それにしてもメチャクチャだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_001:030D",
+   "jp": "交通安全、安産祈願、商売繁盛…{br}なんでも貼れば{br}いいって物でもないだろうに。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_001:035E",
+   "jp": "まあ、まほさんが倒れるくらいですから{br}多少効果があるのでは{br}ないでしょーかね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_001:03B1",
+   "jp": "それじゃあ、まほが倒れたのは{br}こいつのせいだって言うのか！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_001:03F2",
+   "jp": "さぁ？{br}でもよくあるパターンじゃないですか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_001:0423",
+   "jp": "こういうのは大体{br}持ち主にかかる呪いですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_001:0454",
+   "jp": "さっさとまほさんの持ち物から{br}遠ざけましょーか。ほれシモベよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_001:049B",
+   "jp": "お前、今…さらっと{br}呪いって言わなかったか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_001:04D0",
+   "jp": "そうですよー。{br}ですのでルル様じゃなくて{br}シモベがどかすのですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_001:0517",
+   "jp": "そこまでやったら、{br}ルル様がバッグに封印してやります。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/00/02_1_001:0552",
+   "jp": "…まぁいいさ。{br}この程度でビビってられるか。{br}ちょい悪をなめるなよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

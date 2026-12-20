@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter01/26/01_3_011.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/26/01_3_011:0032",
+   "jp": "ここのくつ箱、中から音が…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/26/01_3_011:0057",
+   "jp": "よし、開けてみるか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/26/01_3_011:0085",
+   "jp": "逆パンダ……、{br}なんでこんなところに…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

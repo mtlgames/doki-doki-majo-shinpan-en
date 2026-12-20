@@ -1,0 +1,447 @@
+{
+ "source": "_Data/Script/Logue/Chapter06/00_0_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Logue/Chapter06/00_0_000:0017",
+   "jp": "…………、…………………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "？？？",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:006F",
+   "jp": "ん？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:0078",
+   "jp": "あれ…？　なんだ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:0091",
+   "jp": "いつの間に夜になったんだ？{br}まっくらで何も見えねぇぞ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:00DF",
+   "jp": "って、夢か…。{br}昨日帰ってきて…いつの間にか…ん？{br}なんかはっきりしないな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:0132",
+   "jp": "ずいぶん寝ちまった気もするけれど、{br}まぁいいか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:0167",
+   "jp": "って、もうこんな時間かよ！！{br}急がねぇと遅刻しちまう！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:01D8",
+   "jp": "…一般生徒風情がアクジさまの隣を{br}歩くなっつってんだろうが…あぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:021F",
+   "jp": "メリー、ほどほどにな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:0246",
+   "jp": "あわわっ！　メリィ、アクジさまに{br}はずかしいところを{br}みられちゃいましたぁ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:02B0",
+   "jp": "それはこっちのセリフだわ。{br}そんな格好でなにが恥ずかしいよ！{br}よく言えたものね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:031C",
+   "jp": "…部外者が調子乗ってんじゃねぇよ…。{br}…オカルトかぶれのエセ魔女風情がッ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:0386",
+   "jp": "だれが部外者よ！{br}この性格破綻の変態うさぎ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:03B9",
+   "jp": "や、やめろよ！　…まったく。{br}どっちもどっちだろうが！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:03FA",
+   "jp": "どういう意味よ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:0428",
+   "jp": "そおですよぅ！{br}いくらアクジさまでもぉ、{br}納得できないですぅ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:046D",
+   "jp": "かたや、常識外れのきぐるみ趣味{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:049E",
+   "jp": "…えぐえぐっ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:04B3",
+   "jp": "かたや、インチキオカルト魔女オタク。{br}どっちも趣味ならお互い様だ！{br}否定ばかりしても仕方ないだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:0531",
+   "jp": "…確かにあんたの言う通りよ。{br}でも…！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:055C",
+   "jp": "でもはねぇ。メリーもいいな？{br}いもしない魔女だからって{br}こいつの趣味には口出し無用だぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:05BF",
+   "jp": "ちょ、ちょっと待ちなさいよ！{br}いもしないってどういうことよ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:0619",
+   "jp": "そうですよぉ、{br}メリィも魔女だってことぉ{br}忘れちゃったんですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:0660",
+   "jp": "なんだ、お前ら結構{br}気が合ってるじゃないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:06AC",
+   "jp": "どうしてそうなるのよ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:06C9",
+   "jp": "だから、存在しない魔女の話で{br}気が合うなら、お前とも{br}仲良くやれるだろうってことだよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:072A",
+   "jp": "ア、アクジ…あんたなに言ってるの？{br}ね？　まほちゃんもルルちんも{br}こいつになにか言ってやってよ！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:07AD",
+   "jp": "マリアさん…。じつは{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:07FE",
+   "jp": "ええ～！？{br}シモベアクジが{color2}記憶喪失{color1}ですとー！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:084C",
+   "jp": "あの…ルルさんは知ってるんですから、{br}驚かないでください…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:08A4",
+   "jp": "だとしたらぁ…アクジさまはぁ、{br}メリィたちのことをぉ{br}忘れちゃったんですかぁ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:08F7",
+   "jp": "忘れてねえよ。ちゃんと覚えてる。{br}なにが記憶喪失だよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:094D",
+   "jp": "この辺はいつも通りよね？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:0981",
+   "jp": "はい…。{br}日常のことは覚えてるみたいなんです。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:09B4",
+   "jp": "ただ…魔女とか天使とか、{br}そういうことだけ全部。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:09EF",
+   "jp": "それと、まほのことも……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:0A0E",
+   "jp": "その話はもういいだろ？{br}それよりさっきから気になってたんだ。{br}この天使みたいの…なんなんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:0A86",
+   "jp": "ええ！？{br}ルルちんのことまで忘れちゃったワケ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:0AD4",
+   "jp": "みたいのではなくて、{br}ルル様はれっきとした天使ですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:0B0F",
+   "jp": "{color2}天使{color1}の部分を{br}強調してもらわなくては困りますね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:0B48",
+   "jp": "バカ言うなよ。{br}天使ってのは理知的な金髪美女だって、{br}相場が決まっているもんだぜ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:0BA9",
+   "jp": "パツキンの美女ですか！？　それは{br}当然{color2}ないすばでー{color1}なのでしょうね？{br}ぐへへへ、いい趣味ですなぁ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:0C12",
+   "jp": "な？　こんな下品でしまらないヤツが{br}天使なわけねぇって。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:0C66",
+   "jp": "同意しそうな自分が悔しいわね…。{br}それで、ほんっとうに{br}魔女のことは忘れたっていうの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:0CC1",
+   "jp": "あのな…。魔女とか魔法とか{br}騒いでるのはお前らだけだし、{br}そんなことはどうでもいいだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:0D28",
+   "jp": "いいワケないじゃない！{br}あんた、まほちゃんのことまで{br}忘れてるって…忘れちゃったの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:0D81",
+   "jp": "言ってることが目茶苦茶だぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:0DA2",
+   "jp": "大体、忘れるもなにも{br}うちのまほが{br}魔女だなんて誰が信じるんだよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Logue/Chapter06/00_0_000:0E02",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  }
+ ]
+}

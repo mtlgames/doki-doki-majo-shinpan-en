@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter03/01/01_1_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/01/01_1_004:000F",
+   "jp": "昼休み中なので{br}廊下には生徒が結構いる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/01_1_004:0040",
+   "jp": "楽しそうに話をしている{br}女子の姿が見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/01_1_004:006F",
+   "jp": "（女子って普段どんな話をするんだ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/01_1_004:009C",
+   "jp": "キレイに掃除されている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/01_1_004:00B9",
+   "jp": "（昇降口の割にはキレイにされてるな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/01_1_004:00E6",
+   "jp": "薄っすらと汚れが見える。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/01_1_004:0103",
+   "jp": "（掃除当番は{br}　ちゃんと掃除してんのか？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/01/01_1_004:0132",
+   "jp": "（って、オレは小姑か！？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

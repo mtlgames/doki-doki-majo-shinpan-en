@@ -1,0 +1,177 @@
+{
+ "source": "_Data/Script/Chapter07/99/00_0_012.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/99/00_0_012:0027",
+   "jp": "あーたん、あーたん。{br}こんなとこにいたのですか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_012:0062",
+   "jp": "外でボケッとしていては{br}時間のムダなのですー。{br}早く帰ってゲームでもするですよ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_012:00B7",
+   "jp": "…今日もオレの家に{br}来るつもりなのかよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_012:00E4",
+   "jp": "お前も少しは{br}ゲーム以外のことに目を向けてだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_012:0125",
+   "jp": "怒{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_012:0130",
+   "jp": "わ、悪かった。少し言い過ぎた。{br}それにしても…{br}お前が怒るなんて珍しいな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_012:0185",
+   "jp": "怒…の２Ｐ同時プレイが{br}楽しみなのです！　にー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_012:01BA",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_012:01CF",
+   "jp": "とにかく、あーたんは{br}一刻も早く帰らねばならんのですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_012:020C",
+   "jp": "わかった。帰るよ！{br}帰ればいいんだろ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_012:023D",
+   "jp": "わかればいいのですー。{br}それでは、あーたんの家まで{br}２Ｐ同時で帰るのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_012:028C",
+   "jp": "ホント、お前と話してると{br}悩んでることが{br}バカらしくなってくるな…まったく。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_012:02DD",
+   "jp": "…今日はとことん付き合ってやるか！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_012:0324",
+   "jp": "こうして、オレの{br}魔女探しは終わりを迎えた。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_012:0355",
+   "jp": "魔女たちとの関係は{br}事件があったからこそ{br}作りあげられたものだと思う。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_012:03A0",
+   "jp": "それは、今という時間全てを{br}愛おしく感じさせてくれる、{br}かけがえのないものだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_012:03F3",
+   "jp": "過去のオレからは今を{br}想像することができなかったように、",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_012:0430",
+   "jp": "オレたちが{br}どんな未来を築いていくのか、{br}それは神にすらわからない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/99/00_0_012:0479",
+   "jp": "ただ、この幸せな瞬間を{br}オレは一生忘れない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

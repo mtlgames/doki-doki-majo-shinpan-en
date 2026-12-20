@@ -1,0 +1,87 @@
+{
+ "source": "_Data/Script/Chapter06/00/05_2_007.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/00/05_2_007:003D",
+   "jp": "ちょい悪は本なんか読まない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_007:0069",
+   "jp": "本か…ちょっと読んでみるか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_007:008A",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_007:0099",
+   "jp": "やっぱり、いいや。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_007:00B4",
+   "jp": "『なすがままに恋して』…か。{br}これは恋愛物か？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_007:00E7",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_007:00F6",
+   "jp": "なすびがお母さんに恋をするって…。{br}しかも最後、{br}マーボーナスにされてるし……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_007:014F",
+   "jp": "『サクラ姫と９つの剣』…か。{br}似たような本をどこかで見たような…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/05_2_007:019A",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

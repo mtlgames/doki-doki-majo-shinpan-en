@@ -1,0 +1,24 @@
+{
+ "source": "_Data/Script/Chapter01/26/01_3_009.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/26/01_3_009:0007",
+   "jp": "逆パンダがくつ箱の上にいる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/26/01_3_009:0028",
+   "jp": "この逆パンダ、{br}なんで片足立ちしてんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

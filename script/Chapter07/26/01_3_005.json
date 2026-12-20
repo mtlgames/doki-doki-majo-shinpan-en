@@ -1,0 +1,179 @@
+{
+ "source": "_Data/Script/Chapter07/26/01_3_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter07/26/01_3_005:0045",
+   "jp": "薬品棚ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/26/01_3_005:005E",
+   "jp": "…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/26/01_3_005:0072",
+   "jp": "…薬品のことなんて{br}知らないからなんともいえないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/26/01_3_005:00AF",
+   "jp": "完璧に専門外だ…{br}オレにはわからねぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/26/01_3_005:00DE",
+   "jp": "薬品のラベル…{br}普通に書いてないか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/26/01_3_005:010B",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/26/01_3_005:011E",
+   "jp": "この棚の下には{br}何が入ってるんだっけ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/26/01_3_005:014B",
+   "jp": "開ける",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter07/26/01_3_005:0152",
+   "jp": "開けない",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter07/26/01_3_005:016E",
+   "jp": "って、開かないな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/26/01_3_005:018B",
+   "jp": "まあ、開ければ{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/26/01_3_005:01A2",
+   "jp": "って…何か声がするぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/26/01_3_005:01BD",
+   "jp": "ボーイもまさか我が入ってるとは{br}思ってもみないはずザマス…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "マッドマン",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/26/01_3_005:01FE",
+   "jp": "開けた瞬間の驚く顔が{br}目に浮かぶザマスよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "マッドマン",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/26/01_3_005:022D",
+   "jp": "（粗大ゴミは{br}　どうすればいいんだったっけ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/26/01_3_005:0264",
+   "jp": "まあ、何が入ってようが関係ないか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/26/01_3_005:028F",
+   "jp": "棚には焼酎が入っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/26/01_3_005:02AC",
+   "jp": "って、焼酎！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter07/26/01_3_005:02BF",
+   "jp": "あ、消毒用…なのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

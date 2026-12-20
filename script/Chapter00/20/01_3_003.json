@@ -1,0 +1,159 @@
+{
+ "source": "_Data/Script/Chapter00/20/01_3_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter00/20/01_3_003:0084",
+   "jp": "黒板の裏には例のあれが……？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/20/01_3_003:00A5",
+   "jp": "そんなものないぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/20/01_3_003:00CA",
+   "jp": "黒板はキレイに消されている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/20/01_3_003:00FC",
+   "jp": "シモベよ、{br}忍者ごっこでもしましょうか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/20/01_3_003:0129",
+   "jp": "！？　チョークの粉を吹く気だな！{br}そんなことさせるかよっ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/20/01_3_003:016E",
+   "jp": "ちぃ…ばれましたか。{br}シモベもやるようになったですよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/20/01_3_003:01C4",
+   "jp": "ふむ。暗号ですか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/20/01_3_003:01DD",
+   "jp": "数式のハズなんだけれどな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/20/01_3_003:020A",
+   "jp": "ためになることは書いてないな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/20/01_3_003:023E",
+   "jp": "シモベ！{br}黒板を装備するのです！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/20/01_3_003:0263",
+   "jp": "してどうするんだよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/20/01_3_003:027E",
+   "jp": "怪音波攻撃ですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/20/01_3_003:02B2",
+   "jp": "黒板はラクガキだらけですねぇ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/20/01_3_003:02D5",
+   "jp": "まあ、漢字なんだけれどな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/20/01_3_003:0302",
+   "jp": "黒板は漢字で埋められている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/20/01_3_003:0334",
+   "jp": "ちゃんとノートは取ってますか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter00/20/01_3_003:0365",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

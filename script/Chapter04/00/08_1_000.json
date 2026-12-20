@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter04/00/08_1_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/08_1_000:002A",
+   "jp": "いたいた。{br}なにウロウロしてるのよ！{br}探しちゃったじゃない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/08_1_000:006B",
+   "jp": "今日の放課後から{br}ＵＭＡ捜索隊の結成よ！{br}場所はオフィス街。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/08_1_000:00AC",
+   "jp": "いいこと？{br}まほちゃんも連れてきなさいよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/08_1_000:00E9",
+   "jp": "お、おぅ！{br}…なんだ、ＵＭＡ捜索隊って？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter05/20/01_3_005.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/20/01_3_005:0007",
+   "jp": "入り口と用具室を{br}併用している場所だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/20/01_3_005:0032",
+   "jp": "あの中にはビート板や{br}デッキブラシなどプールで使う{br}道具がしまってある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/20/01_3_005:0083",
+   "jp": "入り口と用具室を{br}併用している場所だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/20/01_3_005:00AE",
+   "jp": "中に入ると体育館に続く{br}階段があって、降りると{br}体育館の脇室に出る。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

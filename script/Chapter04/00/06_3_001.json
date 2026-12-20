@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter04/00/06_3_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/06_3_001:0034",
+   "jp": "１{icon2}Ｃの教室の扉だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/06_3_001:005A",
+   "jp": "ん？　この扉…{br}うちの教室より開けにくいな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/06_3_001:0095",
+   "jp": "教室の扉だ。{br}少しだけ開けづらい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/06_3_001:00C4",
+   "jp": "たてつけが悪いな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

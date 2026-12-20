@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter05/00/03_1_003.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/03_1_003:000E",
+   "jp": "廊下はワックスでもかけられたのか、{br}ピカピカに光っている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_003:0051",
+   "jp": "床には何か刃物で斬り付けたような{br}跡がうっすらとある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_003:008C",
+   "jp": "ここで何かあったのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_003:00AB",
+   "jp": "こう床がキレイだと、{br}腕立て伏せがしたくなるな！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/03_1_003:00E0",
+   "jp": "なんでか分からないけれど！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

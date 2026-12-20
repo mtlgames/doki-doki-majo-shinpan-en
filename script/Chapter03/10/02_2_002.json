@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter03/10/02_2_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/10/02_2_002:000E",
+   "jp": "（うぉ！？{br}　今あの黒いヤツがいなかったか…？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/02_2_002:0047",
+   "jp": "あまり臭わない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/02_2_002:005C",
+   "jp": "消臭剤でも置いているのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/02_2_002:007F",
+   "jp": "開閉式のくつ箱だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/10/02_2_002:0096",
+   "jp": "触るとひんやりしている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

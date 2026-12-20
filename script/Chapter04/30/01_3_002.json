@@ -1,0 +1,132 @@
+{
+ "source": "_Data/Script/Chapter04/30/01_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/30/01_3_002:000F",
+   "jp": "対人カンニングが行いにくい机だ。{br}対物カンニングは行いやすい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_002:0052",
+   "jp": "対人カンニングは、{br}人の解答用紙などを見て、{br}カンニングする方法。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_002:0099",
+   "jp": "（そして、対物カンニングは、{br}　紙や机などに情報を記し、{br}　カンニングする方法だ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_002:00F0",
+   "jp": "吉とでるか凶とでるか…",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_002:010B",
+   "jp": "ただし、{br}この視聴覚室で、{br}テストが行われた例はない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_002:0146",
+   "jp": "（考えてもムダか…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_002:0163",
+   "jp": "特徴的な机がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_002:017A",
+   "jp": "なんでここの机は、{br}こんな形してるんだっけ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_002:01C1",
+   "jp": "固定式の椅子だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_002:01DA",
+   "jp": "あれ、動くぞ？{br}固定式じゃなかった{icon1}{icon0}",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_002:020E",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_002:0226",
+   "jp": "よし。{br}これは固定式だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_002:0243",
+   "jp": "動かしたら足がすっぽ抜ける、{br}固定式の椅子がある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/30/01_3_002:027E",
+   "jp": "固定式の椅子だ。{br}だから、動かすのは禁止。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

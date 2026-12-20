@@ -1,0 +1,231 @@
+{
+ "source": "_Data/Script/Chapter04/00/11_0_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/00/11_0_004:0041",
+   "jp": "うっ…、はぁ……はぁ……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_004:0060",
+   "jp": "おい、大丈夫か？{br}なんか辛そうだけれど…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_004:0095",
+   "jp": "あっ、西村さん…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_004:00AC",
+   "jp": "よう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_004:00B7",
+   "jp": "って挨拶はいいって、{br}お前、今すげぇ辛そうに{br}歩いてたけれど大丈夫か？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_004:0108",
+   "jp": "ええ、少し立ちくらみがした{br}程度ですから。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_004:0137",
+   "jp": "（そんな風には見えなかったけれど…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_004:0160",
+   "jp": "なんなら保健室まで連れてってやるぞ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_004:018F",
+   "jp": "いえ、お気遣いありがとうございます。{br}一人でも向かえますから大丈夫です。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_004:01DC",
+   "jp": "そうか、気をつけて行けよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_004:0201",
+   "jp": "はい、ありがとうございます。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_004:0240",
+   "jp": "今の方、本当に大丈夫でしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_004:0265",
+   "jp": "足取りもしっかりしてたし{br}途中で倒れるってことはないだろう。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_004:02AC",
+   "jp": "それなら安心です。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_004:02CD",
+   "jp": "（けれど、何をしたら{br}　あんな大怪我を負うんだ？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_004:0308",
+   "jp": "シモベよ！　見るですよー！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_004:0370",
+   "jp": "…なにやってんだ、お前は。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_004:039C",
+   "jp": "ルルさん！{br}廊下を滑っちゃ危ないですよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_004:03D9",
+   "jp": "見るです！{br}このルル様の華麗なる滑りを！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_004:0497",
+   "jp": "ひゃあ！　ルルさん！{br}しっかりしてください！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_004:04FE",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_004:050D",
+   "jp": "……アホだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_004:0524",
+   "jp": "廊下を走るな…か。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_004:053B",
+   "jp": "その危険性を{br}目の当たりにしちまったな。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/00/11_0_004:0582",
+   "jp": "廊下を走るのはとても危険だと{br}いうことが改めてわかった。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

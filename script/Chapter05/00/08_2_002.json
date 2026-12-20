@@ -1,0 +1,42 @@
+{
+ "source": "_Data/Script/Chapter05/00/08_2_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/00/08_2_002:0016",
+   "jp": "テーブルの上には{br}メニューが置いてある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_002:0043",
+   "jp": "そういえば、{br}『おかえりなさいまセット』以外{br}何があるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_002:0088",
+   "jp": "ピンク色のテーブルと{br}木製の椅子が置かれている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/00/08_2_002:00BD",
+   "jp": "店とは合っているが、{br}何とも落ち着かない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}

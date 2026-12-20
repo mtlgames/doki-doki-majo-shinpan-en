@@ -1,0 +1,60 @@
+{
+ "source": "_Data/Script/Chapter03/00/03_1_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/00/03_1_004:000E",
+   "jp": "ルルみたいな形をした雲が流れている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_004:0037",
+   "jp": "なんだか不吉な気がする…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_004:005A",
+   "jp": "ハトが２匹空を飛んでいく。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_004:0079",
+   "jp": "オレも早く自由になりたい…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_004:009E",
+   "jp": "空気が少し重いように感じる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/00/03_1_004:00BF",
+   "jp": "雨でも降るのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

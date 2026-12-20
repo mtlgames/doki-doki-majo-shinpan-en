@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter04/29/01_3_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/29/01_3_002:000E",
+   "jp": "折り畳み傘をすべらしても、{br}壁との接合部分がジャマで{br}上手く滑っていかない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/29/01_3_002:005F",
+   "jp": "（もちろん、{br}　すべり台代わりにするのにも{br}　この部分がジャマとなる）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/29/01_3_002:00AE",
+   "jp": "{color2}かいだんしょうこううんどう{color1}{br}の助けとなる手すりがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/29/01_3_002:00ED",
+   "jp": "（{color2}かいだんしょうこううんどう{color1}{br}　のためにも手すりは必要だ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/29/01_3_002:0130",
+   "jp": "…………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/29/01_3_002:013F",
+   "jp": "もちろん、{br}意味は知らない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/29/01_3_002:0164",
+   "jp": "手すりだ。{br}{color2}階段の竜{color1}と呼ばれている。{br}接合部分が足らしい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/29/01_3_002:01A7",
+   "jp": "（そもそも、{br}　竜に足ってあるんだろうか？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

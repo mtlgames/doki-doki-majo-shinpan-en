@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter03/19/01_0_004.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter03/19/01_0_004:000E",
+   "jp": "（なんだか吸い込まれそうな青さだな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/19/01_0_004:003B",
+   "jp": "キレイな青空だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/19/01_0_004:0050",
+   "jp": "（オレも鳥になって自由に{br}　空を飛んでみたいなぁ…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/19/01_0_004:008D",
+   "jp": "いい天気だ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter03/19/01_0_004:009E",
+   "jp": "（こんな日は昼寝に限るな…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "source": "_Data/Script/Chapter05/32/01_3_052.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/32/01_3_052:05C5",
+   "jp": "（{color2}ポテトサラダ{color1}か。{br}　小さめな具と大きめな具では、{br}　また違ったおいしさがある）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_052:0622",
+   "jp": "（{color2}ミモザサラダ{color1}か。{br}　黄身の色合いがとてもキレイだ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_052:0663",
+   "jp": "（{color2}シーフードサラダ{color1}か。{br}　これだけ具沢山なら、{br}　メインのおかずに出来るな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_052:06BC",
+   "jp": "（{color2}サラダうどん{color1}か。{br}　もう少し葉を細かくしたほうが{br}　食べやすそうだな）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_052:0711",
+   "jp": "（{color2}アボカドサラダ{color1}か。{br}　マグロの角切りも入れるのか）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_052:0752",
+   "jp": "（{color2}ゴーヤーとソーセージのサラダ{color1}か。{br}　これ、ソーセージというより{br}　{color2}コンビーフ{color1}じゃないか？）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_052:07BF",
+   "jp": "（{color2}春雨のサラダ{color1}か。{br}　キュウリやハムも細切りにして、{br}　マヨネーズで混ぜ込むのか）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/32/01_3_052:081E",
+   "jp": "（{color2}生ほうれん草のサラダ{color1}か。{br}　白味噌でソースをつくるのか、{br}　甘い感じになりそうだ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

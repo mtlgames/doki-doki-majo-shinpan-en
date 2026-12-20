@@ -1,0 +1,51 @@
+{
+ "source": "_Data/Script/Chapter01/28/01_3_008.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/28/01_3_008:000E",
+   "jp": "スクリーンがある。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_008:0025",
+   "jp": "いつ見てもでかいな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_008:0044",
+   "jp": "これを売ったら{br}いくらになるのだろうか。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_008:0075",
+   "jp": "これがオレの家にあったら……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_008:0098",
+   "jp": "邪魔になるだけだな…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

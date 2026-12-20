@@ -1,0 +1,125 @@
+{
+ "source": "_Data/Script/Chapter04/04/04_1_002.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter04/04/04_1_002:000E",
+   "jp": "細かい傷がついている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/04_1_002:0029",
+   "jp": "何かを引きずったのか…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/04_1_002:004A",
+   "jp": "…紙くずが落ちている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/04_1_002:0067",
+   "jp": "拾う",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 1/2"
+  },
+  {
+   "id": "Chapter04/04/04_1_002:006C",
+   "jp": "気にしない",
+   "en": "",
+   "max": 127,
+   "box": "choice",
+   "speaker": "",
+   "status": "untranslated",
+   "notes": "choice option 2/2"
+  },
+  {
+   "id": "Chapter04/04/04_1_002:007B",
+   "jp": "教室の前方にはゴミ箱が見える。{br}オレは紙くずを拾って{br}全力で投げつけた！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/04_1_002:00C8",
+   "jp": "シュン！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/04_1_002:00D6",
+   "jp": "カサッ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/04_1_002:00E3",
+   "jp": "よし、入った！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/04_1_002:00F6",
+   "jp": "（なんだろう？　この満足感は…）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/04_1_002:011F",
+   "jp": "（どうせ掃除の時間になったら{br}　片付けるだろ。{br}　オレが手を汚すまでもねぇ）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/04_1_002:0170",
+   "jp": "（…ちょい悪だからな！）",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter04/04/04_1_002:0195",
+   "jp": "この床の材質は…なんだろう…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  }
+ ]
+}

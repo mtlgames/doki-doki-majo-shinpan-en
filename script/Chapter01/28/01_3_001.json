@@ -1,0 +1,222 @@
+{
+ "source": "_Data/Script/Chapter01/28/01_3_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter01/28/01_3_001:0027",
+   "jp": "床に目立ったものはない…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_001:004A",
+   "jp": "ん？　今かすかに光ったような？{br}なにかあるのか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_001:0087",
+   "jp": "確かこの辺に……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_001:00AB",
+   "jp": "西村クン…。{br}こんなところに{br}一人で何してるの？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "長南みなみ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_001:00E4",
+   "jp": "ん？　ああ、長南か…。{br}別に何かしてるってわけじゃないぞ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_001:0129",
+   "jp": "………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "長南みなみ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_001:0136",
+   "jp": "な、何だよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_001:0147",
+   "jp": "最近、学校のあちこちで落書きが{br}増えてきたって聞いたけど…。{br}犯人は、西村クンなんじゃないの！？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "長南みなみ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_001:01B0",
+   "jp": "ちょっ！{br}何でそうなるんだよ！！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_001:01D5",
+   "jp": "こんなところに{br}一人でコソコソしてれば{br}誰でも疑うと思うわよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "長南みなみ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_001:0218",
+   "jp": "うっ！　ご、誤解だ。{br}オレはやってない！{br}信じてくれ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_001:0253",
+   "jp": "………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "長南みなみ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_001:0266",
+   "jp": "なんてね！{br}西村クンが犯人じゃないなんて{br}わかってるわよ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "長南みなみ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_001:02A5",
+   "jp": "ちょっとした冗談よ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "長南みなみ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_001:02BE",
+   "jp": "ふぅ、冗談かよ…。{br}ちょっと焦ったぞ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_001:02EF",
+   "jp": "でも、西村クンが{br}怪しく見えたのは本当だから。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "長南みなみ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_001:0328",
+   "jp": "あまり、怪しいことは{br}しない方がいいよ。{br}それじゃね！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "長南みなみ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_001:036D",
+   "jp": "…オレって、{br}そんなに怪しく見えたのか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_001:039C",
+   "jp": "ん？　これは…。{br}セロハンテープ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_001:03C3",
+   "jp": "………。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_001:03D0",
+   "jp": "もう行くか……。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_001:03FB",
+   "jp": "床に気になるところはない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_001:041E",
+   "jp": "床にはなにも落ちていない。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter01/28/01_3_001:044E",
+   "jp": "なにもありませんねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

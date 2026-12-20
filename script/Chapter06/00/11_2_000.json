@@ -1,0 +1,249 @@
+{
+ "source": "_Data/Script/Chapter06/00/11_2_000.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter06/00/11_2_000:002A",
+   "jp": "遅いわよ。{br}待ちくたびれちゃったじゃない！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_000:0070",
+   "jp": "ご、ごめんなさい。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_000:009E",
+   "jp": "まほちゃんは気にしなくていいのよ？{br}謝るのはアクジの役目♪",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_000:00DD",
+   "jp": "はいはい、悪かったな。{br}…やっぱり間違いない。{br}あの日、オレはここに来てる。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_000:0145",
+   "jp": "いよいよ魔女の可能性が{br}高くなってきたわけですねー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_000:0184",
+   "jp": "それでは、パツキンお色気ねーちゃんに{br}会いにいくですよー！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_000:021C",
+   "jp": "それで、イブ先生はどこにいるんだ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_000:0250",
+   "jp": "おかしいわね。{br}さっき覗いた時には確かにいたのよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_000:029E",
+   "jp": "…使えねぇクズはレーザー手術でもして{br}出直してきやがれってんだ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_000:0300",
+   "jp": "変ですねー。あのパツキンがいたのは{br}ルル様も見てますから、{br}見間違いということはありませんよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_000:037C",
+   "jp": "にー。{br}れんげどんもずっと見ていたのですよ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "小田れんげ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_000:03AD",
+   "jp": "お前は、全然見てないだろうが！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_000:03E7",
+   "jp": "気配はありませんから、{br}この部屋にはいないみたいですね。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "望月ゆーま",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_000:043B",
+   "jp": "一体どうやって…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "御堂あやめ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_000:0469",
+   "jp": "相手は魔女ですから{br}なんでもありですよ。恐らくは{br}透明になるとか、瞬間移動とか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_000:04C6",
+   "jp": "ほら、昨日のアニメでも{br}やっていましたから間違いありません！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_000:0507",
+   "jp": "アニメのネタで、どうしてそんなに{br}自信たっぷりなんだよ…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_000:0546",
+   "jp": "まぁ、今はどうやって消えたかよりも、{br}先生がどこに行ったかだ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_000:05A4",
+   "jp": "アクジさん…？{br}もしかしたら、部屋からは{br}出ていないんじゃないでしょうか？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_000:05F3",
+   "jp": "どういう意味だ？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_000:061F",
+   "jp": "メリィにもぉ、よくわからないですぅ！",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_000:064E",
+   "jp": "…適当なこと言ってたら{br}わかってんだろうなクソガキ…？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "綿引メリー",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_000:0689",
+   "jp": "メリーも落ち着けよ？　つまり、{br}まほはこの部屋に抜け穴があるかも{br}しれないっていいたいわけか…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_000:0705",
+   "jp": "へぇ。よく気づいたわね！？{br}まほちゃんも結構やるじゃない？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "安倍マリア",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_000:075F",
+   "jp": "え、えへへ…。{br}あの…実は、昨日みたドラマで…。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "赤井まほ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_000:0794",
+   "jp": "…まほ。お前もか…。{br}ま、可能性は高いんだ。{br}調べて見る価値はあるかもな？",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "西村アクジ",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter06/00/11_2_000:07FA",
+   "jp": "どーにもシモベの対応には、{br}納得がいきませんですよー。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "天使ルル",
+   "status": "untranslated"
+  }
+ ]
+}

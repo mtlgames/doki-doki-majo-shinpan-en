@@ -1,0 +1,33 @@
+{
+ "source": "_Data/Script/Chapter05/29/01_3_001.dat",
+ "kind": "script",
+ "entries": [
+  {
+   "id": "Chapter05/29/01_3_001:000D",
+   "jp": "床は相変わらず{br}目が痛くなるほどピカピカだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/29/01_3_001:0042",
+   "jp": "毎日恒例の運動部による{br}雑巾がけリレーが行われている。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "Chapter05/29/01_3_001:007D",
+   "jp": "体力作りも出来て、かつ{br}掃除をしているなんて{br}一石二鳥のメニューだ。",
+   "en": "",
+   "max": 127,
+   "box": "dialogue",
+   "speaker": "",
+   "status": "untranslated"
+  }
+ ]
+}
