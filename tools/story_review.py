@@ -22,6 +22,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("chapter")
     ap.add_argument("--agent", default="codex")
+    ap.add_argument("--round2", action="store_true", help="re-review after the first pass's fixes")
     a = ap.parse_args(argv)
     chapter = STORY / "chapters" / f"{a.chapter}.txt"
     if not chapter.exists():
@@ -36,7 +37,10 @@ def main(argv=None):
         f"Chapter file: {chapter.relative_to(ROOT).as_posix()} (read ALL of it, to its `## END` line).\n"
         f"Chapter notes: docs/notes/{notes}.md. Also docs/synopsis.md (this chapter's section), "
         "docs/style-reference.md and glossary.md.\n"
-        "Your final message is the report in the brief's format.\n")
+        + ("This is a second pass: an earlier story pass's Critical/Important items were fixed. Judge the chapter as "
+           "it stands; Critical/Important only for problems a player would notice (broken continuity, wrong "
+           "meaning, a lost beat or joke), stylistic preferences as Minor.\n" if a.round2 else "")
+        + "Your final message is the report in the brief's format.\n")
     (reports / f"{a.chapter}.prompt.md").write_text(prompt, encoding="utf-8", newline="\n")
     report = reports / f"{a.chapter}.report.md"
     r = subprocess.run([sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/review_agent.py"), a.agent,
