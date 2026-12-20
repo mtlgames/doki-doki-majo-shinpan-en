@@ -133,6 +133,36 @@ def same_line(entry):
     return (entry.get("speaker", ""), group(entry), entry.get("jp", ""))
 
 
+def exchanges(entries):
+    """Per entry of one file, in order: the JP of its neighbours. Two copies of a line with the same neighbours are
+    the same exchange (a branch copy of the scene); the same はい！ elsewhere answers something else."""
+    jp = [e.get("jp", "") for e in entries]
+    return [(jp[n - 1] if n else None, jp[n + 1] if n + 1 < len(jp) else None) for n in range(len(jp))]
+
+
+def copies(items, new):
+    """English that merge also writes to copies of the lines in new ({key: en}); items is (key, entry, exchange).
+    A copy with no English takes it from any same_line; a copy that already has English changes only when it is the
+    same exchange and still holds the source's old English, so a review fix of one line leaves its look-alikes in
+    other scenes alone (phase 6 review: `I'll...` and `Okay!` and `THAT'S the difference?!` spread that way)."""
+    line_en, exch_en, exch_old = {}, {}, {}
+    for k, e, c in items:
+        if k in new:
+            line_en.setdefault(same_line(e), new[k])
+            exch_en[(same_line(e), c)] = new[k]
+            exch_old[(same_line(e), c)] = e.get("en", "")
+    out = {}
+    for k, e, c in items:
+        if k in new:
+            continue
+        line, en = same_line(e), e.get("en", "")
+        if not en and line in line_en:
+            out[k] = line_en[line]
+        elif en and (line, c) in exch_en and en == exch_old[(line, c)]:
+            out[k] = exch_en[(line, c)]
+    return out
+
+
 def group_of(entry):
     """Entries with the same value stay in one batch: fragments of one sentence, split around a drawn number."""
     return entry.get("dup") or entry["id"]
@@ -475,15 +505,10 @@ def check_batch(batch, entries, terms):
 def merge(new, overwrite):
     """Refuses to replace different English unless told to, before anything is written. Dialogue is stored re-wrapped
     (wrap): the translator's line breaks are not kept."""
-    by_key = {entry_key(e): e for _, _, es in docs() for e in es}
+    items = [(entry_key(e), e, c) for _, _, es in docs() for e, c in zip(es, exchanges(es))]
+    by_key = {k: e for k, e, _ in items}
     new = {k: wrap(by_key[k], v) if k in by_key else v for k, v in new.items()}
-    # copies of the same line (same_line) take the same English, if they had none or the source's old English
-    line_en = {same_line(by_key[k]): v for k, v in new.items() if k in by_key}
-    old_en = {same_line(by_key[k]): by_key[k].get("en", "") for k in new if k in by_key}
-    for k, e in by_key.items():
-        line = same_line(e)
-        if k not in new and line in line_en and e.get("en", "") in ("", old_en[line]):
-            new[k] = line_en[line]
+    new.update(copies(items, new))
     if not overwrite:
         for _, _, entries in docs():
             for e in entries:

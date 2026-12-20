@@ -261,6 +261,9 @@ English, and no Avoid spelling may.
 | 冥土ラーメン | Maid-to-Die Ramen | | maid cafe menu (Ch.05) | |
 | 疾風突き | Gale Thrust | | Akuji's "secret technique" (Ch.05) | |
 | フライング・ヒューマノイド | Flying Humanoid | | UMA (Ch.06) | |
+| 学園七不思議 | Seven School Mysteries | | Maria's legends (Ch.03, Ch.05, Ch.08); supersedes the "Seven Wonders" proposal in work/tl/reports.md | Seven Wonders |
+| 七不思議 | Seven Mysteries / Seven School Mysteries | | short form after の or alone | Seven Wonders |
+| 八不思議 | Eight Mysteries | | Maria's Ch.05 callback (seven become eight) | Eight Wonders |
 
 ## Voice decisions from batches
 - Mudman's ～ザマス sentence ending -> a posh "darling" tag ("Is that so, darling?"); echo gag ザマスザマスマス ->

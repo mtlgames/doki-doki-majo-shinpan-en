@@ -260,6 +260,56 @@ def main():
             rings=[(1, 1)], band=band, lh=12, dy=2, anchor="start", crisp=True, erase_it=False)
     p.save(out / "TalkBg_01_22_m.png")
 
+    # ---- Yamada ID card: name 山田喜一郎, sex 男, age 48歳 (and their pseudo-script labels, whose slots the English
+    # needs) cleared to each row's own stripe, then set in the VWF in the card's dark blue, left-aligned with the
+    # KIICHIRO-YAMADA heading. The small sprite (ItemObj_Yamada, 90x68 at the top left of 128x256) is the same card
+    # scaled by 90/256: its fields are cleared the same way and get the English mask scaled down (3 px text, as
+    # unreadable as the JP it replaces at that size; the full-screen card is the one the player reads).
+    big = Pic(MAIN + "02_12_m.NCBR", "cell:0")
+    small = Pic("_Data/scene/Object/ItemObj_Yamada.NCBR", "linear")
+    print("id card")
+    fields = [((131, 33, 108, 13), [("Kiichiro Yamada", 131, 34, "l"), ("Male", 237, 34, "r")]),
+              ((131, 47, 70, 12), [("Age 48", 131, 48, "l")])]
+    f = gfx.VwfFont(1)
+    text = Image.new("L", big.idx.shape[::-1], 0)
+    for rect, words in fields:
+        clear_rows(big, rect)
+        for word, x, y, align in words:
+            f.draw(text, x - f.getlength(word) if align == "r" else x, y, word)
+    mask = np.asarray(text) > 0
+    big.idx[mask] = 102  # (24, 131, 172): the heading's dark blue
+    big.touched |= mask
+    big.save(out / "TalkBg_02_12_m.png")
+    for rect in ((46, 12, 41, 4), (46, 17, 25, 4)):  # the same fields between the small card's rule lines
+        clear_rows(small, rect)
+    cover = np.asarray(text.resize((90, 68), Image.BOX), float) / 255
+    dark, mid = nearest(small, (57, 156, 205)), nearest(small, (156, 213, 238))  # the small card's softer blues
+    for level, index in ((0.18, mid), (0.4, dark)):
+        hit = np.zeros(small.idx.shape, bool)
+        hit[:68, :90] = cover >= level
+        small.idx[hit] = index
+        small.touched |= hit
+    small.save(out / "ItemObj_Yamada.png")
+
+
+def clear_rows(pic, rect):
+    """Each row of rect takes that row's most common index across the rect: the card's stripes and rule lines stay,
+    the lettering goes."""
+    x, y, w, h = rect
+    for j in range(y, y + h):
+        vals, counts = np.unique(pic.orig[j, x:x + w], return_counts=True)
+        pic.idx[j, x:x + w] = vals[counts.argmax()]
+    pic.touched[y:y + h, x:x + w] = True
+    print(f"  cleared rect {x},{y},{w},{h}")
+
+
+def nearest(pic, rgb):
+    """The index the picture already uses whose colour is closest to rgb."""
+    pal = np.array(pic.pal, float).reshape(-1, 3)
+    used = np.unique(pic.orig)
+    used = used[used != 0]
+    return int(used[np.argmin(((pal[used] - rgb) ** 2).sum(axis=1))])
+
 
 if __name__ == "__main__":
     main()

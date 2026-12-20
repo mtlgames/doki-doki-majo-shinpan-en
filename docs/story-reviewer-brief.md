@@ -22,6 +22,9 @@ Read-only: no edits, no git, no subagents, no shell. Return the report as your f
   address others (honorifics kept per glossary). Name the line where a voice drifts or goes neutral.
 - Emotion: anger, fear, grief and comedy beats are as strong as the Japanese; a running gag keeps its punchline.
 - Accuracy only where a line breaks one of the above; single-line accuracy was reviewed already.
+- Nameplates the original script got wrong (a line tagged 西村アクジ that is plainly Maho's) stay as the game shipped
+  them (ruling D10): the English already speaks as the right character. Do not report the tag itself; do report an
+  English line that speaks as the wrong person.
 - Do not ask for `{br}`: dialogue is re-wrapped by pixel width. Suggested English must fit the same box (dialogue:
   3 lines of 212 px, at most 127 bytes), keep every `{...}` code, plain ASCII.
 
