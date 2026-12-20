@@ -1625,20 +1625,20 @@
   {
    "id": "Trial/4_0:73:000B",
    "jp": "（これが魔女の印・・か？）",
-   "en": "",
+   "en": "(So this is the Witch's Mark...?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Trial/4_0:74:000B",
    "jp": "（息を吹きかけてる場合じゃないぞ。{br}　さっさとタッチしようぜ？）",
-   "en": "",
+   "en": "(This is no time to be blowing on it. Just tap it{br}already!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -428,326 +428,326 @@
   {
    "id": "Chapter08/11/00_0_000:0D74",
    "jp": "アーケードの移植物で{br}アーケード版の特徴であった{br}{color2}音声合成{color1}がちゃーんとあるのですよ！",
-   "en": "",
+   "en": "It's an arcade port, and it's got the arcade{br}version's signature {color2}voice synthesis{color1} and{br}everything, yes indeed!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/11/00_0_000:0DD1",
    "jp": "おんせいごうせい？",
-   "en": "",
+   "en": "Voice synthesis?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/11/00_0_000:0DF2",
    "jp": "声を疑似的にゲーム機に{br}落とし込む技術のことですよ～。",
-   "en": "",
+   "en": "It's a technique for squeezing a simulated voice{br}into a game console, y'see~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/11/00_0_000:0E33",
    "jp": "あーたんは声の出るゲームは{br}やったことはないのですかに？",
-   "en": "",
+   "en": "Ah-tan, have you never played a game that{br}talks, hmm?",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/11/00_0_000:0E70",
    "jp": "ああ、やったことがあるなあ…。{br}あれってそんなに難しいことなのか？",
-   "en": "",
+   "en": "Yeah, I've played a few... Is that really such a{br}hard thing to do?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/11/00_0_000:0EB7",
    "jp": "今のゲーム機だと{br}それほど難しくはないのです。",
-   "en": "",
+   "en": "On today's consoles, it's not all that hard, no{br}indeed.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/11/00_0_000:0EEA",
    "jp": "{color2}サンプリング{color1}といって音を比較的{br}そのまま落とし込める機械（チップ）が{br}内蔵されているのですー。",
-   "en": "",
+   "en": "They've got a built-in machine (a chip) that can{br}drop sound in more or less as-is. That's called{br}{color2}sampling{color1}~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/11/00_0_000:0F51",
    "jp": "でも、昔のゲーム機、{br}特に８ビット時代は声を出すのにも{br}一苦労だったのですよ～。",
-   "en": "",
+   "en": "But on old consoles, especially in the 8-bit era,{br}even getting a voice out was a real struggle,{br}y'see~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/11/00_0_000:0FA6",
    "jp": "サウンド用のチップが乗っていないので{br}各社技術を駆使してキレイなボイスを{br}出すためにしのぎを削ったのですよ！",
-   "en": "",
+   "en": "They had no sound chips, so every company{br}pushed its tech to the limit, battling to put out{br}a clean voice!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/11/00_0_000:1017",
    "jp": "へえ～、どんな風に聞こえるんだ？",
-   "en": "",
+   "en": "Huh. So what does it sound like?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/11/00_0_000:1042",
    "jp": "そこでこの{color2}ＤＯＧＯＳＯＫＥＮ{color1}の{br}出番なのですよ！",
-   "en": "",
+   "en": "That's where this {color2}DOGOSOKEN{color1} comes in, yes{br}indeed!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/11/00_0_000:107B",
    "jp": "さっそくあーたんの家で{br}実際に聞くのですよ！",
-   "en": "",
+   "en": "Let's go hear it for real at Ah-tan's house,{br}right this minute!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/11/00_0_000:10B0",
    "jp": "オレん家かよ！！",
-   "en": "",
+   "en": "Of course it's my place!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/11/00_0_000:10F4",
    "jp": "それではゲームスタートなのですよ～！",
-   "en": "",
+   "en": "And now... Game Start, yes indeed~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/11/00_0_000:111D",
    "jp": "○×△○×××ッ！！",
-   "en": "",
+   "en": "Grk-zzt-bzz-krrrsh!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "ゲーム機",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/11/00_0_000:1136",
    "jp": "あ…何か聞こえた…ような気がする…{br}ガビガビした何かが。",
-   "en": "",
+   "en": "Ah... I heard something... I think... Something all{br}crackly.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/11/00_0_000:117D",
    "jp": "れんげさん、これは…声ではなく、{br}音じゃないでしょうか…。",
-   "en": "",
+   "en": "Renge-san, I think this is... not a voice, just{br}noise...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/11/00_0_000:11C6",
    "jp": "うにに！！{br}あーたん、まほたんなにを{br}いってるのですよ！！",
-   "en": "",
+   "en": "Uninini!! Ah-tan, Maho-tan, what are you talking{br}about!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/11/00_0_000:1205",
    "jp": "れんげどんには立派な声に{br}聞こえるのですよ～！",
-   "en": "",
+   "en": "To Renge-don, it sounds like a splendid voice~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/11/00_0_000:1238",
    "jp": "いや、このレゲー独特の雑音まじりの{br}音声が今まさに最高にＣＯＯＬ！",
-   "en": "",
+   "en": "No--this static-laced voice you only get in{br}retro games is the absolute COOLEST!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/11/00_0_000:127F",
    "jp": "新しいのですよ！{br}これぞレゲーサウンドの魂（ソウル）！{br}うににににに～。",
-   "en": "",
+   "en": "It's so fresh! This right here is the very SOUL{br}of retro-game sound! Unininini~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/11/00_0_000:12D6",
    "jp": "れんげの心の中にはいつもガビガビの{br}音声合成が鳴っているのですよ！",
-   "en": "",
+   "en": "In Renge's heart, crackly voice synthesis is{br}always playing, yes indeed!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/11/00_0_000:131D",
    "jp": "だ、ダメだ、完全に自分の世界に{br}入ってしまっている！",
-   "en": "",
+   "en": "I-It's no use, she's completely lost in her own{br}world!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/11/00_0_000:1356",
    "jp": "ジモベ～{br}バヤグナガニイレルデズ～…。",
-   "en": "",
+   "en": "Biddiod~ Hurry ad led be id~...",
    "max": 127,
    "box": "dialogue",
    "speaker": "声",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/11/00_0_000:138B",
    "jp": "あっ！　アクジさん！{br}今まほにはちゃんと聞こえました！",
-   "en": "",
+   "en": "Ah! Akuji-san! Maho heard that one clearly{br}just now!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/11/00_0_000:13C6",
    "jp": "お！{br}たしかに今の声はなかなか{br}しっかり聞こえたぞ！",
-   "en": "",
+   "en": "Oh! Yeah, that voice came through pretty{br}clearly!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/11/00_0_000:13FF",
    "jp": "ルルザバハザムグデガナイマゼン～{br}イレルデズ～…。",
-   "en": "",
+   "en": "Lulu-saba cad'd stad the cold~ Led be id~...",
    "max": 127,
    "box": "dialogue",
    "speaker": "声",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/11/00_0_000:1440",
    "jp": "…なにか外から聞こえませんか？{br}この合成音声…？",
-   "en": "",
+   "en": "...Don't you hear something from outside? This{br}synthesized voice...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/11/00_0_000:1475",
    "jp": "……………………あ！！",
-   "en": "",
+   "en": "............................Ah!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/11/00_0_000:149A",
    "jp": "ルルさんを忘れてました！！",
-   "en": "",
+   "en": "We forgot about Lulu-san!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/11/00_0_000:14C3",
    "jp": "ジモベェ～{br}ナゼオゴジデクデナガッタノデズガ！",
-   "en": "",
+   "en": "Biddiodd~ Why didd'd you wake be ub?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/11/00_0_000:14F6",
    "jp": "ルルザマハナツカゼヲ{br}ヒーデジマッダノデズヨ…。",
-   "en": "",
+   "en": "Lulu-saba has caught a subber cold, you dow...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/11/00_0_000:152B",
    "jp": "わ、悪ぃ！{br}すーーーーっかり忘れてた！",
-   "en": "",
+   "en": "S-Sorry! I totally, cooooompletely forgot!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/11/00_0_000:155C",
    "jp": "ルルさん、温かくして寝てくださいね。",
-   "en": "",
+   "en": "Lulu-san, please keep warm when you go to{br}bed, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/11/00_0_000:1585",
    "jp": "で、いったい何なんだよこの話は…。{br}これがオチか？　ひでえ！",
-   "en": "",
+   "en": "So what the heck was this whole story even{br}about... That's the punchline? That's awful!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/11/00_0_000:15D0",
    "jp": "うにに！{br}一機も失わずに怒号層圏を{br}クリアしたのですよ～！！",
-   "en": "",
+   "en": "Unini! Renge-don cleared Dogosoken without{br}losing a single life~!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }
