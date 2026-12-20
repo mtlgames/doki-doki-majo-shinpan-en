@@ -5,74 +5,74 @@
   {
    "id": "Chapter02/00/03_1_006:0036",
    "jp": "周りに見知った人は{br}いないようだ。",
-   "en": "",
+   "en": "There doesn't seem to be anyone I know around.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_006:0065",
    "jp": "体育着を着ている生徒が{br}ちらほら見える。",
-   "en": "",
+   "en": "I can see a few students in gym clothes here{br}and there.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_006:0092",
    "jp": "どうやら、{br}午後の授業は体育のようだ。",
-   "en": "",
+   "en": "Looks like they've got P.E. this afternoon.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_006:00E3",
    "jp": "あのテンションからすると…。",
-   "en": "",
+   "en": "Judging by how low-energy they are...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_006:0104",
    "jp": "マラソンだな。",
-   "en": "",
+   "en": "It's a marathon.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_006:011E",
    "jp": "あれ？{br}あそこにいるのはマリアか？",
-   "en": "",
+   "en": "Huh? Is that Maria over there?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_006:01DC",
    "jp": "あれは、ダウジングってやつか？{br}まぁ、結果はダメだった{br}みたいだけれど…。",
-   "en": "",
+   "en": "Is that what they call dowsing? Well, looks like{br}it didn't work out...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_006:0233",
    "jp": "（マリアも頑張ってくれてる{br}　みたいだな…）",
-   "en": "",
+   "en": "(Seems like Maria's working hard for us too...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

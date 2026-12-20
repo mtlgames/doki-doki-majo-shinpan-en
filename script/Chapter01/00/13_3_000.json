@@ -5,67 +5,67 @@
   {
    "id": "Chapter01/00/13_3_000:0019",
    "jp": "さてと…夜までヒマだな…。{br}まほは部活だし、{br}ルルはぐっすり眠ってやがる。",
-   "en": "",
+   "en": "Well... nothing to do till nightfall... Maho's at{br}club practice, and Lulu's sound asleep.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:006A",
    "jp": "夜まで待つ",
-   "en": "",
+   "en": "Wait until night",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter01/00/13_3_000:0075",
    "jp": "他のところへ行く",
-   "en": "",
+   "en": "Go somewhere else",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter01/00/13_3_000:008A",
    "jp": "今のうちにちょっとぶらつくか…。",
-   "en": "",
+   "en": "Guess I'll wander around a bit while I can...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:00BA",
    "jp": "仕方ねぇ、今夜の計画でも立てとくか。{br}あんまりそういうのは{br}得意じゃねぇんだけれどな…。",
-   "en": "",
+   "en": "Oh well, guess I'll come up with a plan for{br}tonight. Not that I'm any good at that kinda{br}thing...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:013E",
    "jp": "今度こそ絶対に認めさせて見せるわ！{br}…そうね、今日は{br}この大魔法陣を描いてやろうかしら？",
-   "en": "",
+   "en": "This time I'll make them admit it for sure! ...Let's{br}see, maybe today I'll draw this Grand Magic{br}Circle?",
    "max": 127,
    "box": "dialogue",
    "speaker": "？？？",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:019B",
    "jp": "そうだよな…{br}人にばれずに何かやろうと思ったら{br}夜中しかねぇよな？",
-   "en": "",
+   "en": "Figures... If you wanna do something without{br}getting caught, the middle of the night's the{br}only time, huh?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:01F4",
@@ -79,524 +79,524 @@
   {
    "id": "Chapter01/00/13_3_000:0203",
    "jp": "…マリア。{br}魔女ごっこも程々にしておかないと、{br}また大怪我するぞ？",
-   "en": "",
+   "en": "...Maria. Go easy on the witch act, or you're{br}gonna get seriously hurt again, y'know?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:0261",
    "jp": "なるほどー。{br}こうやって人知れずに{br}魔法陣を仕掛けることで",
-   "en": "",
+   "en": "I see~. So by secretly planting magic circles{br}like this,",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:02A0",
    "jp": "ルル様たちを落としいれようと{br}していたわけですかー！",
-   "en": "",
+   "en": "you were scheming to entrap Lulu-sama and{br}company, were you~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:02F0",
    "jp": "て、天使！？{br}ほ、本当にいたんだ……。",
-   "en": "",
+   "en": "A-An angel?! Th-They really exist......",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:0336",
    "jp": "天使の存在におどろくとはー、{br}やはりあなたは{br}邪悪な存在だったようですね！",
-   "en": "",
+   "en": "Being shocked by the existence of an angel~...{br}You must be a wicked being after all!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:0389",
    "jp": "ルル。話をややこしくするな！",
-   "en": "",
+   "en": "Lulu. Don't make this more complicated!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:03C1",
    "jp": "バレてしまっては仕方ないわね。{br}でも、そこの天使に{br}この私が止められるかしら？",
-   "en": "",
+   "en": "Well, since I've been found out, it can't be{br}helped. But can that angel there stop me?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:0418",
    "jp": "マリアもやめろって！{br}大体お前はルルのこと{br}見えてもいなかっただろ！！",
-   "en": "",
+   "en": "Knock it off, Maria! You couldn't even see Lulu{br}in the first place!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:0469",
    "jp": "う・る・さ・い・わ・ね・っ！{br}いいトコなんだから、西村は黙ってて！",
-   "en": "",
+   "en": "Be. Qui. Et! It's just getting good, so keep your{br}mouth shut, Nishimura!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:04B6",
    "jp": "ええと…天使に魔女、それに契約者…{br}面白い組み合わせだわ！",
-   "en": "",
+   "en": "Let's see... An angel, a witch, and a contractor...{br}What an interesting combination!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:050C",
    "jp": "むむむむー。{br}やはり知られていましたですかー、{br}この女、ただ者ではありませんよー！",
-   "en": "",
+   "en": "Mmmmmm~. So she knew after all~. This woman is{br}no ordinary human, you know~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:0567",
    "jp": "お前らは人の話を聞けよっ！",
-   "en": "",
+   "en": "Would you two listen to me already?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:05A1",
    "jp": "二人とも、{br}なんだかすごく盛り上がってますね…。",
-   "en": "",
+   "en": "They both seem really fired up, don't they...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:05ED",
    "jp": "（うん…クライマックスは{br}　やっぱり屋上よね…）",
-   "en": "",
+   "en": "(Yeah... The climax just has to be on the{br}rooftop...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:0628",
    "jp": "場所を変えるわよ。",
-   "en": "",
+   "en": "We're changing locations.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:063F",
    "jp": "私の正体を知りたいなら、{br}屋上までついて来なさい！{br}いいわね？　屋上だからね！",
-   "en": "",
+   "en": "If you want to know who I really am, follow me{br}to the rooftop! Got it? The rooftop, okay?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:06AD",
    "jp": "見くびってもらってはこまりますねー。{br}その程度でおじけづく{br}ルル様ではないですよ。",
-   "en": "",
+   "en": "Don't underestimate Lulu-sama~. It'll take more{br}than that to scare her off, you know.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:070E",
    "jp": "さぁシモベたちよ、{br}屋上に向かうがいいです！",
-   "en": "",
+   "en": "Now, my minions, go forth to the rooftop!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:0743",
    "jp": "待てよルル！{br}まさかお前、本気で{br}信じてるワケじゃないよな？　な？",
-   "en": "",
+   "en": "Hold it, Lulu! You don't seriously believe her, do{br}you? Right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:0794",
    "jp": "シモベこそ、いつまでも{br}ちょい悪とか言ってないで{br}もっと現実を直視するがいいですよ。",
-   "en": "",
+   "en": "It's YOU who should stop going on about being a{br}mild delinquent and face reality, minion.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:07ED",
    "jp": "この状況が全てを物語っているのです！",
-   "en": "",
+   "en": "This situation speaks for itself!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:0816",
    "jp": "落ち着けよ。いいか？",
-   "en": "",
+   "en": "Calm down. Listen, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:082F",
    "jp": "あいつは重度のオカルトマニアで、{br}ただ魔女探しに関わりたくて{br}さわいでるだけだ。",
-   "en": "",
+   "en": "She's a hardcore occult nut. She's just making a{br}fuss 'cause she wants in on the witch hunt.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:0884",
    "jp": "あの魔法陣も本からのウケウリ。{br}効果なんかないんだよ！",
-   "en": "",
+   "en": "Those magic circles are copied straight out of a{br}book. They don't do anything!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:08C5",
    "jp": "では、ルル様たちの{br}正体を知っていることは{br}どう説明するですか？",
-   "en": "",
+   "en": "Then how do you explain her knowing who{br}Lulu-sama and company really are?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:090A",
    "jp": "それも思い出したんだ。{br}あいつはお前の日記を見てるんだよ。",
-   "en": "",
+   "en": "I remembered that too. She read your diary.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:0949",
    "jp": "前に魔術書を持って行かれたことが{br}あっただろ？　あのマリアだぞ？{br}読まないわけないだろ！",
-   "en": "",
+   "en": "She took the grimoire that one time, remember?{br}This is Maria we're talking about! No way she{br}didn't read it!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:09B0",
    "jp": "それはドアホの推論も{br}いいところですねー。",
-   "en": "",
+   "en": "What a perfectly boneheaded theory, you{br}know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:09DF",
    "jp": "あの本はちょっと読んだくらいで{br}理解できるものではないですよ！",
-   "en": "",
+   "en": "That book isn't something you can understand{br}just by reading a little of it!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:0A22",
    "jp": "なにせこのルル様でもいまだに{br}よくわからないくらいですからねー。",
-   "en": "",
+   "en": "After all, even Lulu-sama still doesn't really{br}understand it, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:0A67",
    "jp": "（お前だからわからねぇんだろ…）{br}こいつには言うだけムダだな…{br}仕方ない、マリアの方を説得しよう。",
-   "en": "",
+   "en": "(That's 'cause it's YOU...) Talking to her is{br}pointless... Guess I'll try to talk Maria down{br}instead.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:0AE9",
    "jp": "アクジさんふぁいとです！{br}まほもお手伝いしますから、{br}一緒にがんばりましょうっ！",
-   "en": "",
+   "en": "Fight-o, Akuji-san! Maho will help too, so let's{br}do our best together!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:0B5D",
    "jp": "校内に仕掛けた魔法を完成させるため{br}最後の仕上げにかかっている{br}安倍マリア。",
-   "en": "",
+   "en": "Maria Abe is putting the final touches on the{br}magic she has set up around the school.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:0BAE",
    "jp": "今までに見てきたものと{br}同様の文字が{br}コンクリートに描かれている。",
-   "en": "",
+   "en": "The same symbols we've seen so far are drawn{br}on the concrete.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:0C06",
    "jp": "おじけづかずによく来たわね、{br}西村アクジ。{br}褒めてあげるわ。",
-   "en": "",
+   "en": "You came without chickening out. Well done,{br}Akuji Nishimura. You have my praise.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:0C4B",
    "jp": "もう、やめとけって…今なら青少年の{br}主張とかってことでラクガキ犯{br}くらいで済むかもしれないぞ？",
-   "en": "",
+   "en": "Just quit it already... If you stop now, they{br}might call it youthful self-expression and you'll{br}only get busted for graffiti.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:0CC9",
    "jp": "…マリアさん？{br}あまりラクガキすると{br}先生に怒られちゃいますよ！",
-   "en": "",
+   "en": "...Maria-san? If you scribble too much graffiti,{br}the teachers will get mad at you!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:0D29",
    "jp": "ああもうっ！{br}ラクガキラクガキってうるさいわね！！",
-   "en": "",
+   "en": "Oh, come ON! Enough with the graffiti, graffiti!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:0D60",
    "jp": "そんなもんじゃないわよっ！{br}そもそも犯人じゃなくて、{br}私は魔女なの。",
-   "en": "",
+   "en": "It's nothing like that! I'm not some culprit to{br}begin with. I'm a witch.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:0DAF",
    "jp": "{color2}孤高の大魔女{color1}マリアさまよ！{br}間違えないでよね。もうっ！",
-   "en": "",
+   "en": "The {color2}Solitary Great Witch{color1}, Maria-sama! Get it{br}right, would you? Honestly!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:0DF2",
    "jp": "なにが魔女だよ。{br}お前はただの委員長で{br}オカルトオタクだろ！",
-   "en": "",
+   "en": "Witch, my foot. You're just a class rep and an{br}occult geek!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:0E39",
    "jp": "なによ、本人が魔女だって{br}言ってるんだから信じなさいよ。",
-   "en": "",
+   "en": "Hmph! If I say I'm a witch, then believe me!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:0E76",
    "jp": "ほら、早くしないと{br}魔法陣が完成しちゃうわよ！？",
-   "en": "",
+   "en": "Come on, if you don't hurry, the magic circle will{br}be complete!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:0EAB",
    "jp": "へぇ？　だったらその自慢の{br}魔法陣が完成すると{br}なにが起こるって言うんだ？",
-   "en": "",
+   "en": "Oh yeah? So what happens when this precious{br}magic circle of yours is complete?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:0F00",
    "jp": "本には、決して一人では試さないで{br}くださいって書いてあったわ。{br}きっと恐ろしいことが起こるのよ！",
-   "en": "",
+   "en": "The book said \"Never attempt this alone.\"{br}Something terrifying is bound to happen!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:0F80",
    "jp": "アクジさん、恐ろしいことって{br}一体何なんでしょうか？",
-   "en": "",
+   "en": "Akuji-san, what kind of terrifying thing do you{br}think it is?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:0FB9",
    "jp": "オレはあいつの神経が恐ろしいよ…。",
-   "en": "",
+   "en": "What scares me is that girl's nerve...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:0FF7",
    "jp": "魔女とシモベを{br}ここまで恐れさせるとは、{br}なんとも恐ろしい敵ですねー。",
-   "en": "",
+   "en": "To scare a witch and a minion this badly... What a{br}scary enemy, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:1042",
    "jp": "さてはあなた、{br}裏切り者のまほさんを始末するために{br}つかわされた魔女ではないですかー？",
-   "en": "",
+   "en": "Aha, you must be a witch sent to dispose of{br}that traitor, Maho-san, aren't you~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:10B4",
    "jp": "へ？　あ…うん。そう、その通りよ！",
-   "en": "",
+   "en": "Huh? Oh... yeah. That's right, exactly!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:10F2",
    "jp": "やっぱりルル様の読みは{br}間違っていなかったですよ！",
-   "en": "",
+   "en": "See? Lulu-sama's hunch was right on the money!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:1129",
    "jp": "まほ…こういう場合つっこみは{br}どっちに入れればいいと思う？",
-   "en": "",
+   "en": "Maho... in a situation like this, which one am I{br}supposed to yell at?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:1183",
    "jp": "あの…まほにもよくわかりません。",
-   "en": "",
+   "en": "Um... Maho doesn't really know either.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:11BF",
    "jp": "そうそう、忘れるところだったわ！{br}初めに魔女と{br}戦わなきゃいけないんでしょ？",
-   "en": "",
+   "en": "Oh right, I almost forgot! First you have to{br}fight the witch, don't you?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:1216",
    "jp": "こうなったら、{br}力ずくでも認めさせてみせるわ！{br}さあ…勝負よ！",
-   "en": "",
+   "en": "Fine, then I'll make you admit it by force if I{br}have to! Now... let's settle this!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:1270",
    "jp": "そうですそうです。さぁシモベよ、{br}さっさとこの魔女を倒して{br}じっくりと調べ上げるのですっ！",
-   "en": "",
+   "en": "Exactly, exactly. Now, minion, hurry up and{br}defeat this witch so you can examine her nice{br}and thoroughly!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:12F8",
    "jp": "アクジさん！{br}ファイト…なのでしょうか？",
-   "en": "",
+   "en": "Akuji-san! Fighto... I guess?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/13_3_000:1325",
    "jp": "…わかった、やるよ。{br}やればいいんだろ！",
-   "en": "",
+   "en": "...Fine, I'll do it. I'll do it, okay?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,47 +5,47 @@
   {
    "id": "Chapter05/26/01_2_003:000E",
    "jp": "ゲームショップの前には{br}近日発売される予定の{br}ゲームの広告紙が貼ってある。",
-   "en": "",
+   "en": "Out front of the game shop, there are ads for{br}games coming out soon.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/26/01_2_003:005D",
    "jp": "（れんげは毎日{br}　チェックしてそうだな…）",
-   "en": "",
+   "en": "(Renge probably checks these every day...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/26/01_2_003:0090",
    "jp": "（最近、携帯ゲームの{br}　ソフトが増えてきたな…）",
-   "en": "",
+   "en": "(There's been a lot more handheld games{br}lately...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/26/01_2_003:00C9",
    "jp": "広告紙に載っている{br}ソフトの値段を見る。",
-   "en": "",
+   "en": "I check the prices of the games on the ads.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/26/01_2_003:00F6",
    "jp": "（新作ソフトの値段って{br}　けっこうするんだよな）",
-   "en": "",
+   "en": "(New releases sure cost a lot, huh.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,29 +5,29 @@
   {
    "id": "Chapter01/21/01_2_010:000D",
    "jp": "大きく{color2}ちよ{color1}と書かれた{br}バッグがある。",
-   "en": "",
+   "en": "There's a bag with {color2}CHIYO{color1} written on it in big{br}letters.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/21/01_2_010:003E",
    "jp": "バッグには教科書やノートなど{br}授業に使うものはいっさい{br}入っていない…。",
-   "en": "",
+   "en": "There's not a single textbook, notebook, or{br}anything else for class in the bag...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/21/01_2_010:008B",
    "jp": "（ちよちゃん…）",
-   "en": "",
+   "en": "(Chiyo-chan...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

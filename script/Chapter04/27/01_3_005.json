@@ -5,83 +5,83 @@
   {
    "id": "Chapter04/27/01_3_005:000E",
    "jp": "闘いのゴングがある。",
-   "en": "",
+   "en": "There's a bell that signals the start of a fight.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_005:0027",
    "jp": "（オレが先生と{br}　闘うことになるんだけれど）",
-   "en": "",
+   "en": "(Though the one doing the fighting would be me,{br}against the teachers.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_005:005C",
    "jp": "一家に一台は欲しい、{br}非常ベルが設置されている。",
-   "en": "",
+   "en": "There's an emergency bell installed, the kind{br}every home should have.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_005:0091",
    "jp": "（確かに、{br}　備えあれば憂いなしだけれど…ん？）",
-   "en": "",
+   "en": "(Sure, better safe than sorry, but... Hm?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_005:00C6",
    "jp": "『{color2}非常ベルダッシュ{color1}{br}　するな！』",
-   "en": "",
+   "en": "\"No {color2}alarm-bell ding-dong ditch{color1}!\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_005:00EF",
    "jp": "…わかりました。",
-   "en": "",
+   "en": "...Understood.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_005:0108",
    "jp": "非常ベルがある。",
-   "en": "",
+   "en": "There's a fire alarm.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_005:011D",
    "jp": "一度も先生から、{br}使い方を教わったことはない。",
-   "en": "",
+   "en": "Not once has a teacher ever taught us how to{br}use it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_005:0150",
    "jp": "（…オレは使い方を知ってるけど、{br}　みんなが知ってないと意味ないよな）",
-   "en": "",
+   "en": "(...I know how to use it, but it's pointless if{br}nobody else does.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

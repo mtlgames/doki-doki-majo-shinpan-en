@@ -5,56 +5,56 @@
   {
    "id": "Chapter04/00/12_2_000:0030",
    "jp": "昨日は暗くて{br}よくわからなかったからな。",
-   "en": "",
+   "en": "It was too dark to make much out yesterday.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/12_2_000:006E",
    "jp": "なるほど、なるほど。{br}現場百遍、犯人は{br}現場に戻るというやつですねー？",
-   "en": "",
+   "en": "I see, I see. \"Check the scene a hundred times,\"{br}and \"the culprit always returns to the scene of{br}the crime,\" right~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/12_2_000:00D4",
    "jp": "…はっ！　…ま、まさか{br}このシモベ愚民アクジが犯人！？",
-   "en": "",
+   "en": "...Gasp! ...C-Could it be that this minion-peon{br}Akuji is the culprit?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/12_2_000:0113",
    "jp": "お前なぁ…はっ！　まさか{br}この幼女駄天使ルルが犯人っ！？{br}とか言ってほしいのかよ？",
-   "en": "",
+   "en": "Seriously... Do you want me to go \"Gasp! Could it{br}be that this pint-sized failed angel Lulu is the{br}culprit?!\" or what?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/12_2_000:0181",
    "jp": "オバカですねぇ、あなたは。{br}このルル様が犯人なわけないじゃ{br}ありませんかー。バカバカしい。",
-   "en": "",
+   "en": "What a dummy you are. As if Lulu-sama could{br}possibly be the culprit~. How ridiculous.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/12_2_000:01E4",
    "jp": "時間が惜しいわ。{br}ったく、さっさと調べて帰ろうぜ？",
-   "en": "",
+   "en": "I don't have time to waste. Sheesh, let's just{br}look around and go home, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

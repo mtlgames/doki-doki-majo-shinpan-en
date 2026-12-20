@@ -5,310 +5,310 @@
   {
    "id": "Chapter00/00/10_3_000:001B",
    "jp": "はぁ…はぁ…{br}もう限界…です……。",
-   "en": "",
+   "en": "Huff... huff... I can't... go on......",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/10_3_000:0042",
    "jp": "よっしゃ！{br}…って勝ったのはいいんだけれど、{br}どうすりゃいいんだ？",
-   "en": "",
+   "en": "All right! ...Okay, so I won, but now what do{br}I do?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/10_3_000:00A0",
    "jp": "むぅー…。",
-   "en": "",
+   "en": "Mmmh...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/10_3_000:00C4",
    "jp": "こうなったら『{color2}魔女神判{color1}』を行います！",
-   "en": "",
+   "en": "In that case, we shall hold a \"{color2}Witch Trial{color1}\"!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/10_3_000:00F1",
    "jp": "まじょ…しんぱん…？{br}なんだそれ？",
-   "en": "",
+   "en": "Witch... Trial...? What's that?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/10_3_000:011E",
    "jp": "{color2}魔女神判{color1}とは{br}天使界に古くから伝わる{br}魔女を見分けるための方法です。",
-   "en": "",
+   "en": "A {color2}Witch Trial{color1} is a method of identifying witches,{br}handed down in the Angel Realm since ancient{br}times.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/10_3_000:0171",
    "jp": "そもそも、魔女には{br}その証である{color2}紋章{color1}が{br}身体のどこかに必ずあります。",
-   "en": "",
+   "en": "You see, every witch is sure to have a {color2}crest{color1}{br}somewhere on her body as proof of what she is.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/10_3_000:01BE",
    "jp": "要はそれを見つけて決定的な{br}証拠としてやるのですよ！",
-   "en": "",
+   "en": "The point is, we find it and use it as our decisive{br}evidence!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/10_3_000:01FB",
    "jp": "はぁ！？{br}その…魔女神判だっけ？{br}ルルじゃなくてオレがやるのか？",
-   "en": "",
+   "en": "Huh?! This... Witch Trial, or whatever? I'M doing{br}it, not you, Lulu?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/10_3_000:024A",
    "jp": "シモベなので当たり前です。",
-   "en": "",
+   "en": "You're the minion, so naturally.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/10_3_000:0269",
    "jp": "本当はルル様がやりたいのですが{br}大天使さまからシモベにやらせるように{br}言われているのですよー。",
-   "en": "",
+   "en": "Lulu-sama would love to do it herself, but the{br}Archangel-sama said to make the minion do it,{br}you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/10_3_000:02D2",
    "jp": "さぁ、この腕輪を付けるのです！",
-   "en": "",
+   "en": "Now, put on this bracelet!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/10_3_000:02F5",
    "jp": "これを付け、ターゲットを調べると{br}なんらかの作用で、紋章を浮かび{br}上がらせることができるのです！",
-   "en": "",
+   "en": "Wear this and examine the target, and through{br}some kind of effect, it'll make the crest rise to{br}the surface!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/10_3_000:035A",
    "jp": "なんらかの作用ってなんだよ？",
-   "en": "",
+   "en": "What do you mean, \"some kind of effect\"?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/10_3_000:0385",
    "jp": "そんなことは知らないのですよー。{br}重要なのは紋章を浮かび{br}上がらせることができるところです。",
-   "en": "",
+   "en": "How should Lulu know, you know~. What matters{br}is that it can make the crest rise to the{br}surface.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/10_3_000:03EC",
    "jp": "それではさっそく始めるですよぉ！",
-   "en": "",
+   "en": "Now then, let's get started right away!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/10_3_000:0411",
    "jp": "って、ここでやるのか！？{br}どこかに移動したほうが{icon1}{icon0}",
-   "en": "",
+   "en": "Wait, we're doing it here?! Shouldn't we move{br}somewhere{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/10_3_000:0454",
    "jp": "ついてくるわけないじゃないですかー！{br}ほかの生徒が来る前に{br}さっさと終わらせれば問題ないですよ！",
-   "en": "",
+   "en": "Like she'd ever come along quietly! If we just{br}wrap it up before the other students show up,{br}there's no problem!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/10_3_000:04B9",
    "jp": "そ、そう…か？",
-   "en": "",
+   "en": "I-Is that... so?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/10_3_000:04D2",
    "jp": "おっと、その前に練習しておいたほうが{br}いいですかねぇ？",
-   "en": "",
+   "en": "Oops, maybe you'd better practice first?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/10_3_000:050F",
    "jp": "練習したい",
-   "en": "",
+   "en": "I want to practice",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter00/00/10_3_000:051A",
    "jp": "ぶっつけ本番！",
-   "en": "",
+   "en": "Straight to the real thing!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter00/00/10_3_000:0537",
    "jp": "良い心がけです。{br}ここにたまたま逆パンダがいたので{br}こいつで練習をしましょう。",
-   "en": "",
+   "en": "A fine attitude. There just happens to be a{br}Reverse Panda here, so let's practice on{br}this one.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/10_3_000:058A",
    "jp": "…そいつも魔女なのか？",
-   "en": "",
+   "en": "...Is that thing a witch too?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/10_3_000:05AB",
    "jp": "細かく言うとちょっと{br}違うような気もしますが、{br}気にしない、気にしない。",
-   "en": "",
+   "en": "Strictly speaking, it might be a little different,{br}but never mind, never mind.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/10_3_000:05F8",
    "jp": "魔力を微かに感じるので{br}練習にはぴったりだと思いますよー！",
-   "en": "",
+   "en": "Lulu senses a faint trace of magic, so it should{br}be perfect for practice~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/10_3_000:0642",
    "jp": "練習なんていらねぇよ。{br}さっさと始めようぜ？",
-   "en": "",
+   "en": "I don't need practice. Let's just get started{br}already.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/10_3_000:068E",
    "jp": "まほは魔女じゃありません！{br}そんなことしてもムダだと…思います！",
-   "en": "",
+   "en": "Maho is not a witch! Doing that would be{br}pointless... I think!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/10_3_000:06D3",
    "jp": "お前な…あれだけ堂々と{br}魔法を使っておいて…{br}今さらそれはないだろ？",
-   "en": "",
+   "en": "Come on... After using magic that openly... it's a{br}little late for that, isn't it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/10_3_000:071C",
    "jp": "マジックミサイルか？{br}手元からビューッてなんか{br}飛ばしてきただろうが！",
-   "en": "",
+   "en": "Magic Missile or whatever? You shot some{br}whooshy thing right out of your hands!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/10_3_000:0771",
    "jp": "あ、あれは…ポンポン。{br}そう、応援用のポンポンです！",
-   "en": "",
+   "en": "Th-That was... pom-poms. Yes, cheering{br}pom-poms!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/10_3_000:07C1",
    "jp": "なんでもいいですよー。{br}どっちにしろもう、{br}抵抗は出来ないみたいですからねー。",
-   "en": "",
+   "en": "Whatever~. Either way, looks like she can't{br}resist anymore~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/10_3_000:0818",
    "jp": "ったく…。とにかく魔女の印か？{br}それを見つければいいんだな？",
-   "en": "",
+   "en": "Sheesh... So it's a Witch's Mark, huh? I just{br}have to find that, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/10_3_000:085F",
    "jp": "そうですよー。{br}さぁさぁ、始めるですよー♪",
-   "en": "",
+   "en": "That's right, you know~. Come on, come on, let's{br}get started~♪",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -1,0 +1,8 @@
+# asset	view	png	options	rect	English	style
+_Data/Trial/TrialItem/Interface_01_00_m.NCBR	linear	ti_item.png		42,6,60,15	Items	font=vwf size=11 ink=144 outline=13 fill=109 align=c valign=c
+_Data/TrialCharaSelect/Interface/Interface_08_00_s.NCGR	cell:0	ts_c0.png		1,6,114,15	Free Witch Check	font=vwf size=11 ink=252 outline=9 fill=188 align=c valign=c
+# ts_03 / ts_04: produced by tools/gfx_trial_select.py (vertical nameplates, English reads bottom to top)
+_Data/TrialCharaSelect/Interface/Interface_08_00_03_m.NCBR	linear	ts_03.png	
+_Data/TrialCharaSelect/Interface/Interface_08_00_04_m.NCBR	linear	ts_04.png	
+_Data/TrialCharaSelect/Interface/Interface_08_00_s.NCGR	cell:3	ts_c3.png		0,0,136,16	Which girl will it be~?	font=vwf size=11 ink=252 outline=82 fill=0 align=c valign=c
+_Data/TrialCharaSelect/Interface/Interface_08_00_s.NCGR	cell:4	ts_c4.png		0,0,128,16	Pick the one you like!	font=vwf size=11 ink=252 outline=82 fill=0 align=c valign=c

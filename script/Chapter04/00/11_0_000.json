@@ -5,65 +5,65 @@
   {
    "id": "Chapter04/00/11_0_000:0019",
    "jp": "きぐるみ少女には{br}特に変わったところなし…と。ん？{br}どうしたんだまほ、コソコソして？",
-   "en": "",
+   "en": "Nothing unusual about the mascot suit girl... got{br}it. Hm? What's up, Maho? Why are you sneaking{br}around?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/11_0_000:007F",
    "jp": "はははは…ちょっと{icon1}{icon0}",
-   "en": "",
+   "en": "Ahahaha... it's just{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/11_0_000:00B1",
    "jp": "どうやら、まほさんは{br}メリーさんが苦手のようですねー。",
-   "en": "",
+   "en": "It seems Maho-san can't handle Merry-san, hm~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/11_0_000:00EC",
    "jp": "さっそく、この弱みを使って{br}言うことを聞かせるですよー。",
-   "en": "",
+   "en": "Let's use this weakness right away to make her{br}do as we say, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/11_0_000:0129",
    "jp": "いや、そういう趣旨じゃねーから！",
-   "en": "",
+   "en": "No, that's not what this is about!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/11_0_000:0169",
    "jp": "あ、あれ？　あの人…。",
-   "en": "",
+   "en": "Oh, huh? That person...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/11_0_000:01A9",
    "jp": "あいつ…{br}なんか昨日よりケガ増えてねーか…？",
-   "en": "",
+   "en": "That guy... Doesn't he have even more injuries{br}than yesterday...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

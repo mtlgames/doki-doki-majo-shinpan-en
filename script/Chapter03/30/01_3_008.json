@@ -5,20 +5,20 @@
   {
    "id": "Chapter03/30/01_3_008:0005",
    "jp": "壁には異形の仮面がある。",
-   "en": "",
+   "en": "There's a grotesque mask on the wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/30/01_3_008:0022",
    "jp": "どうひいき目に見たって{br}呪いの仮面にしか見えない…。",
-   "en": "",
+   "en": "No matter how generously I look at it, it's a{br}cursed mask...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

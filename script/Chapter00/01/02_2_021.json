@@ -5,11 +5,11 @@
   {
    "id": "Chapter00/01/02_2_021:0034",
    "jp": "おしい！　体育館のカギだ。",
-   "en": "",
+   "en": "Close! It's the gym key.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/01/02_2_021:0057",
@@ -23,38 +23,38 @@
   {
    "id": "Chapter00/01/02_2_021:006B",
    "jp": "カギ",
-   "en": "",
+   "en": "Key",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/01/02_2_021:0078",
    "jp": "カギ",
-   "en": "",
+   "en": "Key",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/01/02_2_021:0085",
    "jp": "カギ",
-   "en": "",
+   "en": "Key",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/01/02_2_021:0092",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

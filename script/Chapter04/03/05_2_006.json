@@ -5,56 +5,56 @@
   {
    "id": "Chapter04/03/05_2_006:0034",
    "jp": "どこからともなく口笛が聞こえる。",
-   "en": "",
+   "en": "I hear whistling from somewhere.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/03/05_2_006:005D",
    "jp": "この口笛は天井からか？",
-   "en": "",
+   "en": "Is the whistling coming from the ceiling?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/03/05_2_006:007C",
    "jp": "もう飽きたのか口笛は{br}聞こえなくなった。",
-   "en": "",
+   "en": "Whoever it was must've gotten bored, because{br}the whistling stopped.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/03/05_2_006:00AD",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/03/05_2_006:00C0",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/03/05_2_006:00D3",
    "jp": "何もありませんよー。",
-   "en": "",
+   "en": "There's nothing here, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,56 +5,56 @@
   {
    "id": "Chapter00/00/02_2_006:0034",
    "jp": "体育館だ。",
-   "en": "",
+   "en": "The gym.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_006:004F",
    "jp": "体育館の入り口には張り紙がしてあり、{br}『{color2}演劇部使用中立ち入り禁止！{color1}』{br}と書かれている。",
-   "en": "",
+   "en": "There's a sign posted at the gym entrance. It{br}says, \"{color2}Drama Club in session. Keep out!{color1}\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_006:00AE",
    "jp": "今は演劇部が使っているようだ。",
-   "en": "",
+   "en": "Looks like the Drama Club is using it right now.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_006:00D9",
    "jp": "ん？",
-   "en": "",
+   "en": "Hm?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_006:00E2",
    "jp": "体育館から声が聞こえる。",
-   "en": "",
+   "en": "I can hear voices coming from the gym.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_006:00FF",
    "jp": "{icon1}{icon2}久しぶりだな魔女。",
-   "en": "",
+   "en": "{icon1}{icon2}It's been a long time, witch.",
    "max": 127,
    "box": "dialogue",
    "speaker": "声",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_006:011A",
@@ -68,29 +68,29 @@
   {
    "id": "Chapter00/00/02_2_006:0127",
    "jp": "ええ、本当。お久しぶりね。",
-   "en": "",
+   "en": "Yes, it truly has. Long time no see.",
    "max": 127,
    "box": "dialogue",
    "speaker": "声",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_006:0146",
    "jp": "まさか、{br}こんなところにいたとはな…。",
-   "en": "",
+   "en": "To think you'd be hiding in a place like this...",
    "max": 127,
    "box": "dialogue",
    "speaker": "声",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_006:0171",
    "jp": "だってここは…、{br}私とあなたの思い出の場所だもの。",
-   "en": "",
+   "en": "But of course... This is the place where you and{br}I made our memories.",
    "max": 127,
    "box": "dialogue",
    "speaker": "声",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_006:01A8",
@@ -104,119 +104,119 @@
   {
    "id": "Chapter00/00/02_2_006:01B7",
    "jp": "それで今日はなんの御用？",
-   "en": "",
+   "en": "So, what brings you here today?",
    "max": 127,
    "box": "dialogue",
    "speaker": "声",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_006:01D4",
    "jp": "魔女狩りが始まったのさ。{br}…もちろんお前も標的だ。",
-   "en": "",
+   "en": "The witch hunt has begun. ...And naturally,{br}you're a target.",
    "max": 127,
    "box": "dialogue",
    "speaker": "声",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_006:020B",
    "jp": "ふふふっ、そうでしょうね。{br}私は魔女ですもの。",
-   "en": "",
+   "en": "Fufufu, I'm sure I am. I am a witch, after all.",
    "max": 127,
    "box": "dialogue",
    "speaker": "声",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_006:023E",
    "jp": "やめようと思えば{br}いつでもやめれるだろう？",
-   "en": "",
+   "en": "You could give it up anytime you wanted,{br}couldn't you?",
    "max": 127,
    "box": "dialogue",
    "speaker": "声",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_006:026D",
    "jp": "私はやめる気なんてないわ。",
-   "en": "",
+   "en": "I have no intention of giving it up.",
    "max": 127,
    "box": "dialogue",
    "speaker": "声",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_006:028C",
    "jp": "ふぅ…、強情なのは変わらねぇな。",
-   "en": "",
+   "en": "Hah... Still as damn stubborn as ever, huh.",
    "max": 127,
    "box": "dialogue",
    "speaker": "声",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_006:02B1",
    "jp": "あんたこそ口調が戻ってるわよ？",
-   "en": "",
+   "en": "Look who's talking. You're slipping back into your{br}old way of speaking, you know?",
    "max": 127,
    "box": "dialogue",
    "speaker": "声",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_006:02D4",
    "jp": "お前もな。{icon1}{icon2}で？{br}これからどうするんだ？",
-   "en": "",
+   "en": "So are you.{icon1}{icon2}So? What happens now?",
    "max": 127,
    "box": "dialogue",
    "speaker": "声",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_006:0303",
    "jp": "どうもこうもいつも通りよ？{br}私は私の目的のために。",
-   "en": "",
+   "en": "Nothing's changed. Same as always. I walk my{br}own path toward my own goal.",
    "max": 127,
    "box": "dialogue",
    "speaker": "声",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_006:033A",
    "jp": "やっぱりそうだよな…。{br}力ずくで止めるしかないか。",
-   "en": "",
+   "en": "I figured as much... Then I've no choice but to{br}stop you by force.",
    "max": 127,
    "box": "dialogue",
    "speaker": "声",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_006:0371",
    "jp": "この前は勝ちを譲ったけど…{br}今度は負けてあげないわよ？",
-   "en": "",
+   "en": "I let you win last time... but this time, I won't go{br}easy on you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "声",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_006:03AC",
    "jp": "オレも手加減しないからな。{br}じゃあ、始めようぜ？",
-   "en": "",
+   "en": "I won't hold back either. Now, shall we begin?",
    "max": 127,
    "box": "dialogue",
    "speaker": "声",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_006:03E1",
    "jp": "そうね、踊りましょう！{br}その命が尽きるまで！",
-   "en": "",
+   "en": "Yes, let us dance! Until your life burns out!",
    "max": 127,
    "box": "dialogue",
    "speaker": "声",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_006:0412",
@@ -230,65 +230,65 @@
   {
    "id": "Chapter00/00/02_2_006:041F",
    "jp": "{icon1}{icon2}部長！　どうですか？{br}今の良かったんじゃないですか！",
-   "en": "",
+   "en": "{icon1}{icon2}President! How was that? That one was{br}pretty good, wasn't it?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "声",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_006:045C",
    "jp": "雨奏！　監督と呼べと言ってるだろう！",
-   "en": "",
+   "en": "Kana! How many times have I told you to call me{br}Director!",
    "max": 127,
    "box": "dialogue",
    "speaker": "声",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_006:0485",
    "jp": "あははっ、{br}カナも部長も気合入りすぎ～。",
-   "en": "",
+   "en": "Ahaha, Kana and the president are both way too{br}fired up~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "声",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_006:04B2",
    "jp": "だから監督と言え！　監督と！",
-   "en": "",
+   "en": "I said call me Director! Director!",
    "max": 127,
    "box": "dialogue",
    "speaker": "声",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_006:04D3",
    "jp": "って、演劇部かよ…。",
-   "en": "",
+   "en": "Wait, it's just the Drama Club...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_006:04F0",
    "jp": "体育館の入り口には張り紙がしてあり、{br}『{color2}演劇部使用中立ち入り禁止！{color1}』{br}と書かれている。",
-   "en": "",
+   "en": "There's a sign posted at the gym entrance. It{br}says, \"{color2}Drama Club in session. Keep out!{color1}\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_006:0553",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

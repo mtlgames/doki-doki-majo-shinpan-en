@@ -5,101 +5,101 @@
   {
    "id": "Chapter04/26/01_3_002:0010",
    "jp": "あちらに見えますのが、{br}時計塔でございます。",
-   "en": "",
+   "en": "And what you see over there is the clock tower.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/26/01_3_002:0041",
    "jp": "（時計塔では、{br}　さまざまな催しが行われ…）",
-   "en": "",
+   "en": "(The clock tower hosts all sorts of events...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/26/01_3_002:0072",
    "jp": "（…と案内できるほど、{br}　時計塔について詳しくないんだよな）",
-   "en": "",
+   "en": "(...Or so I'd say, if I knew enough about the{br}clock tower to give a tour.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/26/01_3_002:00B7",
    "jp": "芝生部分には誰もいなさそうだ。",
-   "en": "",
+   "en": "Nobody seems to be on the lawn.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/26/01_3_002:00DA",
    "jp": "…寝心地がよさそうだ。",
-   "en": "",
+   "en": "...Looks like it'd be comfy for a nap.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/26/01_3_002:00F9",
    "jp": "{color2}灯台{color1}だ。",
-   "en": "",
+   "en": "It's a {color2}lighthouse{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/26/01_3_002:010A",
    "jp": "違う違う、{br}アレは時計塔だ。",
-   "en": "",
+   "en": "No, no, that's the clock tower.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/26/01_3_002:012F",
    "jp": "{color2}耳かきの新型{color1}だ。",
-   "en": "",
+   "en": "It's a {color2}new-model ear pick{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/26/01_3_002:0148",
    "jp": "違う違う、{br}アレは時計塔だ。",
-   "en": "",
+   "en": "No, no, that's the clock tower.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/26/01_3_002:016D",
    "jp": "トイレでの掃除用具{br}{color2}スッポン{color1}だ。",
-   "en": "",
+   "en": "It's a toilet-cleaning tool: a {color2}plunger{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/26/01_3_002:0196",
    "jp": "違う違う、{br}アレは時計塔と芝生だ。",
-   "en": "",
+   "en": "No, no, that's the clock tower and the lawn.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -41,11 +41,11 @@
   {
    "id": "Chapter08/03/00_0_003:00E5",
    "jp": "お、おう。",
-   "en": "",
+   "en": "R-Right.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_003:00FA",
@@ -269,11 +269,11 @@
   {
    "id": "Chapter08/03/00_0_003:04BD",
    "jp": "え？",
-   "en": "",
+   "en": "Huh?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_003:04CC",
@@ -443,11 +443,11 @@
   {
    "id": "Chapter08/03/00_0_003:0761",
    "jp": "変態じゃねぇ！",
-   "en": "",
+   "en": "I'm not a pervert!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/03/00_0_003:0778",
@@ -524,11 +524,11 @@
   {
    "id": "Chapter08/03/00_0_003:0938",
    "jp": "おう！",
-   "en": "",
+   "en": "Yeah!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

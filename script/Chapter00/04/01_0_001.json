@@ -5,166 +5,166 @@
   {
    "id": "Chapter00/04/01_0_001:0034",
    "jp": "やったのはルル、お前だな？",
-   "en": "",
+   "en": "It was you who did this, wasn't it, Lulu?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/04/01_0_001:005D",
    "jp": "おやおや気付かれてしまいましたかー。{br}まぁ時間を遅らせて遅刻しなかっただけ{br}ありがたく思うがいいです。",
-   "en": "",
+   "en": "Oh my, you figured it out~. Well, Lulu-sama set{br}the clocks ahead so you wouldn't be late, so you{br}should be grateful.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/04/01_0_001:00C8",
    "jp": "ありがたくねぇよ！",
-   "en": "",
+   "en": "I'm not grateful!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/04/01_0_001:00EF",
    "jp": "もう二度とやるんじゃないぞ？",
-   "en": "",
+   "en": "Don't you ever do that again, got it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/04/01_0_001:0116",
    "jp": "わかってますよ～。{br}同じ技は二度と通じないのです。",
-   "en": "",
+   "en": "I know, I know~. The same trick never works{br}twice.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/04/01_0_001:014F",
    "jp": "仕方ない、許してやるか",
-   "en": "",
+   "en": "Oh well, I'll let it slide",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter00/04/01_0_001:0166",
    "jp": "許さない、強く言う",
-   "en": "",
+   "en": "No way, give her an earful",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter00/04/01_0_001:017D",
    "jp": "でもリビングの時計を見て{br}出てきたはずなんだけれどな…。",
-   "en": "",
+   "en": "But I'm sure I checked the living room clock{br}before I left...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/04/01_0_001:01C0",
    "jp": "ふっふっふっ、{br}家中の時計をいじるのは{br}大変だったのですよ～。",
-   "en": "",
+   "en": "Fufufu, messing with every clock in the house{br}was hard work, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/04/01_0_001:0203",
    "jp": "じゃあ、やるなよこんなイタズラ…。",
-   "en": "",
+   "en": "Then don't pull stupid pranks like this...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/04/01_0_001:0234",
    "jp": "ルル様は{br}どんなことにも全力なのですよ！",
-   "en": "",
+   "en": "Lulu-sama gives everything her all, you know!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/04/01_0_001:0261",
    "jp": "はいはい、オレは寝なおすから{br}静かにしてろよ。",
-   "en": "",
+   "en": "Yeah, yeah. I'm going back to sleep, so keep{br}quiet.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/04/01_0_001:029A",
    "jp": "むむむ、アクジめ…{br}一人で寝るつもりですね？",
-   "en": "",
+   "en": "Hmmm, that Akuji... He's planning to sleep all by{br}himself, isn't he?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/04/01_0_001:02CB",
    "jp": "そうはいきません。ルル様も{br}早起きしたので眠るのですよー。",
-   "en": "",
+   "en": "Not so fast. Lulu-sama got up early too, so{br}she's taking a nap as well, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/04/01_0_001:0316",
    "jp": "ったく…わかってるんだか{br}わかってないんだか…。",
-   "en": "",
+   "en": "Sheesh... I can't tell if she gets it or not...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/04/01_0_001:035B",
    "jp": "もうやるんじゃないぞ。{br}わ・か・っ・た・な・？",
-   "en": "",
+   "en": "Don't do it again. Got. That?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/04/01_0_001:0394",
    "jp": "ふん。わかりましたですよぉ。",
-   "en": "",
+   "en": "Hmph. Lulu-sama understands, okaaay.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/04/01_0_001:03C8",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

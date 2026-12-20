@@ -5,56 +5,56 @@
   {
    "id": "Chapter01/27/01_3_007:000E",
    "jp": "壁の端の方に{br}こげたあとがある。",
-   "en": "",
+   "en": "There are scorch marks near the edge of{br}the wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/27/01_3_007:0033",
    "jp": "なんでこんなところに…。",
-   "en": "",
+   "en": "Why's it in a place like this...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/27/01_3_007:0054",
    "jp": "壁が溶けた跡がある…。",
-   "en": "",
+   "en": "There are marks where the wall melted...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/27/01_3_007:006F",
    "jp": "な、なんだこれ…。{br}薬品でもこぼしたのか？",
-   "en": "",
+   "en": "Wh-What is this...? Did someone spill chemicals?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/27/01_3_007:00AF",
    "jp": "シモベ…壁のあちこちに{br}奇妙な跡があるのですが…。",
-   "en": "",
+   "en": "Minion... There are strange marks all over the{br}wall...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/27/01_3_007:00EA",
    "jp": "ああ、ここでなにかあったのかもな。",
-   "en": "",
+   "en": "Yeah, maybe something happened here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

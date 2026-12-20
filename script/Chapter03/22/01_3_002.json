@@ -5,56 +5,56 @@
   {
    "id": "Chapter03/22/01_3_002:000E",
    "jp": "このくつ箱は取っ手を持って引く{br}開閉式のくつ箱だ。",
-   "en": "",
+   "en": "This shoe locker has a door you open by pulling{br}the handle.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/22/01_3_002:0045",
    "jp": "よく見るタイプのやつだな。",
-   "en": "",
+   "en": "The kind you see everywhere.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/22/01_3_002:0068",
    "jp": "くつ箱を開けてみるが、{br}靴以外のものは入っていない。",
-   "en": "",
+   "en": "I try opening the shoe locker, but there's{br}nothing in it but shoes.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/22/01_3_002:00A1",
    "jp": "いや別に…。{br}何かを期待していたわけじゃ{br}ないけれどな？",
-   "en": "",
+   "en": "I mean... Not like I was expecting{br}anything, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/22/01_3_002:00E2",
    "jp": "開閉式のくつ箱だから、{br}誰が学校に来ているかは{br}確認できない。",
-   "en": "",
+   "en": "These lockers have doors, so you can't tell{br}who's come to school.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/22/01_3_002:0125",
    "jp": "（これでみんなのくつ箱開けて{br}　オレの靴しかなかったら…、{br}　ちょっと怖いな…）",
-   "en": "",
+   "en": "(If I opened everyone's locker and mine were the{br}only shoes in there... that'd be kinda scary...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

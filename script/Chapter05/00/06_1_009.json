@@ -5,20 +5,20 @@
   {
    "id": "Chapter05/00/06_1_009:0016",
    "jp": "冷房が効きすぎている。{br}少し肌寒いくらいだ。",
-   "en": "",
+   "en": "The air conditioning is way too strong. It's{br}actually a little chilly.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/06_1_009:004B",
    "jp": "照明があるくらいで{br}特に気になるものはない。",
-   "en": "",
+   "en": "There's nothing worth noting except the lights.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,56 +5,56 @@
   {
    "id": "Chapter01/21/01_2_011:000F",
    "jp": "脱ぎ捨てられたシャツがある。",
-   "en": "",
+   "en": "There's a shirt that's been carelessly tossed{br}aside.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/21/01_2_011:0030",
    "jp": "（うわ、これは目に毒だな…）",
-   "en": "",
+   "en": "(Whoa, that's dangerous to look at...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/21/01_2_011:0055",
    "jp": "シャツが出しっぱなしになっている。",
-   "en": "",
+   "en": "There's a shirt left out.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/21/01_2_011:007C",
    "jp": "（ロッカーがあるんだから{br}　しまっとけよ…）",
-   "en": "",
+   "en": "(You've got lockers, so put it away...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/21/01_2_011:00B1",
    "jp": "このシャツ…{br}もしかして干してあるのか？",
-   "en": "",
+   "en": "This shirt... Is it hung up to dry?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/21/01_2_011:00E2",
    "jp": "このシャツ、{br}誰のものなんだろう？",
-   "en": "",
+   "en": "Whose shirt is this, I wonder?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

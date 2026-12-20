@@ -5,38 +5,38 @@
   {
    "id": "Chapter00/01/02_2_009:0034",
    "jp": "ふつうの壁だ。",
-   "en": "",
+   "en": "An ordinary wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/01/02_2_009:0057",
    "jp": "壁に変わったところは見られない。",
-   "en": "",
+   "en": "There's nothing unusual about the wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/01/02_2_009:0080",
    "jp": "何の変哲もない壁だ。",
-   "en": "",
+   "en": "A perfectly ordinary wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/01/02_2_009:00A0",
    "jp": "何もありませんよー。",
-   "en": "",
+   "en": "There's nothing here, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

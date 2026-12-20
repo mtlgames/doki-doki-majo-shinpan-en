@@ -5,47 +5,47 @@
   {
    "id": "Chapter02/27/01_3_004:000E",
    "jp": "天井には蛍光灯がある。",
-   "en": "",
+   "en": "There's a fluorescent light on the ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/27/01_3_004:0029",
    "jp": "そういえば、{br}ここの蛍光灯のスイッチって{br}見たことないな。",
-   "en": "",
+   "en": "Come to think of it, I've never seen the switch{br}for the lights here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/27/01_3_004:0068",
    "jp": "一体どこにあるんだろう。",
-   "en": "",
+   "en": "Where the heck could it be?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/27/01_3_004:0089",
    "jp": "天井に変わったところはない。",
-   "en": "",
+   "en": "Nothing unusual about the ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/27/01_3_004:00AE",
    "jp": "ここの蛍光灯…、{br}光が強すぎないか？",
-   "en": "",
+   "en": "Aren't the lights here way too bright...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

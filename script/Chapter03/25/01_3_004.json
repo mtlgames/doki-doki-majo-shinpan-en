@@ -5,56 +5,56 @@
   {
    "id": "Chapter03/25/01_3_004:000E",
    "jp": "門の中心には少しオシャレな感じの{br}デザインのタイルが埋め込まれている。",
-   "en": "",
+   "en": "Tiles with a kind of stylish design are set into{br}the center of the gate.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/25/01_3_004:0059",
    "jp": "こういった趣向はこの学園ならでは{br}と言ってもいいかもしれない。",
-   "en": "",
+   "en": "You could say a touch like this is something only{br}this academy would do.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/25/01_3_004:00A0",
    "jp": "門の周辺には生徒の姿は全くない。",
-   "en": "",
+   "en": "There isn't a single student near the gate.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/25/01_3_004:00C5",
    "jp": "（まぁ、この時間でここにいるヤツは{br}　理由あっての遅刻かオレみたいな{br}　ヤツだけだよな）",
-   "en": "",
+   "en": "(Well, the only people here at this hour are{br}those late for a good reason, or guys like me.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/25/01_3_004:0126",
    "jp": "門の周りはキレイにされている。",
-   "en": "",
+   "en": "The area around the gate is nice and clean.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/25/01_3_004:0149",
    "jp": "さっき掃除されたばかりなのだろうか？",
-   "en": "",
+   "en": "Was it just swept?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

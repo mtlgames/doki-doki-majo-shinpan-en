@@ -5,101 +5,101 @@
   {
    "id": "Chapter04/20/01_3_005:0034",
    "jp": "クラスのお知らせ掲示板。",
-   "en": "",
+   "en": "The class bulletin board.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_005:0055",
    "jp": "（ん、天気予報が載っている）",
-   "en": "",
+   "en": "(Hm, there's a weather forecast up.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_005:0076",
    "jp": "『○日の天気：晴れ{br}　△日の天気：くもりのち雨{br}　□日の天気：晴れのちくもり』",
-   "en": "",
+   "en": "\"Weather on the Xth: Sunny{br} Weather on the Yth: Cloudy, then rain{br} Weather on the Zth: Sunny, then cloudy\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_005:00C9",
    "jp": "…………{br}これ全部、過去の天気じゃねえか。",
-   "en": "",
+   "en": "...... These are all past weather reports!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_005:00FC",
    "jp": "あぁ、なるほどな。",
-   "en": "",
+   "en": "Ahh, I get it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_005:0113",
    "jp": "掲示板に、{br}天気観察の結果が書いてある。",
-   "en": "",
+   "en": "The results of a weather observation are{br}written on the board.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_005:0140",
    "jp": "ウチの学年では、{br}天気観察が一大ブームなのだ。",
-   "en": "",
+   "en": "Weather observation is all the rage in our grade.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_005:0173",
    "jp": "（理科の授業で強制的に、{br}　なんだけれどな）",
-   "en": "",
+   "en": "(Because science class forces us to do it,{br}that is.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_005:01A8",
    "jp": "全世界でブームを起こしている{br}天気観察の結果がある。",
-   "en": "",
+   "en": "Here are the results of the weather{br}observation that's all the rage around the{br}world.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_005:01E1",
    "jp": "誇大広告で訴えられるぞ。",
-   "en": "",
+   "en": "Somebody's gonna get sued for false{br}advertising.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_005:0202",
    "jp": "何もありませんよー。",
-   "en": "",
+   "en": "There's nothing here, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

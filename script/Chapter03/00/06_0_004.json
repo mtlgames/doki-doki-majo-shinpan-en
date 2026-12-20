@@ -5,83 +5,83 @@
   {
    "id": "Chapter03/00/06_0_004:000E",
    "jp": "壁がある。",
-   "en": "",
+   "en": "There's a wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/06_0_004:001D",
    "jp": "他に気にすることは{br}あまりないだろう。",
-   "en": "",
+   "en": "There's probably not much else to worry about.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/06_0_004:004C",
    "jp": "塗装が一部はげ落ちている{br}ところがある。",
-   "en": "",
+   "en": "The paint has peeled off in places.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/06_0_004:0079",
    "jp": "なんかボロッちく見えるな…。{br}ガムテープで補強してみるか。",
-   "en": "",
+   "en": "Looks kinda shabby... Maybe I'll patch it up with{br}duct tape.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/06_0_004:00B8",
    "jp": "ペタッ。",
-   "en": "",
+   "en": "*slap*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/06_0_004:00C5",
    "jp": "余計ボロッちく見えるな…。",
-   "en": "",
+   "en": "Now it looks even shabbier...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/06_0_004:00E8",
    "jp": "壁にはヒビが入っている。",
-   "en": "",
+   "en": "There's a crack in the wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/06_0_004:0105",
    "jp": "ヒビ？　どうやって入ったんだ？{br}ってよく見ると、そう見える{br}ラクガキじゃねぇか。",
-   "en": "",
+   "en": "A crack? How'd that get there? ...Wait, look{br}closer, it's just a doodle that looks like one.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/06_0_004:015A",
    "jp": "紛らわしいなまったく…。",
-   "en": "",
+   "en": "Talk about misleading...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

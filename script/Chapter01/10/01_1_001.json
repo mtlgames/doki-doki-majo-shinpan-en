@@ -5,20 +5,20 @@
   {
    "id": "Chapter01/10/01_1_001:000D",
    "jp": "男子生徒達が窓から{br}運動中の女生徒達の姿を見ている。",
-   "en": "",
+   "en": "Some guys are watching the girls exercise from{br}the window.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/10/01_1_001:0053",
    "jp": "おお！{br}ルル様の同士があんなに{br}たくさんいるですよー！",
-   "en": "",
+   "en": "Ooh! Look at all of Lulu-sama's kindred spirits{br}over there, you know~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/10/01_1_001:008E",
@@ -32,11 +32,11 @@
   {
    "id": "Chapter01/10/01_1_001:00A9",
    "jp": "運動中の女生徒を見ている{br}男子生徒達が見える。",
-   "en": "",
+   "en": "I can see guys watching the girls exercise.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

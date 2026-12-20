@@ -5,47 +5,47 @@
   {
    "id": "Chapter03/22/01_3_003:000F",
    "jp": "縦に６個、横に５個の{br}計３０個のくつ箱がある。",
-   "en": "",
+   "en": "There are 30 shoe lockers in all, six high and{br}five across.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/22/01_3_003:0046",
    "jp": "向こうのくつ箱も特に{br}変わった様子はない。",
-   "en": "",
+   "en": "The lockers over there don't look any different{br}either.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/22/01_3_003:0079",
    "jp": "あまり他人のくつ箱を{br}気にするのは良くないだろう。",
-   "en": "",
+   "en": "It's probably not good to be too curious about{br}other people's shoe lockers.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/22/01_3_003:00D0",
    "jp": "そこはまほのくつ箱じゃありませんよ？",
-   "en": "",
+   "en": "That's not Maho's shoe locker, you know?",
    "max": 127,
    "box": "dialogue",
    "speaker": "代千ちよ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/22/01_3_003:00F9",
    "jp": "別にまほのくつ箱を{br}探してるわけじゃねぇよ。",
-   "en": "",
+   "en": "I'm not looking for Maho's shoe locker!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

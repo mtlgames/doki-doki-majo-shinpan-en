@@ -5,92 +5,92 @@
   {
    "id": "Chapter03/00/07_2_000:001C",
    "jp": "そろそろ帰ろうかと思い、{br}靴を履き替えるために{br}昇降口に着いた途端{icon1}{icon0}",
-   "en": "",
+   "en": "I figured it was about time to head home, but{br}the moment I got to the entrance to change my{br}shoes{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_000:006A",
    "jp": "オレを待っていたかのように{br}れんげがてこてこと歩み寄ってきた。",
-   "en": "",
+   "en": "Renge came toddling up to me like she'd been{br}waiting.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_000:00BA",
    "jp": "あーたんあーたん、{br}れんげどんのくつばこが{br}あかんのですよ。",
-   "en": "",
+   "en": "Ah-tan, Ah-tan, Renge-don's shoe locker won't{br}open, y'see.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_000:00FF",
    "jp": "いきなりなんなんだよ、お前は。{br}オレは今から帰るんだ。{br}そういう苦情は先生にでも言ってくれ。",
-   "en": "",
+   "en": "What's with you all of a sudden? I'm heading{br}home. Take complaints like that to a teacher or{br}something.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_000:0166",
    "jp": "うにに、見ればわかるのですー。",
-   "en": "",
+   "en": "Uni-ni, you'll understand if you look~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_000:018F",
    "jp": "おいこらっ、服をひっぱるな！",
-   "en": "",
+   "en": "Hey, cut it out, quit tugging on my clothes!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_000:0227",
    "jp": "と、れんげに連れられ{br}彼女のくつ箱にまで案内された。",
-   "en": "",
+   "en": "And so Renge dragged me all the way over to her{br}shoe locker.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_000:0260",
    "jp": "お前のくつ箱がどうしたって？",
-   "en": "",
+   "en": "So what's wrong with your shoe locker?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_000:028E",
    "jp": "うにー、とにかく{br}れんげどんのくつばこを{br}みてほしいのですよ。",
-   "en": "",
+   "en": "Uni~, anyway, Renge-don wants you to look at{br}her shoe locker, y'see.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_000:02D1",
    "jp": "はぁ…。",
-   "en": "",
+   "en": "Sigh...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

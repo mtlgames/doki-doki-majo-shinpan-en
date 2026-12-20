@@ -5,56 +5,56 @@
   {
    "id": "Chapter03/06/01_2_007:000E",
    "jp": "チョークに画鋲がさしてある。",
-   "en": "",
+   "en": "There are thumbtacks stuck in the chalk.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/06/01_2_007:002F",
    "jp": "（ここでイラズラするなんて{br}　勇気のあるヤツだなぁ…）",
-   "en": "",
+   "en": "(Pulling a prank in here? Somebody's got guts...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/06/01_2_007:006E",
    "jp": "黒板には{br}今日のターゲットは西村アクジ{br}と書かれている。",
-   "en": "",
+   "en": "On the blackboard, it says \"Today's target:{br}Akuji Nishimura.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/06/01_2_007:00AB",
    "jp": "（オレかっ！？{br}　な、なんだ、なんでだ…？）",
-   "en": "",
+   "en": "(Me?! Wh-What? Why...?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/06/01_2_007:00E0",
    "jp": "黒板には連絡事項と{br}謎の文字が書かれている。",
-   "en": "",
+   "en": "The blackboard has announcements and some{br}mysterious writing on it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/06/01_2_007:0111",
    "jp": "これがなんなのかは{br}マリアには黙っておこう…。",
-   "en": "",
+   "en": "I'll keep what this really is a secret from Maria...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,56 +5,56 @@
   {
    "id": "Chapter04/05/01_3_001:000E",
    "jp": "少しだけ穴が開いている。",
-   "en": "",
+   "en": "There's a small hole in it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/01_3_001:002B",
    "jp": "（誰かが壊したのか…？）",
-   "en": "",
+   "en": "(Did somebody break it...?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/01_3_001:004C",
    "jp": "丈夫そうなフェンスがある。",
-   "en": "",
+   "en": "A sturdy-looking fence.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/01_3_001:006B",
    "jp": "（なかったらなかったで怖いよな…）",
-   "en": "",
+   "en": "(Then again, it'd be scary if it weren't here...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/01_3_001:0096",
    "jp": "下を見ると、{br}地面がかなり遠くに感じる。",
-   "en": "",
+   "en": "Looking down, the ground feels really far away.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/01_3_001:00C3",
    "jp": "ここから落ちたら…{br}と、思うとゾッとする。",
-   "en": "",
+   "en": "Just thinking about falling from here gives me{br}the chills.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,56 +5,56 @@
   {
    "id": "Chapter03/34/01_2_013:0016",
    "jp": "缶詰が乗せられたダンボールだ。",
-   "en": "",
+   "en": "It's a cardboard box with canned food on it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/34/01_2_013:0039",
    "jp": "中には大量の缶詰が入っている。",
-   "en": "",
+   "en": "It's full of canned food.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/34/01_2_013:006E",
    "jp": "おっ！　サバ缶発見！",
-   "en": "",
+   "en": "Oh! Found the canned mackerel!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/34/01_2_013:0092",
    "jp": "イワシ缶を見つけた。",
-   "en": "",
+   "en": "Found canned sardines.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/34/01_2_013:00B6",
    "jp": "空き缶を見つけた。",
-   "en": "",
+   "en": "Found an empty can.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/34/01_2_013:00CD",
    "jp": "なんで空き缶が？",
-   "en": "",
+   "en": "Why's there an empty can?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

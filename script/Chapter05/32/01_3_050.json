@@ -5,74 +5,74 @@
   {
    "id": "Chapter05/32/01_3_050:05C5",
    "jp": "（今日の色は{speed8}………{speed2}{color2}赤色{color1}か）",
-   "en": "",
+   "en": "(Today's color is{speed8}.........{speed2}{color2}red{color1}, huh.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_050:05F4",
    "jp": "（今日の色は{speed8}………{speed2}{color2}金色{color1}か）",
-   "en": "",
+   "en": "(Today's color is{speed8}.........{speed2}{color2}gold{color1}, huh.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_050:0623",
    "jp": "（今日の色は{speed8}………{speed2}{color2}紫色{color1}か）",
-   "en": "",
+   "en": "(Today's color is{speed8}.........{speed2}{color2}purple{color1}, huh.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_050:0652",
    "jp": "（今日の色は{speed8}………{speed2}{color2}緑色{color1}か）",
-   "en": "",
+   "en": "(Today's color is{speed8}.........{speed2}{color2}green{color1}, huh.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_050:0681",
    "jp": "（今日の色は{speed8}………{speed2}{color2}青色{color1}か）",
-   "en": "",
+   "en": "(Today's color is{speed8}.........{speed2}{color2}blue{color1}, huh.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_050:06B0",
    "jp": "（今日の色は{speed8}………{speed2}{color2}オレンジ色{color1}か）",
-   "en": "",
+   "en": "(Today's color is{speed8}.........{speed2}{color2}orange{color1}, huh.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_050:06E5",
    "jp": "（今日の色は{speed8}………{speed2}{color2}藍色{color1}か）",
-   "en": "",
+   "en": "(Today's color is{speed8}.........{speed2}{color2}indigo{color1}, huh.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_050:0714",
    "jp": "（今日の色は{speed8}………{speed2}{color2}黒色{color1}か）",
-   "en": "",
+   "en": "(Today's color is{speed8}.........{speed2}{color2}black{color1}, huh.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

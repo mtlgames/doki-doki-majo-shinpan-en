@@ -5,38 +5,38 @@
   {
    "id": "Chapter02/17/01_3_000:0026",
    "jp": "ん…、まさか…。",
-   "en": "",
+   "en": "Hm... No way...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:0042",
    "jp": "誰だよ、カギをかけたのは！{br}ったく、閉じ込められちまった…。",
-   "en": "",
+   "en": "Who the hell locked the door?! Jeez, now we're{br}stuck in here...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:0090",
    "jp": "あ、でも、まほなら{br}変身を解けば外に出られます！",
-   "en": "",
+   "en": "Oh, but if Maho undoes her transformation, she{br}can get out!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:00C5",
    "jp": "ああ、でも…。",
-   "en": "",
+   "en": "Yeah, but...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:00DE",
@@ -50,373 +50,373 @@
   {
    "id": "Chapter02/17/01_3_000:00E7",
    "jp": "窓の外にタイヤみたいなの見えねぇか？",
-   "en": "",
+   "en": "Don't you see something like a tire outside the{br}window?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:011A",
    "jp": "あっ！　…車がぴったり{br}止められてて出られそうにないです…。",
-   "en": "",
+   "en": "Oh! ...A car's parked right up against it, so I{br}don't think I can get out...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:015B",
    "jp": "ったく、こういう時に限って、{br}あのオヤジ天使はいないし…。{br}誰かが助けにくるのを待つか…。",
-   "en": "",
+   "en": "Jeez, of all the times for that dirty-old-man{br}angel to be gone... Guess we wait for someone to{br}come help...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:01C4",
    "jp": "アクジさん、{br}これくらいなら、{br}まほの魔法で開けられます！",
-   "en": "",
+   "en": "Akuji-san, Maho can open something like this{br}with her magic!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:0205",
    "jp": "その手があったな！",
-   "en": "",
+   "en": "Hey, that'd work!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter02/17/01_3_000:0218",
    "jp": "ダメだ",
-   "en": "",
+   "en": "No good",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter02/17/01_3_000:0223",
    "jp": "その手があったな！{br}じゃあ、頼むぜ？",
-   "en": "",
+   "en": "Hey, that'd work! Okay, I'm counting on you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:0256",
    "jp": "はい！",
-   "en": "",
+   "en": "Okay!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:0294",
    "jp": "アクジさん！{br}扉、開きましたよ！",
-   "en": "",
+   "en": "Akuji-san! The door's open!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:02B9",
    "jp": "さすがだな！{br}よし、出るぞ！",
-   "en": "",
+   "en": "Nice going! All right, let's get out of here!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:02DE",
    "jp": "いい考えだけれど…{br}出たとこに人がいたら危険だ。",
-   "en": "",
+   "en": "Good idea, but... if somebody's right outside when{br}we come out, that's trouble.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:031D",
    "jp": "でも…。",
-   "en": "",
+   "en": "But...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:032A",
    "jp": "ここはオレに任せておけって。",
-   "en": "",
+   "en": "Just leave this to me.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:0355",
    "jp": "はいっ！",
-   "en": "",
+   "en": "Yes!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:036E",
    "jp": "アクジさん、何をしてるんですか？",
-   "en": "",
+   "en": "Akuji-san, what are you doing?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:0393",
    "jp": "ああ、ピッキングだよ。",
-   "en": "",
+   "en": "Oh, I'm picking the lock.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:03AE",
    "jp": "ピッキング？",
-   "en": "",
+   "en": "Picking the lock?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:03BF",
    "jp": "普通ならこうして色々やると{br}カギが開くんだけれど…。",
-   "en": "",
+   "en": "Normally, if you fiddle around like this, the lock{br}opens, but...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:03F8",
    "jp": "壊れてるみたいだな…。",
-   "en": "",
+   "en": "Looks like it's broken...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:0419",
    "jp": "アクジさん…。",
-   "en": "",
+   "en": "Akuji-san...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:042C",
    "jp": "なんだ？{br}トイレでも行きたくなったか？",
-   "en": "",
+   "en": "What's up? Gotta use the bathroom or{br}something?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:045D",
    "jp": "違います！",
-   "en": "",
+   "en": "That's not it!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:0472",
    "jp": "こうしてると、アクジさんと{br}出会ったことを思い出すなぁって…。",
-   "en": "",
+   "en": "Being like this just reminds me of when I first{br}met you, Akuji-san...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:04B9",
    "jp": "ん？　ああ、そういえばそうだな。",
-   "en": "",
+   "en": "Hm? Oh, now that you mention it, yeah.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:04E4",
    "jp": "まほ、アクジさんと{br}出会えてよかったですっ！",
-   "en": "",
+   "en": "Maho's really glad she met you, Akuji-san!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:051B",
    "jp": "まほはいつでも{br}アクジさんのことを応援してます！",
-   "en": "",
+   "en": "Maho will always be cheering you on, Akuji-san!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:0550",
    "jp": "まほ…。",
-   "en": "",
+   "en": "Maho...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:0579",
    "jp": "シモベアクジ！{br}こんなところにいたですかー！",
-   "en": "",
+   "en": "Minion Akuji! So this is where you were~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:05AA",
    "jp": "ルル！",
-   "en": "",
+   "en": "Lulu!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:05BF",
    "jp": "お、おやおやー？{br}こんな暗くて狭い密室に男女が二人…。",
-   "en": "",
+   "en": "W-Well, well, well~? A boy and a girl alone{br}together in a dark, cramped, locked room...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:05FA",
    "jp": "しかもまほさんは{br}息を切らしてるではありませんか！！",
-   "en": "",
+   "en": "And Maho-san is all out of breath, isn't she!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:0633",
    "jp": "な！？",
-   "en": "",
+   "en": "Wha-?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:0644",
    "jp": "アクジ！{br}何をしてたんですか！{br}正直に話すのです！！",
-   "en": "",
+   "en": "Akuji! What were you two up to?! Confess{br}honestly!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:067D",
    "jp": "な、何もしてねぇよ！",
-   "en": "",
+   "en": "W-We weren't up to anything!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:06A0",
    "jp": "ほおほお…しかし{br}ルル様の目はごまかせませんよぉ…？",
-   "en": "",
+   "en": "Oh-ho, oh-ho... But you can't fool Lulu-sama's{br}eyes~...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:06F0",
    "jp": "あの、ルルさん…。{br}本当に閉じ込められてた{br}だけですから…。",
-   "en": "",
+   "en": "Um, Lulu-san... We really were just locked in...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:074C",
    "jp": "ふん、つまんないですねー。{br}ほら、さっさと出るがいいです。",
-   "en": "",
+   "en": "Hmph, how boring~. Go on, out you get.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:0799",
    "jp": "ったく…。{br}ルルのヤツには困ったもんだぜ…。",
-   "en": "",
+   "en": "Jeez... Lulu's a real handful...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:07D7",
    "jp": "アクジさん…。",
-   "en": "",
+   "en": "Akuji-san...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:07EA",
    "jp": "ん？　なんだ？",
-   "en": "",
+   "en": "Hm? What is it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/17/01_3_000:0803",
    "jp": "これからもよろしくお願いしますね。{br}アクジさんっ！",
-   "en": "",
+   "en": "I'm counting on you from now on too, Akuji-san!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,29 +5,29 @@
   {
    "id": "Chapter03/02/01_2_003:0023",
    "jp": "棚の中には薬品のビンが{br}たくさん並んでいる。",
-   "en": "",
+   "en": "Rows and rows of medicine bottles line the{br}shelves.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/02/01_2_003:0054",
    "jp": "その一つにドクロマークの{br}ラベルが貼られているやつを{br}発見してしまったけれど…。",
-   "en": "",
+   "en": "I spotted one with a skull-and-crossbones label{br}on it, but...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/02/01_2_003:00A9",
    "jp": "見なかったことにする…。",
-   "en": "",
+   "en": "I'll pretend I didn't see it...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

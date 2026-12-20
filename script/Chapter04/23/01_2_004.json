@@ -5,74 +5,74 @@
   {
    "id": "Chapter04/23/01_2_004:0034",
    "jp": "ルルのラクガキがない。{br}つまるところ{icon1}{icon0}",
-   "en": "",
+   "en": "There's no graffiti from Lulu. In other{br}words{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/23/01_2_004:0061",
    "jp": "壁にひとつも{br}ラクガキがないってことだ。",
-   "en": "",
+   "en": "there's not a single doodle on the wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/23/01_2_004:0092",
    "jp": "ラクガキの描かれていない壁だ。",
-   "en": "",
+   "en": "A wall without any graffiti on it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/23/01_2_004:00B5",
    "jp": "（よく見たら、{br}　こっそりと何か書いてたりして…）",
-   "en": "",
+   "en": "(If I look closely, maybe there's something{br}written on the sly...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/23/01_2_004:00EC",
    "jp": "（……ん？）",
-   "en": "",
+   "en": "(......Hm?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/23/01_2_004:00FD",
    "jp": "壁と同じ色で文字が記されている。",
-   "en": "",
+   "en": "There's writing in the same color as the wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/23/01_2_004:0122",
    "jp": "『３回戦だー』",
-   "en": "",
+   "en": "\"It's Round 3!\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/23/01_2_004:0135",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/23/01_2_004:0144",
@@ -86,38 +86,38 @@
   {
    "id": "Chapter04/23/01_2_004:015B",
    "jp": "（さっぱりわからん）",
-   "en": "",
+   "en": "(I don't get it at all.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/23/01_2_004:0178",
    "jp": "『３回戦だー』{br}と、{br}見えないように書かれている。",
-   "en": "",
+   "en": "\"It's Round 3!\" is written where no one can{br}see it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/23/01_2_004:01AF",
    "jp": "（他は特にないな…）",
-   "en": "",
+   "en": "(Nothing else in particular...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/23/01_2_004:01CC",
    "jp": "『４回戦だー』{br}がないということは、{br}３回戦で幕を閉じたのだろう。",
-   "en": "",
+   "en": "Since there's no \"It's Round 4!\", it must have{br}ended at Round 3.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,29 +5,29 @@
   {
    "id": "Chapter01/29/01_3_017:000B",
    "jp": "怪しげな札が{br}天井からいくつも吊るされていた。",
-   "en": "",
+   "en": "A bunch of shady talismans were hanging from{br}the ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/29/01_3_017:003E",
    "jp": "派手な札から{br}呪い系と思われる札まで{br}色々とある。",
-   "en": "",
+   "en": "There's all kinds, from flashy ones to ones that{br}look like curses.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/29/01_3_017:0079",
    "jp": "この札って、{br}どこから入荷してるんだ？",
-   "en": "",
+   "en": "Where does she even stock these{br}talismans from?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

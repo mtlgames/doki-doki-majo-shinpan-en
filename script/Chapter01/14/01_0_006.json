@@ -5,38 +5,38 @@
   {
    "id": "Chapter01/14/01_0_006:000D",
    "jp": "黒板が、{br}白く汚れている。",
-   "en": "",
+   "en": "The blackboard is smudged white.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/14/01_0_006:002C",
    "jp": "誰かが、朝から落書きをしたようだ。",
-   "en": "",
+   "en": "Looks like somebody's been doodling on it since{br}this morning.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/14/01_0_006:0057",
    "jp": "黒板の縁はキレイにされている。",
-   "en": "",
+   "en": "The blackboard ledge is clean.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/14/01_0_006:007A",
    "jp": "どうやら、昨日の掃除当番が{br}頑張ったようだ。",
-   "en": "",
+   "en": "Looks like yesterday's cleaning duty did a{br}good job.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

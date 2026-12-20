@@ -5,20 +5,20 @@
   {
    "id": "Chapter03/30/01_3_010:0005",
    "jp": "言いようのない{br}仮面が飾られている。",
-   "en": "",
+   "en": "An indescribable mask is on display.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/30/01_3_010:002E",
    "jp": "あの仮面はいったい{br}何をかたどったものなんだ？",
-   "en": "",
+   "en": "What on earth is that mask supposed to be?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

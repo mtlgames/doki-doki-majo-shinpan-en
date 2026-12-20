@@ -5,11 +5,11 @@
   {
    "id": "Chapter02/26/01_3_007:000E",
    "jp": "壁にはルルが描いた絵に{br}非常に似た落書きがある。",
-   "en": "",
+   "en": "There's graffiti on the wall that looks an awful{br}lot like Lulu's drawings.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/26/01_3_007:0043",
@@ -23,47 +23,47 @@
   {
    "id": "Chapter02/26/01_3_007:0058",
    "jp": "隅の方に{color2}へのへのもへじ{color1}がある。",
-   "en": "",
+   "en": "In the corner, there's a {color2}doodle face made of{br}letters{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/26/01_3_007:007F",
    "jp": "（これを見るの何年ぶりだろう…）",
-   "en": "",
+   "en": "(How many years has it been since I've seen one{br}of these...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/26/01_3_007:00B5",
    "jp": "シモベ！！{br}隠し扉を探すのです！！",
-   "en": "",
+   "en": "Minion!! Search for the secret door, you know!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/26/01_3_007:00DC",
    "jp": "よし！　まかせろ！！",
-   "en": "",
+   "en": "Alright! Leave it to me!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/26/01_3_007:00F9",
    "jp": "って、やるわけねぇだろっ！！",
-   "en": "",
+   "en": "Like hell I'm doing that!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

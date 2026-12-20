@@ -5,47 +5,47 @@
   {
    "id": "Chapter04/00/01_0_000:002A",
    "jp": "ぷいっ。",
-   "en": "",
+   "en": "*Hmph!*",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/01_0_000:0045",
    "jp": "おい、マリア！{br}委員長さまはまだご機嫌ナナメか…。",
-   "en": "",
+   "en": "Hey, Maria! ...Guess Her Majesty the class rep is{br}still in a mood...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/01_0_000:008D",
    "jp": "まーったく、{br}アクジがダメ出しばかりするから{br}こんなことになるですよー。",
-   "en": "",
+   "en": "Hooonestly~. This is what happens when Akuji{br}keeps shooting everything down, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/01_0_000:00DA",
    "jp": "話すら聞かなかったヤツも{br}いるんだけれどな…。",
-   "en": "",
+   "en": "Though some people wouldn't even hear me out...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/01_0_000:0117",
    "jp": "それにしても居心地が悪いな。{br}ちょっとフラつくか。",
-   "en": "",
+   "en": "Man, the atmosphere in here is awkward. Maybe{br}I'll wander around a bit.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

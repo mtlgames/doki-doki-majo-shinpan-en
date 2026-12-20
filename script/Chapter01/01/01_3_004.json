@@ -5,38 +5,38 @@
   {
    "id": "Chapter01/01/01_3_004:000D",
    "jp": "独特な色をした床だ。",
-   "en": "",
+   "en": "A floor in a peculiar color.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_004:0026",
    "jp": "目に見えるゴミは一つもない。",
-   "en": "",
+   "en": "There's not a single speck of visible trash.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_004:004B",
    "jp": "床にはなにも落ちていない。",
-   "en": "",
+   "en": "There's nothing on the floor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_004:006A",
    "jp": "もし、何か落ちてたら{br}商品として売ってそうだな。",
-   "en": "",
+   "en": "If anything was lying around, they'd probably{br}sell it as merchandise.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

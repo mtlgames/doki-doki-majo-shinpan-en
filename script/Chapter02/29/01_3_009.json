@@ -5,20 +5,20 @@
   {
    "id": "Chapter02/29/01_3_009:000E",
    "jp": "天井に変わったところはない。",
-   "en": "",
+   "en": "Nothing unusual about the ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/29/01_3_009:0033",
    "jp": "ん？　今天井から音が…",
-   "en": "",
+   "en": "Hm? Was that a noise from the ceiling just now...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/29/01_3_009:004E",
@@ -32,20 +32,20 @@
   {
    "id": "Chapter02/29/01_3_009:005B",
    "jp": "気のせいか。",
-   "en": "",
+   "en": "Guess it was nothing.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/29/01_3_009:0070",
    "jp": "蛍光灯が部屋全体を照らしている。",
-   "en": "",
+   "en": "Fluorescent lights illuminate the whole room.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

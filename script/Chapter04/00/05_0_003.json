@@ -5,38 +5,38 @@
   {
    "id": "Chapter04/00/05_0_003:0034",
    "jp": "今日はとてもいい天気だ。",
-   "en": "",
+   "en": "It's really nice weather today.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/05_0_003:0059",
    "jp": "雲がゆっくり流れていく。{br}雲を見てるとなごむな…。",
-   "en": "",
+   "en": "The clouds are drifting slowly. Watching clouds{br}is so relaxing...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/05_0_003:0098",
    "jp": "空は今日も青い…。",
-   "en": "",
+   "en": "The sky is blue again today...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/05_0_003:00B7",
    "jp": "遠くに空を自由に飛ぶ鳥が見える。",
-   "en": "",
+   "en": "In the distance, I see birds flying freely{br}through the sky.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

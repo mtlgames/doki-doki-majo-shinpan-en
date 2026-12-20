@@ -5,38 +5,38 @@
   {
    "id": "Chapter02/28/01_2_008:000D",
    "jp": "スカートが脱ぎ捨てられている。",
-   "en": "",
+   "en": "Someone's left a skirt lying where they took{br}it off.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/28/01_2_008:0030",
    "jp": "（ちょっと目のやり場に困るな…）",
-   "en": "",
+   "en": "(I don't really know where to look...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/28/01_2_008:0059",
    "jp": "チア部員が脱ぎ捨てたスカートがある。",
-   "en": "",
+   "en": "There's a skirt some cheerleader took off and{br}tossed aside.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/28/01_2_008:0082",
    "jp": "まさか、まほのじゃ…{br}って、まほはスカートを{br}持ってなかったか。",
-   "en": "",
+   "en": "Don't tell me it's Maho's... Wait, Maho doesn't{br}even own a skirt, does she?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

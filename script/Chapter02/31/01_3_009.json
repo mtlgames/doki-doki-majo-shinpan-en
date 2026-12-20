@@ -5,20 +5,20 @@
   {
    "id": "Chapter02/31/01_3_009:000D",
    "jp": "図書室の床だ。{br}目に見えるゴミは{br}一つもない。",
-   "en": "",
+   "en": "It's the library floor. There isn't a speck of{br}trash in sight.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/31/01_3_009:0044",
    "jp": "床にはなにも落ちていない。",
-   "en": "",
+   "en": "There's nothing on the floor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

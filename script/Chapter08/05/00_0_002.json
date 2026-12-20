@@ -23,11 +23,11 @@
   {
    "id": "Chapter08/05/00_0_002:004A",
    "jp": "マリア！",
-   "en": "",
+   "en": "Maria!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/05/00_0_002:0074",
@@ -257,11 +257,11 @@
   {
    "id": "Chapter08/05/00_0_002:0435",
    "jp": "お！？",
-   "en": "",
+   "en": "Whoa?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/05/00_0_002:0440",
@@ -410,11 +410,11 @@
   {
    "id": "Chapter08/05/00_0_002:069B",
    "jp": "はいはい。",
-   "en": "",
+   "en": "Yeah, yeah.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

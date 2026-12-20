@@ -5,29 +5,29 @@
   {
    "id": "Chapter02/00/05_3_006:0014",
    "jp": "バスケットのゴールだ。",
-   "en": "",
+   "en": "It's a basketball hoop.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/05_3_006:002F",
    "jp": "ここじゃムリだろ…。",
-   "en": "",
+   "en": "This place won't work...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/05_3_006:004F",
    "jp": "（体育館で広い場所といったら{icon1}{icon2}）",
-   "en": "",
+   "en": "(A wide-open space in the gym would be{icon1}{icon2})",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

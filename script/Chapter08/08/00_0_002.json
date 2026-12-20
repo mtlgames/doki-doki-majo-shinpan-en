@@ -14,20 +14,20 @@
   {
    "id": "Chapter08/08/00_0_002:0051",
    "jp": "まほ！",
-   "en": "",
+   "en": "Maho!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_002:006D",
    "jp": "あ、アクジさん！",
-   "en": "",
+   "en": "Ah, Akuji-san!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_002:0082",
@@ -77,11 +77,11 @@
   {
    "id": "Chapter08/08/00_0_002:0163",
    "jp": "でも…。",
-   "en": "",
+   "en": "But...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_002:0170",
@@ -104,11 +104,11 @@
   {
    "id": "Chapter08/08/00_0_002:020E",
    "jp": "まほ…。",
-   "en": "",
+   "en": "Maho...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_002:0225",
@@ -167,11 +167,11 @@
   {
    "id": "Chapter08/08/00_0_002:02EF",
    "jp": "ほら。",
-   "en": "",
+   "en": "Here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_002:0300",
@@ -275,29 +275,29 @@
   {
    "id": "Chapter08/08/00_0_002:042F",
    "jp": "まほ…。",
-   "en": "",
+   "en": "Maho...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_002:0446",
    "jp": "アクジさん、ありがとうございます！",
-   "en": "",
+   "en": "Thank you, Akuji-san!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/08/00_0_002:0471",
    "jp": "おう！",
-   "en": "",
+   "en": "Yeah!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

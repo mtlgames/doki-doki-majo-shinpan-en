@@ -5,83 +5,83 @@
   {
    "id": "Chapter03/00/01_0_006:000E",
    "jp": "毎日掃除されているだけあって、{br}床にはゴミ一つない。",
-   "en": "",
+   "en": "It's cleaned every day, so there's not a speck{br}of trash on the floor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/01_0_006:005F",
    "jp": "アクジよ、目が悪くなったのですか？",
-   "en": "",
+   "en": "Akuji, have your eyes gone bad?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/01_0_006:0086",
    "jp": "なんでだよ？",
-   "en": "",
+   "en": "Why do you say that?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/01_0_006:009D",
    "jp": "それは床なのですよ？{br}あやめさんこっちです。",
-   "en": "",
+   "en": "That's the floor, you know? Ayame-san is over{br}this way.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/01_0_006:00CE",
    "jp": "あやめを見てたつもりじゃねぇよ！",
-   "en": "",
+   "en": "I wasn't trying to look at Ayame!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/01_0_006:0117",
    "jp": "床に何か気になるものでもあるの？",
-   "en": "",
+   "en": "Is there something interesting on the floor?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/01_0_006:013C",
    "jp": "いや、別にこれといって{br}気になるものはないなぁ。",
-   "en": "",
+   "en": "Nah, nothing in particular, really.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/01_0_006:0177",
    "jp": "なら早く御堂さんに{br}声をかけなさいよ。{br}どっか行っちゃうわよ？",
-   "en": "",
+   "en": "Then hurry up and talk to Mido-san. She's going{br}to leave, you know?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/01_0_006:01BA",
    "jp": "よし、いっちょ話しかけてみるか！",
-   "en": "",
+   "en": "Alright, let's give this a shot!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

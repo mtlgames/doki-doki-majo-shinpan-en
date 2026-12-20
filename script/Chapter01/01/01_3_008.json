@@ -5,101 +5,101 @@
   {
    "id": "Chapter01/01/01_3_008:0039",
    "jp": "アクジよ。{br}これはいったい何なのですか？",
-   "en": "",
+   "en": "Akuji. What on earth is this thing?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_008:0066",
    "jp": "中に水が入っているから{br}水瓶なんじゃないか？",
-   "en": "",
+   "en": "It's got water in it, so I guess it's a water{br}pitcher?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_008:0097",
    "jp": "亀？",
-   "en": "",
+   "en": "A baseball pitcher?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_008:00A0",
    "jp": "違うよ、生き物じゃない{color2}かめ{color1}だよ。{br}ほら、水瓶座とか言うだろ？",
-   "en": "",
+   "en": "No, not the kind that's a person, a {color2}pitcher{color1}. You{br}know, like the one Aquarius pours from?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_008:0100",
    "jp": "なるほど！！{br}その{color2}かめ{color1}ですか！！",
-   "en": "",
+   "en": "I see!! That kind of {color2}pitcher{color1}!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_008:0140",
    "jp": "ときにアクジよ。{br}{color2}みずがめざ{color1}とはなんですか？",
-   "en": "",
+   "en": "By the way, Akuji. What is an {color2}Aquarius{color1}?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_008:0175",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_008:0195",
    "jp": "この瓶、大量に水が入ってるな…。",
-   "en": "",
+   "en": "This pitcher's got a ton of water in it...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_008:01C0",
    "jp": "飲みたければ、{br}飲んでもいいアルよ。",
-   "en": "",
+   "en": "Want a drink? Go right ahead, help yourself.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_008:01E9",
    "jp": "本当か？　{br}今のどが渇いてて、ちょうど{br}水が飲みたかったんだよ…。",
-   "en": "",
+   "en": "Really? I'm kinda thirsty right now, and I was{br}just wanting some water...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_008:0230",
    "jp": "ゴクッゴクッ。",
-   "en": "",
+   "en": "*Gulp, gulp.*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_008:0243",
@@ -113,74 +113,74 @@
   {
    "id": "Chapter01/01/01_3_008:0254",
    "jp": "うゎっ！{br}しょっぱいぞこれ！",
-   "en": "",
+   "en": "Bleh! This stuff is salty!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_008:027B",
    "jp": "海水なんだから{br}しょっぱいのは当然ネ。",
-   "en": "",
+   "en": "It's seawater, so of course it's salty.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_008:02A6",
    "jp": "海水って…。{br}お前そんなもの飲ませるなよ…。",
-   "en": "",
+   "en": "Seawater...? Don't make people drink that...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_008:02DD",
    "jp": "飲ませてなんかいないアルよ。{br}お兄さんは飲みたいから飲んだ。{br}ただそれだけネ。",
-   "en": "",
+   "en": "I didn't make you drink anything. You wanted a{br}drink, so you drank. Simple as that.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_008:0330",
    "jp": "ああ、ちなみに{br}これは何だ？　と聞かれていたら、{br}ワタシは{color2}海水{color1}と答えていたアルよ。",
-   "en": "",
+   "en": "Oh, and for the record, if you'd asked \"What's{br}this?\", I'd have answered {color2}seawater{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_008:038B",
    "jp": "先入観にとらわれて、{br}ちゃんと確認を取らなかった{br}お兄さんが悪いネ。",
-   "en": "",
+   "en": "You got stuck on assumptions and didn't check{br}properly. Your own fault, young man.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_008:03DA",
    "jp": "（くそっ、反論できない……）",
-   "en": "",
+   "en": "(Dammit, I can't argue with that......)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_008:03FF",
    "jp": "海水の入った水瓶がある。",
-   "en": "",
+   "en": "A water pitcher full of seawater.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

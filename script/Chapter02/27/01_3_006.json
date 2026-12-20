@@ -5,29 +5,29 @@
   {
    "id": "Chapter02/27/01_3_006:000D",
    "jp": "蛍光灯の光が{br}廊下を照らしている。",
-   "en": "",
+   "en": "Fluorescent lights illuminate the hallway.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/27/01_3_006:0038",
    "jp": "蛍光灯は白い光を放っている。",
-   "en": "",
+   "en": "The fluorescent lights give off a white glow.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/27/01_3_006:0059",
    "jp": "どうやら新品のようだ。",
-   "en": "",
+   "en": "Looks like they're brand-new.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

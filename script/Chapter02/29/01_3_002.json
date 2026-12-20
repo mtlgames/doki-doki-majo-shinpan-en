@@ -5,29 +5,29 @@
   {
    "id": "Chapter02/29/01_3_002:000E",
    "jp": "この扉の先には、{br}実験で使われる薬品や{br}器具などが保管されている。",
-   "en": "",
+   "en": "Chemicals and equipment used in experiments are{br}stored beyond this door.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/29/01_3_002:0065",
    "jp": "カギがかかっている。",
-   "en": "",
+   "en": "It's locked.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/29/01_3_002:0082",
    "jp": "理科準備室への扉がある。",
-   "en": "",
+   "en": "There's a door to the science prep room.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

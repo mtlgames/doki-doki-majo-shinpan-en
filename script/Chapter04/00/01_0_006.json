@@ -5,65 +5,65 @@
   {
    "id": "Chapter04/00/01_0_006:0034",
    "jp": "最近取り替えたばかりらしい、{br}校内放送用のスピーカーがある。",
-   "en": "",
+   "en": "A PA speaker that looks like it was just{br}replaced recently.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/01_0_006:0079",
    "jp": "このスピーカーは{br}ボクター製のようだ。",
-   "en": "",
+   "en": "This speaker seems to be Boctor-brand.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/01_0_006:00A4",
    "jp": "（最近、周りの電気製品が{br}　ボクター製ばかりな気がするぞ…）",
-   "en": "",
+   "en": "(Lately it feels like every electronic thing{br}around me is Boctor-brand...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/01_0_006:00E5",
    "jp": "（まぁオレは、品質がよければ{br}　メーカーなんて{br}　どこでもいいんだけれど）",
-   "en": "",
+   "en": "(Well, as long as the quality's good, I don't care{br}what company makes it.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/01_0_006:0138",
    "jp": "放送用のボクター製スピーカーだ。",
-   "en": "",
+   "en": "A Boctor-brand PA speaker.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/01_0_006:0161",
    "jp": "特に気になるところはないな。",
-   "en": "",
+   "en": "Nothing that catches my eye.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/01_0_006:0182",
    "jp": "あまり長い間見ていると{br}変人扱いされそうでイヤだな…。",
-   "en": "",
+   "en": "If I stare at it too long, people'll think I'm a{br}weirdo. Not cool...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

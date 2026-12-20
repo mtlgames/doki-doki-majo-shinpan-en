@@ -5,20 +5,20 @@
   {
    "id": "Chapter01/13/01_1_002:000D",
    "jp": "地面には、大きなアリの巣がある。",
-   "en": "",
+   "en": "There's a big anthill in the ground.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/13/01_1_002:0036",
    "jp": "地面にはなにも落ちていない。",
-   "en": "",
+   "en": "There's nothing lying on the ground.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

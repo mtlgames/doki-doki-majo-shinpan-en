@@ -23,29 +23,29 @@
   {
    "id": "Chapter00/00/03_2_012:0063",
    "jp": "バッグの上に…ってことは{br}どかさなきゃな。",
-   "en": "",
+   "en": "It's on top of the bag... so I'll have to move it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/03_2_012:00A3",
    "jp": "邪魔ですねぇ…。{br}こんなものはポイッですよ。",
-   "en": "",
+   "en": "What a nuisance... Stuff like this just gets{br}tossed, you know.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/03_2_012:00E2",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

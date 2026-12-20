@@ -5,20 +5,20 @@
   {
    "id": "Chapter01/14/01_0_001:000D",
    "jp": "机に目立ったところはない。",
-   "en": "",
+   "en": "Nothing stands out about the desks.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/14/01_0_001:0030",
    "jp": "魔法陣の描かれた机はもうないようだ。",
-   "en": "",
+   "en": "Looks like there aren't any desks with magic{br}circles anymore.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

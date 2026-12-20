@@ -5,158 +5,158 @@
   {
    "id": "Chapter02/00/03_1_001:0043",
    "jp": "さてと、どうしたもんかな…。",
-   "en": "",
+   "en": "Now then, what to do...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_001:0067",
    "jp": "あきらめる",
-   "en": "",
+   "en": "Give up",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter02/00/03_1_001:0072",
    "jp": "何とかしてみる",
-   "en": "",
+   "en": "Try to force it anyway",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter02/00/03_1_001:0081",
    "jp": "まほに頼んでみる",
-   "en": "",
+   "en": "Ask Maho for help",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter02/00/03_1_001:0096",
    "jp": "…オレじゃどうしようもないな。",
-   "en": "",
+   "en": "...There's nothing I can do about this.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_001:00BD",
    "jp": "すぅううう、{br}はぁああああああ。",
-   "en": "",
+   "en": "Hhhhhhhh... Haaaaaaaaah!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_001:00F3",
    "jp": "あ、アクジさん？",
-   "en": "",
+   "en": "A-Akuji-san?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_001:011F",
    "jp": "シ、シモベよ！　まさか、{br}禁断のあの技を使うのですか！？",
-   "en": "",
+   "en": "M-Minion! Don't tell me you're going to use THAT{br}forbidden technique?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_001:0166",
    "jp": "必殺！　{color2}泰山鳴動拳{color1}！！！！",
-   "en": "",
+   "en": "Special move! {color2}Mountain-Quaking Fist{color1}!!!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_001:01A6",
    "jp": "……ただのパンチじゃない。",
-   "en": "",
+   "en": "......That's just a punch.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_001:01D7",
    "jp": "いってぇええええええええええええええ{br}ええええええええええええええええ！！",
-   "en": "",
+   "en": "OWWWWWWWWWWWWWWWWWWWWWWWWWWWWW{br}WWWWWWWWWWWWWWWWWWWWWWWWWWWWW!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_001:0233",
    "jp": "だ、大丈夫ですか、アクジさん！？",
-   "en": "",
+   "en": "A-Are you okay, Akuji-san?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_001:026F",
    "jp": "まあ、こうなることは{br}わかっていたのですけどねぇ…。",
-   "en": "",
+   "en": "Well, Lulu knew this would happen, you know...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_001:02BF",
    "jp": "ちょっとは頭使いなさいよ…、バカ。",
-   "en": "",
+   "en": "Use your head a little... Idiot.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_001:02F8",
    "jp": "まほ、お前なら{br}何とかできるんじゃないか？",
-   "en": "",
+   "en": "Maho, can't you do something about this?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_001:032B",
    "jp": "（マジックシェルターか…{br}　まほなら何とかできるかな？）",
-   "en": "",
+   "en": "(A Magic Shelter, huh... Maybe Maho can do{br}something?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_001:036C",
    "jp": "（さっさと{br}　おっさんにはどいてもらおう）",
-   "en": "",
+   "en": "(Let's get that old guy out of the way, quick.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_001:039F",
@@ -188,47 +188,47 @@
   {
    "id": "Chapter02/00/03_1_001:041C",
    "jp": "これならまほの魔法で消せるかも…{br}危険でしょうか？",
-   "en": "",
+   "en": "Maho's magic might be able to erase this... Would{br}it be dangerous?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_001:046E",
    "jp": "大丈夫、そのハゲ頭の通行人以外、{br}周囲に人はいないようです。{br}ばんばんやっちゃってくださいー。",
-   "en": "",
+   "en": "It's fine. Apart from that bald-headed{br}passerby, there's nobody around. Go ahead and{br}let 'er rip~",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_001:04D5",
    "jp": "いるじゃねえか！{br}はやくどかせ！{br}（っていうかこいつは誰だ！？）",
-   "en": "",
+   "en": "So there IS someone! Get him outta here! (And{br}who the heck is this guy?!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_001:0541",
    "jp": "あの…。{br}アクジさん{icon1}{icon0}",
-   "en": "",
+   "en": "Um... Akuji-san{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_001:055E",
    "jp": "ちょっとまってくれ、{br}今、どかすから。",
-   "en": "",
+   "en": "Hang on, I'll get him out of the way.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_001:059B",
@@ -251,11 +251,11 @@
   {
    "id": "Chapter02/00/03_1_001:05C7",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

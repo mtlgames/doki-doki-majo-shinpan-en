@@ -5,112 +5,112 @@
   {
    "id": "Chapter00/00/06_3_001:009A",
    "jp": "ここに赤井まほが{br}入って行くのを確かに見た。",
-   "en": "",
+   "en": "I definitely saw Maho Akai go in here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/06_3_001:00CB",
    "jp": "そして、出てこないまま、{br}気配は消えた。{br}…どういうことだ？",
-   "en": "",
+   "en": "And then, without ever coming out, she was just{br}gone. ...What's going on?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/06_3_001:0138",
    "jp": "カギが掛かっている…頑丈な扉だし、{br}ムリにやっても開きそうにない。",
-   "en": "",
+   "en": "It's locked... It's a sturdy door. Forcing it{br}doesn't look like it'll work.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/06_3_001:0181",
    "jp": "何とかしてみる",
-   "en": "",
+   "en": "Try to force it anyway",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter00/00/06_3_001:0190",
    "jp": "あきらめる",
-   "en": "",
+   "en": "Give up",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter00/00/06_3_001:019F",
    "jp": "すぅううう、{br}はぁああああああ。",
-   "en": "",
+   "en": "Hhhhhhhh... Haaaaaaaaah!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/06_3_001:01C8",
    "jp": "ぬぉおおおおおおおおおおおおおおおお{br}おおおおおおおおおおおおおお！！！！",
-   "en": "",
+   "en": "Nnnnuuuuooooooooooooh! Hnnnnnnnnnngh!{br}Rrrrrraaaaaaaaaaaaagh!!!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/06_3_001:0219",
    "jp": "はぁ…はぁ…はぁ……{br}ふぅうう…。",
-   "en": "",
+   "en": "Huff... huff... huff... Phewww...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/06_3_001:0240",
    "jp": "やっぱダメか。",
-   "en": "",
+   "en": "Yeah, no good.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/06_3_001:025A",
    "jp": "仕方ない、出直すか…。",
-   "en": "",
+   "en": "Can't be helped. I'll try again later...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/06_3_001:027C",
    "jp": "扉は固く閉ざされ、{br}来訪者を拒んでいる。",
-   "en": "",
+   "en": "The door is shut tight, turning away all visitors.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/06_3_001:02A9",
    "jp": "仕方ない、出直すか…。",
-   "en": "",
+   "en": "Can't be helped. I'll try again later...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

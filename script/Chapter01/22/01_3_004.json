@@ -5,29 +5,29 @@
   {
    "id": "Chapter01/22/01_3_004:000D",
    "jp": "黒板がある。{br}端の方に女の子の絵が{br}かかれている。",
-   "en": "",
+   "en": "It's a blackboard. There's a drawing of a girl in{br}the corner.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/22/01_3_004:0044",
    "jp": "よく見ると、まほに似ている{br}ような気がする。",
-   "en": "",
+   "en": "If I look closely, it kinda looks like Maho.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/22/01_3_004:0079",
    "jp": "黒板の縁には{br}チョークの粉がたまっている。",
-   "en": "",
+   "en": "Chalk dust has piled up on the blackboard ledge.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

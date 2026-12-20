@@ -5,29 +5,29 @@
   {
    "id": "Chapter01/00/07_0_003:000D",
    "jp": "床に変わったところはない。",
-   "en": "",
+   "en": "There's nothing unusual about the floor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/07_0_003:0030",
    "jp": "床にはなんと{icon1}{icon0}",
-   "en": "",
+   "en": "On the floor there is, surprisingly{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/07_0_003:0045",
    "jp": "{speed8}………{speed2}なにもない。",
-   "en": "",
+   "en": "{speed8}.........{speed2}nothing.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

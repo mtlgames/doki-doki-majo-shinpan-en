@@ -5,56 +5,56 @@
   {
    "id": "Chapter04/02/02_0_010:0034",
    "jp": "実験器具を置いたり、{br}黒板を書き写すのに使う机だ。",
-   "en": "",
+   "en": "The desks we use for setting down lab{br}equipment and copying from the blackboard.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/02_0_010:006F",
    "jp": "実験の時に、こぼされた薬品や生徒達の{br}落書きで汚れている。",
-   "en": "",
+   "en": "They're stained with chemicals spilled during{br}experiments and students' doodles.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/02_0_010:00B2",
    "jp": "遠目では、机自体が黒いので{br}汚れはめだたない。",
-   "en": "",
+   "en": "From a distance, the desks are black, so the{br}stains don't stand out.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/02_0_010:00E9",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/02_0_010:00FC",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/02_0_010:010F",
    "jp": "何もありませんよー。",
-   "en": "",
+   "en": "There's nothing here, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

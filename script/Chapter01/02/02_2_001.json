@@ -5,47 +5,47 @@
   {
    "id": "Chapter01/02/02_2_001:0028",
    "jp": "…何も見つからないな。",
-   "en": "",
+   "en": "...I can't find anything.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/02_2_001:0049",
    "jp": "…何もないな…。",
-   "en": "",
+   "en": "...There's nothing...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/02_2_001:006D",
    "jp": "どうやら、ここには{br}何もないみたいだな…。",
-   "en": "",
+   "en": "Looks like there's nothing here...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/02_2_001:00A0",
    "jp": "くそっ！{br}危ない橋まで渡ったのに{br}結局無駄足だったか。",
-   "en": "",
+   "en": "Dammit! I crossed a dangerous bridge for this{br}and it was a wasted trip after all.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/02_2_001:00E6",
    "jp": "あははっ！　だよねー！{br}でも怖くないー？",
-   "en": "",
+   "en": "Ahaha! Right?! But isn't that scary?",
    "max": 127,
    "box": "dialogue",
    "speaker": "声",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/02_2_001:0113",
@@ -59,158 +59,158 @@
   {
    "id": "Chapter01/02/02_2_001:011C",
    "jp": "（やばい、誰か来るぞ…？{br}　こ、これってむしろ{br}　オレが犯人扱いってオチか！？）",
-   "en": "",
+   "en": "(Crap, someone's coming...? W-Wait, is this gonna{br}end with ME getting treated as the culprit?!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/02_2_001:0174",
    "jp": "ロッカーの中に隠れる",
-   "en": "",
+   "en": "Hide in a locker",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter01/02/02_2_001:0189",
    "jp": "全力で逃げる",
-   "en": "",
+   "en": "Run for it",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter01/02/02_2_001:0196",
    "jp": "窓から逃げる",
-   "en": "",
+   "en": "Escape out the window",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter01/02/02_2_001:01A7",
    "jp": "（ええぃ、ここだ！{br}　頼む…オレは犯人じゃねぇんだ…！）",
-   "en": "",
+   "en": "(Screw it, in here! Please... I'm not the culprit...!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/02_2_001:01E4",
    "jp": "段々と近づいてくる足音。{br}やがて、それは{br}オレの潜むロッカーの近くで止まる。",
-   "en": "",
+   "en": "The footsteps draw closer and closer.{br}Eventually, they stop near the locker where I'm{br}hiding.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/02_2_001:0235",
    "jp": "人数は…２人。何らかの理由で{br}部活の参加に遅れたのか、{br}今から着替え始めるようだった。",
-   "en": "",
+   "en": "Two of them... For some reason they were late{br}to club practice, and it sounded like they were{br}just starting to change.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/02_2_001:02AB",
    "jp": "ふぅ…なんとか乗り切った…。{br}あやうくオレが{br}変態になるとこだった…。",
-   "en": "",
+   "en": "Phew... I somehow made it through... I almost{br}ended up a pervert...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/02_2_001:02FE",
    "jp": "仕方ねぇ…！{br}ちょい悪をなめるなよ！！",
-   "en": "",
+   "en": "No choice...! Don't underestimate a mild{br}delinquent!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/02_2_001:0339",
    "jp": "きゃっ！！",
-   "en": "",
+   "en": "Eek!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "声",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/02_2_001:0348",
    "jp": "あっ、あの学ラン西村君じゃない！？",
-   "en": "",
+   "en": "Hey, that black school uniform... isn't that{br}Nishimura-kun?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "声",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/02_2_001:036F",
    "jp": "えー！？{br}もしかしてまほの下着、{br}盗ったのって西村君！？",
-   "en": "",
+   "en": "What?! Wait, was it Nishimura-kun who stole{br}Maho's underwear?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "声",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/02_2_001:03AC",
    "jp": "全力で女子更衣室から駆け出した。{br}学生服を着てるのなんてオレ以外には{br}いないだろうし、さすがにバレるか…。",
-   "en": "",
+   "en": "I bolted out of the girls' locker room at full{br}speed. Nobody but me wears that school{br}uniform, so I'm probably busted...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/02_2_001:041B",
    "jp": "また汚名が増えるのか？　仕方ない。{br}そこは犯人を捕まえてから{br}まほになんとかしてもらうとするか…。",
-   "en": "",
+   "en": "Another stain on my name? Oh well. I'll just{br}catch the culprit and have Maho clear it up{br}for me...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/02_2_001:0486",
    "jp": "（２階…ここなら最悪落ちても{br}　大丈夫だろう…。なんとか{br}　隣の教室まで行ければいいんだ！）",
-   "en": "",
+   "en": "(Second floor... Even if I fall, I should be okay...{br}I just have to make it to the next classroom{br}over!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/02_2_001:0518",
    "jp": "（隣は図書室か…窓は開いてるな…{br}　よし、行ける！！）",
-   "en": "",
+   "en": "(Next door is the library... and the window's{br}open... All right, I can make it!!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/02_2_001:056F",
    "jp": "ふぅ…間一髪って感じだな。",
-   "en": "",
+   "en": "Phew... That was a close one.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/02_2_001:059B",
@@ -224,101 +224,101 @@
   {
    "id": "Chapter01/02/02_2_001:05AA",
    "jp": "（ものすごくにらまれてるぞ…？{br}　これは無視しといたほうがいいな…）",
-   "en": "",
+   "en": "(She's glaring at me like crazy...? Better just{br}ignore her...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/02_2_001:05F3",
    "jp": "待ちなさい！",
-   "en": "",
+   "en": "Hold it right there!",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/02_2_001:0604",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/02_2_001:0613",
    "jp": "そこの学生服！{br}聞こえなかったのですか！？",
-   "en": "",
+   "en": "You in the school uniform! Did you not hear me?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/02_2_001:0642",
    "jp": "え、お、オレ？　な、なにか用か？",
-   "en": "",
+   "en": "Huh, m-me? Wh-What do you want?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/02_2_001:0667",
    "jp": "窓から入ってきて{br}どういうつもりですか？",
-   "en": "",
+   "en": "What do you think you're doing, coming in{br}through the window?",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/02_2_001:0698",
    "jp": "いや、それにはちょい悪的な{br}事情がいくつかあってだな…。",
-   "en": "",
+   "en": "Well, see, there are a few mild-delinquent-type{br}reasons for that...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/02_2_001:06D5",
    "jp": "ちょい悪…なるほど。{br}あなたが西村アクジね？",
-   "en": "",
+   "en": "Mild delinquent... I see. So you're Akuji{br}Nishimura?",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/02_2_001:0706",
    "jp": "あっ、あぁ…まぁそんなとこだ。",
-   "en": "",
+   "en": "Uh, y-yeah... something like that.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/02_2_001:0729",
    "jp": "はっきりしませんね？　まぁいいわ。{br}しばらくこの図書室には出入り禁止！{br}いいわね？",
-   "en": "",
+   "en": "Not very clear, are you? Well, fine. You're{br}banned from this library for a while!{br}Understood?",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/02_2_001:0784",
    "jp": "…ったく、わかったよ。",
-   "en": "",
+   "en": "...Sheesh, fine.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

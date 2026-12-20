@@ -5,164 +5,164 @@
   {
    "id": "Chapter03/00/09_2_000:0019",
    "jp": "昇降口で靴を履き替えていると、{br}てこてことれんげが近づいてきた。",
-   "en": "",
+   "en": "While I was changing my shoes at the entrance,{br}Renge came toddling up to me.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:006B",
    "jp": "あーたん、あーたん。{br}今日はれんげどんと、{br}ちこっとお出かけなのです。",
-   "en": "",
+   "en": "Ah-tan, Ah-tan. Today you're going on a tiny{br}little outing with Renge-don, yes indeed.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:00B6",
    "jp": "はぁ？　どこにだよ？{br}くつ箱ならお断りだぞ。",
-   "en": "",
+   "en": "Huh? Where to? If it's your shoe locker again,{br}I'll pass.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:00ED",
    "jp": "ついてくればわかるのです。{br}レッツ＆ゴーで爆走なのですよ！",
-   "en": "",
+   "en": "Follow me and you'll see. Let's & Go, full{br}throttle, y'see!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:014A",
    "jp": "うみゅ。ついたのですよ。",
-   "en": "",
+   "en": "Umyu. We're here, y'see.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:0167",
    "jp": "ってメイド喫茶じゃねぇか！？{br}オレはこんなとこ嫌だ、帰る！",
-   "en": "",
+   "en": "Wait, this is a maid cafe?! I don't wanna be in a{br}place like this. I'm going home!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:01AC",
    "jp": "あなどってはいかんのです。",
-   "en": "",
+   "en": "Don't you underestimate it, now.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:01D1",
    "jp": "ここはレアゲームも遊べる、{br}れんげどんごようたしの{br}ゲームスポットなのですよ！",
-   "en": "",
+   "en": "This is Renge-don's go-to game spot, where you{br}can even play rare games, y'see!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:0232",
    "jp": "お帰りなさいませ、ご主人さま。",
-   "en": "",
+   "en": "Welcome home, Master.",
    "max": 127,
    "box": "dialogue",
    "speaker": "声",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:0256",
    "jp": "今まさに店から帰ろうとしていたのに{br}お帰りなさいませ、と声をかけられた。{br}意味がわからない。",
-   "en": "",
+   "en": "I was literally about to go home from this place,{br}and someone greets me with \"Welcome home.\"{br}Makes no sense.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:02B7",
    "jp": "これだからメイド喫茶は嫌いなんだ。{br}とはいえ、挨拶させておいて{br}店を出るのもかなり気まずい。",
-   "en": "",
+   "en": "This is exactly why I hate maid cafes. Still,{br}walking out after making her greet me would be{br}pretty awkward.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:0318",
    "jp": "仕方なく振り向くと{icon1}{icon0}",
-   "en": "",
+   "en": "Reluctantly, I turned around{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:03CB",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:03DA",
    "jp": "これは夢か幻か。{br}今、オレの目の前にいるのは{br}変わり果てた今回のターゲット…。",
-   "en": "",
+   "en": "Is this a dream or an illusion? Standing before{br}me right now is our target, utterly{br}transformed...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:042D",
    "jp": "ご主人さまぁー{br}少々こちらへよろしいでしょうか？{br}さっお急ぎくださいっ！",
-   "en": "",
+   "en": "Masterrr~, might you step this way for just a{br}moment? Come now, please hurry!",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:047A",
    "jp": "っと、店の奥へと押し込まれた。",
-   "en": "",
+   "en": "...And with that, I was shoved into the back of{br}the shop.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:04C2",
    "jp": "な、ななな、なんでキミが、ここに！？",
-   "en": "",
+   "en": "Wh-Wh-Wh-What are YOU doing here?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:04EB",
    "jp": "それはこっちのセリフだ！{br}お前なにやってるんだよ！？",
-   "en": "",
+   "en": "That's my line! What the heck are you doing?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:0524",
@@ -176,65 +176,65 @@
   {
    "id": "Chapter03/00/09_2_000:0533",
    "jp": "…なんだ、その…バイトか？{br}時給…よさそうだもんな…。",
-   "en": "",
+   "en": "...So, uh... is this a part-time job? I guess the{br}pay's... probably pretty good...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:056E",
    "jp": "……いや、あの…{br}そういうわけでは{icon1}{icon0}",
-   "en": "",
+   "en": "......No, um... It's not like that{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:0599",
    "jp": "ここでようやく状況を理解したのか{br}頬を紅潮させ押し黙る。",
-   "en": "",
+   "en": "Maybe she's only now grasping the situation. Her{br}cheeks flush red and she falls silent.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:05D6",
    "jp": "何か言いたそうにしているが、{br}あやめの口から言葉は出ない。",
-   "en": "",
+   "en": "She looks like she wants to say something, but{br}no words come out of Ayame's mouth.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:0619",
    "jp": "違うって…まさかとは思うけれど、{br}趣味なのか…？{br}ったく他のヤツらが知ったら驚くぞ？",
-   "en": "",
+   "en": "It's not that... I hate to ask, but is this a{br}hobby...? Sheesh, the others would be shocked if{br}they knew.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:0672",
    "jp": "みんなには黙っててくれないか？{br}…う、埋め合わせは…する。",
-   "en": "",
+   "en": "Would you keep quiet about this to everyone?{br}...I-I'll... make it up to you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:06B1",
    "jp": "そうだな…。{br}じゃあ、まずはコーヒーとタラスパ。",
-   "en": "",
+   "en": "Let's see... Okay, for starters, a coffee and the{br}cod roe spaghetti.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:06E6",
@@ -257,164 +257,164 @@
   {
    "id": "Chapter03/00/09_2_000:072E",
    "jp": "れんげのヤツには{br}オムライスとオレンジジュース。",
-   "en": "",
+   "en": "And for Renge here, an omelet rice and an{br}orange juice.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:0763",
    "jp": "あと、{br}おすすめのケーキってのを２つだ。{br}いやぁ悪いなぁ…メイドさん。",
-   "en": "",
+   "en": "Plus two of those recommended cakes. Gee,{br}sorry about this... Miss Maid.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:07AE",
    "jp": "なっ…キミは…！",
-   "en": "",
+   "en": "Wha-- You...!",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:07C3",
    "jp": "ん？　どうした？{br}メイドさんがそんな態度でいいのか？",
-   "en": "",
+   "en": "Hm? What's wrong? Is that any attitude for a{br}maid to take?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:0806",
    "jp": "か、かしこまりました、ご主人さま…。",
-   "en": "",
+   "en": "C-Certainly, Master...",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:0843",
    "jp": "　　　　　　～１時間後～",
-   "en": "",
+   "en": "             ~One Hour Later~",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:0876",
    "jp": "それじゃ、そろそろ帰るとするか。{br}行くぞ、れんげ！",
-   "en": "",
+   "en": "Well then, guess it's about time we headed home.{br}Let's go, Renge!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:08BA",
    "jp": "うに？　今いいところなのですよ。",
-   "en": "",
+   "en": "Uni? It's just getting to the good part, y'see.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:08DF",
    "jp": "このゲームはあと半分、{br}あと１２面をクリアすると{br}真の敵{color2}Ｘ帝王{color1}が登場するのです！",
-   "en": "",
+   "en": "This game's half done! Clear 12 more stages and{br}the true enemy, {color2}Emperor X{color1}, shows up!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:0938",
    "jp": "Ｘ帝王でもＲ皇帝でもいいから、{br}さっさと帰るんだよ。",
-   "en": "",
+   "en": "I don't care if it's Emperor X or Kaiser R, we're{br}going home already.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:097B",
    "jp": "にー…。{br}（ずるずる）",
-   "en": "",
+   "en": "Ni~... *drag drag*",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:09B3",
    "jp": "ふぅ…。",
-   "en": "",
+   "en": "Phew...",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:09C6",
    "jp": "行ってらっしゃいませー{br}ご主人さま、お嬢さま。",
-   "en": "",
+   "en": "Have a safe trip~, Master, Mistress.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:0A16",
    "jp": "な…どうして写真を撮る！？",
-   "en": "",
+   "en": "Wha-- Why are you taking a picture?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:0A4C",
    "jp": "うにに、{br}ここは撮影ＯＫのお店なのですよ？",
-   "en": "",
+   "en": "Uni-ni, this shop allows photos, y'see?",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:0A7B",
    "jp": "そういうことらしいぞ？　じゃあな。",
-   "en": "",
+   "en": "Guess that's how it is. See ya.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:0AB9",
    "jp": "ま、待てッ{icon1}{icon2}！！！！",
-   "en": "",
+   "en": "W-Wait{icon1}{icon2}!!!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/09_2_000:0AFC",
    "jp": "{color2}メイド姿の写真{color1}を手に入れた。",
-   "en": "",
+   "en": "Got the {color2}Maid Outfit Photo{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

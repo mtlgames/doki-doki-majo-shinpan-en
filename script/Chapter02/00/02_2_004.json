@@ -5,38 +5,38 @@
   {
    "id": "Chapter02/00/02_2_004:000D",
    "jp": "跳び箱がある。",
-   "en": "",
+   "en": "There's a vaulting box.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/02_2_004:0020",
    "jp": "この跳び箱…結構高くないか？",
-   "en": "",
+   "en": "Isn't this vaulting box kinda tall?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/02_2_004:0045",
    "jp": "跳び箱が置いてある。",
-   "en": "",
+   "en": "There's a vaulting box here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/02_2_004:005E",
    "jp": "持ち運びが大変そうだな…。",
-   "en": "",
+   "en": "Looks like a pain to carry around...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -77,11 +77,11 @@
   {
    "id": "Chapter05/00/07_2_090:019A",
    "jp": "　{br}　　　逆パンダをつかまえた！！",
-   "en": "",
+   "en": " {br}   You caught a Reverse Panda!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_090:01C8",
@@ -104,11 +104,11 @@
   {
    "id": "Chapter05/00/07_2_090:0208",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_090:0217",
@@ -122,20 +122,20 @@
   {
    "id": "Chapter05/00/07_2_090:026B",
    "jp": "あっ！",
-   "en": "",
+   "en": "Ah!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_090:0276",
    "jp": "どうしたまほ？",
-   "en": "",
+   "en": "What's wrong, Maho?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_090:028F",
@@ -167,29 +167,29 @@
   {
    "id": "Chapter05/00/07_2_090:0306",
    "jp": "えへへへ。",
-   "en": "",
+   "en": "Ehehehe.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_090:0318",
    "jp": "　{br}　　　逆パンダをつかまえた！！",
-   "en": "",
+   "en": " {br}   You caught a Reverse Panda!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/07_2_090:0372",
    "jp": "　{br}　　　逆パンダをつかまえた！！",
-   "en": "",
+   "en": " {br}   You caught a Reverse Panda!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

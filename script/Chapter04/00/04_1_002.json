@@ -5,119 +5,119 @@
   {
    "id": "Chapter04/00/04_1_002:0068",
    "jp": "『ようこそ！！　オカルト研究会へ』",
-   "en": "",
+   "en": "\"Welcome!! To the Occult Research Club\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/04_1_002:008F",
    "jp": "なんだこれ？",
-   "en": "",
+   "en": "What's this?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/04_1_002:00AD",
    "jp": "うふふふ。それに気づいたのね。{br}どうそれ？",
-   "en": "",
+   "en": "Ufufufu. So you noticed it. What do you think?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/04_1_002:00DC",
    "jp": "どうそれって、いわれてもな…{br}ただの勧誘だろ？",
-   "en": "",
+   "en": "What do I think? It's just a recruitment poster,{br}right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/04_1_002:0115",
    "jp": "失礼ね！　ただの勧誘だと思ったら{br}大間違いなんだから！",
-   "en": "",
+   "en": "How rude! If you think it's just a recruitment{br}poster, you're dead wrong!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/04_1_002:0150",
    "jp": "この研究会は世界におおいに{br}貢献することになのよ？",
-   "en": "",
+   "en": "This club is going to make a huge contribution to{br}the world, you know?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/04_1_002:0187",
    "jp": "その一員に、なれるんだから{icon1}{icon0}",
-   "en": "",
+   "en": "And you could become one of its members{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/04_1_002:01AB",
    "jp": "そうか。がんばれ。",
-   "en": "",
+   "en": "I see. Good luck with that.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/04_1_002:01D4",
    "jp": "怪しい掲示はなさそうだ。",
-   "en": "",
+   "en": "There don't seem to be any suspicious notices.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/04_1_002:01F9",
    "jp": "（ん…？）",
-   "en": "",
+   "en": "(Hm...?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/04_1_002:0208",
    "jp": "『購買部にて店員募集中』",
-   "en": "",
+   "en": "\"School Store Now Hiring Clerks\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/04_1_002:0225",
    "jp": "（おいおい…）",
-   "en": "",
+   "en": "(Hey, hey...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/04_1_002:0240",
    "jp": "（これ以上探して{br}　変なものを見つけたくないな…）",
-   "en": "",
+   "en": "(I'd rather not find anything weirder by{br}searching any more...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

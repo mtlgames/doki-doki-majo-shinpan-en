@@ -1,0 +1,14 @@
+# Search screen: bottom-screen buttons (map view; white 52 on brown 3, no outline) and nameplate cells 23-31 (white 254, blue outline 62, bg 224).
+# asset	view	png	options	rect	English	style
+_Data/Bg/Search/Interface_02_01_s.NCGR	map	search_buttons.png		60,50,45,14	Examine	font=vwf size=11 ink=52 fill=3 align=c valign=c
+_Data/Bg/Search/Interface_02_01_s.NCGR	map	search_buttons.png		60,84,45,14	Take	font=vwf size=11 ink=52 fill=3 align=c valign=c
+_Data/Bg/Search/Interface_02_01_s.NCGR	map	search_buttons.png		60,118,45,14	Log	font=vwf size=11 ink=52 fill=3 align=c valign=c
+_Data/Search/Interface_02_00_s.NCGR	cell:23	search_plate23.png		0,6,94,15	Akuji Nishimura	font=vwf size=11 ink=254 outline=62 fill=224 align=c valign=c
+_Data/Search/Interface_02_00_s.NCGR	cell:24	search_plate24.png		0,6,94,15	Angel Lulu	font=vwf size=11 ink=254 outline=62 fill=224 align=c valign=c
+_Data/Search/Interface_02_00_s.NCGR	cell:25	search_plate25.png		0,6,94,15	Maho Akai	font=vwf size=11 ink=254 outline=62 fill=224 align=c valign=c
+_Data/Search/Interface_02_00_s.NCGR	cell:26	search_plate26.png		0,6,94,15	Maria Abe	font=vwf size=11 ink=254 outline=62 fill=224 align=c valign=c
+_Data/Search/Interface_02_00_s.NCGR	cell:27	search_plate27.png		0,6,94,15	Renge Oda	font=vwf size=11 ink=254 outline=62 fill=224 align=c valign=c
+_Data/Search/Interface_02_00_s.NCGR	cell:28	search_plate28.png		0,6,94,15	Ayame Mido	font=vwf size=11 ink=254 outline=62 fill=224 align=c valign=c
+_Data/Search/Interface_02_00_s.NCGR	cell:29	search_plate29.png		0,6,94,15	Yuma Mochizuki	font=vwf size=11 ink=254 outline=62 fill=224 align=c valign=c
+_Data/Search/Interface_02_00_s.NCGR	cell:30	search_plate30.png		0,6,94,15	Merry Watabiki	font=vwf size=11 ink=254 outline=62 fill=224 align=c valign=c
+_Data/Search/Interface_02_00_s.NCGR	cell:31	search_plate31.png		0,6,94,15	Eve Seiya	font=vwf size=11 ink=254 outline=62 fill=224 align=c valign=c

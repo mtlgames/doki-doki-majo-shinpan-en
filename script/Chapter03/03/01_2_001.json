@@ -5,29 +5,29 @@
   {
    "id": "Chapter03/03/01_2_001:0023",
    "jp": "マリアが言ってんのは{br}非常ベルの奥にある{br}くぼみのことなのか？",
-   "en": "",
+   "en": "Is Maria talking about the recess behind the{br}fire alarm?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/03/01_2_001:0079",
    "jp": "奥には誰もいない。",
-   "en": "",
+   "en": "There's no one back there.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/03/01_2_001:0097",
    "jp": "ここはもういいだろう。{br}次の場所に行こう。",
-   "en": "",
+   "en": "That's enough here. Let's move on to the next{br}place.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,38 +5,38 @@
   {
    "id": "Chapter02/28/01_2_003:000D",
    "jp": "窓からはグラウンドが見える。",
-   "en": "",
+   "en": "I can see the field from the window.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/28/01_2_003:0032",
    "jp": "おっと！",
-   "en": "",
+   "en": "Whoops!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/28/01_2_003:003F",
    "jp": "危ない…。{br}誰かと目が合いそうになった。",
-   "en": "",
+   "en": "That was close... I almost made eye contact with{br}somebody.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/28/01_2_003:006C",
    "jp": "ここにいるところを見つかったら、{br}変態扱いされちまうから{br}気をつけないとな。",
-   "en": "",
+   "en": "If somebody catches me in here, they'll treat me{br}like a pervert, so I'd better be careful.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

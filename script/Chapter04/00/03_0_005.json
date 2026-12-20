@@ -5,92 +5,92 @@
   {
    "id": "Chapter04/00/03_0_005:0043",
    "jp": "廊下と教室を区切っている壁だ。",
-   "en": "",
+   "en": "The wall dividing the hallway from the classroom.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_005:006E",
    "jp": "所々だけれど汚れている。",
-   "en": "",
+   "en": "It's dirty in places.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_005:008B",
    "jp": "そういや廊下の壁って{br}あんまり掃除しねぇよな。",
-   "en": "",
+   "en": "Come to think of it, nobody really cleans the{br}hallway walls.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_005:00C6",
    "jp": "所々、汚れている壁だ。",
-   "en": "",
+   "en": "A wall that's dirty in places.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_005:00E9",
    "jp": "物がぶつかったんだろうか{br}ちょっとだけ凹んでいる。",
-   "en": "",
+   "en": "There's a small dent. Maybe something bumped{br}into it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_005:017D",
    "jp": "うーん…特に{br}おかしいところはないです。",
-   "en": "",
+   "en": "Hmm... Nothing seems strange in particular.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_005:01C9",
    "jp": "ひゃあ！{br}ひ、人の顔が…。",
-   "en": "",
+   "en": "Hyaa! A-A person's face...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_005:01E8",
    "jp": "ん？{br}まほ、き、気のせいだって。",
-   "en": "",
+   "en": "Hm? M-Maho, it's just your imagination.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_005:022C",
    "jp": "き、気のせいだといいんですけど…。",
-   "en": "",
+   "en": "I-I hope it's just my imagination...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_005:0272",
    "jp": "あ、あまり気にしても{br}仕方ないですよね…！",
-   "en": "",
+   "en": "I-I guess there's no use worrying about it...!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

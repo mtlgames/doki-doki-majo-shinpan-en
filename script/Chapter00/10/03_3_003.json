@@ -5,11 +5,11 @@
   {
    "id": "Chapter00/10/03_3_003:0034",
    "jp": "黒板ですよー。",
-   "en": "",
+   "en": "It's a blackboard, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/10/03_3_003:004B",
@@ -23,38 +23,38 @@
   {
    "id": "Chapter00/10/03_3_003:005B",
    "jp": "コクバン",
-   "en": "",
+   "en": "Blackboard",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/10/03_3_003:006C",
    "jp": "コクバン",
-   "en": "",
+   "en": "Blackboard",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/10/03_3_003:007D",
    "jp": "コクバン",
-   "en": "",
+   "en": "Blackboard",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/10/03_3_003:008E",
    "jp": "エラー",
-   "en": "",
+   "en": "Error",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

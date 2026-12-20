@@ -5,29 +5,29 @@
   {
    "id": "Chapter02/36/01_3_004:000E",
    "jp": "今日もいい天気だ。",
-   "en": "",
+   "en": "Nice weather again today.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/36/01_3_004:0029",
    "jp": "空は今日も青い。",
-   "en": "",
+   "en": "The sky is blue again today.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/36/01_3_004:0042",
    "jp": "月が薄っすらと見える。",
-   "en": "",
+   "en": "I can faintly see the moon.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

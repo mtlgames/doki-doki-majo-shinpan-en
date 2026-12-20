@@ -5,158 +5,158 @@
   {
    "id": "Chapter01/14/01_1_000:001B",
    "jp": "おい、ルル。",
-   "en": "",
+   "en": "Hey, Lulu.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/14/01_1_000:0039",
    "jp": "なんですか愚民よ？",
-   "en": "",
+   "en": "What is it, peon?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/14/01_1_000:0050",
    "jp": "なんですかじゃねぇ、このアホ天使。{br}今回、お前が魔女だって{br}怪しんでるヤツのことだけれど{icon1}{icon0}{icon0}",
-   "en": "",
+   "en": "Don't \"what is it\" me, you idiot angel. About the{br}one you suspect of being a witch this{br}time{icon1}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/14/01_1_000:00B3",
    "jp": "ルル様はアホ天使じゃないのです！",
-   "en": "",
+   "en": "Lulu-sama is not an idiot angel!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/14/01_1_000:00D8",
    "jp": "なんだ？{br}じゃあ、オヤジ天使か？",
-   "en": "",
+   "en": "What? Then you're a dirty-old-man angel?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/14/01_1_000:0114",
    "jp": "オヤジでもないのです！{br}ルル様は超美少女天使なのです！",
-   "en": "",
+   "en": "Not a dirty old man either! Lulu-sama is a{br}super-gorgeous angel girl!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/14/01_1_000:014F",
    "jp": "はいはい。",
-   "en": "",
+   "en": "Yeah, yeah.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/14/01_1_000:015E",
    "jp": "まったく、シモベアクジはルル様に{br}敬語の一つも使えないんですか！？",
-   "en": "",
+   "en": "Honestly, can't Minion Akuji use even a scrap of{br}polite language with Lulu-sama?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/14/01_1_000:01A8",
    "jp": "出来ねぇよ！",
-   "en": "",
+   "en": "No, I can't!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter01/14/01_1_000:01B5",
    "jp": "やってやるぜ！",
-   "en": "",
+   "en": "Fine, I'll do it!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter01/14/01_1_000:01C4",
    "jp": "お前が敬語を使う時は？",
-   "en": "",
+   "en": "When do YOU talk politely?",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter01/14/01_1_000:01DF",
    "jp": "ちょい悪のオレにはな…{br}敬語なんて必要ねぇんだよ！！",
-   "en": "",
+   "en": "A mild delinquent like me... has no need for polite{br}talk!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/14/01_1_000:022F",
    "jp": "社会のクズ！！",
-   "en": "",
+   "en": "Scum of society!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/14/01_1_000:0242",
    "jp": "ちょい悪はクズじゃねぇ！",
-   "en": "",
+   "en": "Mild delinquents aren't scum!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/14/01_1_000:026D",
    "jp": "そこまで言うならやってやるぜ！",
-   "en": "",
+   "en": "If you insist, then fine, I'll do it!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/14/01_1_000:02A7",
    "jp": "ほほぅ…。{br}それなら見ていてやるのです。",
-   "en": "",
+   "en": "Ohoho... Then Lulu-sama shall watch.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/14/01_1_000:02D4",
    "jp": "おはようございます、ルルさん。{br}本日の魔女探しにつきましては{br}いかがいたしましょうか？",
-   "en": "",
+   "en": "Good morning, Lulu-san. With regard to today's{br}witch search, how would you like me to proceed?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/14/01_1_000:032F",
@@ -170,110 +170,110 @@
   {
    "id": "Chapter01/14/01_1_000:033E",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/14/01_1_000:0364",
    "jp": "シモベアクジよ…。{br}気持ち悪いのです。",
-   "en": "",
+   "en": "Minion Akuji... That's creepy.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/14/01_1_000:038F",
    "jp": "…オレもそう思った。",
-   "en": "",
+   "en": "...I thought so too.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/14/01_1_000:03BF",
    "jp": "シモベはシモベのままが{br}いいってことですねぇ…。",
-   "en": "",
+   "en": "So a minion's best left as a minion, huh...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/14/01_1_000:03F4",
    "jp": "だろ？　わかればいいんだよ。",
-   "en": "",
+   "en": "Right? Glad you get it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/14/01_1_000:0423",
    "jp": "じゃあ、{br}お前が敬語を使う時はどんな時なんだ？",
-   "en": "",
+   "en": "So when do you use polite language, anyway?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/14/01_1_000:0456",
    "jp": "もちろん不良に絡まれたときですよ！",
-   "en": "",
+   "en": "When Lulu-sama gets picked on by delinquents,{br}obviously!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/14/01_1_000:047D",
    "jp": "おい！{br}ってか、天界に不良なんているのか！？",
-   "en": "",
+   "en": "Hey! Wait, there are delinquents in Heaven?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/14/01_1_000:04C5",
    "jp": "間違えました。{br}大天使様や権力を持っている方々には{br}もれなく敬語を使います。",
-   "en": "",
+   "en": "Lulu-sama misspoke. She uses polite language{br}with Archangel-sama and anyone else in power,{br}without exception.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/14/01_1_000:0516",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/14/01_1_000:0525",
    "jp": "恩を売っておいて損はないですからね。",
-   "en": "",
+   "en": "It never hurts to get on their good side,{br}after all.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/14/01_1_000:054E",
    "jp": "…権力の犬め！",
-   "en": "",
+   "en": "...Lackey of the powerful!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

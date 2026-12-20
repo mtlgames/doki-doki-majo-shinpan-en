@@ -5,65 +5,65 @@
   {
    "id": "Chapter04/04/02_1_000:001D",
    "jp": "おい、マリア。",
-   "en": "",
+   "en": "Hey, Maria.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/02_1_000:0041",
    "jp": "な、何よ？",
-   "en": "",
+   "en": "Wh-What?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/02_1_000:0050",
    "jp": "そのメガネのこと{icon1}{icon0}",
-   "en": "",
+   "en": "About those glasses{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/02_1_000:006F",
    "jp": "あ、大変っ！{br}先生に呼ばれてたんだわ！",
-   "en": "",
+   "en": "Oh, no! A teacher wanted to see me!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/02_1_000:00A4",
    "jp": "まだ何も言ってないんだけれど…。",
-   "en": "",
+   "en": "I haven't even said anything yet...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/02_1_000:00DA",
    "jp": "ええ。もう、いっそのこと強制捜査に{br}乗り出しましょうぜ、ダンナ！",
-   "en": "",
+   "en": "Indeed. Why not just go ahead and launch a{br}full-on raid, eh, boss!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/02_1_000:011F",
    "jp": "おいおい…。",
-   "en": "",
+   "en": "Oh, come on...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

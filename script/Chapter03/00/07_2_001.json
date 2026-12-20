@@ -5,65 +5,65 @@
   {
    "id": "Chapter03/00/07_2_001:000A",
    "jp": "これか？　お前のくつ箱。",
-   "en": "",
+   "en": "This one? Your shoe locker?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_001:0038",
    "jp": "そうなのです。{br}あーたんにあけて{br}ほしいんとですよ。",
-   "en": "",
+   "en": "That's right. Renge-don wants Ah-tan to open{br}it, yes indeed.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_001:0071",
    "jp": "どうしてだ？",
-   "en": "",
+   "en": "Why?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_001:0082",
    "jp": "れんげどんでは{br}うんともすんとも{br}いわないのです。",
-   "en": "",
+   "en": "It won't budge one bit for Renge-don.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_001:00C3",
    "jp": "たかがくつ箱がなんで{br}動かなくなるんだ？",
-   "en": "",
+   "en": "Why would a mere shoe locker stop opening?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_001:00F0",
    "jp": "どれどれ…。",
-   "en": "",
+   "en": "Let's see...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_001:0105",
    "jp": "よっ！",
-   "en": "",
+   "en": "Hup!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_001:0114",
@@ -77,11 +77,11 @@
   {
    "id": "Chapter03/00/07_2_001:011F",
    "jp": "せいっ！",
-   "en": "",
+   "en": "Hngh!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_001:0130",
@@ -95,236 +95,236 @@
   {
    "id": "Chapter03/00/07_2_001:013D",
    "jp": "うりゃ！！",
-   "en": "",
+   "en": "Raaah!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_001:0150",
    "jp": "なんだこれ、{br}確かにびくともしねぇな…{br}どうなってるんだ？",
-   "en": "",
+   "en": "What the... It really won't budge... What's{br}going on?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_001:01A0",
    "jp": "朝まではふつうに使えてたのですよ。{br}さっききたらこれなのです。{br}おしてもひいてもだめなのですよ。",
-   "en": "",
+   "en": "It worked just fine up till this morning.{br}Renge-don came by just now, and it was like{br}this. Pushing, pulling, nothing works.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_001:0205",
    "jp": "それにしても、{br}お前のくつ箱以外やけにボロボロだな。{br}れんげ…お前、蹴ったろ？",
-   "en": "",
+   "en": "Still, every locker but yours is awfully beat up.{br}Renge... you kicked 'em, didn't you?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_001:025E",
    "jp": "うみゅ？{br}頭突きなのですよ。",
-   "en": "",
+   "en": "Umyu? Headbutted, y'see.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_001:027F",
    "jp": "まぁどっちでもいいけれど…。{br}それでお前のだけ無傷ってのも{br}確かに異常だよな。",
-   "en": "",
+   "en": "Well, whichever... Either way, yours being the{br}only one without a scratch is definitely weird.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_001:02D2",
    "jp": "やっぱり、魔女がらみなのか…？{br}いやいや、なんでも{br}魔女のせいってのはよくないぞ。",
-   "en": "",
+   "en": "Is this witch-related after all...? No, no, blaming{br}everything on witches isn't right.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_001:0340",
    "jp": "くふふふふ。{br}シモベにもようやく{br}わかってきたようですねー。",
-   "en": "",
+   "en": "Kufufufufu. Looks like even the minion's finally{br}catching on, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_001:0381",
    "jp": "げ、出た！{br}お前が嬉しそうってことは、{br}やっぱり魔女がらみなのか！？",
-   "en": "",
+   "en": "Ugh, she's here! If you look this happy, then it{br}IS witch-related, isn't it?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_001:03D0",
    "jp": "う～ん。残念ながらこれは{color2}巫力{color1}ですね。{br}…ときにシモベよ、{br}この字はなんと読むのですか？",
-   "en": "",
+   "en": "Hmmm. Unfortunately, this is {color2}spiritual power{color1}.{br}...By the way, minion, how do you read these{br}characters?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_001:042F",
    "jp": "巫力…フリョクか？{br}意味はよく分からないけれど。",
-   "en": "",
+   "en": "\"Spiritual power\"...? I can read it, but I don't{br}really get what it means.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_001:046A",
    "jp": "それはこのルル様がお教えしましょう！",
-   "en": "",
+   "en": "Then Lulu-sama shall enlighten you!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_001:0493",
    "jp": "{color2}巫力とは…天使や神官、巫女など神様に{br}仕える者だけが使える力なのです{color1}です！",
-   "en": "",
+   "en": "{color2}\"Spiritual power: a power usable only by angels,{br}priests, shrine maidens, and others who serve{br}the gods.\"{color1} So there!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_001:04E6",
    "jp": "読んでるだけじゃねえか！{br}いや、待てよ。{br}そうすると犯人は限られるわけだな？",
-   "en": "",
+   "en": "You're just reading it off! No, wait. That means{br}the culprit's limited to a few people, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_001:053D",
    "jp": "なぜにルル様を見るですか？",
-   "en": "",
+   "en": "Why are you looking at Lulu-sama?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_001:055C",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_001:0571",
    "jp": "なぜに目をそらすですか？",
-   "en": "",
+   "en": "Why are you looking away?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_001:05A5",
    "jp": "にー。ようわからんですが、{br}あけられんとですか？　すると、{br}れんげどんは一生靴なしなのですよ。",
-   "en": "",
+   "en": "Ni~. Renge-don doesn't really get it, but it{br}won't open? Then Renge-don has to go shoeless{br}forever, y'see.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_001:061F",
    "jp": "ルル様にお任せなさい！{br}この程度の巫力かき消してみせます！",
-   "en": "",
+   "en": "Leave it to Lulu-sama! Lulu-sama shall wipe out{br}spiritual power this puny!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_001:065E",
    "jp": "おおっ！{br}珍しく天使らしいこと言ってるな。",
-   "en": "",
+   "en": "Whoa! For once you're actually saying something{br}angel-like.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_001:0693",
    "jp": "それでは、行きますですよー。",
-   "en": "",
+   "en": "Well then, here goes, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_001:06BE",
    "jp": "ふんぬっ！{br}んぎぎぎぎぎぎ…ひ～だ～げ～！！",
-   "en": "",
+   "en": "Hnnngh! Nnggggggg... o~pe~n~ up~!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_001:071A",
    "jp": "おっ、開いた。{br}よかったな、れんげ。",
-   "en": "",
+   "en": "Oh, it opened. Good for you, Renge.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_001:0750",
    "jp": "ルーたんありがとうなのです。",
-   "en": "",
+   "en": "Thank you, Lu-tan, yes indeed.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_001:0786",
    "jp": "ぜぇはぁ…おやすい…ぜぇ、{br}ごよう…はぁ、ですよ…はぁはぁ。",
-   "en": "",
+   "en": "Hah... hah... a piece... huff... of cake... hah... you{br}know... huff huff.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_001:07C7",
    "jp": "（どうでもいいけれど{br}　これって巫力なのか…？）",
-   "en": "",
+   "en": "(Not that it matters, but was that really{br}spiritual power...?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

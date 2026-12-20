@@ -5,395 +5,395 @@
   {
    "id": "Chapter01/12/01_2_000:002A",
    "jp": "あ、あああああああああアクジさんっ！{br}た、大変ですっ！",
-   "en": "",
+   "en": "A-Aaaaaaaaaaa-Akuji-san! Th-This is huge!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/12/01_2_000:0065",
    "jp": "ん？　どうした？",
-   "en": "",
+   "en": "Hm? What's up?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/12/01_2_000:0086",
    "jp": "{color2}特上和牛ステーキ{color1}が、{br}当たっちゃったんですっ！",
-   "en": "",
+   "en": "Maho won a {color2}premium wagyu steak{color1}!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/12/01_2_000:00BD",
    "jp": "な、ほ、本当か、まほ！？",
-   "en": "",
+   "en": "Wh-Wha-- R-Really, Maho?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/12/01_2_000:00E0",
    "jp": "はいっ！　さっきそこで{br}福引をしたら当たっちゃいました！",
-   "en": "",
+   "en": "Yes! Maho just did the prize lottery over there{br}and won!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/12/01_2_000:011D",
    "jp": "でかしたぞ、まほ！！{br}今夜はステーキ祭りだ！",
-   "en": "",
+   "en": "Way to go, Maho!! Tonight we're having a steak{br}festival!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/12/01_2_000:014E",
    "jp": "はいっ！{br}アクジさん、焼き加減はどうします？",
-   "en": "",
+   "en": "Yes! Akuji-san, how would you like it cooked?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/12/01_2_000:017F",
    "jp": "そうだな…。",
-   "en": "",
+   "en": "Let's see...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/12/01_2_000:0193",
    "jp": "じっくり焼いてくれ！",
-   "en": "",
+   "en": "Cook it nice and slow!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter01/12/01_2_000:01A8",
    "jp": "ここはミディアムで！",
-   "en": "",
+   "en": "Medium, please!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter01/12/01_2_000:01BD",
    "jp": "こういう時こそ生だ！",
-   "en": "",
+   "en": "A time like this calls for raw!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter01/12/01_2_000:01D6",
    "jp": "よし、じっくり焼いてくれ！",
-   "en": "",
+   "en": "All right, cook it nice and slow!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/12/01_2_000:01F5",
    "jp": "わかりましたっ！{br}しっかり焼いた方が、{br}香ばしくておいしいですよね！",
-   "en": "",
+   "en": "Got it! When it's cooked all the way through, it's{br}nice and savory and delicious, isn't it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/12/01_2_000:0248",
    "jp": "えへへへ、楽しみですっ！",
-   "en": "",
+   "en": "Ehehehe, Maho can't wait!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/12/01_2_000:0269",
    "jp": "ここはミディアムで！",
-   "en": "",
+   "en": "Medium, please!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/12/01_2_000:0288",
    "jp": "ミ、ミディアム…？",
-   "en": "",
+   "en": "M-Medium...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/12/01_2_000:029F",
    "jp": "肉の中まで火は通っているけれど、{br}中心は薄いピンク色の{br}焼き上がりのことをいうんだぜ？",
-   "en": "",
+   "en": "It means the meat's cooked all the way in, but{br}the middle's still a light pink, see?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/12/01_2_000:0300",
    "jp": "そうなんですか。{br}まほはまた一つ詳しくなりました。{br}ありがとうございます、アクジさん！",
-   "en": "",
+   "en": "Is that so? Maho learned something new again.{br}Thank you, Akuji-san!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/12/01_2_000:0362",
    "jp": "こういう時こそ生だ！{br}生でできるときは{br}やっぱり生でしとかないと損だろ？",
-   "en": "",
+   "en": "A time like this calls for raw! When you get the{br}chance to go raw, you'd be crazy not to go raw,{br}right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/12/01_2_000:03B9",
    "jp": "ダ、ダメですよ！{br}いくらいいお肉でも生は危険ですっ！",
-   "en": "",
+   "en": "N-No way! No matter how good the meat is, raw{br}is dangerous!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/12/01_2_000:03F2",
    "jp": "そ、そうか。{br}でも…でも、生は諦められない！",
-   "en": "",
+   "en": "R-Right. But... but I can't give up on raw!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/12/01_2_000:0429",
    "jp": "わ、わかりました…。{br}でも、まほの分はちゃんと焼きますね？",
-   "en": "",
+   "en": "O-Okay... But Maho's going to cook her own{br}share properly, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/12/01_2_000:0472",
    "jp": "{color2}サバ缶１年分{color1}が{br}当たっちゃったんですっ！",
-   "en": "",
+   "en": "Maho won {color2}a year's supply of canned mackerel{color1}!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/12/01_2_000:04A3",
    "jp": "な、なにぃ！？　やったなまほ！！{br}これでオールスターサバ缶祭だ！",
-   "en": "",
+   "en": "Wh-Whaaat?! Way to go, Maho!! Now it's an{br}all-star canned mackerel festival!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/12/01_2_000:04EC",
    "jp": "はいっ！{br}（オールスター？）",
-   "en": "",
+   "en": "Yes! (All-star?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/12/01_2_000:050D",
    "jp": "これでしばらくは{br}食に困らなくてすむな。",
-   "en": "",
+   "en": "Now we won't have to worry about food for a{br}while.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/12/01_2_000:053D",
    "jp": "まほのおかげだ",
-   "en": "",
+   "en": "It's all thanks to you, Maho",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter01/12/01_2_000:054C",
    "jp": "サバ缶１年分って…",
-   "en": "",
+   "en": "A year's supply of mackerel...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter01/12/01_2_000:055F",
    "jp": "でも、キツイな…",
-   "en": "",
+   "en": "But that's gonna be rough...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter01/12/01_2_000:0574",
    "jp": "ああ、そうだな。{br}まほのおかげで生活が助かる！",
-   "en": "",
+   "en": "Yeah, that's right. Thanks to you, Maho, this{br}really helps us get by!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/12/01_2_000:05B1",
    "jp": "えへへへ…。",
-   "en": "",
+   "en": "Ehehehe...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/12/01_2_000:05C2",
    "jp": "（しかし…毎日サバ缶生活か…）",
-   "en": "",
+   "en": "(Still... canned mackerel every day, huh...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/12/01_2_000:05E9",
    "jp": "サバ缶１年分って…どこに置こうか…。",
-   "en": "",
+   "en": "A year's supply of canned mackerel... Where are{br}we gonna put it all...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/12/01_2_000:0618",
    "jp": "あ、それなら大丈夫ですっ！{br}お店の人が毎月初めに{br}届けに来てくださるそうですっ！",
-   "en": "",
+   "en": "Oh, that's no problem! The store people said{br}they'll deliver some at the start of every{br}month!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/12/01_2_000:066D",
    "jp": "そ、そうか。なら大丈夫だな…。",
-   "en": "",
+   "en": "O-Oh. Then we're fine...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/12/01_2_000:06AB",
    "jp": "サバ缶なんてシケてますね～{br}どうせなら、フェーブ豆１年分のほうが{br}よかったですよー。",
-   "en": "",
+   "en": "Canned mackerel is so cheap, you know~. If you{br}ask Lulu-sama, a year's supply of feve beans{br}would've been way better~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/12/01_2_000:0704",
    "jp": "そんなにもらっても{br}腐らせるだけだっての。",
-   "en": "",
+   "en": "Getting that much would just mean letting{br}it rot.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/12/01_2_000:0739",
    "jp": "そこをなんとかするのが{br}シモベの仕事なのですよー！",
-   "en": "",
+   "en": "Figuring that out is a minion's job, you know~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/12/01_2_000:0774",
    "jp": "ったく…。",
-   "en": "",
+   "en": "Sheesh...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/12/01_2_000:0787",
    "jp": "でも、キツイな…、{br}毎日サバ缶ってのは。",
-   "en": "",
+   "en": "But that's gonna be rough... Canned mackerel{br}every single day.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/12/01_2_000:07BA",
    "jp": "そ、そうですよね…。{br}ま、毎日なんて食べてたら{br}栄養偏っちゃいますしね。",
-   "en": "",
+   "en": "Y-Yeah, you're right... E-Eating it every day{br}would make for an unbalanced diet, too.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/12/01_2_000:0807",
    "jp": "ああ…。そうだ、まほ！{br}猫たちにもわけてやりゃ{br}いいんじゃないか？",
-   "en": "",
+   "en": "Yeah... Oh, I know, Maho! Why not share some{br}with the cats?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/12/01_2_000:0854",
    "jp": "！！　そうですね！{br}サバ缶ならあの子たちも{br}喜んで食べると思いますっ！",
-   "en": "",
+   "en": "!! You're right! Maho's sure those kitties would{br}love to eat canned mackerel!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

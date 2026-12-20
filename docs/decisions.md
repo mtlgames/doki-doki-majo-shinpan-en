@@ -13,4 +13,5 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 | D5 | 2026-12-20 | Graphics text left in Japanese | none (default), list | Translate all of it (titles, menus, banners, cards); keep the original Japanese logo only if it has no official English version. |
 | D6 | 2026-12-20 | Specs and plans | need approval, pre-approved | Pre-approved: keep going through checkpoints, report at the end. |
 | D7 | 2026-12-20 | Existing saves / savestates | user's saves, none | None provided; build the debug tool as usual. |
-| D8 | 2026-12-20 | Review agent for independent reviews | claude, codex, opencode, other | `antigravity:gemini-4-neon-high` (set by the run harness, which wins over other settings), run with `$SKILL/scripts/review_agent.py`. |
+| D8 | 2026-12-20 | Review agent for independent reviews | claude, codex, opencode, other | `antigravity:gemini-4-neon-high` (set by the run harness, which wins over other settings), run with `$SKILL/scripts/review_agent.py`. Replaced by D9. |
+| D9 | 2026-12-21 | Review agent (harness changed it) | claude, codex, opencode, antigravity | `codex:gpt-5.5:high` via `$SKILL/scripts/review_agent.py` (`tools/review_batches.py --agent`, default). The run harness names codex; it wins over D8. Reviews r001-r089 were done by antigravity. |

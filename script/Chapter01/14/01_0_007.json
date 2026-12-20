@@ -5,47 +5,47 @@
   {
    "id": "Chapter01/14/01_0_007:0007",
    "jp": "コルクボードには{br}プリントが一枚貼ってある。",
-   "en": "",
+   "en": "There's a single handout pinned to the{br}corkboard.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/14/01_0_007:003E",
    "jp": "落書きは{br}しないさせない{br}字余り",
-   "en": "",
+   "en": "No graffiti here{br}Don't do it, don't let it slide{br}Too many syllables",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/14/01_0_007:0063",
    "jp": "字余りって……。",
-   "en": "",
+   "en": "\"Too many syllables\"......",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/14/01_0_007:007C",
    "jp": "そろそろ受験対策を始めましょう。",
-   "en": "",
+   "en": "Time to start preparing for entrance exams.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/14/01_0_007:00A1",
    "jp": "………見なかったことにしよう。",
-   "en": "",
+   "en": ".........I'll pretend I didn't see that.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

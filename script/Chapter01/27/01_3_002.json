@@ -5,56 +5,56 @@
   {
    "id": "Chapter01/27/01_3_002:000E",
    "jp": "準備室への扉だ…。",
-   "en": "",
+   "en": "It's the door to the prep room...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/27/01_3_002:0025",
    "jp": "この先には薬品だけでなく、{br}解剖されたカエルなどが{br}保管されている。",
-   "en": "",
+   "en": "Beyond it they keep not just chemicals, but{br}dissected frogs and stuff.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/27/01_3_002:007E",
    "jp": "カギがかかっている。",
-   "en": "",
+   "en": "It's locked.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/27/01_3_002:00AC",
    "jp": "シモベよ…。{br}この先にはなにがあるのですか？",
-   "en": "",
+   "en": "Minion... What lies beyond this door?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/27/01_3_002:00DD",
    "jp": "実験で使う薬品や、{br}解剖されたカエルとかだな…。",
-   "en": "",
+   "en": "Chemicals for experiments, dissected frogs,{br}that kind of thing...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/27/01_3_002:0118",
    "jp": "実験？　解剖？{br}ず、随分と恐ろしい場所{br}なんですねぇ…。",
-   "en": "",
+   "en": "Experiments? Dissections? Wh-What a dreadful{br}place that must be...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

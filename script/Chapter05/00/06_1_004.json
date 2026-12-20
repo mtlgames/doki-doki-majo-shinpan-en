@@ -5,74 +5,74 @@
   {
    "id": "Chapter05/00/06_1_004:0016",
    "jp": "ここには食べかけが置いてある。",
-   "en": "",
+   "en": "Someone's half-eaten food was left here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/06_1_004:004A",
    "jp": "おお！{br}そ、それは枝豆ことフェーブ豆！",
-   "en": "",
+   "en": "Ooh! Th-That's edamame, also known as feve{br}beans!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/06_1_004:0075",
    "jp": "アクジ！　シモベ！{br}これは食しても良いのですか！？",
-   "en": "",
+   "en": "Akuji! Minion! May Lulu-sama partake of these?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/06_1_004:00B6",
    "jp": "人様の食べ残しをいただくのは{br}あまり良くな{icon1}{icon0}{icon0}",
-   "en": "",
+   "en": "Helping yourself to other people's leftovers{br}isn't very ni{icon1}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/06_1_004:00F8",
    "jp": "モグモグ。",
-   "en": "",
+   "en": "*Munch munch.*",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/06_1_004:010A",
    "jp": "聞けよ！！",
-   "en": "",
+   "en": "Listen to me!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/06_1_004:0134",
    "jp": "モグモグ。",
-   "en": "",
+   "en": "*Munch munch.*",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/06_1_004:0143",
    "jp": "（まだ食ってる……）",
-   "en": "",
+   "en": "(Still eating......)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

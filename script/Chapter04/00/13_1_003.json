@@ -5,38 +5,38 @@
   {
    "id": "Chapter04/00/13_1_003:0034",
    "jp": "人体の図が書かれたものが{br}掲示されている。",
-   "en": "",
+   "en": "There's a chart of the human body posted up.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/13_1_003:006B",
    "jp": "医学関係のものが掲示されている。",
-   "en": "",
+   "en": "There's medical stuff posted up.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/13_1_003:0096",
    "jp": "健康関係のことが書かれている。{br}難しくて理解できないな…。",
-   "en": "",
+   "en": "It's about health stuff. Too complicated for me{br}to understand...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/13_1_003:00EC",
    "jp": "特にこれといって{br}気になるものは見当たらない。",
-   "en": "",
+   "en": "Nothing in particular catches my eye.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

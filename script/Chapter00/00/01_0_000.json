@@ -5,83 +5,83 @@
   {
    "id": "Chapter00/00/01_0_000:0023",
    "jp": "授業開始までには{br}まだ時間の余裕があるためか{br}クラスメイトの数は少ない。",
-   "en": "",
+   "en": "There's still plenty of time before class starts,{br}which is probably why only a few of my{br}classmates are here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/01_0_000:0081",
    "jp": "いひひひ。では探索を{br}開始しましょうかねぇ？",
-   "en": "",
+   "en": "Ehehehe. Well then, shall we begin our search~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/01_0_000:00B2",
    "jp": "何で自分のクラスを{br}探索しなきゃいけないんだよ。",
-   "en": "",
+   "en": "Why do I have to search my own classroom?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/01_0_000:00ED",
    "jp": "甘いですね！　日常の中にある{br}あやしい物こそ、魔女を見つけだす{br}手がかりになるのですよ！",
-   "en": "",
+   "en": "How naive! Suspicious things hiding in everyday{br}life are exactly the clues that lead you to{br}witches, you know!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/01_0_000:014A",
    "jp": "そういうものか…？",
-   "en": "",
+   "en": "Is that how it works...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/01_0_000:0167",
    "jp": "ほれ、そこの水晶玉なんか{br}いかにも魔女の持ち物だって{br}感じがするではないですか！！",
-   "en": "",
+   "en": "Lookee there, that crystal ball! Doesn't it just{br}scream \"witch property\"!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/01_0_000:01C2",
    "jp": "水晶玉持ってるから魔女って…{br}その考え方はどうかと思うぞ？",
-   "en": "",
+   "en": "A witch just 'cause she owns a crystal ball... I{br}dunno about that logic.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/01_0_000:0201",
    "jp": "それにどっちかって言うと{br}占い師だしな。",
-   "en": "",
+   "en": "Besides, if anything, that's more of a{br}fortune-teller thing.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/01_0_000:0234",
    "jp": "うるさいですねー。{br}シモベは言われたことを{br}着実にこなしていればいいのですよ！",
-   "en": "",
+   "en": "Oh, hush~. A minion should just do what he's{br}told, nice and steady!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

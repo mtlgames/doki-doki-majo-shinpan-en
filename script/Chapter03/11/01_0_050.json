@@ -5,47 +5,47 @@
   {
    "id": "Chapter03/11/01_0_050:000A",
    "jp": "って、バカなことやってた内に{br}授業始まっちまうぜ。",
-   "en": "",
+   "en": "Wait, class is gonna start while we're goofing{br}around here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/11/01_0_050:0047",
    "jp": "しょうがないわ。{br}つちのこの追及は次の機会ね。",
-   "en": "",
+   "en": "Can't be helped. We'll continue the tsuchinoko{br}hunt another time.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/11/01_0_050:007A",
    "jp": "まだこだわるのかよ…。",
-   "en": "",
+   "en": "You're still hung up on that...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/11/01_0_050:009B",
    "jp": "当然よ！{br}オカ研としての義務だもの！",
-   "en": "",
+   "en": "Of course! It's our duty as the Occult Club!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/11/01_0_050:00C4",
    "jp": "（つちのこは微妙にオカルトじゃない{br}　気がするのはオレの気のせいか…？）",
-   "en": "",
+   "en": "(Is it just me, or is a tsuchinoko not exactly{br}\"occult\"...?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

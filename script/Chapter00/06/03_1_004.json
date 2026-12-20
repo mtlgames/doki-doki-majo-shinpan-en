@@ -14,38 +14,38 @@
   {
    "id": "Chapter00/06/03_1_004:0051",
    "jp": "天井に何かあるの？",
-   "en": "",
+   "en": "Is there something on the ceiling?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/06/03_1_004:006C",
    "jp": "天井から降ってくるものはない。",
-   "en": "",
+   "en": "Nothing's falling from the ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/06/03_1_004:0093",
    "jp": "天井には誰もいない。",
-   "en": "",
+   "en": "There's nobody on the ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/06/03_1_004:00B0",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

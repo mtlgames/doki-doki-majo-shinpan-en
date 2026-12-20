@@ -5,56 +5,56 @@
   {
    "id": "Chapter03/11/01_0_010:000E",
    "jp": "机になにやらピンク色の液体が…。",
-   "en": "",
+   "en": "There's some kind of pink liquid on the desk...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/11/01_0_010:0033",
    "jp": "実験したら片付けろよ！",
-   "en": "",
+   "en": "Clean up after your experiments!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/11/01_0_010:0052",
    "jp": "逆八┳勺〃可愛′ゝ髑。",
-   "en": "",
+   "en": "R3v3r$3 P@nd@ iz cu73 (x_x).",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/11/01_0_010:006D",
    "jp": "なんだこれ？　暗号か…？",
-   "en": "",
+   "en": "What's this? Some kind of code...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/11/01_0_010:008E",
    "jp": "理科室用の机だ。",
-   "en": "",
+   "en": "It's a science lab table.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/11/01_0_010:00A3",
    "jp": "よく見ると液体がこぼれている。{br}触らないでおこう。",
-   "en": "",
+   "en": "Looking closely, some liquid has spilled on it. I'll{br}leave it alone.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

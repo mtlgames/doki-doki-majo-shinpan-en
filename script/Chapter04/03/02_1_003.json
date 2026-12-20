@@ -5,56 +5,56 @@
   {
    "id": "Chapter04/03/02_1_003:0034",
    "jp": "廊下はピカピカだ。",
-   "en": "",
+   "en": "The hallway is spotless.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/03/02_1_003:004F",
    "jp": "昨日は汚れてたけれど{br}キレイになっている。{br}掃除当番のヤツが頑張ったんだろう。",
-   "en": "",
+   "en": "It was dirty yesterday, but now it's clean.{br}Whoever was on cleaning duty must've{br}worked hard.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/03/02_1_003:00A6",
    "jp": "掃除が嫌いなオレとしては{br}ここまではやらないな。",
-   "en": "",
+   "en": "Me, I hate cleaning, so I'd never go this far.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/03/02_1_003:00DF",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/03/02_1_003:00F2",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/03/02_1_003:0105",
    "jp": "何もありませんよー。",
-   "en": "",
+   "en": "There's nothing here, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

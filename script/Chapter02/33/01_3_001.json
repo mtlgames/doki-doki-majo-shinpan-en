@@ -5,65 +5,65 @@
   {
    "id": "Chapter02/33/01_3_001:000E",
    "jp": "学園窓口だ。",
-   "en": "",
+   "en": "It's the academy's service window.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/33/01_3_001:001F",
    "jp": "そういえば、{br}この中ってどうなってんだろう。",
-   "en": "",
+   "en": "Come to think of it, I wonder what it's like in{br}there.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/33/01_3_001:0054",
    "jp": "誰もいないな……。",
-   "en": "",
+   "en": "Nobody's here...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/33/01_3_001:006B",
    "jp": "よし！　オレが受け付けを…。",
-   "en": "",
+   "en": "Alright! I'll man the front desk...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/33/01_3_001:008C",
    "jp": "やるわけにはいかないか。",
-   "en": "",
+   "en": "Nah, guess I'd better not.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/33/01_3_001:00AD",
    "jp": "学園窓口だ。",
-   "en": "",
+   "en": "It's the academy's service window.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/33/01_3_001:00BE",
    "jp": "この中に誰かがいるところを、{br}オレは見たことがない。",
-   "en": "",
+   "en": "I've never once seen anybody in there.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,47 +5,47 @@
   {
    "id": "Chapter01/25/01_2_003:0013",
    "jp": "天井裏になにかいそうだな…。",
-   "en": "",
+   "en": "Feels like there's something living above the{br}ceiling...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_003:0038",
    "jp": "天井は少し変色している。",
-   "en": "",
+   "en": "The ceiling is a little discolored.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_003:006A",
    "jp": "シモベよ…。{br}この天井裏に{br}なにかいるですよ？",
-   "en": "",
+   "en": "Minion... There's something above this ceiling,{br}you know?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_003:009D",
    "jp": "どうせウソなんだろ？",
-   "en": "",
+   "en": "You're lying again, aren't you?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_003:00BC",
    "jp": "いいえ、本当ですよ。",
-   "en": "",
+   "en": "No, it's true, you know.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_003:00D5",
@@ -59,20 +59,20 @@
   {
    "id": "Chapter01/25/01_2_003:00FD",
    "jp": "天井はシミだらけですねー。",
-   "en": "",
+   "en": "The ceiling's covered in stains, isn't it~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_003:0120",
    "jp": "お前、まほの前では{br}そういうこと言うなよ？",
-   "en": "",
+   "en": "Don't you dare say stuff like that in front of{br}Maho, got it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

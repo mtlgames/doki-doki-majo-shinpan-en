@@ -5,92 +5,92 @@
   {
    "id": "Chapter01/01/02_3_001:0016",
    "jp": "分厚い本がある。",
-   "en": "",
+   "en": "There's a thick book.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_001:0036",
    "jp": "{color2}楽しい錬金術{color1}という本がある。",
-   "en": "",
+   "en": "There's a book called {color2}Fun with Alchemy{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_001:005F",
    "jp": "{color2}通信販売のカタログ{color1}がある。",
-   "en": "",
+   "en": "There's a {color2}mail-order catalog{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_001:0082",
    "jp": "これが２０００円かよ………。",
-   "en": "",
+   "en": "This costs 2000 yen.........?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_001:00B6",
    "jp": "外国の本がある。",
-   "en": "",
+   "en": "There's a foreign book.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_001:00CB",
    "jp": "なんの本なんだろう？",
-   "en": "",
+   "en": "What kind of book is it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_001:00E4",
    "jp": "それは、外国の小説アルよ。",
-   "en": "",
+   "en": "That's a foreign novel.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_001:0103",
    "jp": "タイトルは確か{color2}天使は悪魔{color1}{br}だったはずネ。",
-   "en": "",
+   "en": "Title was {color2}The Angel Is a Devil{color1}, I think.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_001:0134",
    "jp": "（なんか納得できるタイトルだな…）",
-   "en": "",
+   "en": "(Somehow, that title makes total sense...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_001:0162",
    "jp": "{color2}天使は悪魔{color1}という本がある。",
-   "en": "",
+   "en": "There's a book called {color2}The Angel Is a Devil{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

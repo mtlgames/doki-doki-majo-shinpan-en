@@ -5,29 +5,29 @@
   {
    "id": "Chapter01/28/01_3_005:000D",
    "jp": "扉がある。",
-   "en": "",
+   "en": "There's a door.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/28/01_3_005:0028",
    "jp": "カギがかかっている。",
-   "en": "",
+   "en": "It's locked.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/28/01_3_005:0045",
    "jp": "この扉の先にはスクリーン用の{br}デッキなどがあるのだろう。",
-   "en": "",
+   "en": "Behind this door is probably the deck for the{br}screen and stuff.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

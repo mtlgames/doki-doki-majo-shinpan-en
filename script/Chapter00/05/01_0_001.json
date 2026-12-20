@@ -5,11 +5,11 @@
   {
    "id": "Chapter00/05/01_0_001:0034",
    "jp": "ただの窓だな。",
-   "en": "",
+   "en": "Just a window.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/05/01_0_001:004B",
@@ -23,92 +23,92 @@
   {
    "id": "Chapter00/05/01_0_001:005F",
    "jp": "どうしましたー？",
-   "en": "",
+   "en": "What's the matter~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/05/01_0_001:0074",
    "jp": "この窓ガラス、うちのクラスのと{br}違うような気がしてな…。",
-   "en": "",
+   "en": "I dunno, this window glass seems different from{br}the one in my class...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/05/01_0_001:00B1",
    "jp": "防弾ガラスですかね？",
-   "en": "",
+   "en": "Bulletproof glass, maybe?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/05/01_0_001:00CA",
    "jp": "学校に防弾ガラスはいらないだろ。",
-   "en": "",
+   "en": "A school doesn't need bulletproof glass.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/05/01_0_001:00FD",
    "jp": "この窓…気になるな…。",
-   "en": "",
+   "en": "This window... It's bugging me...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/05/01_0_001:0125",
    "jp": "アクジ、そんなことより{br}まほさんの秘密を探すのですよー。",
-   "en": "",
+   "en": "Akuji, never mind that, we're supposed to be{br}digging up Maho-san's secret, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/05/01_0_001:0170",
    "jp": "マド",
-   "en": "",
+   "en": "Window",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/05/01_0_001:017D",
    "jp": "マド",
-   "en": "",
+   "en": "Window",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/05/01_0_001:018A",
    "jp": "マド",
-   "en": "",
+   "en": "Window",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/05/01_0_001:0197",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

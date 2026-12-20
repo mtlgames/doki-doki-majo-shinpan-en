@@ -5,74 +5,74 @@
   {
    "id": "Chapter04/32/01_3_051:05C5",
    "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}エクスカリバーに注意{color1}！？）",
-   "en": "",
+   "en": "(Today's weather is{speed8}.........{speed2} {color2}watch out for{br}Excalibur{color1}?!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/32/01_3_051:060C",
    "jp": "（今日の天気は{speed8}………{speed2}{color2}くもり{color1}か）",
-   "en": "",
+   "en": "(Today's weather is{speed8}.........{speed2}{color2}cloudy{color1}, huh.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/32/01_3_051:063F",
    "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}雨ときどき薔薇{color1}！？）",
-   "en": "",
+   "en": "(Today's weather is{speed8}.........{speed2} {color2}rain with occasional{br}roses{color1}?!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/32/01_3_051:0680",
    "jp": "（今日の天気は{speed8}………{speed2}{color2}雨{color1}か）",
-   "en": "",
+   "en": "(Today's weather is{speed8}.........{speed2}{color2}rain{color1}, huh.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/32/01_3_051:06AF",
    "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}天はニ物を与えず{color1}！？）",
-   "en": "",
+   "en": "(Today's weather is{speed8}.........{speed2} {color2}Heaven never grants{br}two gifts{color1}?!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/32/01_3_051:06F2",
    "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}半ズボン、{br}　ときどきパジャマズボン{color1}！？）",
-   "en": "",
+   "en": "(Today's weather is{speed8}.........{speed2} {color2}shorts, with occasional{br}pajama pants{color1}?!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/32/01_3_051:0749",
    "jp": "（今日の天気は{speed8}………{speed2}{color2}晴れ{color1}か）",
-   "en": "",
+   "en": "(Today's weather is{speed8}.........{speed2}{color2}sunny{color1}, huh.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/32/01_3_051:077A",
    "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}おしりに注意{color1}！？）",
-   "en": "",
+   "en": "(Today's weather is{speed8}.........{speed2} {color2}watch your butt{color1}?!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

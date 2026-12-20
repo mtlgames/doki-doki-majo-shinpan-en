@@ -5,38 +5,38 @@
   {
    "id": "Chapter01/23/01_2_008:000E",
    "jp": "扉に気になるところはない。",
-   "en": "",
+   "en": "Nothing catches my eye about the door.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/23/01_2_008:0031",
    "jp": "扉は普段通りで{br}大した変化は見られない。",
-   "en": "",
+   "en": "The door's the same as usual. No real change.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/23/01_2_008:005E",
    "jp": "まぁ、変化されても{br}困るんだけれどな…。",
-   "en": "",
+   "en": "Well, it'd be a problem if it did change...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/23/01_2_008:008F",
    "jp": "ここの扉は、{br}どこかの扉のように{br}破壊されてはいない…。",
-   "en": "",
+   "en": "This door hasn't been destroyed like a certain{br}other door...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

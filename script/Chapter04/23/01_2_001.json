@@ -5,148 +5,148 @@
   {
    "id": "Chapter04/23/01_2_001:001D",
    "jp": "（めぼしい物はないようだ…）",
-   "en": "",
+   "en": "(Doesn't seem to be anything worthwhile...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/23/01_2_001:0042",
    "jp": "山あれば谷ありの棚だ。",
-   "en": "",
+   "en": "A shelf full of peaks and valleys.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/23/01_2_001:005D",
    "jp": "（もうちょっと整頓しろよな…）",
-   "en": "",
+   "en": "(Tidy it up a little, would ya...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/23/01_2_001:0084",
    "jp": "資料が詰め込まれている棚だ。{br}開くとあふれ落ちてきそう…。",
-   "en": "",
+   "en": "A shelf crammed with documents. Looks like it'll{br}all spill out if I open it...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/23/01_2_001:00C5",
    "jp": "開けてみる",
-   "en": "",
+   "en": "Open it",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter04/23/01_2_001:00D0",
    "jp": "やめておこう",
-   "en": "",
+   "en": "Better not",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter04/23/01_2_001:00E1",
    "jp": "（よし…）",
-   "en": "",
+   "en": "(All right...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/23/01_2_001:00F0",
    "jp": "あふれそうなので、{br}そっと開けてみる…",
-   "en": "",
+   "en": "It looks ready to burst, so I open it gently...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/23/01_2_001:011B",
    "jp": "（だいじょうぶみた{icon1}{icon2}）",
-   "en": "",
+   "en": "(Looks like it's fi{icon1}{icon2})",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/23/01_2_001:013C",
    "jp": "うわっ！",
-   "en": "",
+   "en": "Whoa!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/23/01_2_001:0149",
    "jp": "資料のスキマから、{br}ハトが飛び出してきた…",
-   "en": "",
+   "en": "A pigeon comes flying out from a gap between{br}the documents...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/23/01_2_001:0178",
    "jp": "そして何故か、{br}飛び出した先となる棚の奥から、{br}あかりがもれている…。",
-   "en": "",
+   "en": "And for some reason, light is leaking from the{br}back of the shelf where it flew out of...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/23/01_2_001:01C3",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/23/01_2_001:01D9",
    "jp": "（危なそうだから{br}　やめておこう）",
-   "en": "",
+   "en": "(Looks dangerous. Better leave it.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/23/01_2_001:0204",
    "jp": "得体のしれない棚だ。",
-   "en": "",
+   "en": "A mysterious shelf.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/23/01_2_001:021D",
    "jp": "（手品でも{br}　この光までは説明できないよな…）",
-   "en": "",
+   "en": "(Not even a magic trick could explain that{br}light...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

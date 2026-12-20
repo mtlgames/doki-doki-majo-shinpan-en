@@ -5,29 +5,29 @@
   {
    "id": "Chapter02/28/01_2_006:000D",
    "jp": "床にはバッグやスカート、{br}制服などが落ちている。",
-   "en": "",
+   "en": "Bags, skirts, uniforms and stuff are lying on{br}the floor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/28/01_2_006:0046",
    "jp": "床に気になるところは…",
-   "en": "",
+   "en": "Anything noteworthy on the floor...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/28/01_2_006:0061",
    "jp": "……ありすぎだな。",
-   "en": "",
+   "en": "......Way too much.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

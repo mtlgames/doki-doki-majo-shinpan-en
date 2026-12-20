@@ -5,229 +5,229 @@
   {
    "id": "Chapter00/13/01_1_000:0026",
    "jp": "あっ！　ストーカーのセンパイ！！",
-   "en": "",
+   "en": "Ah! Stalker-senpai!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "代千ちよ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/13/01_1_000:004B",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/13/01_1_000:0060",
    "jp": "に、西村センパイってば！！{br}無視しないでくださいよぉ！！",
-   "en": "",
+   "en": "N-Nishimura-senpai, come on!! Don't ignore me!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "代千ちよ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/13/01_1_000:00A1",
    "jp": "…ん？　オレのことか？",
-   "en": "",
+   "en": "...Hm? You mean me?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/13/01_1_000:00C2",
    "jp": "他に誰がいるんですか？",
-   "en": "",
+   "en": "Who else would I mean?",
    "max": 127,
    "box": "dialogue",
    "speaker": "代千ちよ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/13/01_1_000:00DD",
    "jp": "オレはストーカーじゃねぇ。{br}…じゃあな。",
-   "en": "",
+   "en": "I'm not a stalker. ...See ya.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/13/01_1_000:0110",
    "jp": "ちょ、ちょっと待ってください！{br}前言撤回！　謝ります！",
-   "en": "",
+   "en": "W-Wait a sec! I take it back! I'm sorry!",
    "max": 127,
    "box": "dialogue",
    "speaker": "代千ちよ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/13/01_1_000:014B",
    "jp": "で、なんの用だ？",
-   "en": "",
+   "en": "So, what do you want?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/13/01_1_000:0166",
    "jp": "まほ見かけませんでしたか？{br}さっきから探してるんですけど{br}見つからないんですよ。",
-   "en": "",
+   "en": "Have you seen Maho? I've been looking for her{br}for a while, but I can't find her anywhere.",
    "max": 127,
    "box": "dialogue",
    "speaker": "代千ちよ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/13/01_1_000:01BD",
    "jp": "適当に答える",
-   "en": "",
+   "en": "Give a random answer",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter00/13/01_1_000:01CA",
    "jp": "見ていないとハッキリ言う",
-   "en": "",
+   "en": "Flatly say I haven't seen her",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter00/13/01_1_000:01E7",
    "jp": "ああ、赤井まほなら{br}さっきグラウンドで見た気がするな。",
-   "en": "",
+   "en": "Oh, Maho Akai? I think I saw her out on the{br}sports grounds a bit ago.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/13/01_1_000:0228",
    "jp": "グラウンドですね！{br}さっすがストーカーセンパイ！！{br}じゃあ行ってきますねー？",
-   "en": "",
+   "en": "The sports grounds! Just what I'd expect from{br}Stalker-senpai!! Okay, I'm off~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "代千ちよ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/13/01_1_000:0285",
    "jp": "……まぁ、ちょい悪の範囲内だな。",
-   "en": "",
+   "en": "......Well, that's still within mild delinquent limits.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/13/01_1_000:02AE",
    "jp": "見てないぞ？",
-   "en": "",
+   "en": "Haven't seen her.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/13/01_1_000:02C5",
    "jp": "え～！？　センパイなら最近、{br}まほをストーキングしてるから{br}知ってると思ったのにー。",
-   "en": "",
+   "en": "Whaaat?! I figured you'd know, Senpai, since{br}you've been stalking Maho lately.",
    "max": 127,
    "box": "dialogue",
    "speaker": "代千ちよ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/13/01_1_000:0322",
    "jp": "だから誰がストーカーだ！？",
-   "en": "",
+   "en": "I told you, who are you calling a stalker?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/13/01_1_000:0347",
    "jp": "じゃあ見かけたら教えてくださいね！{br}ストーカーセンパイ♪　ではでは！",
-   "en": "",
+   "en": "Well, let me know if you see her, okay?{br}Stalker-senpai♪ Bye-bye!",
    "max": 127,
    "box": "dialogue",
    "speaker": "代千ちよ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/13/01_1_000:03AD",
    "jp": "{color2}センパイ{color1}って呼ばれたくらいで{br}なにをニヤニヤしてるんですかぁ。",
-   "en": "",
+   "en": "What are you grinning about? Just because she{br}called you {color2}Senpai{color1}~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/13/01_1_000:03F4",
    "jp": "してねぇよ！",
-   "en": "",
+   "en": "I'm not grinning!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/13/01_1_000:040B",
    "jp": "あれですか。実は後輩萌えですか？",
-   "en": "",
+   "en": "Oh, is that it? You've secretly got a thing for{br}underclassmen?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/13/01_1_000:0430",
    "jp": "誰がだよ！　…ったく、{br}お前と一緒にするんじゃねぇよ。",
-   "en": "",
+   "en": "Who does?! ...Sheesh, don't lump me in with you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/13/01_1_000:0471",
    "jp": "そういう趣味は早めに{br}大っぴらにした方がいいですよー？",
-   "en": "",
+   "en": "It's best to come out about tastes like that{br}early, you know~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/13/01_1_000:04B0",
    "jp": "そんなことをしたら{br}その時点で人生終わるっての…。",
-   "en": "",
+   "en": "If I did that, my life would be over right then{br}and there...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/13/01_1_000:04E7",
    "jp": "って、そんなキャラじゃねぇよ！",
-   "en": "",
+   "en": "Wait, I'm not that kind of guy!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

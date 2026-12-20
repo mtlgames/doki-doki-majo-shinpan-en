@@ -5,38 +5,38 @@
   {
    "id": "Chapter01/00/12_1_006:0025",
    "jp": "防音効果があるカーテンだ。",
-   "en": "",
+   "en": "It's a soundproof curtain.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/12_1_006:004C",
    "jp": "カーテンの裏には、{br}小さい魔法陣が縫われている。",
-   "en": "",
+   "en": "A small magic circle has been sewn into the back{br}of the curtain.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/12_1_006:0081",
    "jp": "手の込んだことを……。",
-   "en": "",
+   "en": "Somebody went to a lot of trouble......",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/12_1_006:00A2",
    "jp": "防音効果のあるカーテンだ。{br}裏には魔法陣が縫われている。",
-   "en": "",
+   "en": "It's a soundproof curtain. A magic circle has{br}been sewn into the back.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,101 +5,101 @@
   {
    "id": "Chapter03/00/05_4_000:0026",
    "jp": "あれ？　どうしたの、まほちゃん？",
-   "en": "",
+   "en": "Huh? What's wrong, Maho-chan?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/05_4_000:0062",
    "jp": "う…ううん…なんでもないです…{br}…まほは元気です…よ？",
-   "en": "",
+   "en": "N-No... it's nothing... Maho is just fine... see?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/05_4_000:009D",
    "jp": "しまった！{br}さっきのお守り、{br}まほに渡したままだったな…。",
-   "en": "",
+   "en": "Crap! I left that charm from earlier with Maho...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/05_4_000:00F3",
    "jp": "なに？{br}どういうこと？",
-   "en": "",
+   "en": "What? What do you mean?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/05_4_000:0125",
    "jp": "なんだか小難しい理屈で、{br}お守りの力が{br}魔女の力とぶつかるんですよー。",
-   "en": "",
+   "en": "Some complicated-sounding reason makes the{br}charm's power clash with a witch's power, you{br}know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/05_4_000:0170",
    "jp": "とりあえず、お守りは返してもらうぞ！",
-   "en": "",
+   "en": "Anyway, I'm taking that charm back!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/05_4_000:01B4",
    "jp": "あ……。",
-   "en": "",
+   "en": "Oh......",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/05_4_000:01C1",
    "jp": "ん？　どうかしたか？　…ああ。{br}ほら、さすがに中身はまずいからな。{br}ガワだけでもいいか？",
-   "en": "",
+   "en": "Hm? Something wrong? ...Oh. Here. The{br}stuff inside's no good, obviously. Is just{br}the pouch okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/05_4_000:0228",
    "jp": "はいっ！　えへへへ。",
-   "en": "",
+   "en": "Yes! Ehehehe.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/05_4_000:0258",
    "jp": "変わってるわね？{br}効果のないお守りもらって喜ぶなんて、{br}私には理解できないわ。",
-   "en": "",
+   "en": "You're a strange one, huh? Getting all happy{br}over a charm that doesn't even work is{br}beyond me.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/05_4_000:02D4",
    "jp": "{color2}お守り{color1}を手に入れた。",
-   "en": "",
+   "en": "Got the {color2}Charm{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

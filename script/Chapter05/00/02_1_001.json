@@ -5,92 +5,92 @@
   {
    "id": "Chapter05/00/02_1_001:000E",
    "jp": "掲示板には今期のテストの{br}順位が書かれている。",
-   "en": "",
+   "en": "The bulletin board shows this term's test{br}rankings.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/02_1_001:0041",
    "jp": "ふっ、ちょい悪には{br}まったく関係ない話さ。",
-   "en": "",
+   "en": "Heh, that's got nothing to do with a mild{br}delinquent.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/02_1_001:0074",
    "jp": "掲示板に変なチラシが貼られている。",
-   "en": "",
+   "en": "A weird flyer is pinned to the bulletin board.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/02_1_001:009B",
    "jp": "『あなたの命、売りませんか？{br}　買い取り価格１０００エンゼ！』",
-   "en": "",
+   "en": "\"Why not sell your life? Purchase price: 1000{br}Enze!\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/02_1_001:00DE",
    "jp": "誰が売るんだよ…。{br}ってか、{color2}エンゼ{color1}ってことは…。",
-   "en": "",
+   "en": "Who'd sell that...? Wait, if it says {color2}Enze{color1}, then...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/02_1_001:011B",
    "jp": "掲示板の中に何かの募集広告紙が{br}手書きで書かれている。",
-   "en": "",
+   "en": "There's a handwritten recruitment notice for{br}something on the bulletin board.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/02_1_001:0156",
    "jp": "えーと…。",
-   "en": "",
+   "en": "Let's see...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/02_1_001:0165",
    "jp": "『キャトルミューティレーションに{br}　遭遇してみませんか？",
-   "en": "",
+   "en": "\"Would you like to encounter a cattle{br}mutilation?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/02_1_001:01A2",
    "jp": "　報酬として特製ドリンクと{br}　オカルト研究会名誉会員に任命！{br}　　　　　　　　　オカルト研究会』",
-   "en": "",
+   "en": " Reward: a special drink and honorary membership{br}in the Occult Research Club!{br}           --Occult Research Club\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/02_1_001:0207",
    "jp": "いらねぇ！！{br}ってか、キャトルなんとかにあったら{br}生きていられないんじゃねぇのか？",
-   "en": "",
+   "en": "No thanks!! Besides, if you ran into a cattle{br}whatsit, wouldn't you end up dead?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

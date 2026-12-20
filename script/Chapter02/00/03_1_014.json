@@ -5,56 +5,56 @@
   {
    "id": "Chapter02/00/03_1_014:0016",
    "jp": "このオヤジを早くどかそう。",
-   "en": "",
+   "en": "Let's get this old guy out of the way, quick.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_014:0057",
    "jp": "謎のオヤジが立っている。",
-   "en": "",
+   "en": "A mysterious old guy is standing here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_014:0074",
    "jp": "（あれ？　どこかで見たような…）",
-   "en": "",
+   "en": "(Huh? I feel like I've seen him somewhere...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_014:00A1",
    "jp": "（うーん、思い出せないな…{br}　もしかして、気のせいか？）",
-   "en": "",
+   "en": "(Hmm, I can't remember... Maybe it's just my{br}imagination?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_014:00EF",
    "jp": "あっ………。",
-   "en": "",
+   "en": "Ah.........",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_014:0106",
    "jp": "（ふぁいとです！）",
-   "en": "",
+   "en": "(Fight-o!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

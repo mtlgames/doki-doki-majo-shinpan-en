@@ -5,47 +5,47 @@
   {
    "id": "Chapter01/23/01_2_002:000E",
    "jp": "担任以外の教師の机だ。",
-   "en": "",
+   "en": "It's a desk belonging to some teacher other{br}than my homeroom teacher.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/23/01_2_002:002D",
    "jp": "こ、これは今度のテストか！？",
-   "en": "",
+   "en": "Th-This is the upcoming test?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/23/01_2_002:004E",
    "jp": "さすがにヤバイな…。{br}見なかったことにしよう。",
-   "en": "",
+   "en": "Okay, this is seriously bad... I'll pretend I didn't{br}see it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/23/01_2_002:0092",
    "jp": "女生徒の情報はないのですかねー？",
-   "en": "",
+   "en": "Isn't there any info on the female{br}students, hmm~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/23/01_2_002:00B7",
    "jp": "（調べてどうする気なんだ？）",
-   "en": "",
+   "en": "(And what would you do with it?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

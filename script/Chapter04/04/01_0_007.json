@@ -5,47 +5,47 @@
   {
    "id": "Chapter04/04/01_0_007:0034",
    "jp": "壁に備え付けられている{br}スピーカーから{br}校内放送が聞こえてくる。",
-   "en": "",
+   "en": "A school announcement is coming from the{br}speaker mounted on the wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/01_0_007:0079",
    "jp": "どうやら生徒が{br}呼び出されているようだ。",
-   "en": "",
+   "en": "Looks like they're calling a student to the{br}office.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/01_0_007:00AA",
    "jp": "授業中、スピーカーから流れる{br}チャイムの音が{br}待ち遠しくて仕方がない。",
-   "en": "",
+   "en": "During class, I can hardly wait for the chime to{br}come out of that speaker.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/01_0_007:00F9",
    "jp": "壁に備え付けられたスピーカーがある。{br}特に問題はなさそうだ。",
-   "en": "",
+   "en": "There's a speaker mounted on the wall. Nothing{br}seems wrong with it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/01_0_007:013E",
    "jp": "（特に何もないのに{br}　ずっと見ているのも退屈だな…）",
-   "en": "",
+   "en": "(Staring at it when there's nothing special{br}about it is getting boring...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

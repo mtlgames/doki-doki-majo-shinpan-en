@@ -5,83 +5,83 @@
   {
    "id": "Chapter02/14/02_3_000:0028",
    "jp": "おかげでれんげの魔力の元に{br}なりそうなのが見つかったぜ。",
-   "en": "",
+   "en": "Thanks to you, we found what might be the{br}source of Renge's magic.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/02_3_000:006F",
    "jp": "ふふっ、{br}この大魔女マリア様に感謝しなさい！",
-   "en": "",
+   "en": "Fufu, you may thank the Great Witch{br}Maria-sama!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/02_3_000:00BB",
    "jp": "マリアさん、ありがとうございます。",
-   "en": "",
+   "en": "Thank you very much, Maria-san.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/02_3_000:00F9",
    "jp": "で、体育館に行くんでしょ？",
-   "en": "",
+   "en": "So, you're heading to the gym, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/02_3_000:0133",
    "jp": "はいっ！",
-   "en": "",
+   "en": "Yes!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/02_3_000:0140",
    "jp": "って、なんでお前それを知ってんだ？",
-   "en": "",
+   "en": "Wait, how do you know that?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/02_3_000:017E",
    "jp": "私の情報網を甘く見ないことね！{br}さっ、準備ができたら行くわよ！",
-   "en": "",
+   "en": "Don't underestimate my information network!{br}Now, once you're ready, we're going!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/02_3_000:01D8",
    "jp": "は、はいっ！",
-   "en": "",
+   "en": "Y-Yes!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/02_3_000:01E9",
    "jp": "…魔女がらみになると{br}やたらテンション高いな…あいつ。",
-   "en": "",
+   "en": "...She gets way too hyped whenever witches are{br}involved...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

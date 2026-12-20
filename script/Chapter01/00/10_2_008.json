@@ -5,38 +5,38 @@
   {
    "id": "Chapter01/00/10_2_008:0047",
    "jp": "ふつうの扉だ。",
-   "en": "",
+   "en": "It's an ordinary door.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/10_2_008:006A",
    "jp": "開かない……。",
-   "en": "",
+   "en": "It won't open......",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/10_2_008:007D",
    "jp": "扉に何か引っかかってたりは……{br}してないか。",
-   "en": "",
+   "en": "Is something stuck in the door...... Nope.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/10_2_008:00B5",
    "jp": "開かない扉がある。",
-   "en": "",
+   "en": "There's a door that won't open.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

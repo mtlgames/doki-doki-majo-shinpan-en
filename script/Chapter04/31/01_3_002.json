@@ -5,74 +5,74 @@
   {
    "id": "Chapter04/31/01_3_002:0025",
    "jp": "くつば{icon1}{icon0}{icon0}{icon0}",
-   "en": "",
+   "en": "The shoe cubb{icon1}{icon0}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_002:003D",
    "jp": "うわー！{br}クサいーーーー！！",
-   "en": "",
+   "en": "Gwaaah! It STIIIIINKS!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_002:005E",
    "jp": "くつ箱から凄い異臭がする。{br}足のニオイの一言では、{br}片付かないような激しさだ。",
-   "en": "",
+   "en": "A horrible stench is coming from the shoe{br}cubbies. It's too intense to write off as just{br}foot odor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_002:00B1",
    "jp": "（こりゃあ臭くて調べれねぇな、{br}　特に調べる必要もなさそうだけれど）",
-   "en": "",
+   "en": "(It reeks too much to examine. Not that it{br}seems to need examining anyway.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_002:00FE",
    "jp": "左手で鼻をつまみ、{br}軽く口をおさえながら…",
-   "en": "",
+   "en": "Pinching my nose with my left hand and lightly{br}covering my mouth...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_002:012D",
    "jp": "突撃！{br}こ{icon1}{icon0}{icon0}{icon0}",
-   "en": "",
+   "en": "Charge! Th{icon1}{icon0}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_002:0149",
    "jp": "ムリだーーーー！！",
-   "en": "",
+   "en": "I can't do iiiiit!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_002:0164",
    "jp": "（今は調べないでおこう）",
-   "en": "",
+   "en": "(Let's not examine it right now.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

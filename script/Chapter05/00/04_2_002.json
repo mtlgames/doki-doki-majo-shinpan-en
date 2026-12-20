@@ -5,418 +5,418 @@
   {
    "id": "Chapter05/00/04_2_002:0047",
    "jp": "カタッ。",
-   "en": "",
+   "en": "*Clack.*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:0057",
    "jp": "？　何か音がしたよな……。",
-   "en": "",
+   "en": "? Did I just hear something......",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:0081",
    "jp": "ガタッ！",
-   "en": "",
+   "en": "*Clatter!*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:0091",
    "jp": "！？{br}このくつ箱から……？",
-   "en": "",
+   "en": "!? From this shoe locker......?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:00B4",
    "jp": "ガタガタッ！",
-   "en": "",
+   "en": "*Clatter clatter!*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:00C8",
    "jp": "（……どうする）",
-   "en": "",
+   "en": "(......What do I do?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:00DD",
    "jp": "（気になるけれど、不気味だな）",
-   "en": "",
+   "en": "(I'm curious, but it's creepy.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:010B",
    "jp": "ガタガタガタガタガタガタッ！",
-   "en": "",
+   "en": "*Clatter clatter clatter clatter clatter{br}clatter!*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:012E",
    "jp": "（さて、どうするか）",
-   "en": "",
+   "en": "(Now, what to do...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:0149",
    "jp": "男らしく開ける！",
-   "en": "",
+   "en": "Open it like a man!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter05/00/04_2_002:015A",
    "jp": "触らぬ神にたたりなし！",
-   "en": "",
+   "en": "Let sleeping dogs lie!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter05/00/04_2_002:0175",
    "jp": "こんなことで、{br}いちいちビビッてたら{br}ちょい悪の名が廃る！！",
-   "en": "",
+   "en": "If I get spooked by every little thing like this,{br}the name \"mild delinquent\" will be ruined!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:01B6",
    "jp": "{speed8}うおりやあぁぁぁぁ！！！！",
-   "en": "",
+   "en": "{speed8}Hraaaaaaaaah!!!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:0228",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:0237",
    "jp": "何やってるんだ、お前は。",
-   "en": "",
+   "en": "What are you doing, you?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:025A",
    "jp": "いや～、主のピンチを察知して{br}救出するとは！　さすがはルル様の{br}忠実なるシモベなのですよ！",
-   "en": "",
+   "en": "Why, sensing your master's peril and rescuing{br}her! Truly you are Lulu-sama's faithful minion{br}indeed!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:02B9",
    "jp": "だから何でお前がくつ箱の中に{br}入ってんだよ！！{br}おどかすなよな、まったく！",
-   "en": "",
+   "en": "I'm asking why you were inside a shoe locker!!{br}Quit scaring me like that, jeez!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:030E",
    "jp": "実はこのくつ箱から甘い香りが{br}していたのですよー。",
-   "en": "",
+   "en": "Well, you see, there was a sweet smell coming{br}from this shoe locker, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:034B",
    "jp": "そこで中をのぞいたらクッキーが{br}あるではありませんか！",
-   "en": "",
+   "en": "So Lulu-sama took a peek inside, and lo and{br}behold, there were cookies!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:0386",
    "jp": "あまりにも{br}おいしそうな匂いでしたので、{br}少し拝借しましたら{icon1}{icon0}{icon0}",
-   "en": "",
+   "en": "They smelled so very delicious that Lulu-sama{br}borrowed a few, and then{icon1}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:03E8",
    "jp": "バタン！",
-   "en": "",
+   "en": "*Slam!*",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:03F5",
    "jp": "{icon1}{icon2}と扉がしまって{br}閉じ込められてしまったですよ！！",
-   "en": "",
+   "en": "{icon1}{icon2}went the door, and Lulu-sama got{br}locked in!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:042E",
    "jp": "それで必死に中から開けようと{br}したのですが、全然ダメだったのです。",
-   "en": "",
+   "en": "So Lulu-sama tried desperately to open it from{br}inside, but it was no use at all.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:047B",
    "jp": "これはルル様の力に恐れをなした{br}悪の手先の仕業に間違いないのです！",
-   "en": "",
+   "en": "This was undoubtedly the work of evil henchmen{br}who fear Lulu-sama's power!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:04C2",
    "jp": "食い意地で始まり、勘違いでしめる。{br}このどうしようもない{br}天使はいったいどうしたものか…。",
-   "en": "",
+   "en": "Starts with gluttony, ends with a{br}misunderstanding. What on earth am I supposed{br}to do with this hopeless angel...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:052B",
    "jp": "それにしても、なんだって{br}くつ箱の中にクッキーが入ってんだ？{br}…ん？　なんだこの紙切れ。",
-   "en": "",
+   "en": "Still, why are there cookies in a shoe locker{br}anyway? ...Hm? What's this scrap of paper?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:0588",
    "jp": "『ああ、ロミオ！{br}　どうしてあなたはロミオなの！？",
-   "en": "",
+   "en": "\"O Romeo! Wherefore art thou Romeo?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:05BF",
    "jp": "　この身を焦がすような思いも{br}　身分と言う名の障害に{br}　はばまれてしまう。",
-   "en": "",
+   "en": " This passion that burns me so is thwarted by{br}the obstacle called social standing.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:060E",
    "jp": "　それでも、あなたを想う私の{br}　気持ちは絶えません！{br}　どうか、これをお受け取りください！",
-   "en": "",
+   "en": " Even so, my feelings for you will never fade!{br}Please, I beg you, accept these!",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:066D",
    "jp": "　ジュリエットより{br}　{icon1}{icon0}{icon2}愛しのロミオへ』",
-   "en": "",
+   "en": " From Juliet {icon1}{icon0}{icon2}to my beloved Romeo\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:069E",
    "jp": "…演劇の練習なのか、{br}それともラブレターなのか、{br}紙一重なラインだな…。",
-   "en": "",
+   "en": "...It's a fine line whether this is practice for a{br}play or a love letter...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:06F8",
    "jp": "いやー、青春真っ盛りで{br}うらやましいですなー。",
-   "en": "",
+   "en": "Ahh, the springtime of youth. How enviable,{br}indeed~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:072B",
    "jp": "（しかし、その気持ちを{br}　ここにいる駄天使に食べられて{br}　しまったのは言うまでもない……）",
-   "en": "",
+   "en": "(Needless to say, those feelings ended up eaten{br}by the failed angel standing right here......)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:079B",
    "jp": "（これを開けたら{br}　ひどく後悔する気が……）",
-   "en": "",
+   "en": "(I've got a feeling I'd seriously regret opening{br}this......)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:07CC",
    "jp": "（やめておこう……）",
-   "en": "",
+   "en": "(Better not......)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:07E9",
    "jp": "（とりあえず{br}　なかったことにしよう……）",
-   "en": "",
+   "en": "(For now, let's pretend this never happened......)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:0856",
    "jp": "アクジよ。{br}なにやらこの辺で{br}甘い香りがするのですが。",
-   "en": "",
+   "en": "Akuji. Lulu-sama smells something sweet{br}around here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:0891",
    "jp": "甘い香り？",
-   "en": "",
+   "en": "Something sweet?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:08A6",
    "jp": "そうなのです。{br}間違いないのですよ。",
-   "en": "",
+   "en": "Indeed. There's no mistaking it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:08CF",
    "jp": "って言っても、ここ昇降口だぜ？{br}食べ物の匂いがするとは{br}思えないけれどな。",
-   "en": "",
+   "en": "Even so, this is the shoe lockers, y'know? I{br}doubt anything here smells like food.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:0924",
    "jp": "う～ん、確かにするのですがね～。",
-   "en": "",
+   "en": "Hmmm, but Lulu-sama definitely smells it~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:0957",
    "jp": "くつ箱の中はキレイだ。",
-   "en": "",
+   "en": "The inside of the shoe locker is clean.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:0972",
    "jp": "まぁ、毎日　掃除されてるからな。",
-   "en": "",
+   "en": "Well, they get cleaned every day.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:099B",
    "jp": "代わりばえのないくつ箱だ。",
-   "en": "",
+   "en": "It's a shoe locker like any other.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:09BE",
    "jp": "特に気になることはない。",
-   "en": "",
+   "en": "Nothing in particular catches my eye.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_002:0A07",
    "jp": "……？{br}そういえばさっきから{br}ルルの姿を見ないな。",
-   "en": "",
+   "en": "......? Come to think of it, I haven't seen Lulu in a{br}while.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,56 +5,56 @@
   {
    "id": "Chapter01/02/01_2_002:0016",
    "jp": "ここを調べても{br}何も見つからなそうだな。",
-   "en": "",
+   "en": "Doesn't look like I'll find anything by{br}checking here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/01_2_002:0054",
    "jp": "おやおや、{br}シモベは随分と{br}薄情なんですねぇ…。",
-   "en": "",
+   "en": "My, my, minion, you sure are a cold-hearted one,{br}aren't you~...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/01_2_002:0089",
    "jp": "な、なんだよ…。",
-   "en": "",
+   "en": "Wh-What?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/01_2_002:00A2",
    "jp": "いえいえ、{br}なんでもないですよー。",
-   "en": "",
+   "en": "Oh, nothing, nothing at all, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/01_2_002:00C9",
    "jp": "（ここにいてもルルに色々と{br}　言われるだけだな…）",
-   "en": "",
+   "en": "(If I stay here, Lulu's just gonna keep needling{br}me...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/01_2_002:0100",
    "jp": "（移動するか…）",
-   "en": "",
+   "en": "(Guess I'll move on...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,92 +5,92 @@
   {
    "id": "Chapter01/25/01_2_008:000F",
    "jp": "電球が吊るされている。",
-   "en": "",
+   "en": "A light bulb hangs from the ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_008:002E",
    "jp": "こういうタイプの電気を見たのは{br}初めてかもしれない…。",
-   "en": "",
+   "en": "This might be the first time I've ever seen a{br}light like this...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_008:006D",
    "jp": "裏側にアルミホイルが貼ってある。",
-   "en": "",
+   "en": "There's aluminum foil stuck to the back.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_008:0092",
    "jp": "なるほど…これを使って、{br}光を反射させて、{br}明るさを強くしてるのか。",
-   "en": "",
+   "en": "I see... She's using this to reflect the light and{br}make it brighter.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_008:00DF",
    "jp": "カチッ",
-   "en": "",
+   "en": "*Click*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_008:00EE",
    "jp": "ん？",
-   "en": "",
+   "en": "Hm?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_008:00F7",
    "jp": "カチッ",
-   "en": "",
+   "en": "*Click*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_008:0102",
    "jp": "カチッ",
-   "en": "",
+   "en": "*Click*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_008:010D",
    "jp": "カチッ",
-   "en": "",
+   "en": "*Click*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_008:0118",
    "jp": "これは電球が切れているのか？{br}それとも、電気を止められてるのか…？",
-   "en": "",
+   "en": "Is the bulb burned out? Or did the power get{br}cut off...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

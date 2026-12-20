@@ -5,74 +5,74 @@
   {
    "id": "Chapter01/29/01_3_023:0011",
    "jp": "お買い上げアルか！？{br}毎度ありがとネ！",
-   "en": "",
+   "en": "You're buying?! Much obliged, come again!",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/29/01_3_023:003C",
    "jp": "いや、まだ買うって言ったわけじゃ…。",
-   "en": "",
+   "en": "No, I didn't say I was buying it yet...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/29/01_3_023:006B",
    "jp": "ならさっさと元の場所に戻すヨロシ。",
-   "en": "",
+   "en": "Then put it right back where you found it,{br}chop-chop.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/29/01_3_023:0092",
    "jp": "このワルサーＰ３８が火を噴く前に！",
-   "en": "",
+   "en": "Before this Walther P38 breathes fire!",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/29/01_3_023:00B9",
    "jp": "なんでそんなもんまで{br}置いてあるんだよ！",
-   "en": "",
+   "en": "Why do you even have something like that?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/29/01_3_023:00F6",
    "jp": "買う気がないなら{br}さっさと帰るネ。",
-   "en": "",
+   "en": "Not buying? Then shoo, beat it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/29/01_3_023:011D",
    "jp": "指紋をつけられて{br}商品価値が下がったら{br}たまったもんじゃないアルよー。",
-   "en": "",
+   "en": "You get fingerprints on it and tank the value,{br}I'm out of luck--no thanks!",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/29/01_3_023:0168",
    "jp": "相変わらず口が悪い店員だな…。",
-   "en": "",
+   "en": "Foul-mouthed clerk, as always...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

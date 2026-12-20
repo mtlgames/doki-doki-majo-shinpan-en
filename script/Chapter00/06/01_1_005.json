@@ -5,11 +5,11 @@
   {
    "id": "Chapter00/06/01_1_005:0034",
    "jp": "壁ですよ？",
-   "en": "",
+   "en": "It's a wall, you know?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/06/01_1_005:0047",
@@ -23,38 +23,38 @@
   {
    "id": "Chapter00/06/01_1_005:005B",
    "jp": "カベ",
-   "en": "",
+   "en": "Wall",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/06/01_1_005:0068",
    "jp": "カベ",
-   "en": "",
+   "en": "Wall",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/06/01_1_005:0075",
    "jp": "カベ",
-   "en": "",
+   "en": "Wall",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/06/01_1_005:0082",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

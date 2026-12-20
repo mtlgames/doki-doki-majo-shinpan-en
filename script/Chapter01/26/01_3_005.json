@@ -5,65 +5,65 @@
   {
    "id": "Chapter01/26/01_3_005:000F",
    "jp": "ここからでも{br}２階の廊下が見える。",
-   "en": "",
+   "en": "I can see the second-floor hallway even{br}from here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/26/01_3_005:003A",
    "jp": "２階の廊下は休み時間になると{br}生徒がたむろする。",
-   "en": "",
+   "en": "Students hang out in the second-floor hallway{br}during breaks.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/26/01_3_005:0080",
    "jp": "２階の女生徒のスカートの中が{br}見えないのです！！",
-   "en": "",
+   "en": "Lulu can't see up the skirts of the girls on the{br}second floor!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/26/01_3_005:00B5",
    "jp": "シモベ！！{br}さっさと見えるようにするのです！！",
-   "en": "",
+   "en": "Minion!! Make it so Lulu can see, this instant!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/26/01_3_005:00EC",
    "jp": "無茶言うなよ…。",
-   "en": "",
+   "en": "Don't ask the impossible...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/26/01_3_005:0120",
    "jp": "シモベよ…。　手すりに１０分間{br}ぶら下がっていられたら、{br}フェーブ豆を一粒くれてやるですよ。",
-   "en": "",
+   "en": "Minion... Hang from the railing for ten minutes,{br}and Lulu-sama shall grant you one of her feve{br}beans, you know.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/26/01_3_005:0185",
    "jp": "割に合わねぇよ！！",
-   "en": "",
+   "en": "That's not worth it!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

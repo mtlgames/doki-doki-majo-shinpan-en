@@ -5,20 +5,20 @@
   {
    "id": "Chapter01/00/01_0_019:000D",
    "jp": "仕切りは少し色あせている。",
-   "en": "",
+   "en": "The partition is a little faded.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/01_0_019:0030",
    "jp": "よく身体測定のときに使われる{br}仕切りがある。",
-   "en": "",
+   "en": "There's a partition, the kind they always use for{br}physicals.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,47 +5,47 @@
   {
    "id": "Chapter04/29/01_3_003:0025",
    "jp": "壁には特に何もない。",
-   "en": "",
+   "en": "There's nothing in particular on the wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/29/01_3_003:0042",
    "jp": "何かを必死に探しても、{br}見つかるモノといえば…",
-   "en": "",
+   "en": "Search as hard as you like, and all you'll find is...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/29/01_3_003:0075",
    "jp": "（なんでこんなところに、{br}　足跡があるのだろう…）",
-   "en": "",
+   "en": "(Why are there footprints in a place like this...?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/29/01_3_003:00B0",
    "jp": "階段を使わずに{br}階の移動を試みた先人たちの、{br}足跡がある。",
-   "en": "",
+   "en": "There are footprints left by pioneers who tried{br}to change floors without using the stairs.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/29/01_3_003:00EF",
    "jp": "（失敗に終わったんだろうな…）",
-   "en": "",
+   "en": "(I bet it ended in failure...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,47 +5,47 @@
   {
    "id": "Chapter01/23/01_2_005:000E",
    "jp": "担任の机だ。{br}机の上に出席簿が置いてある。",
-   "en": "",
+   "en": "It's the homeroom teacher's desk. There's an{br}attendance book on it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/23/01_2_005:0041",
    "jp": "担任の机がある。",
-   "en": "",
+   "en": "There's the homeroom teacher's desk.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/23/01_2_005:0056",
    "jp": "担任って、誰なんだろう…。",
-   "en": "",
+   "en": "Come to think of it, who IS our homeroom{br}teacher...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/23/01_2_005:0086",
    "jp": "あ、アクジ！！{br}机のなかにこんな大金が！",
-   "en": "",
+   "en": "A-Akuji!! There's a huge pile of cash in this desk!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/23/01_2_005:00B3",
    "jp": "バカッ、もとの場所に戻してこい！",
-   "en": "",
+   "en": "Idiot, go put that back where you found it!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

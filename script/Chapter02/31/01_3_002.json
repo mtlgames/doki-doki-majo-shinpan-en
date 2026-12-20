@@ -5,56 +5,56 @@
   {
    "id": "Chapter02/31/01_3_002:0007",
    "jp": "この本棚には、{br}動物について書かれた本が{br}しまってあるようだ。",
-   "en": "",
+   "en": "This bookshelf seems to hold books about{br}animals.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/31/01_3_002:0051",
    "jp": "『逆パンダの生態』という本がある。",
-   "en": "",
+   "en": "There's a book called \"The Ecology of the{br}Reverse Panda.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/31/01_3_002:007C",
    "jp": "『パンダと逆パンダの関係』{br}という本がある。",
-   "en": "",
+   "en": "There's a book called \"Pandas and Reverse{br}Pandas: A Relationship.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/31/01_3_002:00B1",
    "jp": "『天の使い』という本がある。",
-   "en": "",
+   "en": "There's a book called \"Messengers of Heaven.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/31/01_3_002:00D2",
    "jp": "天使の話が書いてあるな{icon1}{icon0}",
-   "en": "",
+   "en": "It's about angels{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/31/01_3_002:00F1",
    "jp": "って、天使は動物じゃねぇだろ！！",
-   "en": "",
+   "en": "Wait, angels aren't animals!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

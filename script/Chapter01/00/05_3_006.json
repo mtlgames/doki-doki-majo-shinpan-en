@@ -5,38 +5,38 @@
   {
    "id": "Chapter01/00/05_3_006:000D",
    "jp": "理科室の床だ。{br}端の方に薬品が{br}こぼれた形跡がある。",
-   "en": "",
+   "en": "It's the science room floor. There are traces of{br}spilled chemicals in the corner.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_006:0046",
    "jp": "（あまり触らないようにしよう…）",
-   "en": "",
+   "en": "(Better not touch it too much...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_006:006F",
    "jp": "床に変わったところは{icon1}{icon0}",
-   "en": "",
+   "en": "Is there anything unusual about the floor{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_006:008C",
    "jp": "{speed8}………{speed2}ない。",
-   "en": "",
+   "en": "{speed8}.........{speed2}Nope.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

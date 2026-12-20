@@ -5,47 +5,47 @@
   {
    "id": "Chapter03/00/02_2_005:0037",
    "jp": "『３{icon2}Ａ』と書かれた{br}クラスの表札がある。",
-   "en": "",
+   "en": "There's a classroom sign that reads \"3{icon2}A.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/02_2_005:006D",
    "jp": "ジッと見ていても別に何も起こらない。",
-   "en": "",
+   "en": "Staring at it doesn't make anything happen.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/02_2_005:009D",
    "jp": "こうしてずっと見ていれば{br}いずれ３{icon2}Ａが３{icon2}Ｂになったり…、",
-   "en": "",
+   "en": "If I keep staring at it like this, maybe 3{icon2}A will{br}eventually turn into 3{icon2}B...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/02_2_005:00DE",
    "jp": "…するわけねぇか。",
-   "en": "",
+   "en": "...Yeah, right.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/02_2_005:00F9",
    "jp": "この表札は永遠に{br}変わらないのだろうか…。",
-   "en": "",
+   "en": "Will this sign stay the same forever...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

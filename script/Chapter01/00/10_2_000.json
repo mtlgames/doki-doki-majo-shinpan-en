@@ -5,83 +5,83 @@
   {
    "id": "Chapter01/00/10_2_000:0019",
    "jp": "よし、今なら部活の顧問も{br}出払ってるし…{br}悪くないタイミングだな。",
-   "en": "",
+   "en": "Okay, the club advisors are all out right now...{br}Not bad timing.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/10_2_000:0071",
    "jp": "こういう時だけは頼もしいものです。{br}さすがはちょい悪！{br}小慣れてますねー。",
-   "en": "",
+   "en": "You're only ever reliable at times like this.{br}That's a mild delinquent for you! Quite the old{br}hand, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/10_2_000:00C0",
    "jp": "なれてねぇよ！",
-   "en": "",
+   "en": "I'm not an old hand!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/10_2_000:00EE",
    "jp": "まほはドキドキしてきました。",
-   "en": "",
+   "en": "Maho's heart is starting to pound.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/10_2_000:010F",
    "jp": "ちょっと生徒名簿を{br}見せてもらうだけだ。{br}大丈夫だって。",
-   "en": "",
+   "en": "We're just gonna take a peek at the student{br}roster. It's fine.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/10_2_000:014C",
    "jp": "住所とか所属とか、{br}どうせ卒業アルバムにも{br}載るようなことだしな。",
-   "en": "",
+   "en": "Addresses, clubs and stuff... It's all gonna end{br}up in the yearbook anyway.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/10_2_000:0193",
    "jp": "言ってみれば前借みたいなもんだ。{br}気楽に行こうぜ？",
-   "en": "",
+   "en": "You could say we're just getting an advance on{br}it. Relax, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/10_2_000:01D4",
    "jp": "どこかにある名簿を探して{br}メモをとればいいんですよね？{br}…ますます緊張してきちゃいました。",
-   "en": "",
+   "en": "We just need to find the roster somewhere and{br}take notes, right? ...Now Maho's even more{br}nervous.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/10_2_000:0233",
    "jp": "やっぱり居心地が悪いや。{br}さっさと調べて帰ろうぜ。",
-   "en": "",
+   "en": "Yeah, this place makes me uncomfortable. Let's{br}look it up quick and get out.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,74 +5,74 @@
   {
    "id": "Chapter04/32/01_3_004:0022",
    "jp": "ゴミ箱の中は空っぽだ。",
-   "en": "",
+   "en": "The trash can is empty.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/32/01_3_004:003D",
    "jp": "（ゴミの溜まるペースは、{br}　かなり遅いほうだと自分でも思う）",
-   "en": "",
+   "en": "(Even I think my trash piles up pretty slowly.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/32/01_3_004:0082",
    "jp": "バケツがある。",
-   "en": "",
+   "en": "There's a bucket.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/32/01_3_004:0095",
    "jp": "（取っ手をつけたら{br}　普通にバケツにしか見えないけどな。{br}　ゴミも今は入ってないし）",
-   "en": "",
+   "en": "(Well, stick a handle on it and it'd look like a{br}plain old bucket. No trash in it right now,{br}either.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/32/01_3_004:00F2",
    "jp": "ゴミ箱が２つ並んでいる。",
-   "en": "",
+   "en": "Two trash cans sit side by side.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/32/01_3_004:010F",
    "jp": "（…コレ、なんで２つあるんだっけ？）",
-   "en": "",
+   "en": "(...Why are there two of these again?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/32/01_3_004:0138",
    "jp": "ゴミ箱が２つ並んでいる。{br}片方はゴミが入っていなく、{br}もう片方は使ってすらいない。",
-   "en": "",
+   "en": "Two trash cans sit side by side. One has no{br}trash in it, and the other has never even{br}been used.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/32/01_3_004:018F",
    "jp": "（男女別なんだ、きっと）",
-   "en": "",
+   "en": "(One for boys, one for girls, I bet.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

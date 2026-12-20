@@ -5,20 +5,20 @@
   {
    "id": "Chapter03/21/01_3_003:000E",
    "jp": "少し日差しが強いけれど、{br}屋上で大の字になって{br}寝るのはとても気持ちがいい。",
-   "en": "",
+   "en": "The sun's a little strong, but sprawling out{br}spread-eagle on the roof feels great.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/21/01_3_003:005F",
    "jp": "（この気持ちよさはサボりの特権、{br}　もといちょい悪の特権と{br}　言ってもいいだろう）",
-   "en": "",
+   "en": "(I'd say this feeling is the privilege of skipping{br}class... I mean, the privilege of being a mild{br}delinquent.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/21/01_3_003:00C7",
@@ -32,92 +32,92 @@
   {
    "id": "Chapter03/21/01_3_003:00D6",
    "jp": "何してんだルル？",
-   "en": "",
+   "en": "What are you doing, Lulu?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/21/01_3_003:00EB",
    "jp": "日向ぼっこをしていたら{br}気持ちよすぎてなにも{br}考えられなくなったですよー。",
-   "en": "",
+   "en": "Lulu-sama was sunbathing, and it felt so good{br}she can't think about anything anymore, you{br}know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/21/01_3_003:0144",
    "jp": "（数少ない脳細胞がさらに少なく…）",
-   "en": "",
+   "en": "(Her few brain cells are getting even fewer...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/21/01_3_003:016F",
    "jp": "屋上の床は上履きが汚れないよう{br}特殊な材質を使っているらしい。",
-   "en": "",
+   "en": "Apparently the roof floor uses a special{br}material so indoor shoes don't get dirty.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/21/01_3_003:01BD",
    "jp": "昼間ＭＳＧ１",
-   "en": "",
+   "en": "Daytime MSG 1",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/21/01_3_003:01D2",
    "jp": "昼間ＭＳＧ２",
-   "en": "",
+   "en": "Daytime MSG 2",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/21/01_3_003:01E7",
    "jp": "昼間ＭＳＧ３",
-   "en": "",
+   "en": "Daytime MSG 3",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/21/01_3_003:0203",
    "jp": "夜ＭＳＧ１",
-   "en": "",
+   "en": "Night MSG 1",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/21/01_3_003:0216",
    "jp": "夜ＭＳＧ２",
-   "en": "",
+   "en": "Night MSG 2",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/21/01_3_003:0229",
    "jp": "夜ＭＳＧ３",
-   "en": "",
+   "en": "Night MSG 3",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,221 +5,221 @@
   {
    "id": "Chapter01/11/01_1_000:002A",
    "jp": "アクジさんっ！",
-   "en": "",
+   "en": "Akuji-san!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/11/01_1_000:003D",
    "jp": "お、まほ。",
-   "en": "",
+   "en": "Oh, Maho.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/11/01_1_000:004C",
    "jp": "アクジさんっ！{br}調理実習でこんなものを作ったんです！",
-   "en": "",
+   "en": "Akuji-san! Maho made these in cooking class!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/11/01_1_000:0085",
    "jp": "へぇ、クッキーか。{br}うまそうだな。",
-   "en": "",
+   "en": "Huh, cookies. Look tasty.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/11/01_1_000:00B2",
    "jp": "アクジさんに{br}食べてもらいたくて、{br}持ってきちゃいました。",
-   "en": "",
+   "en": "Maho wanted you to try them, Akuji-san, so she{br}brought them over.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/11/01_1_000:00F1",
    "jp": "どれどれ？",
-   "en": "",
+   "en": "Let's see here...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/11/01_1_000:011B",
    "jp": "ルル様にも食べさせるです！",
-   "en": "",
+   "en": "Lulu-sama shall have some too!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/11/01_1_000:013E",
    "jp": "おい！　落ち着け！{br}ったく…。",
-   "en": "",
+   "en": "Hey! Calm down! Sheesh...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/11/01_1_000:016E",
    "jp": "う、うまい！",
-   "en": "",
+   "en": "Wh-Whoa, these are good!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter01/11/01_1_000:017B",
    "jp": "あ、甘すぎる！",
-   "en": "",
+   "en": "Wh-Whoa, way too sweet!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter01/11/01_1_000:018A",
    "jp": "う、うーん…",
-   "en": "",
+   "en": "Uh, hmm...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter01/11/01_1_000:019B",
    "jp": "う、うまい！",
-   "en": "",
+   "en": "Wh-Whoa, these are good!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/11/01_1_000:01B9",
    "jp": "アクジさんのために{br}頑張っちゃいましたっ！",
-   "en": "",
+   "en": "Maho tried really hard for you, Akuji-san!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/11/01_1_000:01E8",
    "jp": "まほ…ありがとな。{br}普通に店で売ってるヤツよりうまいぞ？",
-   "en": "",
+   "en": "Maho... Thanks. These are better than the stuff{br}they sell in stores, you know?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/11/01_1_000:022F",
    "jp": "えへへ…そんなに{br}ほめてもなにも出ないですよ？",
-   "en": "",
+   "en": "Ehehe... Flattering Maho like that won't get you{br}anything, you know?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/11/01_1_000:0268",
    "jp": "今度はまほが一人で{br}アクジさんのために作りますねっ！",
-   "en": "",
+   "en": "Next time, Maho will make some all by herself,{br}just for you, Akuji-san!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/11/01_1_000:02A8",
    "jp": "あ、甘すぎる！",
-   "en": "",
+   "en": "Wh-Whoa, way too sweet!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/11/01_1_000:02C8",
    "jp": "そうですか？{br}まほにはちょうど{br}よかったんですけど…。",
-   "en": "",
+   "en": "Are they? They tasted just right to Maho...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/11/01_1_000:0303",
    "jp": "で、でも、うまいぞ？{br}こういうのも新鮮だしな。",
-   "en": "",
+   "en": "B-But they're good, you know? It's kinda{br}refreshing.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/11/01_1_000:033C",
    "jp": "じゃあ次は甘さひかえめで{br}作ってきますね。",
-   "en": "",
+   "en": "Then next time Maho will make them less sweet.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/11/01_1_000:036B",
    "jp": "お、おう！　頼んだぞ。",
-   "en": "",
+   "en": "R-Right! I'm counting on you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/11/01_1_000:038A",
    "jp": "う、うーん…。",
-   "en": "",
+   "en": "Uh, hmm...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/11/01_1_000:03AE",
    "jp": "お、お口に合いませんでしたか…？",
-   "en": "",
+   "en": "D-Don't they suit your taste...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/11/01_1_000:03D3",
    "jp": "あ！　いや、そこそこうまいぞ？",
-   "en": "",
+   "en": "Ah! No, they're pretty good, you know?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/11/01_1_000:03FC",
@@ -233,38 +233,38 @@
   {
    "id": "Chapter01/11/01_1_000:0426",
    "jp": "けっ、ダメですねーこの男は。{br}女心をわかってないです。",
-   "en": "",
+   "en": "Tch, this guy's hopeless, you know~. He doesn't{br}understand a girl's heart one bit.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/11/01_1_000:0478",
    "jp": "アクジさん、おいしくないなら{br}はっきり言ってくださいっ！",
-   "en": "",
+   "en": "Akuji-san, if they're not good, please just{br}say so!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/11/01_1_000:04B5",
    "jp": "まほ、おいしくできるまで{br}作り直しますからっ！",
-   "en": "",
+   "en": "Maho will keep making them over until she gets{br}them right!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/11/01_1_000:04F2",
    "jp": "まほ……。",
-   "en": "",
+   "en": "Maho......",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,65 +5,65 @@
   {
    "id": "Chapter01/00/09_0_006:0025",
    "jp": "奥の廊下の壁だ。{br}いくつか魔法陣が描いてある。",
-   "en": "",
+   "en": "It's the wall of the back hallway. There are{br}several magic circles drawn on it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/09_0_006:0060",
    "jp": "よく見ると見覚えのある{br}魔法陣が描かれているな…。",
-   "en": "",
+   "en": "Looking closely, there's a magic circle here I{br}recognize...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/09_0_006:009B",
    "jp": "なぁ、まほ。{br}この魔法陣の効果、覚えてるか？",
-   "en": "",
+   "en": "Hey, Maho. Remember what this magic{br}circle does?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/09_0_006:00DD",
    "jp": "えーと……。{br}すみません、まほは覚えてません…。",
-   "en": "",
+   "en": "Ummm...... Sorry, Maho doesn't remember...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/09_0_006:012D",
    "jp": "ふふふ、ルル様はしっかりと{br}記憶していますですよー。",
-   "en": "",
+   "en": "Fufufu, Lulu-sama remembers it perfectly, you{br}know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/09_0_006:0166",
    "jp": "本当か？　で、何の効果なんだ？",
-   "en": "",
+   "en": "Really? So what does it do?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/09_0_006:0189",
    "jp": "水虫に効く魔法陣です。",
-   "en": "",
+   "en": "It's a magic circle for curing athlete's foot.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/09_0_006:01A4",
@@ -77,11 +77,11 @@
   {
    "id": "Chapter01/00/09_0_006:01C1",
    "jp": "水虫に効く魔法陣が描かれている。",
-   "en": "",
+   "en": "A magic circle for curing athlete's foot is{br}drawn here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

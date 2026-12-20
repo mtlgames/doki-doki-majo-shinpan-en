@@ -5,56 +5,56 @@
   {
    "id": "Chapter03/01/01_1_001:000E",
    "jp": "学園窓口だ。",
-   "en": "",
+   "en": "It's the academy's service window.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/01/01_1_001:001F",
    "jp": "中に入ったことはない。",
-   "en": "",
+   "en": "I've never been inside.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/01/01_1_001:003E",
    "jp": "窓口の上の方に{br}{color2}受け付けはココ↓{color1}{br}と小さくかかれている。",
-   "en": "",
+   "en": "Up above the window, in tiny letters, it says{br}{color2}Reception Here, Down Below{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/01/01_1_001:007F",
    "jp": "（誰かのイラズラか…？）",
-   "en": "",
+   "en": "(Somebody's idea of a joke...?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/01/01_1_001:00A0",
    "jp": "今は誰もいないようだ。",
-   "en": "",
+   "en": "Nobody seems to be here right now.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/01/01_1_001:00BB",
    "jp": "（ちょっとでいいから{br}　この中に入ってみたいな…）",
-   "en": "",
+   "en": "(I'd kinda like to go in there, even just for a{br}sec...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

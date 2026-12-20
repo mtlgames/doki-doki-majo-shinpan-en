@@ -5,47 +5,47 @@
   {
    "id": "Chapter04/00/11_0_003:0034",
    "jp": "天井を見上げると蛍光灯があるが、{br}他に気になるものはない。",
-   "en": "",
+   "en": "Looking up at the ceiling, I see fluorescent{br}lights, but nothing else of interest.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/11_0_003:0077",
    "jp": "（この天井、結構高いな…。{br}　ジャンプしても届きそうにない）",
-   "en": "",
+   "en": "(This ceiling's pretty high... I couldn't reach it{br}even if I jumped.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/11_0_003:00B8",
    "jp": "（…なんか妙に悔しいな）",
-   "en": "",
+   "en": "(...That's weirdly annoying.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/11_0_003:00DB",
    "jp": "天井にはこれと言って{br}何かあるわけではない。",
-   "en": "",
+   "en": "There's nothing in particular on the ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/11_0_003:0112",
    "jp": "天井ばかり見ていても{br}特に楽しいことはなにもない。",
-   "en": "",
+   "en": "Staring at the ceiling isn't much fun.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

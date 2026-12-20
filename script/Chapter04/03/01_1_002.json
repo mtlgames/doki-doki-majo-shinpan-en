@@ -5,56 +5,56 @@
   {
    "id": "Chapter04/03/01_1_002:0034",
    "jp": "開閉式のくつ箱だ。",
-   "en": "",
+   "en": "It's a shoe locker with doors.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/03/01_1_002:004F",
    "jp": "上ばき、外ばき、体育館シューズ{br}などがはいっている。",
-   "en": "",
+   "en": "There are indoor shoes, outdoor shoes, gym{br}shoes, and so on in here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/03/01_1_002:008C",
    "jp": "（オレのくつ箱は、くつじゃない{br}　ものまでまざってたりする）",
-   "en": "",
+   "en": "(My shoe locker has stuff in it that isn't even{br}shoes.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/03/01_1_002:00D1",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/03/01_1_002:00E4",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/03/01_1_002:00F7",
    "jp": "何もありませんよー。",
-   "en": "",
+   "en": "There's nothing here, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

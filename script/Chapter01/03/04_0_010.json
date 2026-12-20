@@ -5,20 +5,20 @@
   {
    "id": "Chapter01/03/04_0_010:0007",
    "jp": "理科室用の机だ。",
-   "en": "",
+   "en": "It's a science lab table.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/04_0_010:001C",
    "jp": "よく見ると液体がこぼれている。{br}触らないでおこう。",
-   "en": "",
+   "en": "Looking closely, some liquid has spilled on it. I'll{br}leave it alone.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

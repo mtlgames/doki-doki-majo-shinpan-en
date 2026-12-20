@@ -5,38 +5,38 @@
   {
    "id": "Chapter03/00/06_0_005:000E",
    "jp": "『３{icon2}Ａ』と書かれた{br}クラスの表札がある。",
-   "en": "",
+   "en": "There's a classroom sign that reads \"3{icon2}A.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/06_0_005:0041",
    "jp": "そういえば、去年オレ何組だったかな？",
-   "en": "",
+   "en": "Come to think of it, what class was I in{br}last year?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/06_0_005:006E",
    "jp": "この学園は一学年{br}４クラスまでしかない。",
-   "en": "",
+   "en": "This academy only has four classes per grade.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/06_0_005:009B",
    "jp": "そう思うとけっこう少ないのか？",
-   "en": "",
+   "en": "Come to think of it, is that kind of few?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

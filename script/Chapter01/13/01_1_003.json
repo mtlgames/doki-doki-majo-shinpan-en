@@ -5,29 +5,29 @@
   {
    "id": "Chapter01/13/01_1_003:000D",
    "jp": "空は今日も晴れている。",
-   "en": "",
+   "en": "The sky is clear again today.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/13/01_1_003:002C",
    "jp": "雲の流れが速い…",
-   "en": "",
+   "en": "The clouds are moving fast...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/13/01_1_003:0041",
    "jp": "気がする。",
-   "en": "",
+   "en": "...or so it seems.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

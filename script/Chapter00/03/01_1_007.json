@@ -14,38 +14,38 @@
   {
    "id": "Chapter00/03/01_1_007:0051",
    "jp": "消しゴムくずが{br}机に溜め込まれている。",
-   "en": "",
+   "en": "Eraser crumbs are piled up on the desk.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/03/01_1_007:0080",
    "jp": "（そういえば{br}　次の授業はなんだったっけ？）",
-   "en": "",
+   "en": "(Come to think of it, what's next period again?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/03/01_1_007:00B5",
    "jp": "机の間隔が微妙に離されている。",
-   "en": "",
+   "en": "The desks are spaced just slightly too far{br}apart.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/03/01_1_007:00DC",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

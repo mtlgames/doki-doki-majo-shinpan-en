@@ -5,266 +5,266 @@
   {
    "id": "Chapter02/15/01_1_000:001E",
    "jp": "あははは！　くすぐったいよー！{br}もう、服の中に入っちゃダメでしょ！",
-   "en": "",
+   "en": "Ahahaha! That tickles! Hey, no crawling inside my{br}clothes!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/15/01_1_000:0069",
    "jp": "まほ、また猫と遊んでるのか？",
-   "en": "",
+   "en": "Maho, playing with the cats again?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/15/01_1_000:0094",
    "jp": "あ、アクジさん！",
-   "en": "",
+   "en": "Ah, Akuji-san!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/15/01_1_000:00C4",
    "jp": "たまにはルル様とも{br}遊んで欲しいですね。{br}そのチアの姿で…げへへへ。",
-   "en": "",
+   "en": "Lulu-sama would like you to play with her once in{br}a while too. In that cheerleader outfit...{br}Gehehehe.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/15/01_1_000:0117",
    "jp": "（こいつは無視するとして）{br}この猫たち、まほに慣れてるんだな。",
-   "en": "",
+   "en": "(Ignoring her for now,) these cats sure are used{br}to you, Maho.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/15/01_1_000:015A",
    "jp": "あ、あのさ、まほ{icon1}{icon0}{icon0}",
-   "en": "",
+   "en": "S-So, um, Maho{icon1}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/15/01_1_000:0178",
    "jp": "家で飼ってもいいんだぞ",
-   "en": "",
+   "en": "You can keep them at our house",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter02/15/01_1_000:018F",
    "jp": "ノミには気をつけろよ？",
-   "en": "",
+   "en": "Watch out for fleas, okay?",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter02/15/01_1_000:01A6",
    "jp": "服がずれてるぞ",
-   "en": "",
+   "en": "Your clothes are out of place",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter02/15/01_1_000:01B9",
    "jp": "家で飼ってもいいんだぞ、まほ。",
-   "en": "",
+   "en": "You can keep them at our house, you know,{br}Maho.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/15/01_1_000:01E9",
    "jp": "まほも初めはそう思っていたんですけど{br}猫ちゃんたちは{br}自由がいいみたいなんです。",
-   "en": "",
+   "en": "Maho thought so too at first, but it seems the{br}kitties like being free.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/15/01_1_000:023E",
    "jp": "だから名前も付けてないんです。",
-   "en": "",
+   "en": "That's why I haven't given them names either.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/15/01_1_000:027C",
    "jp": "なるほど、のらにはのらなりの{br}{color2}こだわり{color1}があるんですねぇ。",
-   "en": "",
+   "en": "I see. Strays have their own {color2}principles{color1} as{br}strays, don't they~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/15/01_1_000:02D4",
    "jp": "でも、寒くなってきたら{br}よろしくお願いしますね！",
-   "en": "",
+   "en": "But when it gets cold, I'll be counting on you!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/15/01_1_000:030D",
    "jp": "おう！　まかせとけよ。",
-   "en": "",
+   "en": "Yeah! Leave it to me.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/15/01_1_000:0332",
    "jp": "ありがとうございます！{br}よかったね、猫ちゃん！",
-   "en": "",
+   "en": "Thank you so much! Isn't that great, kitties?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/15/01_1_000:0369",
    "jp": "ノミには気をつけろよ？",
-   "en": "",
+   "en": "Watch out for fleas, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/15/01_1_000:0391",
    "jp": "もう！　アクジさん！",
-   "en": "",
+   "en": "Geez! Akuji-san!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/15/01_1_000:03AA",
    "jp": "のら猫にノミがいるのは{br}ごく自然なことですしまほは毎日{br}お風呂に入っているので平気です！",
-   "en": "",
+   "en": "It's perfectly natural for stray cats to have{br}fleas, and Maho takes a bath every day, so{br}it's fine!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/15/01_1_000:041E",
    "jp": "ああ見えて、まほさんはきっちり服を{br}毎日キレイに洗ってますからねぇ。",
-   "en": "",
+   "en": "She may not look it, but Maho-san washes her{br}clothes nice and clean every single day, you{br}know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/15/01_1_000:0467",
    "jp": "…悪いこと言っちゃったかな？",
-   "en": "",
+   "en": "...Did I say something I shouldn't have?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/15/01_1_000:048F",
    "jp": "その…服がずれてるぞ、まほ…。",
-   "en": "",
+   "en": "Um... your clothes are out of place, Maho...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/15/01_1_000:04C3",
    "jp": "ぐへへ…つるつるのお肌が{br}丸見えですよぉ…。",
-   "en": "",
+   "en": "Guhehe... Your silky-smooth skin is in plain{br}view~...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/15/01_1_000:050B",
    "jp": "え…？",
-   "en": "",
+   "en": "Huh...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/15/01_1_000:0521",
    "jp": "ひゃあ！",
-   "en": "",
+   "en": "Hyaa!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/15/01_1_000:052E",
    "jp": "わ、悪かったな、まほ。",
-   "en": "",
+   "en": "S-Sorry about that, Maho.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/15/01_1_000:054F",
    "jp": "いいえ、アクジさんは{br}わざわざ言ってくれたんですよね！{br}あ、ありがとうございます！",
-   "en": "",
+   "en": "No, you went out of your way to tell me, didn't{br}you, Akuji-san! Th-Thank you very much!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/15/01_1_000:05BD",
    "jp": "好きな人には見られても{br}恥ずかしくないってヤツですかねぇ？",
-   "en": "",
+   "en": "Is this one of those \"it's not embarrassing if{br}the one you like sees\" things~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/15/01_1_000:0613",
    "jp": "そ、そんなんじゃないですっ！{br}もう！{br}ルルさんあっち行ってください！",
-   "en": "",
+   "en": "I-It's nothing like that! Geez! Lulu-san, please{br}go away!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

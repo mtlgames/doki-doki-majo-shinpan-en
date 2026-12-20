@@ -5,47 +5,47 @@
   {
    "id": "Chapter01/25/01_2_004:000F",
    "jp": "まほの家にある唯一の机だ…。",
-   "en": "",
+   "en": "It's the one and only desk in Maho's house...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_004:0034",
    "jp": "なにかをこぼした跡がある。",
-   "en": "",
+   "en": "There are traces of something spilled on it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_004:0057",
    "jp": "使い捨ての机がある。",
-   "en": "",
+   "en": "There's a disposable desk.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_004:0085",
    "jp": "おや？{br}ダンボール机に歪んでるところが{br}ありますよ。",
-   "en": "",
+   "en": "Oho? There's a warped spot on the{br}cardboard desk.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_004:00BE",
    "jp": "きっとまほが{br}味噌汁でもこぼしたんだろ。",
-   "en": "",
+   "en": "Maho probably spilled some miso soup or{br}something.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

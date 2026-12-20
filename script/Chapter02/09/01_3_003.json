@@ -5,92 +5,92 @@
   {
    "id": "Chapter02/09/01_3_003:0025",
    "jp": "ふ～む。",
-   "en": "",
+   "en": "Hmmm.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/09/01_3_003:003F",
    "jp": "おお？　シモベよ！{br}何かわかったのですか？",
-   "en": "",
+   "en": "Ooh? Minion! Have you figured something out?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/09/01_3_003:006E",
    "jp": "って、オレが分かるわけねぇだろが！",
-   "en": "",
+   "en": "Like I'd figure anything out!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/09/01_3_003:00B0",
    "jp": "アクジ！{br}さっさと次の場所へ行きますよっ！",
-   "en": "",
+   "en": "Akuji! We're heading to the next spot,{br}chop-chop!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/09/01_3_003:00DF",
    "jp": "お、おう。",
-   "en": "",
+   "en": "R-Right.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/09/01_3_003:0130",
    "jp": "あ…………。",
-   "en": "",
+   "en": "Ah......",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/09/01_3_003:0141",
    "jp": "おや、何か見つけたのですか？",
-   "en": "",
+   "en": "Oh, did you find something?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/09/01_3_003:0162",
    "jp": "一応見つけはしましたが,{br}これでは魔力が弱すぎると{br}思います。",
-   "en": "",
+   "en": "I did find something, but I think the magic in it is{br}too weak.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/09/01_3_003:01AA",
    "jp": "別のものを探した方が{br}よさそうです。",
-   "en": "",
+   "en": "It'd be better to look for something else.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/09/01_3_003:01F5",
    "jp": "アクジさん、{br}ここにはなにもないみたいです。{br}次の場所に行きましょう。",
-   "en": "",
+   "en": "Akuji-san, there doesn't seem to be anything{br}here. Let's go to the next spot.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

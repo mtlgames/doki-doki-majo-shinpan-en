@@ -14,38 +14,38 @@
   {
    "id": "Chapter00/06/04_2_005:0051",
    "jp": "何かおかしなとこでもあった？",
-   "en": "",
+   "en": "Did you find something weird?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/06/04_2_005:0076",
    "jp": "壁はただの壁だ。",
-   "en": "",
+   "en": "The wall is just a wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/06/04_2_005:008F",
    "jp": "壁のラクガキは消されているようだ。",
-   "en": "",
+   "en": "Looks like the doodles on the wall have been{br}erased.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/06/04_2_005:00BA",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,47 +5,47 @@
   {
    "id": "Chapter04/19/01_0_005:000E",
    "jp": "たくさんの薬がはいっているであろう{br}救急箱が棚の上においてある。",
-   "en": "",
+   "en": "A first-aid kit, probably packed with all kinds of{br}medicine, sits on the shelf.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/19/01_0_005:0057",
    "jp": "救急箱がおいてある。",
-   "en": "",
+   "en": "There's a first-aid kit here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/19/01_0_005:0070",
    "jp": "緊急時に使用するんだろうな。",
-   "en": "",
+   "en": "Must be for emergencies.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/19/01_0_005:0095",
    "jp": "勝手にあけたら注意されそうだな。",
-   "en": "",
+   "en": "I'd probably get told off if I opened it without{br}asking.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/19/01_0_005:00BA",
    "jp": "（怒った顔のイブ先生も{br}　見てみたいけれど{br}　やっぱり怒られるのは嫌だな）",
-   "en": "",
+   "en": "(I'd kinda like to see Eve-sensei's angry face,{br}but getting yelled at would suck.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,74 +5,74 @@
   {
    "id": "Chapter03/28/01_3_002:000E",
    "jp": "あの扉は確か理科準備室への{br}扉だった気がする。",
-   "en": "",
+   "en": "If I remember right, that door leads to the{br}science prep room.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/28/01_3_002:0041",
    "jp": "中には理科で使う道具や{br}薬品などが置いてあるはずだ。",
-   "en": "",
+   "en": "It should hold the tools and chemicals we use in{br}science class.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/28/01_3_002:007E",
    "jp": "あの向こうは理科準備室のはずなのに、{br}なぜかマリアの本拠地に見えてしまう。",
-   "en": "",
+   "en": "It's supposed to be the science prep room back{br}there, but for some reason it looks like Maria's{br}home base.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/28/01_3_002:00CD",
    "jp": "あの中であの危険物を調合して{br}いるんじゃないかと思うと…。",
-   "en": "",
+   "en": "When I think she might be mixing up those{br}hazardous materials in there...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/28/01_3_002:0110",
    "jp": "上のランプみたいなのがあるけれど、{br}あれが点いたとこは見たことない。",
-   "en": "",
+   "en": "There's something like a lamp above it, but I've{br}never seen it lit.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/28/01_3_002:0159",
    "jp": "マリアが入ったときに点くとか？",
-   "en": "",
+   "en": "Maybe it lights up when Maria goes in?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/28/01_3_002:017C",
    "jp": "{speed1}　{br}{speed1}　　　　　　『調合中』",
-   "en": "",
+   "en": "{speed1} {br}{speed1}      \"BREWING IN PROGRESS\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/28/01_3_002:01A8",
    "jp": "何か危険なにおいがするな…。",
-   "en": "",
+   "en": "I smell danger...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

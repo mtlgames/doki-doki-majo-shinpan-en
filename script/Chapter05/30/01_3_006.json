@@ -14,20 +14,20 @@
   {
    "id": "Chapter05/30/01_3_006:002A",
    "jp": "いったい誰があれを{br}買うと言うんだろうか…。",
-   "en": "",
+   "en": "Who on earth would buy that stuff...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/30/01_3_006:005B",
    "jp": "てか、買ったら{br}銃刀法違反ですぐに{br}捕まっちまうんじゃねぇのか？",
-   "en": "",
+   "en": "I mean, if you bought one, wouldn't you get{br}busted for violating weapons laws right away?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

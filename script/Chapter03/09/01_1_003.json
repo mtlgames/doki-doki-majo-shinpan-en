@@ -5,65 +5,65 @@
   {
    "id": "Chapter03/09/01_1_003:000E",
    "jp": "床の下に、秘密の隠し通路！{br}なんてあったら凄いよな。",
-   "en": "",
+   "en": "A secret passage hidden under the floor! Now{br}that would be awesome.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/09/01_1_003:0047",
    "jp": "って、{br}ここ渡り廊下だから下は外か…。",
-   "en": "",
+   "en": "Wait, this is a connecting walkway, so under it is{br}just outside...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/09/01_1_003:0076",
    "jp": "広い廊下だ。",
-   "en": "",
+   "en": "It's a wide hallway.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/09/01_1_003:0087",
    "jp": "（たまに男子生徒が{br}　ふざけているのを見るな…）",
-   "en": "",
+   "en": "(Sometimes I see guys goofing around out{br}here...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/09/01_1_003:00BC",
    "jp": "（ちょい悪のオレは{br}　そんなことはしねぇけどな！）",
-   "en": "",
+   "en": "(Not that a mild delinquent like me would ever do{br}that!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/09/01_1_003:00F7",
    "jp": "物が反射して映るほど{br}床はキレイにみがかれている。",
-   "en": "",
+   "en": "The floor is polished so well you can see{br}reflections in it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/09/01_1_003:012E",
    "jp": "（ここだけ掃除に{br}　気合が入ってるなぁ…）",
-   "en": "",
+   "en": "(Somebody really puts their heart into cleaning{br}this one spot...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

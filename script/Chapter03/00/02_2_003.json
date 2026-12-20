@@ -5,74 +5,74 @@
   {
    "id": "Chapter03/00/02_2_003:000E",
    "jp": "廊下はワックスでもかけられたのか、{br}ピカピカに光っている。",
-   "en": "",
+   "en": "The hallway's sparkling. Maybe they waxed it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/02_2_003:0051",
    "jp": "廊下の床は防音加工されていて{br}歩く音がそんなに目立たない。",
-   "en": "",
+   "en": "The hallway floor is soundproofed, so footsteps{br}don't stand out much.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/02_2_003:0090",
    "jp": "すり足をする必要は{br}ないというわけだ。",
-   "en": "",
+   "en": "Meaning there's no need to tiptoe.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/02_2_003:00BB",
    "jp": "って、そんな加工されてなくても{br}すり足なんかしないけれどな？",
-   "en": "",
+   "en": "Not that I'd tiptoe even if it weren't{br}soundproofed, though.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/02_2_003:0100",
    "jp": "床を見ると何か違和感が…。",
-   "en": "",
+   "en": "Something about the floor seems off...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/02_2_003:011F",
    "jp": "か、影が映っていない{br}生徒がいる…！？",
-   "en": "",
+   "en": "Th-There's a student with no shadow...?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/02_2_003:014A",
    "jp": "もう一度見てみるが{br}ちゃんと影は映っている。",
-   "en": "",
+   "en": "I look again, but the shadow is there, plain{br}as day.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/02_2_003:017B",
    "jp": "疲れてんのかな？",
-   "en": "",
+   "en": "Am I just tired?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

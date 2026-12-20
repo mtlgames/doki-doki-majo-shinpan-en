@@ -5,65 +5,65 @@
   {
    "id": "Chapter01/00/10_2_002:0025",
    "jp": "担任以外の教師の机だ。",
-   "en": "",
+   "en": "It's a desk belonging to some teacher other{br}than my homeroom teacher.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/10_2_002:0055",
    "jp": "シモベ、シモベよ。",
-   "en": "",
+   "en": "Minion, oh minion.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/10_2_002:006C",
    "jp": "なんだ、ルル？",
-   "en": "",
+   "en": "What, Lulu?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/10_2_002:007F",
    "jp": "ルル様がシモベの成績を格段に上げる{br}アイテムを手に入れたのですよ。{br}さぁ、受け取るのです。",
-   "en": "",
+   "en": "Lulu-sama has obtained an item that'll boost{br}your grades through the roof. Go on, take it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/10_2_002:00DE",
    "jp": "そんな物が本当に…{br}ってお前これ今度の{br}テストの問題じゃねぇか！",
-   "en": "",
+   "en": "Is there really such a thing... Wait, these are{br}the questions for the next test!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/10_2_002:0123",
    "jp": "置いてあった場所に{br}戻してこい！！",
-   "en": "",
+   "en": "Go put that back where you found it!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/10_2_002:0158",
    "jp": "白い紙が何枚か置いてあるが、{br}気にしないでおこう。",
-   "en": "",
+   "en": "There are a few sheets of white paper here, but{br}I'll pretend I didn't see them.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,56 +5,56 @@
   {
    "id": "Chapter04/02/01_3_004:0034",
    "jp": "見慣れた時計塔が見える。",
-   "en": "",
+   "en": "I can see the familiar clock tower.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/01_3_004:0059",
    "jp": "ここからじゃあ時計の針は{br}見えそうにない。{br}結構りっぱな時計塔だったりする。",
-   "en": "",
+   "en": "I can't really see the clock hands from here.{br}It's actually a pretty impressive clock tower.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/01_3_004:00B0",
    "jp": "ここからじゃあ時計の針は{br}はっきりは見えない。",
-   "en": "",
+   "en": "I can't see the clock hands clearly from here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/01_3_004:00E9",
    "jp": "メッセージ　Ａ",
-   "en": "",
+   "en": "Message A",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/01_3_004:0100",
    "jp": "メッセージ　Ｂ",
-   "en": "",
+   "en": "Message B",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/01_3_004:012D",
    "jp": "エラーなのですよー",
-   "en": "",
+   "en": "It's an error, you know~",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

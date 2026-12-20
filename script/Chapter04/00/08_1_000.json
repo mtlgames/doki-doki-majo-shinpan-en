@@ -5,38 +5,38 @@
   {
    "id": "Chapter04/00/08_1_000:002A",
    "jp": "いたいた。{br}なにウロウロしてるのよ！{br}探しちゃったじゃない。",
-   "en": "",
+   "en": "There you are. What are you wandering around{br}for?! I've been looking for you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/08_1_000:006B",
    "jp": "今日の放課後から{br}ＵＭＡ捜索隊の結成よ！{br}場所はオフィス街。",
-   "en": "",
+   "en": "Starting after school today, we're forming the{br}UMA Search Squad! The location: the Office{br}District.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/08_1_000:00AC",
    "jp": "いいこと？{br}まほちゃんも連れてきなさいよ？",
-   "en": "",
+   "en": "Got it? And bring Maho-chan too, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/08_1_000:00E9",
    "jp": "お、おぅ！{br}…なんだ、ＵＭＡ捜索隊って？",
-   "en": "",
+   "en": "Y-Yeah! ...Wait, what's the UMA Search Squad?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

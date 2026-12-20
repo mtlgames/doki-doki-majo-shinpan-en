@@ -5,65 +5,65 @@
   {
    "id": "Chapter05/30/01_3_016:000C",
    "jp": "{color2}購買部の通販カタログ{color1}{br}がある。",
-   "en": "",
+   "en": "There's a {color2}School Store mail-order catalog{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/30/01_3_016:0033",
    "jp": "誰か頼むやついるのかよ…。",
-   "en": "",
+   "en": "Does anybody actually order from this...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/30/01_3_016:0056",
    "jp": "{color2}おバカな客から金を巻き上げる方法{color1}{br}がある。",
-   "en": "",
+   "en": "There's a book called {color2}How to Fleece Stupid{br}Customers{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/30/01_3_016:0089",
    "jp": "これ、私物だろ…。",
-   "en": "",
+   "en": "This is her personal property, isn't it...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/30/01_3_016:00A4",
    "jp": "{color2}世界三大欲求{color1}{br}がある。",
-   "en": "",
+   "en": "There's a book called {color2}The World's Three Great{br}Desires{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/30/01_3_016:00C3",
    "jp": "１．私欲。{br}２．金銭欲。{br}３．他人を騙す欲。",
-   "en": "",
+   "en": "1. Self-interest. 2. Greed for money. 3. The urge{br}to swindle others.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/30/01_3_016:00F4",
    "jp": "聞いたことねぇよ…。",
-   "en": "",
+   "en": "Never heard of those...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

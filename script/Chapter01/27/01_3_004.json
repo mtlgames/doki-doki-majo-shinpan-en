@@ -5,47 +5,47 @@
   {
    "id": "Chapter01/27/01_3_004:000E",
    "jp": "実習室用の黒板だ。",
-   "en": "",
+   "en": "It's the lab blackboard.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/27/01_3_004:0025",
    "jp": "上下にスライドするように{br}なっている。",
-   "en": "",
+   "en": "It slides up and down.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/27/01_3_004:0054",
    "jp": "あれ？　チョークと黒板けしがないぞ。{br}他の教室に持ってかれたのかな…。",
-   "en": "",
+   "en": "Huh? The chalk and erasers are gone. Did{br}someone take 'em to another classroom...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/27/01_3_004:00B0",
    "jp": "この黒板……。",
-   "en": "",
+   "en": "This blackboard......",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/27/01_3_004:00C9",
    "jp": "なんだかギロチンみたいですねぇ。",
-   "en": "",
+   "en": "Kind of looks like a guillotine, doesn't it~",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

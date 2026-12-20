@@ -5,101 +5,101 @@
   {
    "id": "Chapter04/00/02_3_002:0018",
    "jp": "本棚にＵＭＡの情報が{br}あるかもしれない。{br}調べてみよう。",
-   "en": "",
+   "en": "There might be info on the UMA on the{br}bookshelves. Let's take a look.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/02_3_002:009B",
    "jp": "教室の天井と違って{br}少し図書室の天井は豪華な気がする。",
-   "en": "",
+   "en": "Unlike the classroom ceiling, the library ceiling{br}feels a little fancier.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/02_3_002:00DE",
    "jp": "（ん？　蛍光灯の一つが{br}　チカチカしてるな）",
-   "en": "",
+   "en": "(Hm? One of the fluorescent lights is{br}flickering.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/02_3_002:010F",
    "jp": "（あれって意外と消えそうで{br}　消えないんだよな…）",
-   "en": "",
+   "en": "(Those things always look like they're about to{br}die, but they never do...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/02_3_002:014E",
    "jp": "（あの蛍光灯って{br}　誰が取り替えるんだ？）",
-   "en": "",
+   "en": "(Who even changes those lights, anyway?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/02_3_002:0185",
    "jp": "天井には何もなさそうだな。",
-   "en": "",
+   "en": "Doesn't look like there's anything on the ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/02_3_002:01FE",
    "jp": "天井ですよー。",
-   "en": "",
+   "en": "It's the ceiling, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/02_3_002:0230",
    "jp": "シモベよ。{br}天井に何かあったのですか？",
-   "en": "",
+   "en": "Minion! Is there something on the ceiling?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/02_3_002:027A",
    "jp": "ぼーっと天井なんて見てる{br}場合じゃないですよー？",
-   "en": "",
+   "en": "This is no time to be staring blankly at the{br}ceiling, you know~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/02_3_002:02CE",
    "jp": "天井には桜の園なんてないですよー。",
-   "en": "",
+   "en": "You won't find any Cherry Blossom Garden on{br}the ceiling, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/02_3_002:02F5",
    "jp": "当たり前だ！",
-   "en": "",
+   "en": "Obviously!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

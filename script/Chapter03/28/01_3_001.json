@@ -5,38 +5,38 @@
   {
    "id": "Chapter03/28/01_3_001:000D",
    "jp": "理科の三種の神器。{br}試験管、ビーカー、フラスコ{br}が置いてある。",
-   "en": "",
+   "en": "The Three Sacred Treasures of science: a test{br}tube, a beaker, and a flask.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/28/01_3_001:0050",
    "jp": "中身が入っているみたいだけれど、{br}いったい何の液体だろうか。",
-   "en": "",
+   "en": "Looks like there's something inside, but what{br}kind of liquid is it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/28/01_3_001:0095",
    "jp": "あの容器も液体も、マリアの{br}私物な気がしてならない。",
-   "en": "",
+   "en": "I can't shake the feeling those containers and{br}liquids are Maria's personal property.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/28/01_3_001:00CE",
    "jp": "なら下手に手を触れるのは{br}自殺行為になるのでは{br}ないのだろうか…。",
-   "en": "",
+   "en": "In which case, touching them carelessly might be{br}suicide...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,38 +5,38 @@
   {
    "id": "Chapter04/19/01_0_001:000E",
    "jp": "ベッドがおいてある。{br}シーツにはシワがひとつもない。",
-   "en": "",
+   "en": "There's a bed here. Not a single wrinkle in the{br}sheets.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/19/01_0_001:0047",
    "jp": "（一度でいいから{br}　あのベッドで寝てみたいぜ）",
-   "en": "",
+   "en": "(Just once, I'd like to sleep in that bed.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/19/01_0_001:007E",
    "jp": "（意外と寝心地よさそうだよな）",
-   "en": "",
+   "en": "(It actually looks pretty comfy.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/19/01_0_001:00A5",
    "jp": "フカフカしてそうなベッドだ。",
-   "en": "",
+   "en": "A bed that looks nice and fluffy.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

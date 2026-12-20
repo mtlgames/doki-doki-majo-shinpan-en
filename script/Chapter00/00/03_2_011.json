@@ -23,29 +23,29 @@
   {
    "id": "Chapter00/00/03_2_011:0074",
    "jp": "よし、これでバッグが調べられるな。",
-   "en": "",
+   "en": "All right, now I can search the bag.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/03_2_011:00AC",
    "jp": "いひひひひ。こんな物で{br}ルル様を阻むことはできないのですよ。",
-   "en": "",
+   "en": "Ehehehehe. Something like this can't stop{br}Lulu-sama, you know.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/03_2_011:00FB",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

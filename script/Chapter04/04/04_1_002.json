@@ -5,121 +5,121 @@
   {
    "id": "Chapter04/04/04_1_002:000E",
    "jp": "細かい傷がついている。",
-   "en": "",
+   "en": "There are fine scratches on it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/04_1_002:0029",
    "jp": "何かを引きずったのか…？",
-   "en": "",
+   "en": "Did somebody drag something...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/04_1_002:004A",
    "jp": "…紙くずが落ちている。",
-   "en": "",
+   "en": "...There's a scrap of paper on the floor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/04_1_002:0067",
    "jp": "拾う",
-   "en": "",
+   "en": "Pick it up",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter04/04/04_1_002:006C",
    "jp": "気にしない",
-   "en": "",
+   "en": "Ignore it",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter04/04/04_1_002:007B",
    "jp": "教室の前方にはゴミ箱が見える。{br}オレは紙くずを拾って{br}全力で投げつけた！",
-   "en": "",
+   "en": "I can see the trash can at the front of the{br}classroom. I picked up the paper and threw it{br}with all my might!",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/04_1_002:00C8",
    "jp": "シュン！",
-   "en": "",
+   "en": "*Whoosh!*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/04_1_002:00D6",
    "jp": "カサッ。",
-   "en": "",
+   "en": "*Rustle.*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/04_1_002:00E3",
    "jp": "よし、入った！",
-   "en": "",
+   "en": "Yes, it went in!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/04_1_002:00F6",
    "jp": "（なんだろう？　この満足感は…）",
-   "en": "",
+   "en": "(What's with this feeling of satisfaction...?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/04_1_002:011F",
    "jp": "（どうせ掃除の時間になったら{br}　片付けるだろ。{br}　オレが手を汚すまでもねぇ）",
-   "en": "",
+   "en": "(It'll get picked up at cleaning time anyway. No{br}need for me to get my hands dirty.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/04_1_002:0170",
    "jp": "（…ちょい悪だからな！）",
-   "en": "",
+   "en": "(...'Cause I'm a mild delinquent!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/04_1_002:0195",
    "jp": "この床の材質は…なんだろう…？",
-   "en": "",
+   "en": "What is this floor made of, anyway...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

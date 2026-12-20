@@ -5,101 +5,101 @@
   {
    "id": "Chapter04/30/01_3_007:0015",
    "jp": "{color2}コウモリテレビ{color1}がある。",
-   "en": "",
+   "en": "There's a {color2}Bat TV{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/30/01_3_007:0038",
    "jp": "{color2}未来型テレビ{color1}がある。",
-   "en": "",
+   "en": "There's a {color2}Futuristic TV{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/30/01_3_007:0059",
    "jp": "{color2}天空のテレビ{color1}がある。",
-   "en": "",
+   "en": "There's a {color2}TV in the Sky{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/30/01_3_007:007A",
    "jp": "{color2}テレビの皮を被ったキツネ{color1}がある。",
-   "en": "",
+   "en": "There's a {color2}fox in TV's clothing{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/30/01_3_007:00A7",
    "jp": "{color2}テレビ型スピーカー{color1}がある。",
-   "en": "",
+   "en": "There's a {color2}TV-shaped speaker{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/30/01_3_007:00CE",
    "jp": "{color2}げんしそうち{color1}がある。",
-   "en": "",
+   "en": "There's a {color2}nucular device{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/30/01_3_007:00EF",
    "jp": "{color2}紺色の化け物{color1}がある。",
-   "en": "",
+   "en": "There's a {color2}navy-blue monster{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/30/01_3_007:0110",
    "jp": "{color2}未来型マイク{color1}がある。",
-   "en": "",
+   "en": "There's a {color2}futuristic mic{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/30/01_3_007:0131",
    "jp": "{color2}有料ゴミ{color1}がある。",
-   "en": "",
+   "en": "There's {color2}pay-to-dispose junk{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/30/01_3_007:014E",
    "jp": "{color2}視聴覚室の目{color1}がある。",
-   "en": "",
+   "en": "There's the {color2}Eye of the AV Room{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/30/01_3_007:016F",
    "jp": "あくまで通称だけれど。",
-   "en": "",
+   "en": "Those are just nicknames, mind you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

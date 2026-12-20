@@ -5,137 +5,137 @@
   {
    "id": "Chapter02/03/01_3_001:0017",
    "jp": "オレがヘタに{br}いじらない方がよさそうだ。",
-   "en": "",
+   "en": "Better if I don't go messing with it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/03/01_3_001:0044",
    "jp": "ここは、まほに任せよう。",
-   "en": "",
+   "en": "I'll leave this to Maho.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/03/01_3_001:00BF",
    "jp": "{color2}魔力の欠片３{color1}を手に入れた。",
-   "en": "",
+   "en": "Obtained {color2}Magic Shard 3{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/03/01_3_001:011E",
    "jp": "ひゃあっ！？",
-   "en": "",
+   "en": "Hyaa?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/03/01_3_001:015C",
    "jp": "アクジさん、見てくださいっ！{br}魔力の欠片がくっついてます！",
-   "en": "",
+   "en": "Akuji-san, look! The Magic Shards are sticking{br}together!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/03/01_3_001:01B2",
    "jp": "ほうほう、これだけの力が集まれば{br}もう大丈夫なのですよー。",
-   "en": "",
+   "en": "Oho, with this much power gathered, we're all{br}set, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/03/01_3_001:01F7",
    "jp": "あとはこの力をあのゲーオタに{br}与えるのにふさわしい{br}広い場所さえあれば{icon1}{icon0}",
-   "en": "",
+   "en": "Now all we need is a big open space fit for giving{br}this power to that game otaku{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/03/01_3_001:0246",
    "jp": "広い場所…グラウンドか？",
-   "en": "",
+   "en": "A big open space... the sports field?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/03/01_3_001:0269",
    "jp": "ダメですねー。{br}屋外では魔力が拡散してしまい{br}大きな効果は期待できなくなります。",
-   "en": "",
+   "en": "No good~. Outdoors, the magic spreads out, so{br}we can't expect much of an effect.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/03/01_3_001:02D5",
    "jp": "じゃあ{color2}体育館{color1}はどうでしょう？",
-   "en": "",
+   "en": "Then how about the {color2}gym{color1}?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/03/01_3_001:02FA",
    "jp": "なるほど、{color2}体育館{color1}か。{br}グラウンド以外だったら{br}それが一番広い場所だからな。",
-   "en": "",
+   "en": "I see, the {color2}gym{color1}. Aside from the sports field, it's{br}the biggest space around.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/03/01_3_001:0364",
    "jp": "たしかにそこなら{br}いけると思いますねぇ。",
-   "en": "",
+   "en": "Yes, that place should work, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/03/01_3_001:0391",
    "jp": "よし、{color2}体育館{color1}に行ってみようぜ！",
-   "en": "",
+   "en": "All right, let's head to the {color2}gym{color1}!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/03/01_3_001:03E8",
    "jp": "{color2}魔力の欠片の集合体{color1}を手に入れた。",
-   "en": "",
+   "en": "Obtained the {color2}Magic Shard Aggregate{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/03/01_3_001:0492",
    "jp": "アクジさん、{br}もうここは大丈夫です！{br}次の場所に行きましょう。",
-   "en": "",
+   "en": "Akuji-san, we're done here! Let's go to the{br}next spot.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

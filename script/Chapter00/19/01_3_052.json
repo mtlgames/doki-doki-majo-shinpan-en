@@ -5,74 +5,74 @@
   {
    "id": "Chapter00/19/01_3_052:05C5",
    "jp": "（{color2}ラムカレー{color1}か。{br}　にしても、凄く赤いなコレ）",
-   "en": "",
+   "en": "({color2}Lamb curry{color1}, huh. Man, this stuff is really red.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/19/01_3_052:0600",
    "jp": "（{color2}サバカレー{color1}か。{br}　この前食べた時はうまかったな）",
-   "en": "",
+   "en": "({color2}Mackerel curry{color1}, huh. It was tasty the last time{br}I had it.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/19/01_3_052:063F",
    "jp": "（{color2}エビカレー{color1}か。{br}　…具はエビだけみたいだな）",
-   "en": "",
+   "en": "({color2}Shrimp curry{color1}, huh. ...Looks like shrimp is the only{br}thing in it.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/19/01_3_052:067A",
    "jp": "（{color2}味噌カレー{color1}か。{br}　似た感じのカレーを昔食べたな…。{br}　結構うまかった）",
-   "en": "",
+   "en": "({color2}Miso curry{color1}, huh. I had a curry kinda like this a{br}long time ago... It was pretty good.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/19/01_3_052:06CF",
    "jp": "（{color2}鍋カレー{color1}か。{br}　は、白菜入れるのか！？）",
-   "en": "",
+   "en": "({color2}Hot pot curry{color1}, huh. Y-You put napa cabbage{br}in it?!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/19/01_3_052:0706",
    "jp": "（{color2}デンキカレー{color1}か。{br}　ルーを２種類作らないとダメなのか）",
-   "en": "",
+   "en": "({color2}Electric curry{color1}, huh. So you have to make two{br}kinds of roux?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/19/01_3_052:074B",
    "jp": "（{color2}モヤシカレー{color1}か。{br}　モヤシ以外にも具があってよかった。{br}　…肉は入れないみたいだな）",
-   "en": "",
+   "en": "({color2}Bean sprout curry{color1}, huh. Good, there's more{br}than just sprouts in it. ...No meat, though, looks{br}like.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/19/01_3_052:07AE",
    "jp": "（{color2}とんこつカレー{color1}か。{br}　見た目が豚の角煮に似ている。{br}　…こりゃ１皿じゃ済まねぇな）",
-   "en": "",
+   "en": "({color2}Tonkotsu curry{color1}, huh. Looks kinda like braised{br}pork belly. ...One plate won't be enough.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,47 +5,47 @@
   {
    "id": "Chapter01/28/01_3_008:000E",
    "jp": "スクリーンがある。",
-   "en": "",
+   "en": "There's a projection screen.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/28/01_3_008:0025",
    "jp": "いつ見てもでかいな…。",
-   "en": "",
+   "en": "Huge as ever...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/28/01_3_008:0044",
    "jp": "これを売ったら{br}いくらになるのだろうか。",
-   "en": "",
+   "en": "I wonder how much this would go for if I sold it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/28/01_3_008:0075",
    "jp": "これがオレの家にあったら……。",
-   "en": "",
+   "en": "If I had this at my place......",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/28/01_3_008:0098",
    "jp": "邪魔になるだけだな…。",
-   "en": "",
+   "en": "It'd just get in the way...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

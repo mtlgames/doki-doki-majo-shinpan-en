@@ -5,65 +5,65 @@
   {
    "id": "Chapter04/04/02_1_001:0034",
    "jp": "　　　　～～掲示板便り～～　　　　{br}　　　手洗いうがいをしましょう。",
-   "en": "",
+   "en": "                 ~~Bulletin Board News~~{br}               Wash your hands and gargle.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/02_1_001:007D",
    "jp": "（ああ、風邪予防か）",
-   "en": "",
+   "en": "(Ah, cold prevention.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/02_1_001:009A",
    "jp": "　　　　～～掲示板便り～～　　　　{br}　　ノートはしっかり取りましょう。",
-   "en": "",
+   "en": "                 ~~Bulletin Board News~~{br}                 Take good notes in class.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/02_1_001:00E5",
    "jp": "（もしかしてオレに言ってるのか…？）",
-   "en": "",
+   "en": "(Is that aimed at me...?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/02_1_001:0112",
    "jp": "　　　　～～掲示板便り～～　　　　{br}　　　　　屋上にＵＦＯ現る。",
-   "en": "",
+   "en": "                 ~~Bulletin Board News~~{br}             A UFO Appears on the Rooftop.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/02_1_001:0157",
    "jp": "（どこのオカルト新聞だよ…。{br}　しかしマリアが喜びそうなネタだな）",
-   "en": "",
+   "en": "(What is this, some occult tabloid...? Still, it's{br}just the kind of story Maria would love.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/02_1_001:01A2",
    "jp": "特に気になるものはない。",
-   "en": "",
+   "en": "Nothing in particular catches my eye.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

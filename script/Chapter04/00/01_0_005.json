@@ -5,65 +5,65 @@
   {
    "id": "Chapter04/00/01_0_005:0034",
    "jp": "１階なのに雨漏りの痕がある。{br}なんでだ？",
-   "en": "",
+   "en": "There are leak stains, even though this is the{br}first floor. Why?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/01_0_005:0065",
    "jp": "（雨漏りなんて、欠陥かなにかか…？{br}　いや、ここは１階だから{br}　雨漏りなんてしないハズだぞ！？）",
-   "en": "",
+   "en": "(A leaky roof? Is it some kind of defect...?{br}Wait, this is the first floor, so there's no way{br}rain could leak in here?!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/01_0_005:00CA",
    "jp": "まぁいい。{br}気にしないでおこう。",
-   "en": "",
+   "en": "Oh well. I won't worry about it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/01_0_005:00F3",
    "jp": "雨漏りらしき痕がある天井だ。",
-   "en": "",
+   "en": "A ceiling with what look like leak stains.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/01_0_005:0118",
    "jp": "一体なんの痕なんだろう…。",
-   "en": "",
+   "en": "What could those stains be...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/01_0_005:0137",
    "jp": "ま、まさか…。",
-   "en": "",
+   "en": "N-No way...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/01_0_005:0153",
    "jp": "幽霊じゃ…。",
-   "en": "",
+   "en": "A ghost...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/01_0_005:0164",
@@ -77,20 +77,20 @@
   {
    "id": "Chapter04/00/01_0_005:0181",
    "jp": "んなワケねぇよな…！",
-   "en": "",
+   "en": "Nah, couldn't be...!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/01_0_005:019E",
    "jp": "ルルのよだれじゃ…。",
-   "en": "",
+   "en": "Lulu's drool...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/01_0_005:01B7",
@@ -104,20 +104,20 @@
   {
    "id": "Chapter04/00/01_0_005:01D4",
    "jp": "さすがにあんなところには{br}どうやってもつけられないよな…。",
-   "en": "",
+   "en": "Even she couldn't get it all the way up there, no{br}matter what...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/01_0_005:0217",
    "jp": "放射能汚染水じゃ！？",
-   "en": "",
+   "en": "Radioactive wastewater?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/01_0_005:0230",
@@ -131,11 +131,11 @@
   {
    "id": "Chapter04/00/01_0_005:024D",
    "jp": "んなワケねぇよな…。{br}ってか、{br}この学校にそんな施設ねぇしな…。",
-   "en": "",
+   "en": "Nah, couldn't be... I mean, this school doesn't{br}even have that kind of facility...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

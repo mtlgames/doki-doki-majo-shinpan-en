@@ -5,38 +5,38 @@
   {
    "id": "Chapter02/34/01_3_003:000E",
    "jp": "壁に変わったところはない。",
-   "en": "",
+   "en": "Nothing unusual about the wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/34/01_3_003:0031",
    "jp": "壁に目立つところはない。",
-   "en": "",
+   "en": "Nothing stands out on the wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/34/01_3_003:005F",
    "jp": "うーん、{br}ここの壁に隠し扉はないですねー。",
-   "en": "",
+   "en": "Hmm, no secret doors in this wall, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/34/01_3_003:008E",
    "jp": "あたりまえだろ…。",
-   "en": "",
+   "en": "Obviously...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

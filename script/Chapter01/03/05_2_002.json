@@ -5,20 +5,20 @@
   {
    "id": "Chapter01/03/05_2_002:0005",
    "jp": "扉がある。",
-   "en": "",
+   "en": "There's a door.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/05_2_002:0014",
    "jp": "別に壊れていたりしない。",
-   "en": "",
+   "en": "It isn't broken or anything.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

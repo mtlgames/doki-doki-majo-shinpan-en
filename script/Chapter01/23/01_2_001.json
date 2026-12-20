@@ -5,38 +5,38 @@
   {
    "id": "Chapter01/23/01_2_001:000E",
    "jp": "この棚には{br}ファイルしか入っていないようだ。",
-   "en": "",
+   "en": "This shelf seems to have nothing but files in it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/23/01_2_001:0043",
    "jp": "中はファイルが{br}やけにみっちりと押し込まれている。",
-   "en": "",
+   "en": "It's crammed absurdly full of files.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/23/01_2_001:007A",
    "jp": "これじゃ取れねぇだろ…。",
-   "en": "",
+   "en": "No way anyone can get one out like this...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/23/01_2_001:00A8",
    "jp": "こんなに詰め込まれていたら{br}取れないですよー。",
-   "en": "",
+   "en": "Packed in this tight, you can't get anything out,{br}you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,74 +5,74 @@
   {
    "id": "Chapter03/22/01_3_001:000E",
    "jp": "ここからだと学園窓口が見える。",
-   "en": "",
+   "en": "From here I can see the academy reception{br}window.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/22/01_3_001:0031",
    "jp": "中には事務の人がいて{br}学校の色々なことをやっている、{br}と聞いたことがある。",
-   "en": "",
+   "en": "I've heard the office staff in there handle all{br}sorts of things for the school.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/22/01_3_001:0084",
    "jp": "ここからだと学園窓口が見える。",
-   "en": "",
+   "en": "From here I can see the academy reception{br}window.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/22/01_3_001:00A7",
    "jp": "学校を見学したい人を案内したり{br}入学手続きをしたりとあの中で{br}やることは意外とたくさんあるようだ。",
-   "en": "",
+   "en": "Showing around people who want to tour the{br}school, handling enrollment... Seems there's a{br}surprising amount to do in there.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/22/01_3_001:012E",
    "jp": "センパイはあそこの窓口にけっこう{br}お世話になってますよね？",
-   "en": "",
+   "en": "Senpai, you're a pretty regular customer at{br}that window, aren't you?",
    "max": 127,
    "box": "dialogue",
    "speaker": "代千ちよ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/22/01_3_001:016D",
    "jp": "なんでだよ？",
-   "en": "",
+   "en": "Why do you say that?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/22/01_3_001:0184",
    "jp": "ストーカーがバレて{br}退学手続きをしたんですよね？",
-   "en": "",
+   "en": "You got caught stalking and filled out your{br}expulsion paperwork, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "代千ちよ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/22/01_3_001:01B9",
    "jp": "してねぇよ！！",
-   "en": "",
+   "en": "I did not!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

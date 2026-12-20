@@ -5,139 +5,139 @@
   {
    "id": "Chapter03/13/02_1_000:0026",
    "jp": "あーたん、あーたん！{br}見てくれなのです！",
-   "en": "",
+   "en": "Ah-tan, Ah-tan! Look at this, yes indeed!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/13/02_1_000:0057",
    "jp": "ん、なんだ？　テレフォンカードか？",
-   "en": "",
+   "en": "Hm, what's that? A phone card?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/13/02_1_000:0088",
    "jp": "ぜーんぜんちがうのですー！{br}けどそんなことはどうでもいいのです。",
-   "en": "",
+   "en": "Not even clooose! But that doesn't matter one{br}bit, y'see.",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/13/02_1_000:00D3",
    "jp": "れんげどんはいまこの、{br}ネオジオデータカードのすばらしさに{br}ついて語りたいのですよ！",
-   "en": "",
+   "en": "Right now, Renge-don wants to tell you all{br}about how wonderful this Neo Geo data card is,{br}y'see!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/13/02_1_000:012E",
    "jp": "ネオジオの話を聞いてやる",
-   "en": "",
+   "en": "Hear her out about Neo Geo",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter03/13/02_1_000:0147",
    "jp": "オレは忙しいんだ",
-   "en": "",
+   "en": "I'm busy",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter03/13/02_1_000:015C",
    "jp": "仕方ねぇな…聞いてやるよ。",
-   "en": "",
+   "en": "Fine, whatever... I'll hear you out.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/13/02_1_000:0181",
    "jp": "ネオジオのデータカードは{br}ゲームセンターで前回の続きがやれたり{br}得点をセーブできたり…",
-   "en": "",
+   "en": "With a Neo Geo data card, you could pick up at{br}the arcade where you left off last time, or save{br}your scores...",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/13/02_1_000:01E2",
    "jp": "家庭用ネオジオとＭＶＳ{br}（業務用ネオジオ）をつなげる{br}橋渡し的な役割をしていたのですよ！",
-   "en": "",
+   "en": "It was the bridge that connected the home Neo{br}Geo and the MVS (the arcade Neo Geo), y'see!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/13/02_1_000:023F",
    "jp": "ふぅん、そうなのか。{br}たしかにカードを使ったゲームって{br}今ゲーセンによくあるよなー。",
-   "en": "",
+   "en": "Huh, is that right. Yeah, there are lots of games{br}that use cards at arcades these days.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/13/02_1_000:02A2",
    "jp": "みゅ！　そうなのです！",
-   "en": "",
+   "en": "Myu! That's right!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/13/02_1_000:02BD",
    "jp": "超好意的に解釈すればネオジオの{br}データカードはそのアイディアの元祖、{br}祖先様ともいえるものなのですよ！",
-   "en": "",
+   "en": "Read super generously, you could call the Neo{br}Geo data card the originator of that idea, their{br}great ancestor, y'see!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/13/02_1_000:032F",
    "jp": "オレは忙しいんだ。{br}今ゲーム話はどうでもいい！",
-   "en": "",
+   "en": "I'm busy. I don't care about game talk right now!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/13/02_1_000:0368",
    "jp": "にゅーー！　ひどいのですよー！",
-   "en": "",
+   "en": "Nyuuu! That's so mean, y'see!",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/13/02_1_000:0391",
    "jp": "{speed8}…すごいゲームを、連れて帰ろう……。",
-   "en": "",
+   "en": "{speed8}...Take an awesome game home with you......",
    "max": 127,
    "box": "dialogue",
    "speaker": "小田れんげ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

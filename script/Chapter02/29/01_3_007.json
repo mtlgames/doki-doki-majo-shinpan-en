@@ -5,29 +5,29 @@
   {
    "id": "Chapter02/29/01_3_007:000D",
    "jp": "壁の端の方に{br}こげたあとがある。",
-   "en": "",
+   "en": "There are scorch marks near the edge of{br}the wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/29/01_3_007:0036",
    "jp": "壁が茶色に変色しているところがある。",
-   "en": "",
+   "en": "There's a spot on the wall that's turned brown.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/29/01_3_007:005F",
    "jp": "（なんで、こんなことに…）",
-   "en": "",
+   "en": "(How did this even happen...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

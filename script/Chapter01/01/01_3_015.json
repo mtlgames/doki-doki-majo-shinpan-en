@@ -5,29 +5,29 @@
   {
    "id": "Chapter01/01/01_3_015:000D",
    "jp": "大売出しと書いてある。",
-   "en": "",
+   "en": "It says \"Big Sale.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_015:0028",
    "jp": "購買らしくない購買だな。",
-   "en": "",
+   "en": "This school store is nothing like a school store.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_015:0049",
    "jp": "こんな張り紙を出す{br}購買があるとは…。",
-   "en": "",
+   "en": "Who knew there was a school store that'd put{br}up a sign like this...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

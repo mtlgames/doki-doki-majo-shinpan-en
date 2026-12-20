@@ -5,158 +5,158 @@
   {
    "id": "Chapter00/50/01_0_000:0025",
    "jp": "なにか忘れたと思って{br}戻ってきたんだけれど…{br}なんだったっけな？",
-   "en": "",
+   "en": "I came back 'cause I thought I forgot{br}something... What was it again?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/50/01_0_000:0077",
    "jp": "おやおや、そんなことも{br}忘れてしまったのですかー。",
-   "en": "",
+   "en": "My, my, you've forgotten even that, have you~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/50/01_0_000:00B4",
    "jp": "シモベが知りたいのは{br}ほら、よくあるじゃないですかー。",
-   "en": "",
+   "en": "What minion wants to know is, come on, you know{br}the usual stuff~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/50/01_0_000:00EF",
    "jp": "あんなことやこんなことの{br}そこら辺の詳しい説明です。",
-   "en": "",
+   "en": "A detailed explanation of all the this-and-that{br}and such-and-such.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/50/01_0_000:012B",
    "jp": "ぜひ説明を！",
-   "en": "",
+   "en": "Please explain!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter00/50/01_0_000:0138",
    "jp": "説明なんていらない",
-   "en": "",
+   "en": "I don't need an explanation",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter00/50/01_0_000:014B",
    "jp": "急がないと遅刻だ！",
-   "en": "",
+   "en": "Gotta hurry or I'll be late!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter00/50/01_0_000:0162",
    "jp": "それくらいは覚えてるって。{br}別に説明なんていらねぇよ。",
-   "en": "",
+   "en": "I remember that much. I don't need any{br}explanation.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/50/01_0_000:019D",
    "jp": "って、そろそろ行かねぇと{br}さすがにやばいか。",
-   "en": "",
+   "en": "Wait, if I don't head out soon, I'm seriously{br}screwed.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/50/01_0_000:01D2",
    "jp": "急がねぇと遅刻しちまう！",
-   "en": "",
+   "en": "If I don't hurry, I'll be late!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/50/01_0_000:01F5",
    "jp": "まったく…ちょい悪が{br}なにをいっておるのやらー。",
-   "en": "",
+   "en": "Honestly... What is a mild delinquent even{br}saying~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/50/01_0_000:022A",
    "jp": "それとこれとは話が別だ！{br}行くぞ！",
-   "en": "",
+   "en": "That's a whole different matter! Let's go!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/50/01_0_000:0255",
    "jp": "ぜひ説明を頼む！",
-   "en": "",
+   "en": "Please, explain it to me!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/50/01_0_000:0270",
    "jp": "よい心がけです。",
-   "en": "",
+   "en": "A fine attitude.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/50/01_0_000:028B",
    "jp": "アクジよ、ＬボタンかＲボタンで{br}探索するキャラクターを{br}ルル様に切り替えるのです。",
-   "en": "",
+   "en": "Akuji, press the L or R Button to switch the{br}exploring character to Lulu-sama.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/50/01_0_000:02E2",
    "jp": "そしてテーブルの上の花瓶を{br}{color2}調べる{color1}がいいです。",
-   "en": "",
+   "en": "Then you shall {color2}Examine{color1} the vase on the table.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/50/01_0_000:031F",
    "jp": "ちなみに調べたい箇所を{br}すばやく２回タッチすることで{br}{color2}調べる{color1}ことができるのですよー。",
-   "en": "",
+   "en": "By the way, you can also {color2}Examine{color1} a spot by{br}quickly tapping it twice, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,29 +5,29 @@
   {
    "id": "Chapter00/20/01_3_020:0005",
    "jp": "逆パンダが{br}椅子に立っている。",
-   "en": "",
+   "en": "A Reverse Panda is standing on a chair.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/20/01_3_020:002B",
    "jp": "　{br}　　　逆パンダをつかまえた！！",
-   "en": "",
+   "en": " {br}   You caught a Reverse Panda!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/20/01_3_020:0061",
    "jp": "…授業受けたかったのか？",
-   "en": "",
+   "en": "...Did it want to sit in on class?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

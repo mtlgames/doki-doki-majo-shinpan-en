@@ -1,0 +1,26 @@
+# Boss nameplates (cells 13-20 of Interface_04_00_s; cream 249, dark outline 36 on tan 211) and Lulu hint boxes (cells 0,1 of Interface_04_00_00..07_s, produced by tools/gfx_boss_plates.py).
+# asset	view	png	options	rect	English	style
+_Data/Boss/BossSubObj/Interface_04_00_s.NCGR	cell:13	bp_c13.png	pal=_Data/Boss/BossSubObj/Interface_04_s.NCLR	2,6,106,15	Akuji & Lulu	font=vwf size=11 ink=249 outline=36 fill=211 align=c valign=c
+_Data/Boss/BossSubObj/Interface_04_00_s.NCGR	cell:14	bp_c14.png	pal=_Data/Boss/BossSubObj/Interface_04_s.NCLR	2,6,106,15	Maho Akai	font=vwf size=11 ink=249 outline=36 fill=211 align=c valign=c
+_Data/Boss/BossSubObj/Interface_04_00_s.NCGR	cell:15	bp_c15.png	pal=_Data/Boss/BossSubObj/Interface_04_s.NCLR	2,6,106,15	Maria Abe	font=vwf size=11 ink=249 outline=36 fill=211 align=c valign=c
+_Data/Boss/BossSubObj/Interface_04_00_s.NCGR	cell:16	bp_c16.png	pal=_Data/Boss/BossSubObj/Interface_04_s.NCLR	2,6,106,15	Renge Oda	font=vwf size=11 ink=249 outline=36 fill=211 align=c valign=c
+_Data/Boss/BossSubObj/Interface_04_00_s.NCGR	cell:17	bp_c17.png	pal=_Data/Boss/BossSubObj/Interface_04_s.NCLR	2,6,106,15	Ayame Mido	font=vwf size=11 ink=249 outline=36 fill=211 align=c valign=c
+_Data/Boss/BossSubObj/Interface_04_00_s.NCGR	cell:18	bp_c18.png	pal=_Data/Boss/BossSubObj/Interface_04_s.NCLR	2,6,106,15	Yuma Mochizuki	font=vwf size=11 ink=249 outline=36 fill=211 align=c valign=c
+_Data/Boss/BossSubObj/Interface_04_00_s.NCGR	cell:19	bp_c19.png	pal=_Data/Boss/BossSubObj/Interface_04_s.NCLR	2,6,106,15	Merry Watabiki	font=vwf size=11 ink=249 outline=36 fill=211 align=c valign=c
+_Data/Boss/BossSubObj/Interface_04_00_s.NCGR	cell:20	bp_c20.png	pal=_Data/Boss/BossSubObj/Interface_04_s.NCLR	2,6,106,15	Eve Seiya	font=vwf size=11 ink=249 outline=36 fill=211 align=c valign=c
+_Data/Boss/BossSubObj/Interface_04_00_00_s.NCGR	cell:0	bh_0_0.png	pal=_Data/Boss/BossSubObj/Interface_04_s.NCLR
+_Data/Boss/BossSubObj/Interface_04_00_00_s.NCGR	cell:1	bh_0_1.png	pal=_Data/Boss/BossSubObj/Interface_04_s.NCLR
+_Data/Boss/BossSubObj/Interface_04_00_01_s.NCGR	cell:0	bh_1_0.png	pal=_Data/Boss/BossSubObj/Interface_04_s.NCLR
+_Data/Boss/BossSubObj/Interface_04_00_01_s.NCGR	cell:1	bh_1_1.png	pal=_Data/Boss/BossSubObj/Interface_04_s.NCLR
+_Data/Boss/BossSubObj/Interface_04_00_02_s.NCGR	cell:0	bh_2_0.png	pal=_Data/Boss/BossSubObj/Interface_04_s.NCLR
+_Data/Boss/BossSubObj/Interface_04_00_02_s.NCGR	cell:1	bh_2_1.png	pal=_Data/Boss/BossSubObj/Interface_04_s.NCLR
+_Data/Boss/BossSubObj/Interface_04_00_03_s.NCGR	cell:0	bh_3_0.png	pal=_Data/Boss/BossSubObj/Interface_04_s.NCLR
+_Data/Boss/BossSubObj/Interface_04_00_03_s.NCGR	cell:1	bh_3_1.png	pal=_Data/Boss/BossSubObj/Interface_04_s.NCLR
+_Data/Boss/BossSubObj/Interface_04_00_04_s.NCGR	cell:0	bh_4_0.png	pal=_Data/Boss/BossSubObj/Interface_04_s.NCLR
+_Data/Boss/BossSubObj/Interface_04_00_04_s.NCGR	cell:1	bh_4_1.png	pal=_Data/Boss/BossSubObj/Interface_04_s.NCLR
+_Data/Boss/BossSubObj/Interface_04_00_05_s.NCGR	cell:0	bh_5_0.png	pal=_Data/Boss/BossSubObj/Interface_04_s.NCLR
+_Data/Boss/BossSubObj/Interface_04_00_05_s.NCGR	cell:1	bh_5_1.png	pal=_Data/Boss/BossSubObj/Interface_04_s.NCLR
+_Data/Boss/BossSubObj/Interface_04_00_06_s.NCGR	cell:0	bh_6_0.png	pal=_Data/Boss/BossSubObj/Interface_04_s.NCLR
+_Data/Boss/BossSubObj/Interface_04_00_06_s.NCGR	cell:1	bh_6_1.png	pal=_Data/Boss/BossSubObj/Interface_04_s.NCLR
+_Data/Boss/BossSubObj/Interface_04_00_07_s.NCGR	cell:0	bh_7_0.png	pal=_Data/Boss/BossSubObj/Interface_04_s.NCLR
+_Data/Boss/BossSubObj/Interface_04_00_07_s.NCGR	cell:1	bh_7_1.png	pal=_Data/Boss/BossSubObj/Interface_04_s.NCLR

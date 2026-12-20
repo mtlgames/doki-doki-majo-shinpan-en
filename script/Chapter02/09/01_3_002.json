@@ -5,47 +5,47 @@
   {
    "id": "Chapter02/09/01_3_002:0025",
    "jp": "机には、魔力の痕跡はないらしい。",
-   "en": "",
+   "en": "Apparently there are no traces of magic on{br}the desk.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/09/01_3_002:005B",
    "jp": "アクジ！{br}さっさと次の場所へ行きますよっ！",
-   "en": "",
+   "en": "Akuji! We're heading to the next spot,{br}chop-chop!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/09/01_3_002:008A",
    "jp": "お、おう。",
-   "en": "",
+   "en": "R-Right.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/09/01_3_002:00DB",
    "jp": "机には、魔力の痕跡はありません。",
-   "en": "",
+   "en": "There are no traces of magic on the desk.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/09/01_3_002:0122",
    "jp": "アクジさん、{br}ここにはなにもないみたいです。{br}次の場所に行きましょう。",
-   "en": "",
+   "en": "Akuji-san, there doesn't seem to be anything{br}here. Let's go to the next spot.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

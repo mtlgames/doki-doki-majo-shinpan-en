@@ -5,101 +5,101 @@
   {
    "id": "Chapter00/24/01_2_000:0088",
    "jp": "職員室に何か用ですか？",
-   "en": "",
+   "en": "Got some business in the faculty room?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/24/01_2_000:00A3",
    "jp": "いや…別に用はないけれど…。",
-   "en": "",
+   "en": "No... Not really...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/24/01_2_000:00CA",
    "jp": "メガネっ娘ならいませんよ？",
-   "en": "",
+   "en": "The Glasses Girl isn't here, you know?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/24/01_2_000:00E9",
    "jp": "そんなんじゃないっての！",
-   "en": "",
+   "en": "It's not like that!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/24/01_2_000:0121",
    "jp": "先生はいないようですねー。",
-   "en": "",
+   "en": "Looks like the teachers are out~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/24/01_2_000:015B",
    "jp": "おお！{br}没収されたゲーム機なんかを{br}回収するのですね！",
-   "en": "",
+   "en": "Ooh! You're here to recover confiscated game{br}consoles and such!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/24/01_2_000:0196",
    "jp": "そんなことしに来たんじゃねぇよ！",
-   "en": "",
+   "en": "That's not what I came here for!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/24/01_2_000:01C1",
    "jp": "では何の用で来たのですか？",
-   "en": "",
+   "en": "Then what did you come here for?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/24/01_2_000:01E0",
    "jp": "う…そうだよ！{br}用なんかないよ！！",
-   "en": "",
+   "en": "Ugh... Fine! I don't have any business here!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/24/01_2_000:0222",
    "jp": "シモベよ…{br}いくら勉強できないからって{br}答案を盗み見とは{icon1}{icon0}",
-   "en": "",
+   "en": "Minion... I know you can't study, but sneaking a{br}peek at the answer sheets{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/24/01_2_000:0263",
    "jp": "そんなことするか！",
-   "en": "",
+   "en": "Like I'd do that!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

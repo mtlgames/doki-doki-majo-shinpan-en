@@ -5,20 +5,20 @@
   {
    "id": "Chapter00/00/06_3_010:0034",
    "jp": "跳び箱が置いてある。",
-   "en": "",
+   "en": "There's a vaulting box here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/06_3_010:0051",
    "jp": "最近、跳び箱を{br}動かしたようなあとはない。",
-   "en": "",
+   "en": "There's no sign the vaulting box has been moved{br}recently.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/06_3_010:008B",
@@ -41,11 +41,11 @@
   {
    "id": "Chapter00/00/06_3_010:00A1",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

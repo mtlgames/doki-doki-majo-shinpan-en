@@ -5,74 +5,74 @@
   {
    "id": "Chapter03/00/08_1_003:0020",
    "jp": "時計塔の真下。{br}ここからだと時間が見えない。",
-   "en": "",
+   "en": "Right under the clock tower. I can't see the{br}time from here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/08_1_003:0055",
    "jp": "こう、見上げると{br}結構高い建物なんだな。",
-   "en": "",
+   "en": "Looking up at it like this, it's a pretty tall{br}building.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/08_1_003:0086",
    "jp": "塔ってだけに高く感じる。{br}そういえば、この中には{br}入れるのだろうか？",
-   "en": "",
+   "en": "It's a tower, so of course it feels tall. Come to{br}think of it, can you even go inside?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/08_1_003:00D3",
    "jp": "とりあえず{br}今はやるべきことをやろう。",
-   "en": "",
+   "en": "For now, let's do what I came here to do.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/08_1_003:0128",
    "jp": "早くターゲットの荷物を{br}調べてしまうのですよー！",
-   "en": "",
+   "en": "Hurry up and search the target's things already,{br}you know~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/08_1_003:015D",
    "jp": "分かった分かった…。",
-   "en": "",
+   "en": "All right, all right...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/08_1_003:0195",
    "jp": "なにぼんやりしてるのよ！？{br}時間もそんなにないんだからね！？",
-   "en": "",
+   "en": "What are you spacing out for?! We don't have{br}much time, you know!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/08_1_003:01D6",
    "jp": "ああ、そうだったな。",
-   "en": "",
+   "en": "Yeah, right.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

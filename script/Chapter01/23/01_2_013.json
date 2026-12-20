@@ -5,20 +5,20 @@
   {
    "id": "Chapter01/23/01_2_013:0007",
    "jp": "逆パンダがいる。",
-   "en": "",
+   "en": "There's a Reverse Panda.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/23/01_2_013:001C",
    "jp": "（どこから入ってきたんだ？）",
-   "en": "",
+   "en": "(How'd it get in here?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,182 +5,182 @@
   {
    "id": "Chapter04/00/03_0_002:0043",
    "jp": "掲示板に何か掲示されている。",
-   "en": "",
+   "en": "Something's posted on the bulletin board.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_002:0064",
    "jp": "『風紀委員からのお知らせ』",
-   "en": "",
+   "en": "\"Notice from the Disciplinary Committee\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_002:0083",
    "jp": "最近、学生の服装が乱れています。{br}来客の方々が来られることも{br}ありますので気をつけましょう。",
-   "en": "",
+   "en": "Student attire has been sloppy lately. Visitors{br}may be on campus, so please be mindful.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_002:00E4",
    "jp": "さっきの包帯の子とかは{br}どうなるんだ？　乱れてるとかの{br}レベルじゃない感じだけれど。",
-   "en": "",
+   "en": "What about that bandaged kid from earlier?{br}That's way past \"sloppy,\" if you ask me.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_002:0145",
    "jp": "他にも掲示されているな…。",
-   "en": "",
+   "en": "There's other stuff posted too...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_002:0164",
    "jp": "『月刊ヌゥー研究会』",
-   "en": "",
+   "en": "\"Monthly Nuu Study Group\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_002:017D",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_002:018C",
    "jp": "あの超ホットな月刊誌ヌゥーが{br}なぜ売れているか！？{br}その魅力と秘密に迫ります！",
-   "en": "",
+   "en": "Why does that super-hot monthly Nuu sell so{br}well?! We uncover its charms and secrets!",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_002:01DF",
    "jp": "…ヌゥーって本当に売れてるのか？",
-   "en": "",
+   "en": "...Does Nuu really sell that well?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_002:0204",
    "jp": "なんか、マリアとかが{br}好きそうな感じだけれど…{br}オレには関係ないな。",
-   "en": "",
+   "en": "Seems like the kind of thing Maria would love...{br}Nothing to do with me.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_002:024D",
    "jp": "っていうかオカ研とどう違うんだ？",
-   "en": "",
+   "en": "Actually, how's it any different from the Occult{br}Club?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_002:0278",
    "jp": "マリアさんが{br}率いてるかどうかですよー。",
-   "en": "",
+   "en": "Whether or not Maria-san is leading it, you{br}know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_002:02A5",
    "jp": "そこかよ！",
-   "en": "",
+   "en": "THAT'S the difference?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_002:02C2",
    "jp": "『購買部セール中』",
-   "en": "",
+   "en": "\"School Store Sale On Now\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_002:02D9",
    "jp": "（ただの宣伝だろっ！{br}　こんなところにはるなよ…）",
-   "en": "",
+   "en": "(That's just an ad! Don't stick it up here...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_002:0318",
    "jp": "（この学校って、変な掲示しか{br}　されていないと思うのは{br}　オレの気のせいだろうか…）",
-   "en": "",
+   "en": "(Is it just me, or does this school only ever put{br}up weird notices...?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_002:03CE",
    "jp": "まほが気になるものはないです。",
-   "en": "",
+   "en": "There's nothing Maho's curious about.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_002:0410",
    "jp": "う～ん。{br}やっぱりなにもないですね？",
-   "en": "",
+   "en": "Hmmm. There really isn't anything, is there?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_002:0458",
    "jp": "他をしらべましょう。",
-   "en": "",
+   "en": "Let's check somewhere else.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_002:0490",
    "jp": "もう何もなさそうです。",
-   "en": "",
+   "en": "There doesn't seem to be anything else.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

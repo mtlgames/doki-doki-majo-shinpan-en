@@ -14,47 +14,47 @@
   {
    "id": "Chapter00/03/01_1_004:0051",
    "jp": "真っ昼間から{br}蛍光灯はつけっぱなしだ。",
-   "en": "",
+   "en": "The fluorescent lights have been left on in{br}broad daylight.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/03/01_1_004:007C",
    "jp": "（節電とかいいのか？）",
-   "en": "",
+   "en": "(Shouldn't they be saving electricity?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/03/01_1_004:009B",
    "jp": "（…天井のシミが{br}　濃くなったような…）",
-   "en": "",
+   "en": "(...Did the stain on the ceiling get darker...?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/03/01_1_004:00CC",
    "jp": "真っ昼間から{br}蛍光灯はつけっぱなしだ。",
-   "en": "",
+   "en": "The fluorescent lights have been left on in{br}broad daylight.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/03/01_1_004:00FB",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

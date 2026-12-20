@@ -5,29 +5,29 @@
   {
    "id": "Chapter02/28/01_2_002:000D",
    "jp": "珍しく机の上にはなにもない。",
-   "en": "",
+   "en": "For once, there's nothing on the desk.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/28/01_2_002:002E",
    "jp": "（でも、床は散らかってるな…）",
-   "en": "",
+   "en": "(The floor's a mess, though...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/28/01_2_002:0055",
    "jp": "机は珍しく片付いている。",
-   "en": "",
+   "en": "The desk is unusually tidy.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

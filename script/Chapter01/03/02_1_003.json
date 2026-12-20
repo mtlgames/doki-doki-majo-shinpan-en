@@ -5,20 +5,20 @@
   {
    "id": "Chapter01/03/02_1_003:000B",
    "jp": "廊下はピカピカだ。",
-   "en": "",
+   "en": "The hallway is spotless.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/02_1_003:0026",
    "jp": "廊下にはなにも落ちてないようだ。",
-   "en": "",
+   "en": "Doesn't look like there's anything on the hallway{br}floor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

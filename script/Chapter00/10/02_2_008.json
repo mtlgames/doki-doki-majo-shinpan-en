@@ -5,47 +5,47 @@
   {
    "id": "Chapter00/10/02_2_008:0064",
    "jp": "天井なんて{br}調べても仕方ないですよ。",
-   "en": "",
+   "en": "There's no point checking the ceiling, you know.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/10/02_2_008:00A2",
    "jp": "天井には何もない。",
-   "en": "",
+   "en": "There's nothing on the ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/10/02_2_008:00BD",
    "jp": "天井にシミなんかはないようだ。",
-   "en": "",
+   "en": "Doesn't look like there are any stains on the{br}ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/10/02_2_008:00E4",
    "jp": "テンジョウ",
-   "en": "",
+   "en": "Ceiling",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/10/02_2_008:00F7",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

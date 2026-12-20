@@ -5,65 +5,65 @@
   {
    "id": "Chapter01/27/01_3_001:000F",
    "jp": "実験用の器具がある。",
-   "en": "",
+   "en": "There's lab equipment.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/27/01_3_001:002C",
    "jp": "試験管の中に液体が入っている。",
-   "en": "",
+   "en": "There's liquid in the test tubes.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/27/01_3_001:004F",
    "jp": "絶対、触らないようにしよう…。",
-   "en": "",
+   "en": "I'm definitely not touching that...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/27/01_3_001:0076",
    "jp": "ビーカーの中に{br}青い色をした変なものが{br}付着している。",
-   "en": "",
+   "en": "Some weird blue stuff is stuck to the inside of{br}the beaker.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/27/01_3_001:00B1",
    "jp": "な、なんだよ、これ…。",
-   "en": "",
+   "en": "Wh-What the heck is this...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/27/01_3_001:00E1",
    "jp": "おや？　キレイな液体が{br}入っていますねぇ。",
-   "en": "",
+   "en": "Oh my? What a pretty liquid in here, hmm~",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/27/01_3_001:0110",
    "jp": "バカッ、触るな！！",
-   "en": "",
+   "en": "Idiot, don't touch it!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

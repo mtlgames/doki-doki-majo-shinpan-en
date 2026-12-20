@@ -5,56 +5,56 @@
   {
    "id": "Chapter04/01/01_3_002:0034",
    "jp": "火災警報機だ。",
-   "en": "",
+   "en": "A fire alarm.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/01/01_3_002:004D",
    "jp": "警報機のボタンをうっかり{br}押したくなるのは、なぜだろう？",
-   "en": "",
+   "en": "Why do I always get the urge to \"accidentally\"{br}press the alarm button?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/01/01_3_002:0090",
    "jp": "今、警報ボタンを押すと{br}みんなびっくりするだろうな。",
-   "en": "",
+   "en": "If I pressed the alarm button right now,{br}everybody would freak out.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/01/01_3_002:00CF",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/01/01_3_002:00E2",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/01/01_3_002:010B",
    "jp": "何もありませんよー。",
-   "en": "",
+   "en": "There's nothing here, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

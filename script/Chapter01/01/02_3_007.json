@@ -5,182 +5,182 @@
   {
    "id": "Chapter01/01/02_3_007:0016",
    "jp": "武器？がある。",
-   "en": "",
+   "en": "There's a weapon?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_007:005A",
    "jp": "武器らしきものがある。",
-   "en": "",
+   "en": "There's something that looks like a weapon.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_007:0079",
    "jp": "この武器、{br}まだ処分されて{br}なかったんだ…。",
-   "en": "",
+   "en": "So this weapon still hasn't been thrown out...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_007:00B2",
    "jp": "あれっ、前に来たときには{br}気づかなかったけど、{br}刃の輝きがすごいな。",
-   "en": "",
+   "en": "Huh, I didn't notice last time I was here, but the{br}blade's really shiny.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_007:00FB",
    "jp": "これで偽物なんて{br}信じられないな。",
-   "en": "",
+   "en": "Hard to believe this thing's a fake.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_007:0122",
    "jp": "この刃先なんかすべすべして{icon1}{icon2}　　{br}　　　　　　",
-   "en": "",
+   "en": "This edge is so nice and smoo{icon1}{icon2}  {br}      ",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_007:0156",
    "jp": "イタッ！！",
-   "en": "",
+   "en": "Ow!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_007:0165",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_007:0174",
    "jp": "これ、もしかして…。",
-   "en": "",
+   "en": "Wait, is this...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_007:0192",
    "jp": "…………重い。",
-   "en": "",
+   "en": "............It's heavy.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_007:01A5",
    "jp": "おい。",
-   "en": "",
+   "en": "Hey.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_007:01B6",
    "jp": "ハイハイ、なにアルか？",
-   "en": "",
+   "en": "Yes, yes, what is it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_007:01D1",
    "jp": "これって……{br}大丈夫なのか？",
-   "en": "",
+   "en": "Is this thing...... okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_007:01F2",
    "jp": "{speed8}………{speed2}大丈夫アルよ。",
-   "en": "",
+   "en": "{speed8}.........{speed2}It's fine.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_007:0213",
    "jp": "いや、これはどう考えた{icon1}{icon2}　　　{br}　　　　　　　　",
-   "en": "",
+   "en": "No, any way you look at it, thi{icon1}{icon2}   {br}        ",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_007:024F",
    "jp": "お兄さん。",
-   "en": "",
+   "en": "Young man.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_007:0264",
    "jp": "世の中には、気にしては{br}いけないこともあるネ。",
-   "en": "",
+   "en": "In this world, there are things you should not{br}worry about.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_007:029D",
    "jp": "時には忘れることも大事アルよ。",
-   "en": "",
+   "en": "Sometimes, it's important to forget, too.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_007:02C0",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_007:02D3",
    "jp": "凶器が置いてある。",
-   "en": "",
+   "en": "A deadly weapon sits here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

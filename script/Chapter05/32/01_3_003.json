@@ -5,83 +5,83 @@
   {
    "id": "Chapter05/32/01_3_003:005B",
    "jp": "数字が全て色づけされている{br}カレンダーだ。",
-   "en": "",
+   "en": "A calendar with every number in color.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_003:008A",
    "jp": "（数字の色が、{br}　その日のラッキーカラーらしい）",
-   "en": "",
+   "en": "(Apparently each number's color is that day's{br}lucky color.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_003:00C3",
    "jp": "天気予想カレンダーだ。{br}１日１日の天気予想が載っている。",
-   "en": "",
+   "en": "A weather forecast calendar. It lists a{br}forecast for every single day.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_003:0100",
    "jp": "（天気予想カレンダーとは名ばかりで、{br}　全く当たらない上に、{br}　変なことばかり書いてある）",
-   "en": "",
+   "en": "(It's a weather forecast calendar in name only.{br}It's never right, and it's full of nothing but{br}weird stuff.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_003:0163",
    "jp": "料理の紹介が毎日載っている{br}カレンダーだ。",
-   "en": "",
+   "en": "A calendar that features a new dish every day.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_003:0192",
    "jp": "（たまにオレでも作れそうなのが{br}　紹介されてたりする。{br}　写真見てるとお腹空くんだよな）",
-   "en": "",
+   "en": "(Sometimes it features one even I could make.{br}Looking at the photos always makes me hungry.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_003:01F3",
    "jp": "数字が全て色づけされている{br}カレンダーだ。",
-   "en": "",
+   "en": "A calendar with every number in color.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_003:0227",
    "jp": "天気予想カレンダーだ。{br}１日１日の天気予想が載っている。",
-   "en": "",
+   "en": "A weather forecast calendar. It lists a{br}forecast for every single day.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_003:0269",
    "jp": "料理の紹介が毎日載っている{br}カレンダーだ。",
-   "en": "",
+   "en": "A calendar that features a new dish every day.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

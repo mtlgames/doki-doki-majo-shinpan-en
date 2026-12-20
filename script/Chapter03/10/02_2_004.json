@@ -5,56 +5,56 @@
   {
    "id": "Chapter03/10/02_2_004:000E",
    "jp": "珍しく人がいない。",
-   "en": "",
+   "en": "For once, there's nobody here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/10/02_2_004:0025",
    "jp": "（普段なら{br}　誰かしらいるのに珍しいな）",
-   "en": "",
+   "en": "(There's usually somebody around. That's rare.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/10/02_2_004:0056",
    "jp": "特に人影は見当たらない。",
-   "en": "",
+   "en": "I don't see anyone around.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/10/02_2_004:0073",
    "jp": "（静かだな…）",
-   "en": "",
+   "en": "(It's quiet...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/10/02_2_004:008A",
    "jp": "１階の廊下。",
-   "en": "",
+   "en": "The first-floor hallway.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/10/02_2_004:009B",
    "jp": "特に誰もいない。",
-   "en": "",
+   "en": "There's nobody in particular here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

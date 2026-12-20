@@ -5,65 +5,65 @@
   {
    "id": "Chapter04/00/13_1_004:0034",
    "jp": "イブ先生が使っているデスクだ。",
-   "en": "",
+   "en": "The desk Eve-sensei uses.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/13_1_004:0064",
    "jp": "先生が使っているデスクが{br}そんなに気になるの？",
-   "en": "",
+   "en": "Are you that curious about Sensei's desk?",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/13_1_004:0097",
    "jp": "西村クンが気になるのはわかるけど{br}ここには先生の秘密があるから{br}勝手にあけるのはダ・メよ。",
-   "en": "",
+   "en": "I understand you're curious, Nishimura-kun, but{br}Sensei's secrets are in here, so opening it is a{br}n-o, no~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/13_1_004:0108",
    "jp": "秘密ってなんだろう…？",
-   "en": "",
+   "en": "What kind of secrets...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/13_1_004:0123",
    "jp": "まぁいいか。",
-   "en": "",
+   "en": "Oh well.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/13_1_004:013A",
    "jp": "ヘタに調べて{br}怒られるのもイヤだな…。",
-   "en": "",
+   "en": "I don't wanna get yelled at for poking around...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/13_1_004:016B",
    "jp": "調べるのはやめておこう。",
-   "en": "",
+   "en": "Better not investigate it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

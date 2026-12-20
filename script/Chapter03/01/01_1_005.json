@@ -5,47 +5,47 @@
   {
    "id": "Chapter03/01/01_1_005:000F",
    "jp": "２階にも生徒の姿がある。{br}楽しそうに話をしている。",
-   "en": "",
+   "en": "There are students on the second floor too,{br}chatting happily.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/01/01_1_005:004A",
    "jp": "（下から見ると、{br}　女子のスカートの中身が{br}　見えそうで怖いな…）",
-   "en": "",
+   "en": "(From down here, it's scary how I could almost{br}see up the girls' skirts...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/01/01_1_005:0091",
    "jp": "（変態扱いされるのも{br}　嫌だし気をつけるとするか）",
-   "en": "",
+   "en": "(I don't wanna get called a pervert either, so I'd{br}better be careful.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/01/01_1_005:00CC",
    "jp": "（こんな廊下だと{br}　ちょい悪なイタズラを{br}　したくなるよなぁ…）",
-   "en": "",
+   "en": "(A hallway like this makes me wanna pull a prank{br}worthy of a mild delinquent...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/01/01_1_005:0115",
    "jp": "（イブ先生、{br}　通りかかってくれねぇかなぁ…）",
-   "en": "",
+   "en": "(Wish Eve-sensei would happen to walk by...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

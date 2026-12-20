@@ -5,20 +5,20 @@
   {
    "id": "Chapter02/00/02_2_007:000D",
    "jp": "壁に変わったところはない。",
-   "en": "",
+   "en": "Nothing unusual about the wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/02_2_007:0030",
    "jp": "掃除をされていないのか、{br}壁はかなり汚れている。",
-   "en": "",
+   "en": "The walls are pretty dirty, like nobody ever{br}cleans them.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

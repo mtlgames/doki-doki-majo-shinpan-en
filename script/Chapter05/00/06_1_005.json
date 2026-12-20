@@ -5,56 +5,56 @@
   {
    "id": "Chapter05/00/06_1_005:0016",
    "jp": "ここには飲み物が置きっぱなしだ。",
-   "en": "",
+   "en": "Someone left a drink sitting here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/06_1_005:003B",
    "jp": "何々？",
-   "en": "",
+   "en": "Let's see?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/06_1_005:0046",
    "jp": "『松と竹と梅』のエキスを配合した{br}『松竹梅茶』。",
-   "en": "",
+   "en": "\"Pine-Bamboo-Plum Tea,\" blended with extracts{br}of \"pine, bamboo and plum.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/06_1_005:007B",
    "jp": "……飲めるのか？",
-   "en": "",
+   "en": "......Is this even drinkable?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/06_1_005:0094",
    "jp": "机の上には『松竹梅茶』が{br}置いてある。",
-   "en": "",
+   "en": "There's some \"Pine-Bamboo-Plum Tea\" on the{br}table.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/06_1_005:00BF",
    "jp": "飲めても飲みたくはないな……。",
-   "en": "",
+   "en": "Even if it's drinkable, I don't want to drink it......",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

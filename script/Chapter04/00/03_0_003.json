@@ -5,83 +5,83 @@
   {
    "id": "Chapter04/00/03_0_003:0043",
    "jp": "教室に入るための扉だ。",
-   "en": "",
+   "en": "It's the door into the classroom.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_003:0066",
    "jp": "黒板消しのトラップを{br}設置したくなる…。",
-   "en": "",
+   "en": "I feel the urge to set up a blackboard-eraser{br}trap...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_003:009B",
    "jp": "教室の扉だ。{br}黒板消しのトラップは見当たらない。",
-   "en": "",
+   "en": "The classroom door. No blackboard-eraser trap{br}in sight.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_003:00D8",
    "jp": "（まぁ、ちょい悪のオレは{br}　そんなイラズラはしないぜ）",
-   "en": "",
+   "en": "(Well, a mild delinquent like me doesn't pull{br}pranks like that.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_003:016C",
    "jp": "教室の扉ですね。{br}変なところはなさそうですよ。",
-   "en": "",
+   "en": "It's the classroom door. Nothing seems strange{br}about it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_003:01BE",
    "jp": "まほの家にも{br}こんな立派な扉が欲しいです！",
-   "en": "",
+   "en": "Maho wishes her house had a nice door like{br}this too!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_003:01ED",
    "jp": "（まほ…）",
-   "en": "",
+   "en": "(Maho...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_003:021B",
    "jp": "ガラスの部分がとってもキレイです！{br}お掃除した人、凄いです！",
-   "en": "",
+   "en": "The glass part is so sparkly clean! Whoever{br}cleaned it is amazing!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_003:027B",
    "jp": "これ以上調べても{br}なにもなさそうですよ。",
-   "en": "",
+   "en": "I don't think we'll find anything else here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

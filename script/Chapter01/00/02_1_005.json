@@ -5,20 +5,20 @@
   {
    "id": "Chapter01/00/02_1_005:0025",
    "jp": "教室の壁だ。{br}落書きなどもなく、{br}キレイにされている。",
-   "en": "",
+   "en": "It's the classroom wall. No graffiti or anything.{br}It's kept clean.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/02_1_005:0064",
    "jp": "あれ、ルルがいない…{br}どこに行ったんだ？",
-   "en": "",
+   "en": "Huh, Lulu's gone... Where'd she go?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/02_1_005:009E",
@@ -32,92 +32,92 @@
   {
    "id": "Chapter01/00/02_1_005:00AF",
    "jp": "お、いたいた。{br}ルル、何やってるんだ？",
-   "en": "",
+   "en": "Oh, there she is. Lulu, what are you doing?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/02_1_005:00FB",
    "jp": "おお、シモベよ。{br}いいところにきたです。",
-   "en": "",
+   "en": "Ah, minion. You've come at just the right time.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/02_1_005:0128",
    "jp": "ペンのインクが切れてしまったです。{br}今すぐ、新しいものを持ってくるです。",
-   "en": "",
+   "en": "Lulu-sama's pen ran out of ink. Bring a new one{br}this instant.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/02_1_005:0175",
    "jp": "いきなりだな…。{br}ペンなんか何に使うんだ？",
-   "en": "",
+   "en": "Out of nowhere, huh... What do you need a{br}pen for?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/02_1_005:01AE",
    "jp": "サインの練習ですよ。",
-   "en": "",
+   "en": "Autograph practice.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/02_1_005:01C7",
    "jp": "え？",
-   "en": "",
+   "en": "Huh?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/02_1_005:01D0",
    "jp": "ルル様は、いずれ大天使に{br}なるですよ。",
-   "en": "",
+   "en": "Lulu-sama will become an Archangel someday,{br}you know.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/02_1_005:01FB",
    "jp": "そのときに、いつサインを求められても{br}いいように、ここの壁でサインの練習を{br}していたですよ。",
-   "en": "",
+   "en": "So Lulu-sama was practicing autographs on this{br}wall, to be ready whenever anyone asks for one.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/02_1_005:0260",
    "jp": "……おまえ、ちゃんと消しとけよ。",
-   "en": "",
+   "en": "......You'd better wipe that off.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/02_1_005:0293",
    "jp": "ルルのサインがある。",
-   "en": "",
+   "en": "There's Lulu's autograph.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

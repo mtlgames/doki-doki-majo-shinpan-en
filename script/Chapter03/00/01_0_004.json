@@ -5,65 +5,65 @@
   {
    "id": "Chapter03/00/01_0_004:000E",
    "jp": "真新しいのか、蛍光灯の光は強い。",
-   "en": "",
+   "en": "The fluorescent lights shine brightly. They must{br}be brand-new.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/01_0_004:0037",
    "jp": "天井には何かを引っかけるための{br}フックが付いている。",
-   "en": "",
+   "en": "There's a hook on the ceiling for hanging things.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/01_0_004:0070",
    "jp": "最近あそこに変なものが{br}つるされることが多くなった{br}気がするけれど…。",
-   "en": "",
+   "en": "I feel like weird stuff has been hanging from it{br}a lot lately, but...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/01_0_004:00BB",
    "jp": "今日は…人形のようだ。",
-   "en": "",
+   "en": "Today it's... a doll, apparently.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/01_0_004:00D6",
    "jp": "絵的にまずいだろ…これは…。",
-   "en": "",
+   "en": "That's a really bad look... this...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/01_0_004:00FB",
    "jp": "天井にはフックと蛍光灯以外{br}特に何にも変わったことは{br}ないけれど…。",
-   "en": "",
+   "en": "Other than the hook and the lights, there's{br}nothing unusual about the ceiling, but...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/01_0_004:0144",
    "jp": "フックにつるされている物の{br}ことについては触れないでおこう…。",
-   "en": "",
+   "en": "I'm not going to say anything about what's{br}hanging from that hook...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

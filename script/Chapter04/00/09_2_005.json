@@ -5,47 +5,47 @@
   {
    "id": "Chapter04/00/09_2_005:0034",
    "jp": "駐車場のフェンスだ。",
-   "en": "",
+   "en": "The parking lot fence.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/09_2_005:004D",
    "jp": "フェンスの向こうは{br}よく分からない建物がある。",
-   "en": "",
+   "en": "Beyond the fence is some building I can't{br}make out.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/09_2_005:0088",
    "jp": "向こう側へ行く出入り口はない。",
-   "en": "",
+   "en": "There's no way through to the other side.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/09_2_005:00B1",
    "jp": "フェンスでふさがれている。",
-   "en": "",
+   "en": "It's blocked off by the fence.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/09_2_005:00D6",
    "jp": "結構高いので登るのは難しそうだ。",
-   "en": "",
+   "en": "It's pretty tall, so climbing it looks tough.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

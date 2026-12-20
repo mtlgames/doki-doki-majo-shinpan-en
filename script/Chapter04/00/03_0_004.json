@@ -5,92 +5,92 @@
   {
    "id": "Chapter04/00/03_0_004:000C",
    "jp": "廊下が続いている。",
-   "en": "",
+   "en": "The hallway stretches on.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_004:003B",
    "jp": "ん？　向こうの方になにか見える…？{br}いや、気のせいか。",
-   "en": "",
+   "en": "Hm? I see something over there...? Nah, just my{br}imagination.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_004:007C",
    "jp": "よく見ると端の方は汚れている。",
-   "en": "",
+   "en": "Looking closely, the edges are dirty.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_004:009F",
    "jp": "（端っこの汚れを取るのって{br}　難しいんだよな）",
-   "en": "",
+   "en": "(Getting the dirt out of the corners is always{br}hard.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_004:00D6",
    "jp": "オレは廊下をじっと見つめた。",
-   "en": "",
+   "en": "I stared at the hallway.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_004:00F7",
    "jp": "じっと見つめた…！",
-   "en": "",
+   "en": "Stared intently...!",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_004:010E",
    "jp": "しばらく見つめた。",
-   "en": "",
+   "en": "Stared for a while.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_004:0125",
    "jp": "効果がなかったが下がった！",
-   "en": "",
+   "en": "It had no effect, but it went down!",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_004:0144",
    "jp": "いや、意味わかんねぇし…。",
-   "en": "",
+   "en": "Uh, that makes no sense...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/03_0_004:0163",
    "jp": "別に火の本は装備していない。",
-   "en": "",
+   "en": "I don't have the Book of Fire equipped or{br}anything.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

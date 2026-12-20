@@ -5,56 +5,56 @@
   {
    "id": "Chapter01/00/03_2_006:000E",
    "jp": "床にはヘアピンが{br}いくつか落ちている。",
-   "en": "",
+   "en": "A few hairpins are lying on the floor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_006:003D",
    "jp": "床には髪を束ねるためのゴムが{br}落ちている。",
-   "en": "",
+   "en": "There's a hair tie lying on the floor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_006:007F",
    "jp": "床には色々なものが落ちている。",
-   "en": "",
+   "en": "All kinds of things are lying on the floor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_006:00B3",
    "jp": "おやおや、宝の山ですねー。",
-   "en": "",
+   "en": "My, my, a mountain of treasure~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_006:00E0",
    "jp": "床はキレイに片付いている。",
-   "en": "",
+   "en": "The floor is neat and tidy.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_006:00FF",
    "jp": "（あれ？　こんなにキレイだったか？）",
-   "en": "",
+   "en": "(Huh? Was it always this clean?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

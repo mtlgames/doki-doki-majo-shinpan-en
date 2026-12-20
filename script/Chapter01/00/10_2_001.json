@@ -5,38 +5,38 @@
   {
    "id": "Chapter01/00/10_2_001:0005",
    "jp": "ここが、担任の机だな。",
-   "en": "",
+   "en": "This is my homeroom teacher's desk.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/10_2_001:002D",
    "jp": "さぁ、シモベよ！！{br}ここから安倍マリアの情報を{br}探し出すのです！！",
-   "en": "",
+   "en": "Now, minion!! Go forth and dig up Maria Abe's{br}information from here!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/10_2_001:0078",
    "jp": "言われなくても{br}わかってるよ。",
-   "en": "",
+   "en": "I know, I know. You don't have to tell me.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/10_2_001:00B6",
    "jp": "よし、これだな…。",
-   "en": "",
+   "en": "Okay, this is it...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/10_2_001:00CD",
@@ -50,47 +50,47 @@
   {
    "id": "Chapter01/00/10_2_001:0142",
    "jp": "まぁ、こんなもんだろう。",
-   "en": "",
+   "en": "Well, that should about do it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/10_2_001:0170",
    "jp": "ところで、アクジの担任とは{br}一体どんな人物なのですか？",
-   "en": "",
+   "en": "By the way, what kind of person is your{br}homeroom teacher, Akuji?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/10_2_001:01AF",
    "jp": "ん～、そういえば{br}一度も会った記憶がないな…。",
-   "en": "",
+   "en": "Hmm, come to think of it, I don't remember ever{br}meeting them...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/10_2_001:01E2",
    "jp": "まぁ、そのおかげで{br}オレは服装のチェックなんか{br}一度も受けたことがないというワケだ！",
-   "en": "",
+   "en": "Well, thanks to that, I've never had to sit{br}through a single dress-code check!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/10_2_001:0256",
    "jp": "あの…この学校……{br}大丈夫なんでしょうか……？",
-   "en": "",
+   "en": "Um... Is this school...... going to be okay......?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

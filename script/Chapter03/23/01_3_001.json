@@ -5,56 +5,56 @@
   {
    "id": "Chapter03/23/01_3_001:000E",
    "jp": "時計塔が立っている。",
-   "en": "",
+   "en": "There's a clock tower standing here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/23/01_3_001:0027",
    "jp": "これはいつ頃に{br}作られたんだろうか。",
-   "en": "",
+   "en": "I wonder when this was built.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/23/01_3_001:0054",
    "jp": "天辺に時間が{br}表示されているけれど…。",
-   "en": "",
+   "en": "The time is displayed at the very top, but...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/23/01_3_001:007F",
    "jp": "（真下からじゃ見えないな…）",
-   "en": "",
+   "en": "(You can't see it from right underneath...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/23/01_3_001:00A4",
    "jp": "（そういえば時計塔の中って{br}　入れるんか？）",
-   "en": "",
+   "en": "(Come to think of it, can you even get inside the{br}clock tower?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/23/01_3_001:00D5",
    "jp": "（今度マリアあたりに聞いてみるか）",
-   "en": "",
+   "en": "(Maybe I'll ask Maria or someone next time.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

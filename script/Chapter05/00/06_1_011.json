@@ -5,29 +5,29 @@
   {
    "id": "Chapter05/00/06_1_011:0016",
    "jp": "メリーが落としたきつねうどんだ。",
-   "en": "",
+   "en": "It's the kitsune udon Merry dropped.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/06_1_011:003B",
    "jp": "器が割れなかったのは{br}不幸中の幸いか？",
-   "en": "",
+   "en": "I guess it's a small mercy the bowl didn't break?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/06_1_011:006D",
    "jp": "頑丈な器のおかげで片付けるのは{br}意外と大変じゃなさそうだ。",
-   "en": "",
+   "en": "Thanks to the sturdy bowl, cleaning up doesn't{br}look too hard.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

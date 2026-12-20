@@ -5,29 +5,29 @@
   {
    "id": "Chapter05/00/04_2_003:0023",
    "jp": "音がしているのは{br}こっちじゃないな……。",
-   "en": "",
+   "en": "The noise isn't coming from this one......",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_003:0054",
    "jp": "人様のくつ箱を開けるのは{br}いい趣味じゃないな。",
-   "en": "",
+   "en": "Opening other people's shoe lockers isn't{br}exactly classy.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/04_2_003:008B",
    "jp": "特に気になるものはない。",
-   "en": "",
+   "en": "Nothing in particular catches my eye.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

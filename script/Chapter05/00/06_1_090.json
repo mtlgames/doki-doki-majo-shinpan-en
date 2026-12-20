@@ -5,56 +5,56 @@
   {
    "id": "Chapter05/00/06_1_090:0025",
    "jp": "食堂のイスだ。{br}座り心地はそんなに悪くない。",
-   "en": "",
+   "en": "A cafeteria chair. Not too uncomfortable to{br}sit on.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/06_1_090:005D",
    "jp": "ん？　誰か座ってんのか？",
-   "en": "",
+   "en": "Hm? Is somebody sitting there?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/06_1_090:007A",
    "jp": "イスから気配がするものの{br}気配の正体は目に映らない。",
-   "en": "",
+   "en": "I can sense someone in the chair, but I can't see{br}who it is.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/06_1_090:00B3",
    "jp": "どうなってんだ？",
-   "en": "",
+   "en": "What's going on?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/06_1_090:00E4",
    "jp": "　{br}　　　逆パンダを捕まえた！！",
-   "en": "",
+   "en": " {br}   You caught a Reverse Panda!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/06_1_090:0111",
    "jp": "座ってたのは{br}逆パンダだったのかよ…。",
-   "en": "",
+   "en": "So it was a Reverse Panda sitting there...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,101 +5,101 @@
   {
    "id": "Chapter04/00/11_0_002:0034",
    "jp": "横には壁があって、その先には{br}渡り廊下の突き当たりがある。",
-   "en": "",
+   "en": "There's a wall to the side, and past it, the end{br}of the connecting corridor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/11_0_002:0077",
    "jp": "突き当りには図書館。{br}右に曲がると理科室。{br}左に曲がると女子更衣室と…。",
-   "en": "",
+   "en": "At the end is the library. Turn right for the{br}science room. Turn left for the girls' locker{br}room and...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/11_0_002:00C4",
    "jp": "（もう１つ部屋があったんだけれど、{br}　なんだったかな？）",
-   "en": "",
+   "en": "(There was one more room, but what was it{br}again?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/11_0_002:0114",
    "jp": "まほ、向こうの校舎の{br}左側って何の部屋だか知ってるか？",
-   "en": "",
+   "en": "Maho, do you know what room is on the left side{br}of that building?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/11_0_002:0155",
    "jp": "はい、確か今は使われていない{br}空き教室だったと思います。",
-   "en": "",
+   "en": "Yes, I think it's an empty classroom that isn't{br}used anymore.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/11_0_002:0192",
    "jp": "へぇ、じゃあ自由に{br}使っていいってことか？",
-   "en": "",
+   "en": "Huh, so that means anybody can use it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/11_0_002:01C7",
    "jp": "いえ、美術室になる予定で{br}色々と改装とかで中には入れない{br}ように鍵がかかっています。",
-   "en": "",
+   "en": "No, it's going to be the art room, so it's{br}locked while they renovate and all, so nobody{br}can get in.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/11_0_002:0220",
    "jp": "惜しいな、開いてたら{br}サボり部屋として使ってたのに。",
-   "en": "",
+   "en": "Too bad. If it were open, I'd use it as my room{br}for skipping class.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/11_0_002:025F",
    "jp": "だ、ダメですよアクジさん！{br}授業はちゃんと受けませんと！",
-   "en": "",
+   "en": "Y-You can't, Akuji-san! You have to attend your{br}classes properly!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/11_0_002:029C",
    "jp": "じょ、冗談だって…。{br}（……半分）",
-   "en": "",
+   "en": "I-I'm kidding... (......Half kidding.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/11_0_002:02D1",
    "jp": "（オレ専用のサボり部屋でも{br}　その内、探すとするかな…）",
-   "en": "",
+   "en": "(Maybe one of these days I'll go find a skipping{br}room all my own...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

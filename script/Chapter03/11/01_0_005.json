@@ -5,56 +5,56 @@
   {
    "id": "Chapter03/11/01_0_005:000E",
    "jp": "釘が出ている…。",
-   "en": "",
+   "en": "There's a nail sticking out...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/11/01_0_005:0023",
    "jp": "（危ねぇな…）",
-   "en": "",
+   "en": "(That's dangerous...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/11/01_0_005:003A",
    "jp": "薬品がかかって出来たのか{br}椅子の下の方にシミが出来ている。",
-   "en": "",
+   "en": "There's a stain on the lower part of the chair.{br}Maybe some chemical spilled on it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/11/01_0_005:0079",
    "jp": "（少し気になるな…）",
-   "en": "",
+   "en": "(Kinda bugs me...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/11/01_0_005:0096",
    "jp": "実習室用の椅子だ。",
-   "en": "",
+   "en": "It's a lab stool.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/11/01_0_005:00AD",
    "jp": "（ギコギコいっている…{br}　気をつけないとな…）",
-   "en": "",
+   "en": "(It's creaking... I'd better be careful...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

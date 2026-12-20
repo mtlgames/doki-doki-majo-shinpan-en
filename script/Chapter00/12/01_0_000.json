@@ -5,563 +5,563 @@
   {
    "id": "Chapter00/12/01_0_000:0026",
    "jp": "あっ、西村。{br}いいところにいるじゃない。{br}ちょっと付き合ってもらえない？",
-   "en": "",
+   "en": "Oh, Nishimura. Perfect timing. Mind keeping me{br}company for a bit?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:0073",
    "jp": "なんだ？{br}人体実験でもおっぱじめるのか？",
-   "en": "",
+   "en": "What? You gonna start doing human experiments{br}or something?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:00AA",
    "jp": "相変わらず失礼ね。まあいいわ。",
-   "en": "",
+   "en": "Rude as ever. Well, whatever.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:00D3",
    "jp": "今回はね、{br}『コックリさん』は実在するか、よ！",
-   "en": "",
+   "en": "This time, the question is: \"Does Kokkuri-san{br}really exist?\"!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:0106",
    "jp": "帰れ。こう見えてもオレは忙しいんだ。",
-   "en": "",
+   "en": "Go home. Believe it or not, I'm busy.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:0135",
    "jp": "…西村、あんたもしかして怖いの？",
-   "en": "",
+   "en": "...Nishimura, don't tell me you're scared?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:015D",
    "jp": "ああ、怖いぞ",
-   "en": "",
+   "en": "Yeah, I'm scared.",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter00/12/01_0_000:016A",
    "jp": "そんなわけないだろ",
-   "en": "",
+   "en": "As if!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter00/12/01_0_000:017D",
    "jp": "オカルト委員長の方が…",
-   "en": "",
+   "en": "The Occult Prez is scarier...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter00/12/01_0_000:0198",
    "jp": "ああ、怖いぞ。",
-   "en": "",
+   "en": "Yeah, I'm scared.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:01B1",
    "jp": "この、チキン！",
-   "en": "",
+   "en": "You chicken!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:01DB",
    "jp": "チキンチキンー！",
-   "en": "",
+   "en": "Chicken, chicken~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:01F0",
    "jp": "うるせぇ！　怖いもんは怖いんだ。",
-   "en": "",
+   "en": "Shut up! Scary is scary.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:0230",
    "jp": "ふぅん…ちょい悪の西村アクジでも{br}コックリさんは怖いのね。{br}まぁいいわ、別の人に頼むし。",
-   "en": "",
+   "en": "Hmm... So even mild delinquent Akuji Nishimura is{br}scared of Kokkuri-san. Well, fine. I'll ask{br}someone else.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:028D",
    "jp": "…ちょっと待て。{br}誰がやらないと言った？",
-   "en": "",
+   "en": "...Hold on. Who said I wouldn't do it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:02C0",
    "jp": "あれ？　やってくれるの？",
-   "en": "",
+   "en": "Huh? You'll do it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:02DD",
    "jp": "ちょい悪をバカにされて{br}黙っていられるかっ！",
-   "en": "",
+   "en": "Like I'm gonna keep quiet while you make fun of{br}a mild delinquent!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:0314",
    "jp": "オッケー！　じゃあ、始めるわよ？",
-   "en": "",
+   "en": "Okay! Then let's get started, shall we?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:033D",
    "jp": "そんなわけないだろ。",
-   "en": "",
+   "en": "As if.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:0360",
    "jp": "それなら、できるわよね？",
-   "en": "",
+   "en": "Then you can do it, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:037D",
    "jp": "ああ、できるに決まってるだろ！",
-   "en": "",
+   "en": "Yeah, of course I can!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:03A6",
    "jp": "やった！　じゃあ早速やるわよ！",
-   "en": "",
+   "en": "Yay! Then let's do it right away!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:03E0",
    "jp": "なかなか面白そうですねー。",
-   "en": "",
+   "en": "This looks like it could be pretty fun~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:03FF",
    "jp": "ったく…。こんなのどうせ{br}動くわけないのによくやるよな。",
-   "en": "",
+   "en": "Sheesh... It's not like this thing's gonna move{br}anyway. You really go all out, huh.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:0453",
    "jp": "動く、動かないは{br}やってみてから言いなさい！",
-   "en": "",
+   "en": "Save the \"it'll move\" or \"it won't\" for after{br}you've tried it!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:0488",
    "jp": "それよりそんなことを平気でやる{br}オカルト委員長の方が怖いけれどな…。",
-   "en": "",
+   "en": "If anything, the Occult Prez who does this{br}stuff without batting an eye is scarier...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:04DB",
    "jp": "なに言ってんのよ。{br}今に始まったことじゃないでしょ？",
-   "en": "",
+   "en": "What are you talking about? That's nothing new,{br}is it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:0514",
    "jp": "それ、自分で言うか普通…？",
-   "en": "",
+   "en": "Who says that about themselves...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:0533",
    "jp": "気にしない気にしない。",
-   "en": "",
+   "en": "Never mind, never mind.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:0554",
    "jp": "さあっ、さっさと始めるわよ！",
-   "en": "",
+   "en": "Come on, let's hurry up and start!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:0579",
    "jp": "はいはい。{br}で、ここに指を置けばいいんだな？",
-   "en": "",
+   "en": "Yeah, yeah. So I just put my finger here, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:05B0",
    "jp": "ええ。いくわよ。{br}コックリさんコックリさん、{br}おいでください。",
-   "en": "",
+   "en": "Yes. Here we go. Kokkuri-san, Kokkuri-san,{br}please come to us.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:05F3",
    "jp": "（動くわけないってのに…）",
-   "en": "",
+   "en": "(Like it's ever gonna move...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:0612",
    "jp": "ズズズ{icon1}{icon0}",
-   "en": "",
+   "en": "*Sliiide*{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:0628",
    "jp": "え…？",
-   "en": "",
+   "en": "Huh...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:0633",
    "jp": "お、おい…ウソだろ？",
-   "en": "",
+   "en": "H-Hey... You're kidding, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:0652",
    "jp": "やった！　動いたわ！",
-   "en": "",
+   "en": "Yes! It moved!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:0671",
    "jp": "ズズズ{icon1}{icon0}",
-   "en": "",
+   "en": "*Sliiide*{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:0681",
    "jp": "あ{icon1}{icon0}",
-   "en": "",
+   "en": "A{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:068D",
    "jp": "ズズズ{icon1}{icon0}",
-   "en": "",
+   "en": "*Sliiide*{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:069D",
    "jp": "く{icon1}{icon0}",
-   "en": "",
+   "en": "Ku{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:06A9",
    "jp": "ズズズ{icon1}{icon0}",
-   "en": "",
+   "en": "*Sliiide*{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:06B9",
    "jp": "じ{icon1}{icon0}",
-   "en": "",
+   "en": "Ji{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:06C5",
    "jp": "ズズズ{icon1}{icon0}",
-   "en": "",
+   "en": "*Sliiide*{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:06D5",
    "jp": "の{icon1}{icon0}",
-   "en": "",
+   "en": "Is{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:06E1",
    "jp": "ズズズ{icon1}{icon0}",
-   "en": "",
+   "en": "*Sliiide*{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:06F1",
    "jp": "あ{icon1}{icon0}",
-   "en": "",
+   "en": "A{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:06FD",
    "jp": "ズズズ{icon1}{icon0}",
-   "en": "",
+   "en": "*Sliiide*{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:070D",
    "jp": "ほ？",
-   "en": "",
+   "en": "Fool?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:071B",
    "jp": "マリア…お前動かしたろ？",
-   "en": "",
+   "en": "Maria... You moved it, didn't you?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:0742",
    "jp": "私は動かしてないわよ！",
-   "en": "",
+   "en": "I didn't move it!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:0761",
    "jp": "（いひひひ…）",
-   "en": "",
+   "en": "(Ehehehe...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:0774",
    "jp": "（ルル…？　もしかして…）",
-   "en": "",
+   "en": "(Lulu...? Don't tell me...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:0799",
    "jp": "よくわかんないけど{br}動いたってことは{br}コックリさんは本物ってことよね！？",
-   "en": "",
+   "en": "I don't really get it, but if it moved, that means{br}Kokkuri-san is real, right?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:07E6",
    "jp": "…そうだな。{br}じゃあ、実験は終了でいいな？",
-   "en": "",
+   "en": "...Yeah, I guess. So the experiment's over now,{br}right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:081B",
    "jp": "ええ！　ありがとう！{br}私は早くこのことをまとめないと！{br}ふふふ…忙しくなるわ。じゃあね！",
-   "en": "",
+   "en": "Yes! Thank you! I have to write this up right{br}away! Fufufu... I'm going to be busy. Bye!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:0886",
    "jp": "おい…。",
-   "en": "",
+   "en": "Hey...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:08A4",
    "jp": "なんですか、シモベよ？",
-   "en": "",
+   "en": "What is it, minion?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:08BF",
    "jp": "動かしたの、お前だろ？",
-   "en": "",
+   "en": "You're the one who moved it, aren't you?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:08E0",
    "jp": "ちぃ…シモベのクセして{br}勘だけは鋭いですね。",
-   "en": "",
+   "en": "Tch... For a mere minion, your instincts sure are{br}sharp.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:0911",
    "jp": "失礼なヤツだな…。",
-   "en": "",
+   "en": "Rude little...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/12/01_0_000:0928",
    "jp": "まぁ、マリアも喜んでたし{br}今回だけはよしとするか。",
-   "en": "",
+   "en": "Well, Maria was happy, so I'll let it slide just{br}this once.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,56 +5,56 @@
   {
    "id": "Chapter03/06/01_2_004:000E",
    "jp": "ただの壁だ。",
-   "en": "",
+   "en": "Just a wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/06/01_2_004:001F",
    "jp": "（押しても引いてもビクともしない…。{br}　って当たり前か、壁なんだし…）",
-   "en": "",
+   "en": "(Push or pull, it won't budge an inch... Well, duh,{br}it's a wall...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/06/01_2_004:006E",
    "jp": "凹んだあとがある。",
-   "en": "",
+   "en": "There's a dent in it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/06/01_2_004:0085",
    "jp": "（教師も大変なんだな…）",
-   "en": "",
+   "en": "(Teachers have it rough too, huh...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/06/01_2_004:00A6",
    "jp": "教頭はヅラです。{br}と小さな文字で書いてある。",
-   "en": "",
+   "en": "Someone's written \"The vice principal wears a{br}toupee\" in tiny letters.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/06/01_2_004:00D7",
    "jp": "（それはそれで見てみたいな…）",
-   "en": "",
+   "en": "(Now THAT I'd like to see...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

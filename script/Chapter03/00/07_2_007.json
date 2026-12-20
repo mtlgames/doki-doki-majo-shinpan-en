@@ -5,47 +5,47 @@
   {
    "id": "Chapter03/00/07_2_007:000E",
    "jp": "こちら側の昇降口も{br}なかなかキレイにされている。",
-   "en": "",
+   "en": "The entrance on this side is pretty clean too.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_007:0047",
    "jp": "よく見ると床が少し{br}膨らんでいるようないないような…。",
-   "en": "",
+   "en": "Looking closely, the floor might be bulging up a{br}little... or maybe not...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_007:0082",
    "jp": "気のせいだろうな。",
-   "en": "",
+   "en": "Probably just my imagination.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_007:009D",
    "jp": "床に白テープで×印が{br}されているところがある。",
-   "en": "",
+   "en": "There's a spot on the floor marked with an X in{br}white tape.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/07_2_007:00D0",
    "jp": "宝でも埋まっているのだろうか…。",
-   "en": "",
+   "en": "Is there treasure buried here or something...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,92 +5,92 @@
   {
    "id": "Chapter05/00/05_0_003:0023",
    "jp": "屋上には砂や石などはあるが、{br}ゴミはない。{br}意外とキレイにされている。",
-   "en": "",
+   "en": "There's sand and pebbles on the roof, but no{br}trash. It's surprisingly clean.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_003:006E",
    "jp": "朝はあまり利用者が{br}いないためだろうか。",
-   "en": "",
+   "en": "Maybe because hardly anyone comes up here in{br}the morning.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_003:009F",
    "jp": "屋上の床ってなにでできてるんだろう。{br}石やコンクリじゃないのは{br}確かなんだけれど…。",
-   "en": "",
+   "en": "What is the roof floor made of, anyway? I know{br}for sure it isn't stone or concrete...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_003:00FF",
    "jp": "屋上の隅の方に何か紙が置いてある。",
-   "en": "",
+   "en": "There's some kind of paper lying in the corner of{br}the roof.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_003:0126",
    "jp": "なんだこれ？",
-   "en": "",
+   "en": "What's this?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_003:0137",
    "jp": "手紙を広げて見てみる。",
-   "en": "",
+   "en": "I unfold the letter and take a look.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_003:0152",
    "jp": "{color2}さようなら…{color1}",
-   "en": "",
+   "en": "{color2}Goodbye...{color1}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_003:0167",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_003:0176",
    "jp": "紙を空へとかえす。",
-   "en": "",
+   "en": "I return the paper to the sky.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_003:018D",
    "jp": "オレは何も知らない…。",
-   "en": "",
+   "en": "I don't know anything...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

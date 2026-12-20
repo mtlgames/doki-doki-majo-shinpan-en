@@ -5,230 +5,230 @@
   {
    "id": "Chapter03/33/01_3_016:0033",
    "jp": "ソファーにぬいぐるみが置いてある。",
-   "en": "",
+   "en": "There's a stuffed toy on the sofa.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_016:005A",
    "jp": "ジャマにはならないが、{br}抱き枕にもなりそうにないな。",
-   "en": "",
+   "en": "It's not in the way, but it doesn't look like it'd{br}make a good body pillow either.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_016:0097",
    "jp": "よう、ねおぽけくん、{br}っとな{icon1}{icon0}",
-   "en": "",
+   "en": "Yo, Neo-Poke. So, uh{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_016:00BF",
    "jp": "普段はどれだけ寝てるんだ？",
-   "en": "",
+   "en": "How much do you usually sleep?",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter03/33/01_3_016:00DA",
    "jp": "雑誌とか読むのか？",
-   "en": "",
+   "en": "Do you read magazines?",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter03/33/01_3_016:00ED",
    "jp": "抱き枕になってみるか？",
-   "en": "",
+   "en": "Wanna be a body pillow?",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter03/33/01_3_016:0108",
    "jp": "お昼寝モードなところ悪いが、{br}普段はどれだけ寝てるんだ？",
-   "en": "",
+   "en": "Sorry to bug you in nap mode, but how much do{br}you usually sleep?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_016:0145",
    "jp": "たいようがのぼっているじかんと{br}おなじくらいかニョ～。",
-   "en": "",
+   "en": "About as long as the sun is up, nyo~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "ねおぽけｸﾝ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_016:0180",
    "jp": "曖昧すぎてわかんねぇよ…。",
-   "en": "",
+   "en": "That's way too vague to mean anything...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_016:019F",
    "jp": "さめためでみないでニョ…。",
-   "en": "",
+   "en": "Don't look at Neo-Poke with such cold eyes,{br}nyo...",
    "max": 127,
    "box": "dialogue",
    "speaker": "ねおぽけｸﾝ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_016:01BE",
    "jp": "そ、そんな目してたか？{br}とりあえず寝るのが好きなんだな。",
-   "en": "",
+   "en": "W-Was I giving you that look? Anyway, I guess{br}you like sleeping.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_016:01FB",
    "jp": "おきっぱなしだと、{br}すぐにでんちぎれニョ～。",
-   "en": "",
+   "en": "If Neo-Poke stays switched on, his batteries{br}run out fast, nyo~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "ねおぽけｸﾝ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_016:022C",
    "jp": "…ますますわからん。",
-   "en": "",
+   "en": "...Now I get it even less.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_016:0249",
    "jp": "雑誌とかは読むのか？",
-   "en": "",
+   "en": "Do you read magazines or anything?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_016:0262",
    "jp": "むかしはあいどくしていた{br}ざっしがあったニョ…。",
-   "en": "",
+   "en": "Neo-Poke used to have a magazine he loved{br}reading, nyo...",
    "max": 127,
    "box": "dialogue",
    "speaker": "ねおぽけｸﾝ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_016:0297",
    "jp": "でもエッチすぎて、{br}ざっしじたいがれきしから{br}ほうむられちゃったニョ～。",
-   "en": "",
+   "en": "But it was too naughty, so the magazine itself{br}got buried by history, nyo~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "ねおぽけｸﾝ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_016:02E4",
    "jp": "ニョ～～～～！",
-   "en": "",
+   "en": "Nyooooooo!",
    "max": 127,
    "box": "dialogue",
    "speaker": "ねおぽけｸﾝ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_016:02FB",
    "jp": "泣くなよ…。{br}だいたい、その雑誌が問題あるから{br}無くなっちまったんだろうが。",
-   "en": "",
+   "en": "Don't cry... Look, if that magazine got canceled,{br}it's 'cause there was something wrong with it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_016:034C",
    "jp": "あと{color2}ネオジオフリーク{color1}も{br}好きだったニョ。",
-   "en": "",
+   "en": "Neo-Poke loved {color2}Neo Geo Freak{color1} too, nyo.",
    "max": 127,
    "box": "dialogue",
    "speaker": "ねおぽけｸﾝ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_016:037D",
    "jp": "（…それも過去形か）",
-   "en": "",
+   "en": "(...Past tense again, huh.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_016:039A",
    "jp": "あの…だな。{br}抱き枕になってみるか？",
-   "en": "",
+   "en": "So, um... Wanna try being a body pillow?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_016:03C3",
    "jp": "もっとかわいくてむねがおおきくて、{br}ナイスバディなひとがいいニョ。",
-   "en": "",
+   "en": "Neo-Poke wants someone cuter, with big boobs{br}and a nice bod, nyo.",
    "max": 127,
    "box": "dialogue",
    "speaker": "ねおぽけｸﾝ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_016:040E",
    "jp": "…その条件を満たしていたら、{br}男でもいいのか？",
-   "en": "",
+   "en": "...If they met all those conditions, would a guy{br}be okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_016:0441",
    "jp": "ウホはいやニョ！{br}おねえさんがいいニョ～！",
-   "en": "",
+   "en": "No dudes, nyo! Neo-Poke wants a pretty{br}lady, nyo~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "ねおぽけｸﾝ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_016:0470",
    "jp": "…ま、そうだろうな。{br}聞いたオレが悪かった。",
-   "en": "",
+   "en": "...Yeah, figured. My bad for asking.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

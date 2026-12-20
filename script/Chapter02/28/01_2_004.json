@@ -5,38 +5,38 @@
   {
    "id": "Chapter02/28/01_2_004:000E",
    "jp": "ロッカーの中には、{br}見てはいけないものが{br}たくさんありそうだ。",
-   "en": "",
+   "en": "Looks like there's a lot of stuff in those{br}lockers I'm not supposed to see.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/28/01_2_004:0055",
    "jp": "カギのかかったロッカーがある。",
-   "en": "",
+   "en": "There's a locked locker.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/28/01_2_004:007C",
    "jp": "ロッカーの中には、{br}制服がキレイにたたんである。",
-   "en": "",
+   "en": "Inside the locker, a uniform is neatly folded.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/28/01_2_004:00B1",
    "jp": "（やっぱ、{br}　ちゃんとしたヤツもいるんだな…）",
-   "en": "",
+   "en": "(Guess there are some tidy people here after{br}all...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

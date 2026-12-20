@@ -5,38 +5,38 @@
   {
    "id": "Chapter04/04/01_0_006:0034",
    "jp": "天井に足跡がある。{br}上履きでも飛ばして{br}つけたものだろうか。",
-   "en": "",
+   "en": "There are footprints on the ceiling. Did someone{br}fling their indoor shoes up there?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/01_0_006:0079",
    "jp": "オレは天井に上履きを{br}とばしたりはしない。",
-   "en": "",
+   "en": "I don't go flinging my indoor shoes at the ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/01_0_006:00AC",
    "jp": "オレはちょい悪だから{br}そんな小さないたずらはしない。",
-   "en": "",
+   "en": "I'm a mild delinquent, so I don't pull petty{br}pranks like that.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/01_0_006:00E9",
    "jp": "（う…天井ばかりみてたら{br}　首が痛くなってきたぜ…）",
-   "en": "",
+   "en": "(Ugh... staring at the ceiling this long is giving{br}me a crick in my neck...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

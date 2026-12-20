@@ -14,47 +14,47 @@
   {
    "id": "Chapter00/06/03_1_003:0051",
    "jp": "すのこがどうかした？",
-   "en": "",
+   "en": "What about the duckboards?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/06/03_1_003:006E",
    "jp": "ここからは矢が飛び出して{icon1}{icon0}",
-   "en": "",
+   "en": "If arrows came shooting out of here{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/06/03_1_003:008F",
    "jp": "きたら危ないと思う。",
-   "en": "",
+   "en": "...that'd be dangerous, I think.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/06/03_1_003:00AC",
    "jp": "すのこなので{br}板のあいだに隙間がある。",
-   "en": "",
+   "en": "They're duckboards, so there are gaps between{br}the slats.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/06/03_1_003:00DB",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

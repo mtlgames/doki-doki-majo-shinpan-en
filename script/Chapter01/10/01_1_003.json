@@ -5,38 +5,38 @@
   {
    "id": "Chapter01/10/01_1_003:000E",
    "jp": "グラウンドに見知った顔は{br}いないようだ。",
-   "en": "",
+   "en": "I don't see any familiar faces on the field.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/10/01_1_003:004C",
    "jp": "シモベよ！{br}少しは運動をしたらどうですか？",
-   "en": "",
+   "en": "Minion! Why don't you get a little exercise{br}for once?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/10/01_1_003:007B",
    "jp": "フッ、ちょい悪に{br}運動は似合わないんだよ。",
-   "en": "",
+   "en": "Heh, exercise doesn't suit a mild delinquent.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/10/01_1_003:00B8",
    "jp": "運動をしている女子達がいる。",
-   "en": "",
+   "en": "There are girls exercising.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,65 +5,65 @@
   {
    "id": "Chapter04/04/01_0_000:001D",
    "jp": "なぁ、マリア。",
-   "en": "",
+   "en": "Hey, Maria.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/01_0_000:0041",
    "jp": "なによ？",
-   "en": "",
+   "en": "What?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/01_0_000:004E",
    "jp": "ルルがお前のメガネ外したところを{br}見たいって言うんだけれど…。",
-   "en": "",
+   "en": "Lulu says she wants to see you with your{br}glasses off...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/01_0_000:0097",
    "jp": "外さないわよ？{br}外したら見えないし。",
-   "en": "",
+   "en": "I'm not taking them off. I can't see{br}without them.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/01_0_000:00C6",
    "jp": "…じゃあ、私は行くわよ？",
-   "en": "",
+   "en": "...Well, I'm going now, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/01_0_000:00ED",
    "jp": "…まあ、そうだよな。",
-   "en": "",
+   "en": "...Yeah, figures.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/01_0_000:0113",
    "jp": "気になりますねぇ。",
-   "en": "",
+   "en": "Now Lulu's curious~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

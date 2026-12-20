@@ -5,92 +5,92 @@
   {
    "id": "Chapter03/24/01_2_003:000E",
    "jp": "御堂神社の本堂が見える。",
-   "en": "",
+   "en": "I can see the main hall of Mido Shrine.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/24/01_2_003:002B",
    "jp": "本堂は光があまり差し込まず、{br}中の様子は暗くて分からない。",
-   "en": "",
+   "en": "Hardly any light gets into the main hall, so it's{br}too dark to tell what's inside.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/24/01_2_003:006E",
    "jp": "本堂の中にはたいがい{br}その神社のが御神体が{br}置かれていると思う。",
-   "en": "",
+   "en": "I think the main hall usually holds the shrine's{br}sacred object.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/24/01_2_003:00B3",
    "jp": "ここの神社はいったい何を{br}奉ってあるのだろうか。",
-   "en": "",
+   "en": "I wonder what this shrine enshrines, anyway.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/24/01_2_003:00FB",
    "jp": "賽銭箱がある。",
-   "en": "",
+   "en": "There's an offering box.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/24/01_2_003:010E",
    "jp": "とりあえず、５円を投入して{br}さっさと魔女探しが終わるように{br}願ってみる。",
-   "en": "",
+   "en": "For now, I toss in five yen and pray for the{br}witch hunt to be over quick.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/24/01_2_003:015B",
    "jp": "（早く終われ！　今すぐ終われ！！）",
-   "en": "",
+   "en": "(End soon! End right now!!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/24/01_2_003:0182",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/24/01_2_003:01A3",
    "jp": "って、いくら投入してんだオレは…。",
-   "en": "",
+   "en": "Wait, how much am I throwing in here...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/24/01_2_003:01CE",
    "jp": "あれだけ投入したんだから{br}大丈夫だろう…たぶん。",
-   "en": "",
+   "en": "After throwing in that much, it should be fine...{br}probably.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

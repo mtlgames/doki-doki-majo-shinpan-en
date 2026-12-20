@@ -5,56 +5,56 @@
   {
    "id": "Chapter04/27/01_3_003:000E",
    "jp": "床が窓からの光に照らされている。",
-   "en": "",
+   "en": "The floor is lit by light from the windows.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_003:0033",
    "jp": "（道が照らされてる感じはいいな、{br}　ちょい悪には向かなそうだけれど）",
-   "en": "",
+   "en": "(I like how it lights up the path. Doesn't really{br}suit a mild delinquent, though.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_003:0080",
    "jp": "歩く歩道ではない。",
-   "en": "",
+   "en": "This is not a walkway that walks.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_003:0097",
    "jp": "動く歩道でもないけどな。",
-   "en": "",
+   "en": "It's not a moving walkway either, though.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_003:00B8",
    "jp": "ここで走ったら怒られるだろうな…。",
-   "en": "",
+   "en": "I'd probably get yelled at for running here...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_003:00DF",
    "jp": "（だからこそ、走るわけだけれど）",
-   "en": "",
+   "en": "(Which is exactly why I run.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

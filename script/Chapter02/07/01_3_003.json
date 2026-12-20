@@ -5,56 +5,56 @@
   {
    "id": "Chapter02/07/01_3_003:0019",
    "jp": "{color2}ちよ{color1}と書かれたバッグがある。",
-   "en": "",
+   "en": "There's a bag with {color2}CHIYO{color1} written on it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/07/01_3_003:004D",
    "jp": "この時間帯にバッグを{br}ここに置いてるのか…。",
-   "en": "",
+   "en": "Leaving her bag here at this hour, huh...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/07/01_3_003:008B",
    "jp": "ちよちゃん……。",
-   "en": "",
+   "en": "Chiyo-chan...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/07/01_3_003:00AE",
    "jp": "ちよちゃんは、{br}もう練習に行ったみたいだな。",
-   "en": "",
+   "en": "Looks like Chiyo-chan's already gone to{br}practice.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/07/01_3_003:00EC",
    "jp": "そうみたいですね。",
-   "en": "",
+   "en": "It looks that way.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/07/01_3_003:0111",
    "jp": "ちよちゃんのバッグがある。",
-   "en": "",
+   "en": "Chiyo-chan's bag is here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

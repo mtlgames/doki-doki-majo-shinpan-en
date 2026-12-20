@@ -5,107 +5,107 @@
   {
    "id": "Chapter00/15/01_3_000:005E",
    "jp": "現在、午前ですよー。",
-   "en": "",
+   "en": "It's currently morning, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/15/01_3_000:0079",
    "jp": "そのまま",
-   "en": "",
+   "en": "Leave it",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter00/15/01_3_000:0082",
    "jp": "午後へ",
-   "en": "",
+   "en": "Go to afternoon",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter00/15/01_3_000:008D",
    "jp": "現在、午後ですよー。",
-   "en": "",
+   "en": "It's currently afternoon, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/15/01_3_000:00A8",
    "jp": "そのまま",
-   "en": "",
+   "en": "Leave it",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter00/15/01_3_000:00B1",
    "jp": "放課後へ",
-   "en": "",
+   "en": "Go to after school",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter00/15/01_3_000:00BE",
    "jp": "現在、放課後ですよー。",
-   "en": "",
+   "en": "It's currently after school, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/15/01_3_000:00DB",
    "jp": "そのまま",
-   "en": "",
+   "en": "Leave it",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter00/15/01_3_000:00E4",
    "jp": "午前へ",
-   "en": "",
+   "en": "Go to morning",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter00/15/01_3_000:00EF",
    "jp": "なにかおかしいですよー。",
-   "en": "",
+   "en": "Something's not right, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/15/01_3_000:010E",
    "jp": "時間がわかりませんー。",
-   "en": "",
+   "en": "Lulu-sama can't tell what time it is~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

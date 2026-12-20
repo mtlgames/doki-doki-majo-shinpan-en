@@ -5,65 +5,65 @@
   {
    "id": "Chapter04/25/01_3_002:0007",
    "jp": "教室とは違う床だ。",
-   "en": "",
+   "en": "A different floor from the classrooms.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/25/01_3_002:0025",
    "jp": "教室と違って、{br}サッカーボールや{br}野球のグローブが散乱していない。",
-   "en": "",
+   "en": "Unlike the classrooms, there are no soccer balls{br}or baseball gloves scattered around.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/25/01_3_002:006C",
    "jp": "……ウチの教室がおかしいのか。",
-   "en": "",
+   "en": "......Or is it our classroom that's weird?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/25/01_3_002:0093",
    "jp": "（カーペットがしいてあるって、{br}　凄いよな…）",
-   "en": "",
+   "en": "(Having carpet put down in here is pretty{br}amazing...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/25/01_3_002:00CA",
    "jp": "トイレとも違う床だ。",
-   "en": "",
+   "en": "It's a different floor from the bathroom, too.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/25/01_3_002:00E3",
    "jp": "廊下とも違う床だ。",
-   "en": "",
+   "en": "It's a different floor from the hallway, too.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/25/01_3_002:00FA",
    "jp": "……あ、あとグラウンドとも違う床だ。",
-   "en": "",
+   "en": "......Oh, and it's a different floor from the sports{br}field, too.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

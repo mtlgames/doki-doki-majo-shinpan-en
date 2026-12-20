@@ -5,20 +5,20 @@
   {
    "id": "Chapter01/00/10_2_003:000D",
    "jp": "床はキレイに掃除されている。{br}特に変わったところはない。",
-   "en": "",
+   "en": "The floor has been swept clean. There's nothing{br}unusual about it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/10_2_003:004E",
    "jp": "ここの床は、{br}時々{color2}黒い悪魔{color1}が出てくるらしい。",
-   "en": "",
+   "en": "Apparently, the {color2}black devil{color1} shows up on this{br}floor now and then.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

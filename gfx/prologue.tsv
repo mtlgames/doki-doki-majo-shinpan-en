@@ -1,0 +1,3 @@
+# Prologue story lines: lettered by tools/gfx_prologue.py (each 256 px line is split across two 128 px texture slices).
+# asset	view	png	options
+_Data/scene/Object/PrologueString.NCBR	linear	PrologueString.png

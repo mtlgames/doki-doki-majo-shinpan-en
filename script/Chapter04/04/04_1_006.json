@@ -5,56 +5,56 @@
   {
    "id": "Chapter04/04/04_1_006:000E",
    "jp": "よく見ると、水漏れしている。",
-   "en": "",
+   "en": "If you look closely, it's leaking water.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/04_1_006:002F",
    "jp": "（早く修理して欲しいぜ…）",
-   "en": "",
+   "en": "(I wish they'd hurry up and fix it...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/04_1_006:0052",
    "jp": "蛍光灯がある。",
-   "en": "",
+   "en": "There's a fluorescent light.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/04_1_006:0065",
    "jp": "（うお！　まぶしいぜ…）",
-   "en": "",
+   "en": "(Whoa! That's bright...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/04_1_006:0086",
    "jp": "普通の天井だ。",
-   "en": "",
+   "en": "An ordinary ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/04_1_006:0099",
    "jp": "（そういえばここって{br}　冷暖房どうしてるんだっけ…？）",
-   "en": "",
+   "en": "(Come to think of it, how does this place get{br}heated and cooled again...?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

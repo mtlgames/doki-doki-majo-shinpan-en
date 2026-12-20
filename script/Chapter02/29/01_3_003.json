@@ -5,74 +5,74 @@
   {
    "id": "Chapter02/29/01_3_003:0007",
    "jp": "コルクボードだ。{br}プリントが２枚貼ってある。",
-   "en": "",
+   "en": "It's a corkboard. Two handouts are pinned to it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/29/01_3_003:003F",
    "jp": "最近保管している薬品を{br}勝手に使っている生徒がいるようです。",
-   "en": "",
+   "en": "It appears a student has recently been using{br}stored chemicals without permission.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/29/01_3_003:0080",
    "jp": "見かけたら、{br}近くにいる先生に声をかけてください。",
-   "en": "",
+   "en": "If you see them, please speak to a nearby{br}teacher.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/29/01_3_003:00B7",
    "jp": "（やっぱ、犯人はマリアなのか…？）",
-   "en": "",
+   "en": "(So the culprit IS Maria...?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/29/01_3_003:00E2",
    "jp": "授業の要点をまとめたプリントに{br}{color2}食物連鎖{color1}のことが書かれている。",
-   "en": "",
+   "en": "A handout summarizing the lesson's key points{br}covers the {color2}food chain{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/29/01_3_003:0129",
    "jp": "ここに天使が加わったら{br}どうなるんだろう…。",
-   "en": "",
+   "en": "I wonder what would happen if you added angels{br}to it...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/29/01_3_003:015E",
    "jp": "授業の要点をまとめたプリントに{br}{color2}科学電池{color1}のことが書かれている。",
-   "en": "",
+   "en": "A handout summarizing the lesson's key points{br}covers {color2}chemical batteries{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/29/01_3_003:01A5",
    "jp": "………全然わからん。",
-   "en": "",
+   "en": ".........Don't get it at all.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,20 +5,20 @@
   {
    "id": "Chapter01/00/05_3_009:000D",
    "jp": "天井には、{br}特に変わったところはない。",
-   "en": "",
+   "en": "There's nothing unusual about the ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_009:003C",
    "jp": "天井に落書きはされていないようだ。",
-   "en": "",
+   "en": "Nobody seems to have scribbled on the ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

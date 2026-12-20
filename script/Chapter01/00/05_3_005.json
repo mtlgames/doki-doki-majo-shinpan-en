@@ -5,29 +5,29 @@
   {
    "id": "Chapter01/00/05_3_005:0025",
    "jp": "コルクボードには{br}プリントが貼ってある。",
-   "en": "",
+   "en": "There are handouts pinned to the corkboard.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_005:005A",
    "jp": "なになに…。",
-   "en": "",
+   "en": "Let's see...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_005:006B",
    "jp": "次回のテストの範囲は{icon1}{icon0}",
-   "en": "",
+   "en": "The material covered on the next test is{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_005:0088",
@@ -41,20 +41,20 @@
   {
    "id": "Chapter01/00/05_3_005:0095",
    "jp": "フッ、ちょい悪に勉強は{br}似合わないぜ！！",
-   "en": "",
+   "en": "Heh. Studying doesn't suit a mild delinquent!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_005:00CA",
    "jp": "ちょい悪に勉強は{br}似合わないぜ！！",
-   "en": "",
+   "en": "Studying doesn't suit a mild delinquent!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

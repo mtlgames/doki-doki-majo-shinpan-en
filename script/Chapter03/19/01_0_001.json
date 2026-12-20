@@ -5,56 +5,56 @@
   {
    "id": "Chapter03/19/01_0_001:000E",
    "jp": "下を見ると、地面が{br}かなり遠くに感じる。",
-   "en": "",
+   "en": "Looking down, the ground feels really far away.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/19/01_0_001:003B",
    "jp": "ここから落ちたら…{br}と、思うとゾッとする。",
-   "en": "",
+   "en": "Just thinking about falling from here gives me{br}the chills.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/19/01_0_001:006E",
    "jp": "南京錠がある。",
-   "en": "",
+   "en": "There's a padlock.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/19/01_0_001:0081",
    "jp": "（誰の名前が書いてあるんだ…？）",
-   "en": "",
+   "en": "(Whose name is written on it...?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/19/01_0_001:00A6",
    "jp": "（雨風にさらされてかすれてる…）",
-   "en": "",
+   "en": "(It's worn away by the wind and rain...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/19/01_0_001:00CF",
    "jp": "サボるには絶好の場所だよな。",
-   "en": "",
+   "en": "Perfect spot for skipping class.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

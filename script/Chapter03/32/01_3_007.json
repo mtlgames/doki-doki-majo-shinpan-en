@@ -5,92 +5,92 @@
   {
    "id": "Chapter03/32/01_3_007:000E",
    "jp": "ルルのラクガキとよく似た{br}絵が壁に描かれている。",
-   "en": "",
+   "en": "There's a drawing on the wall that looks a lot{br}like Lulu's graffiti.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_007:0043",
    "jp": "まさか、あいつ…。{br}こんなとこまで侵攻しやがったのか？",
-   "en": "",
+   "en": "Don't tell me she... invaded all the way{br}over here?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_007:0082",
    "jp": "ゴンゴンゴン。",
-   "en": "",
+   "en": "*Knock knock knock.*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_007:0095",
    "jp": "よし、防音対策は完璧だ。",
-   "en": "",
+   "en": "All right, the soundproofing is perfect.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_007:00B2",
    "jp": "って、んなこと分かるわけねぇだろ。",
-   "en": "",
+   "en": "Wait, like I could tell that from knocking.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_007:00EA",
    "jp": "う～ん…。",
-   "en": "",
+   "en": "Hmmm...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_007:00F9",
    "jp": "どうしたんだ、まほ？",
-   "en": "",
+   "en": "What's wrong, Maho?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_007:0118",
    "jp": "いえ、このラクガキどこかで{br}見たような気がするんですが{br}どこで見たか思い出せなくて…。",
-   "en": "",
+   "en": "No, it's just that Maho feels like she's seen{br}this graffiti somewhere, but she can't remember{br}where...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_007:0173",
    "jp": "ああ、たまにラクガキと{br}一緒にサインが描かれてるから{br}色んなとこ回れば犯人分かるぞ？",
-   "en": "",
+   "en": "Ah, sometimes there's a signature drawn with{br}the graffiti, so if you look around enough, you'll{br}find out who did it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_007:01CC",
    "jp": "そ、そうなんですか？{br}じゃあまた今度見てみます。",
-   "en": "",
+   "en": "R-Really? Then Maho will look next time.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,56 +5,56 @@
   {
    "id": "Chapter00/00/06_3_008:0034",
    "jp": "この窓から出たのか？",
-   "en": "",
+   "en": "Did she get out through this window?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/06_3_008:005E",
    "jp": "でもこの窓は、{br}開けられませんよ？",
-   "en": "",
+   "en": "But this window doesn't open, you know?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/06_3_008:008F",
    "jp": "はめ込み式の窓…か。",
-   "en": "",
+   "en": "A fixed window... huh.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/06_3_008:00B7",
    "jp": "外れることもなさそうだな。",
-   "en": "",
+   "en": "Doesn't look like it comes off either.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/06_3_008:00DA",
    "jp": "はめ込み式の窓だ。",
-   "en": "",
+   "en": "It's a fixed window.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/06_3_008:00F1",
    "jp": "（ここから出るのは無理だな）",
-   "en": "",
+   "en": "(No way she got out through here.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/06_3_008:011D",
@@ -86,11 +86,11 @@
   {
    "id": "Chapter00/00/06_3_008:013E",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,273 +5,273 @@
   {
    "id": "Chapter04/24/01_2_003:0011",
    "jp": "（…開かない）",
-   "en": "",
+   "en": "(...It won't open.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/24/01_2_003:0026",
    "jp": "別のロッカーを調べる",
-   "en": "",
+   "en": "Check another locker",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter04/24/01_2_003:003B",
    "jp": "調べるのをやめる",
-   "en": "",
+   "en": "Stop checking",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter04/24/01_2_003:0050",
    "jp": "（…開かない。{br}　なんだろう、{br}　中から花の香りがする…）",
-   "en": "",
+   "en": "(...It won't open. What's this? Smells like{br}flowers inside...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/24/01_2_003:008F",
    "jp": "このニオイは……。",
-   "en": "",
+   "en": "This smell is......",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/24/01_2_003:00A6",
    "jp": "栗の花の匂いのするロッカーだ。",
-   "en": "",
+   "en": "A locker that smells of chestnut blossoms.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/24/01_2_003:00CB",
    "jp": "別のロッカーを調べる",
-   "en": "",
+   "en": "Check another locker",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter04/24/01_2_003:00E0",
    "jp": "調べるのをやめる",
-   "en": "",
+   "en": "Stop checking",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter04/24/01_2_003:00F5",
    "jp": "（赤いロッカーだ。{br}　まほのロッカーだと考えるのは、{br}　さすがに安直過ぎるか…）",
-   "en": "",
+   "en": "(A red locker. Assuming it's Maho's would be way{br}too simple, though...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/24/01_2_003:014A",
    "jp": "赤いロッカーだ。{br}錆びているのかもしれない。",
-   "en": "",
+   "en": "A red locker. Maybe it's rusted.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/24/01_2_003:017B",
    "jp": "（…開かないとこをみると、{br}　使われていないロッカーなのかもな）",
-   "en": "",
+   "en": "(...Since it won't open, maybe nobody uses this{br}locker.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/24/01_2_003:01C2",
    "jp": "別のロッカーを調べる",
-   "en": "",
+   "en": "Check another locker",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter04/24/01_2_003:01D7",
    "jp": "調べるのをやめる",
-   "en": "",
+   "en": "Stop checking",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter04/24/01_2_003:01EC",
    "jp": "ん？",
-   "en": "",
+   "en": "Hm?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/24/01_2_003:01F5",
    "jp": "ロッカーを開けると、{br}金魚すくいで使う{icon1}{icon0}",
-   "en": "",
+   "en": "I open the locker, and the paper scoops used{br}for goldfish scooping{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/24/01_2_003:0224",
    "jp": "（ポイが大量に置いてある、{br}　一体何につかうんだろう？）",
-   "en": "",
+   "en": "(There's a huge pile of scoops. What would{br}anyone use them for?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/24/01_2_003:0263",
    "jp": "別のロッカーを調べる",
-   "en": "",
+   "en": "Check another locker",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter04/24/01_2_003:0278",
    "jp": "調べるのをやめる",
-   "en": "",
+   "en": "Stop checking",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter04/24/01_2_003:028D",
    "jp": "ん？",
-   "en": "",
+   "en": "Hm?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/24/01_2_003:0296",
    "jp": "ロッカーを開けると、{br}金魚すくいで使う{icon1}{icon0}",
-   "en": "",
+   "en": "I open the locker, and the paper scoops used{br}for goldfish scooping{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/24/01_2_003:02C5",
    "jp": "（ウエハースが大量に置いてある、{br}　一体何につかうんだろう？）",
-   "en": "",
+   "en": "(There's a huge pile of wafers. What would{br}anyone use them for?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/24/01_2_003:030A",
    "jp": "別のロッカーを調べる",
-   "en": "",
+   "en": "Check another locker",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter04/24/01_2_003:031F",
    "jp": "調べるのをやめる",
-   "en": "",
+   "en": "Stop checking",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter04/24/01_2_003:0334",
    "jp": "（このロッカーを開けよう…）",
-   "en": "",
+   "en": "(Let's open this locker...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/24/01_2_003:0359",
    "jp": "うわっ！",
-   "en": "",
+   "en": "Whoa!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/24/01_2_003:0366",
    "jp": "静電気が走った…。",
-   "en": "",
+   "en": "Static electricity zaps me...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/24/01_2_003:037D",
    "jp": "（久しぶりに、{br}　静電気なんて体験し{icon1}{icon0}{icon0}{icon0}{icon0}{icon0}{icon2}）",
-   "en": "",
+   "en": "(Haven't gotten zapped by static in a{br}whi{icon1}{icon0}{icon0}{icon0}{icon0}{icon0}{icon2})",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/24/01_2_003:03BB",
    "jp": "うわっ！",
-   "en": "",
+   "en": "Whoa!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/24/01_2_003:03C8",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/24/01_2_003:03D7",
@@ -285,49 +285,49 @@
   {
    "id": "Chapter04/24/01_2_003:03EE",
    "jp": "このロッカー、{br}電気が流れている…。",
-   "en": "",
+   "en": "This locker has electricity running through it...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/24/01_2_003:0417",
    "jp": "（別に悪さなんてしねえよ！{br}　…ちょい悪でもなければな）",
-   "en": "",
+   "en": "(I'm not gonna do anything bad! ...Well, unless I'm{br}being a mild delinquent.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/24/01_2_003:0456",
    "jp": "別のロッカーを調べる",
-   "en": "",
+   "en": "Check another locker",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter04/24/01_2_003:046B",
    "jp": "調べるのをやめる",
-   "en": "",
+   "en": "Stop checking",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter04/24/01_2_003:0480",
    "jp": "（他の所を調べよう…）",
-   "en": "",
+   "en": "(Let's check somewhere else...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

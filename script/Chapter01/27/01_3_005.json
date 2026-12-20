@@ -5,29 +5,29 @@
   {
    "id": "Chapter01/27/01_3_005:000E",
    "jp": "実習室用の椅子だ。",
-   "en": "",
+   "en": "It's a lab stool.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/27/01_3_005:0029",
    "jp": "椅子の足の部分が平面でないせいで{br}ガタガタするものがある。",
-   "en": "",
+   "en": "Some of the chairs wobble because their legs{br}aren't level.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/27/01_3_005:0079",
    "jp": "座り心地の悪そうな椅子ですねー。",
-   "en": "",
+   "en": "What uncomfortable-looking chairs~",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

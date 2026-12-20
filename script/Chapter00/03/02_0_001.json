@@ -5,83 +5,83 @@
   {
    "id": "Chapter00/03/02_0_001:003A",
    "jp": "朝っぱらからこんなところに{br}ルル様を呼び出してなんなんですかー？",
-   "en": "",
+   "en": "What's the big idea, calling Lulu-sama out to a{br}place like this first thing in the morning~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/03/02_0_001:0083",
    "jp": "呼んでねぇよ！{br}お前が勝手に{br}ここまで飛んで来たんだろ。",
-   "en": "",
+   "en": "I didn't call you! You flew all the way here on{br}your own!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/03/02_0_001:00D0",
    "jp": "ん？　そんなに見つめないでください。{br}どうかしたのですか？",
-   "en": "",
+   "en": "Hm? Please don't stare at Lulu-sama like that.{br}Is something the matter?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/03/02_0_001:0113",
    "jp": "いや、ここに{br}なにかあるんじゃないのか？",
-   "en": "",
+   "en": "Well, isn't there something here?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/03/02_0_001:0146",
    "jp": "そんなことはありません！",
-   "en": "",
+   "en": "There's no such thing!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/03/02_0_001:0163",
    "jp": "ないのかよ…。",
-   "en": "",
+   "en": "There isn't?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/03/02_0_001:018F",
    "jp": "しかたねぇな。教室に戻るか…。",
-   "en": "",
+   "en": "Guess there's no helping it. Back to the{br}classroom...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/03/02_0_001:01BC",
    "jp": "無駄な時間ばかり過ごしていては{br}いけませんよー？　ターゲットに{br}逃げられたらおしまいですからねー。",
-   "en": "",
+   "en": "You mustn't go wasting all your time, you{br}know~? If the target gets away, it's all over~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/03/02_0_001:0223",
    "jp": "ったく、誰のせいだよ！",
-   "en": "",
+   "en": "Sheesh, and whose fault is that?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/03/02_0_001:0248",
@@ -113,11 +113,11 @@
   {
    "id": "Chapter00/03/02_0_001:0269",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

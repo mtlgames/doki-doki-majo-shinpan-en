@@ -5,173 +5,173 @@
   {
    "id": "Chapter02/04/01_3_001:000B",
    "jp": "そこのお嬢さん。{br}ちょっと待つアルよ。",
-   "en": "",
+   "en": "You there, young missy. Wait one moment, yes?",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_001:0036",
    "jp": "まほのことですか？",
-   "en": "",
+   "en": "Do you mean Maho?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_001:0053",
    "jp": "そうネ。{br}お嬢さん商品買うアルか？",
-   "en": "",
+   "en": "Yes, yes. Missy is buying something?",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_001:007A",
    "jp": "いえ、探し物をしている{br}だけなんですけど…。",
-   "en": "",
+   "en": "No, we're just looking for something, but...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_001:00B1",
    "jp": "商品買わないのに{br}店の中をいじられ回されるのは{br}ワタシも困るアルよ。",
-   "en": "",
+   "en": "Not buying, but poking all around my shop? This{br}is very bad for me, you know.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_001:00FA",
    "jp": "探し物があるんだ。{br}ケチなこと言わないで{br}少し調べさせてくれよ。",
-   "en": "",
+   "en": "We're looking for something. Don't be so stingy,{br}just let us look around a little.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_001:013F",
    "jp": "フフフ、お兄さん。{br}ちょうど今この武器の{br}試し斬りをしたかったネ。",
-   "en": "",
+   "en": "Fufufu, young man. Just now I am wanting to{br}test-cut with this weapon.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_001:0186",
    "jp": "お兄さんがテスト体{br}として斬られてくれたら{br}自由に調べていいアルよ？",
-   "en": "",
+   "en": "If you let me cut you as test subject, young{br}man, you look around all you like, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_001:01CF",
    "jp": "うっ…。{br}（あの目は本気だ！）",
-   "en": "",
+   "en": "Urk... (Those eyes mean business!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_001:01F2",
    "jp": "そうですね…、{br}そんなことも考えずに{br}触ってごめんなさい。",
-   "en": "",
+   "en": "You're right... I'm sorry for touching things{br}without thinking about that.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_001:0237",
    "jp": "でも、お嬢さんは可愛いアルから{br}特別に５回だけ好きな{br}商品を調べていいネ。",
-   "en": "",
+   "en": "But missy is so cute, so special for you: you may{br}look at five items you like, only five.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_001:0286",
    "jp": "え！？{br}本当ですか！？",
-   "en": "",
+   "en": "Huh?! Really?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_001:02A7",
    "jp": "接客サービスも商売には{br}大切なことアル。",
-   "en": "",
+   "en": "Good customer service also very important in{br}business.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_001:02D4",
    "jp": "ありがとうございます！",
-   "en": "",
+   "en": "Thank you very much!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_001:02FC",
    "jp": "良かったです、アクジさん！{br}これで探すことができますね！",
-   "en": "",
+   "en": "That's great, Akuji-san! Now we can search!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_001:0339",
    "jp": "おう！{br}じゃあ、早速調べてくれ！",
-   "en": "",
+   "en": "Yeah! Go ahead and check things out!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_001:0364",
    "jp": "はい！",
-   "en": "",
+   "en": "Okay!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_001:037F",
    "jp": "ちなみにお兄さんが{br}商品を触ると、問答無用で{br}試し斬り開始アルねー。",
-   "en": "",
+   "en": "By the way, young man touches merchandise,{br}test-cutting begins, no questions asked~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_001:03C8",
    "jp": "客差別はするのかよ！？",
-   "en": "",
+   "en": "So you DO play favorites with customers?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

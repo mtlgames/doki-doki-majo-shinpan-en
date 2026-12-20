@@ -5,47 +5,47 @@
   {
    "id": "Chapter05/00/06_1_006:000E",
    "jp": "外がくもりなく見える。",
-   "en": "",
+   "en": "I can see outside clearly.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/06_1_006:002D",
    "jp": "窓からは正門と{br}時計塔前の花壇が見える。",
-   "en": "",
+   "en": "From the window, I can see the main gate and{br}the flowerbed in front of the clock tower.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/06_1_006:005A",
    "jp": "向こうの芝生は気持ちよさそうなので{br}今度の昼飯は向こうで食べるのも{br}いいかもしれない。",
-   "en": "",
+   "en": "The lawn over there looks comfy, so maybe next{br}time I'll eat lunch out there.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/06_1_006:00B9",
    "jp": "窓周りもよく掃除されていて{br}ピカピカだ。",
-   "en": "",
+   "en": "The area around the window is well cleaned too.{br}It's sparkling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/06_1_006:00E6",
    "jp": "なかなかやるな、食堂のおばちゃん！",
-   "en": "",
+   "en": "Not bad, cafeteria lady!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

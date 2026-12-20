@@ -5,20 +5,20 @@
   {
    "id": "Chapter03/30/01_3_007:0005",
    "jp": "あの壺の中には{br}いったい何が入っているのか…。",
-   "en": "",
+   "en": "What on earth is inside that jar...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/30/01_3_007:0038",
    "jp": "気になるけれど、{br}触れない方が良さそうだ。",
-   "en": "",
+   "en": "I'm curious, but I'd better not touch it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

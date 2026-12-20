@@ -5,47 +5,47 @@
   {
    "id": "Chapter04/00/06_3_003:0034",
    "jp": "廊下が続いている。",
-   "en": "",
+   "en": "The hallway stretches on.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/06_3_003:0053",
    "jp": "そういや３階ってあんまり来ないよな。{br}…ま、知り合いもいねぇし、{br}用もねぇしな。",
-   "en": "",
+   "en": "Come to think of it, I hardly ever come up to{br}the third floor. ...Well, I don't know anybody{br}here, and I've got no reason to.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/06_3_003:00AE",
    "jp": "別にオレが１年生に慕われてないとか{br}そういう話じゃないぞ？",
-   "en": "",
+   "en": "Not that the first-years don't look up to me or{br}anything, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/06_3_003:00ED",
    "jp": "（しかし…ストーカーとかの{br}　汚名があるのは事実か…）",
-   "en": "",
+   "en": "(Still... I guess it's true I've got this \"stalker\"{br}reputation...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/06_3_003:012E",
    "jp": "（今度から怪しい行動は避けよう…）",
-   "en": "",
+   "en": "(From now on, I'll avoid acting suspicious...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

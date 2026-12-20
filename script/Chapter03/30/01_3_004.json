@@ -5,20 +5,20 @@
   {
    "id": "Chapter03/30/01_3_004:0005",
    "jp": "机の上には色々な{br}商品が置いてある。",
-   "en": "",
+   "en": "All sorts of merchandise is laid out on the{br}counter.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/30/01_3_004:002E",
    "jp": "が、普通の購買部とは違って{br}珍品ばかり並べられているのは{br}言うまでもない…。",
-   "en": "",
+   "en": "But, needless to say, unlike a normal School{br}Store, it's nothing but oddities...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,83 +5,83 @@
   {
    "id": "Chapter03/32/01_3_004:000E",
    "jp": "黒板の見た目はどこのクラスに{br}行っても変わらない。",
-   "en": "",
+   "en": "The blackboard looks the same no matter which{br}classroom you go to.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_004:0049",
    "jp": "隅に今日の日直の生徒の{br}名前が書かれている。",
-   "en": "",
+   "en": "The names of today's class monitors are written{br}in the corner.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_004:007A",
    "jp": "日直…、最後にやったのは{br}何年前になるだろう…。",
-   "en": "",
+   "en": "Class monitor duty... How many years has it been{br}since I last did that...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_004:00B3",
    "jp": "まほってさ…。",
-   "en": "",
+   "en": "Hey, Maho...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_004:00D3",
    "jp": "はい、なんですか？",
-   "en": "",
+   "en": "Yes, what is it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_004:00EA",
    "jp": "黒板を爪で引っかく音は{br}平気な方か？",
-   "en": "",
+   "en": "Are you okay with the sound of nails scratching{br}a blackboard?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_004:0119",
    "jp": "いえ…、あの音は{br}何回聞いても慣れません…。",
-   "en": "",
+   "en": "No... No matter how many times Maho hears it,{br}she can't get used to that sound...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_004:014A",
    "jp": "ならルルには気をつけた方がいい。{br}あいつそういうやつ見ると{br}面白がってあの怪音波を出すからな。",
-   "en": "",
+   "en": "Then you'd better watch out for Lulu. Whenever{br}she sees someone like that, she makes that{br}awful noise just for fun.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_004:01B3",
    "jp": "そ、そうなんですか？{br}き、気をつけます…。",
-   "en": "",
+   "en": "R-Really? M-Maho will be careful...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

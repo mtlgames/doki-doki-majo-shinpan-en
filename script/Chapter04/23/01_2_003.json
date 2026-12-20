@@ -5,56 +5,56 @@
   {
    "id": "Chapter04/23/01_2_003:000F",
    "jp": "傷はついているものの、{br}ホコリやゴミなどは見当たらない。",
-   "en": "",
+   "en": "It's scuffed, but there's no dust or trash in{br}sight.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/23/01_2_003:0050",
    "jp": "掃除の行き届いている床だ。",
-   "en": "",
+   "en": "A well-kept floor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/23/01_2_003:0073",
    "jp": "（何も落ちていないな…{br}　がっかりだ）",
-   "en": "",
+   "en": "(Nothing lying around... What a letdown.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/23/01_2_003:00A2",
    "jp": "（特に何もなさそうだ）",
-   "en": "",
+   "en": "(Doesn't seem to be anything here.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/23/01_2_003:00BD",
    "jp": "なんとも、{br}面白みのない床だ。",
-   "en": "",
+   "en": "A thoroughly uninteresting floor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/23/01_2_003:00E0",
    "jp": "（変な虫が走りだすよりは、{br}　全然いいんだけれどな）",
-   "en": "",
+   "en": "(Still way better than some weird bug skittering{br}out, though.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

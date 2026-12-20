@@ -5,56 +5,56 @@
   {
    "id": "Chapter03/28/01_3_090:0028",
    "jp": "机の上には実験用具が{br}置きっぱなしにされている。",
-   "en": "",
+   "en": "Lab equipment has been left out on the desk.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/28/01_3_090:005D",
    "jp": "使ったものはきちんと{br}片付けるべきだと思う。",
-   "en": "",
+   "en": "I think people should put away what they use.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/28/01_3_090:0095",
    "jp": "よく見るとこんなところにも{br}焦げ跡があったりする。",
-   "en": "",
+   "en": "Looking closer, there are even scorch marks in a{br}spot like this.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/28/01_3_090:00CC",
    "jp": "いったいなんで…。",
-   "en": "",
+   "en": "How on earth...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/28/01_3_090:00FC",
    "jp": "　{br}　　　逆パンダをつかまえた！！",
-   "en": "",
+   "en": " {br}   You caught a Reverse Panda!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/28/01_3_090:012B",
    "jp": "こんなとこにも隠れてたのか…。",
-   "en": "",
+   "en": "So you were hiding in a place like this too...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

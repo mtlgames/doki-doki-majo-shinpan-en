@@ -5,38 +5,38 @@
   {
    "id": "Chapter02/32/01_3_008:000E",
    "jp": "扉がある。{br}授業で使う器材が{br}保管されているのだろう。",
-   "en": "",
+   "en": "There's a door. Equipment used in class is{br}probably stored back there.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/32/01_3_008:004D",
    "jp": "隣の部屋にはギターなどの{br}楽器が保管されている。",
-   "en": "",
+   "en": "Guitars and other instruments are stored in the{br}next room.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/32/01_3_008:0086",
    "jp": "ガチャガチャ！",
-   "en": "",
+   "en": "*Rattle rattle!*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/32/01_3_008:00B1",
    "jp": "カギがかかっているのですよー。",
-   "en": "",
+   "en": "It's locked, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

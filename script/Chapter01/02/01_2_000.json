@@ -5,157 +5,157 @@
   {
    "id": "Chapter01/02/01_2_000:0022",
    "jp": "あっ、アクジさん！！",
-   "en": "",
+   "en": "Ah, Akuji-san!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/01_2_000:003F",
    "jp": "ん？　どうしたんだ、まほ？",
-   "en": "",
+   "en": "Hm? What's wrong, Maho?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/01_2_000:0062",
    "jp": "あの…じつは…。{br}まほの下着が盗まれちゃったんです…。",
-   "en": "",
+   "en": "Um... the thing is... Maho's underwear got stolen...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/01_2_000:00B4",
    "jp": "なんですとー！！{br}まほさんの下着を{br}盗むとは何ごとですかー！！",
-   "en": "",
+   "en": "Whaaat?! What is the meaning of stealing{br}Maho-san's underwear?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/01_2_000:00FD",
    "jp": "ちなみにまほさん、{br}その下着は使用済{icon1}{icon0}",
-   "en": "",
+   "en": "By the way, Maho-san, was that underwear{br}already wor{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/01_2_000:013E",
    "jp": "あいたたた…{br}い、いきなりなにするですかーー！！",
-   "en": "",
+   "en": "Owowow... Wh-What was that for all of a{br}sudden?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/01_2_000:0173",
    "jp": "お前は黙ってろ！{br}まったく…で、まほ、{br}犯人の見当はついてるのか？",
-   "en": "",
+   "en": "You shut up! Jeez... So, Maho, do you have any{br}idea who did it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/01_2_000:01D1",
    "jp": "いえ…。",
-   "en": "",
+   "en": "No...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/01_2_000:01DE",
    "jp": "そうか…。{br}（人気者だし…やっぱり{br}　狙われたりするんだろうな）",
-   "en": "",
+   "en": "I see... (She's popular, so... I guess people are{br}bound to go after her.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/01_2_000:0225",
    "jp": "安心しろ、オレが捕まえてやる",
-   "en": "",
+   "en": "Relax, I'll catch the culprit",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter01/02/01_2_000:0242",
    "jp": "気の毒だったな…",
-   "en": "",
+   "en": "That's rough...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter01/02/01_2_000:0257",
    "jp": "安心しろって。{br}犯人はオレが捕まえてやる！",
-   "en": "",
+   "en": "Relax, okay? I'll catch whoever did it!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/01_2_000:028C",
    "jp": "アクジさん{icon1}{icon0}",
-   "en": "",
+   "en": "Akuji-san{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/01_2_000:02B6",
    "jp": "ふふん、さては犯人から横取りして{br}あんなことやこんなことを{br}しようっていう寸法ですなぁ？",
-   "en": "",
+   "en": "Hmhm, so the plan is to snatch them from the{br}culprit and do this and that with them{br}yourself, eh?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/01_2_000:0313",
    "jp": "誰がするかよっ！！",
-   "en": "",
+   "en": "Like hell I would!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/01_2_000:033F",
    "jp": "まぁ、その…気の毒だったな…。{br}そんなに気を落とすなって！{br}人気者だからある程度は仕方ねぇよ。",
-   "en": "",
+   "en": "Well, uh... that's rough... Don't let it get you{br}down! You're popular, so it kinda comes with the{br}territory.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/01_2_000:03A2",
    "jp": "はい…。",
-   "en": "",
+   "en": "Okay...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

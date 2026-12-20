@@ -5,47 +5,47 @@
   {
    "id": "Chapter05/00/05_0_000:002C",
    "jp": "おや、あれは{br}例のきぐるみではありませんか？",
-   "en": "",
+   "en": "Oh? Isn't that the mascot suit?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_000:0061",
    "jp": "ちょうどいい。{br}話でも聞いてみるか。",
-   "en": "",
+   "en": "Perfect timing. Maybe I'll ask her a few things.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_000:0090",
    "jp": "シモベには肌を許しているわけですし、{br}うまく情報を聞き出すですよ！",
-   "en": "",
+   "en": "She's already let her clothes down around you,{br}minion, so go pry that info out of her!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_000:00DB",
    "jp": "肌じゃねぇ！！{br}気だよ！　気を許す、だ！！{br}…ったく。",
-   "en": "",
+   "en": "Not her clothes!! Her guard! She let her GUARD{br}down!! ...Jeez.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_000:0120",
    "jp": "ええと、綿引メリーだったよな？",
-   "en": "",
+   "en": "Uh, you're Merry Watabiki, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_000:0150",
@@ -59,11 +59,11 @@
   {
    "id": "Chapter05/00/05_0_000:015F",
    "jp": "ちょっと聞きたいことが{br}あるんだけれど？",
-   "en": "",
+   "en": "There's something I wanna ask you, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_000:018C",
@@ -77,11 +77,11 @@
   {
    "id": "Chapter05/00/05_0_000:019B",
    "jp": "うーん…。{br}もしかしてオレ、嫌われてるのか…？",
-   "en": "",
+   "en": "Hmm... Don't tell me she hates me...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_000:01CE",
@@ -95,257 +95,257 @@
   {
    "id": "Chapter05/00/05_0_000:01DD",
    "jp": "（相手にされないと、すごく悔しいぞ…{br}　くそっ。絶対に振り向かせてやる！）",
-   "en": "",
+   "en": "(Getting ignored really ticks me off... Dammit. I'm{br}gonna make her turn around no matter what!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_000:022F",
    "jp": "バカにする",
-   "en": "",
+   "en": "Insult her",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter05/00/05_0_000:023A",
    "jp": "甘い言葉で誘う",
-   "en": "",
+   "en": "Sweet-talk her",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter05/00/05_0_000:0249",
    "jp": "一人語り",
-   "en": "",
+   "en": "Tell a story",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter05/00/05_0_000:0256",
    "jp": "こっち見ないヤツはバカ！{br}５秒以内に振り向かないヤツは{br}もっとバカ！",
-   "en": "",
+   "en": "Anyone who doesn't look this way is an idiot!{br}Anyone who doesn't turn around in 5 seconds is{br}an even bigger idiot!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_000:02B6",
    "jp": "バーカ、バーカ！",
-   "en": "",
+   "en": "Idiot, idiot!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_000:02E2",
    "jp": "…バカはあんたたちでしょ？{br}きぐるみ相手になに話しかけてるのよ！",
-   "en": "",
+   "en": "...You two are the idiots, aren't you? What are{br}you doing talking to a mascot suit?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_000:0327",
    "jp": "違う！{br}振り向かないバカはこいつの方だ。{br}オレは断じてバカじゃない！",
-   "en": "",
+   "en": "Wrong! She's the idiot for not turning around. I{br}am absolutely not an idiot!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_000:037E",
    "jp": "そこのカワイイお嬢さん…{br}ここに甘ーいケーキがあるんだけれど{br}一緒に食べないかい？",
-   "en": "",
+   "en": "Hey there, pretty lady... I've got a nice, sweet{br}cake right here. Wanna eat it with me?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_000:03EC",
    "jp": "今なら特別にこの{br}５円キャンディもつけるですよー！",
-   "en": "",
+   "en": "And if you act now, we'll throw in this 5-yen{br}candy as a special bonus, you know~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_000:043A",
    "jp": "あんたたち…きぐるみ相手に{br}なにしてんのよ？",
-   "en": "",
+   "en": "You two... What are you doing with a{br}mascot suit?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_000:046B",
    "jp": "なに言ってんだよ！{br}きぐるみは{br}きぐるみでもメリーだぞ！？",
-   "en": "",
+   "en": "What are you talking about?! Sure it's a mascot{br}suit, but it's Merry's mascot suit!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_000:04B8",
    "jp": "そう、あれは去年の夏…{br}オレは独りで海岸沿いを歩いてたんだ。",
-   "en": "",
+   "en": "Yes, it was last summer... I was walking alone{br}along the beach.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_000:04F9",
    "jp": "暑い日差しがあるにも関わらず、{br}足元に急にひやんとした感触が{icon1}{icon0}",
-   "en": "",
+   "en": "Despite the blazing sun, I suddenly felt{br}something cold at my feet{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_000:0555",
    "jp": "あんた…なに語ってんの？{br}それ、ただのきぐるみよ…？",
-   "en": "",
+   "en": "You... What are you rambling about? That's just{br}a mascot suit...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_000:058E",
    "jp": "ち、違う！　オレはただ{br}過去にあった恐怖体験をだな…。",
-   "en": "",
+   "en": "Wr-Wrong! I was just telling her about a scary{br}experience from my past...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_000:05E4",
    "jp": "…まさかとは思うけど{br}本気で気づいてなかったワケ？",
-   "en": "",
+   "en": "...I can't believe it, but did you seriously not{br}notice?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_000:061B",
    "jp": "あのね？{br}中身が入ってないのよ。それ。",
-   "en": "",
+   "en": "Listen, okay? There's nobody inside that thing.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_000:0661",
    "jp": "なるほど！{br}中身なしとはよく言ったものです！",
-   "en": "",
+   "en": "Aha! \"Nobody home in there\"! How very apt!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_000:0692",
    "jp": "こっちを見ながら言うなって。{br}なんかムカつくな…。",
-   "en": "",
+   "en": "Don't say that while looking at me. Somehow{br}that pisses me off...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_000:06E0",
    "jp": "このきぐるみも、{br}随分と前から干してあったみたいよ？",
-   "en": "",
+   "en": "Looks like this mascot suit's been hanging here{br}to dry for quite a while, too.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_000:0719",
    "jp": "その割にビショビショだけれど、{br}そんなに乾かない物なのか…これ？",
-   "en": "",
+   "en": "It's still soaking wet for all that. Does this{br}thing really take that long to dry...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_000:0764",
    "jp": "そんなことまで知らないわよ！",
-   "en": "",
+   "en": "How should I know something like that?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_000:0785",
    "jp": "いちいち怒鳴らなくてもいいだろ！",
-   "en": "",
+   "en": "You don't have to yell every single time!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_000:07B4",
    "jp": "まぁ、乾くにしても１日２日じゃ{br}ムリなんじゃない？",
-   "en": "",
+   "en": "Well, even if it does dry, it'd probably take more{br}than a day or two, wouldn't it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_000:07EB",
    "jp": "待てよ？{br}きぐるみがここにあるってことは、{br}中身はどうなってるんだ？",
-   "en": "",
+   "en": "Wait a sec. If the mascot suit's here, then what{br}about the girl who wears it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_000:083A",
    "jp": "ゆーまちんの話では、{br}いつも通りのきぐるみ姿らしいわよ？",
-   "en": "",
+   "en": "According to Yuma-chin, she's wearing the{br}mascot suit like always, apparently.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/05_0_000:0877",
    "jp": "きぐるみにも替えがあるのかよ…。",
-   "en": "",
+   "en": "She's got a spare mascot suit...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

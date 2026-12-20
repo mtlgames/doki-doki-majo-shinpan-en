@@ -5,20 +5,20 @@
   {
    "id": "Chapter00/50/01_0_011:0021",
    "jp": "このカップをスライドして{br}{color2}取る{color1}のですよー。",
-   "en": "",
+   "en": "Slide this cup to {color2}Take{color1} it, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/50/01_0_011:005B",
    "jp": "このカップをスライドで{br}取ればいいんだな…。",
-   "en": "",
+   "en": "So I slide this cup to take it...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

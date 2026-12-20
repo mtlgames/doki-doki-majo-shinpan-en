@@ -5,65 +5,65 @@
   {
    "id": "Chapter03/27/01_3_001:000E",
    "jp": "窓を少し叩いてみる。",
-   "en": "",
+   "en": "I give the window a light knock.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/27/01_3_001:0027",
    "jp": "ゴン、ゴン、ゴン。",
-   "en": "",
+   "en": "Thunk, thunk, thunk.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/27/01_3_001:003E",
    "jp": "普通の窓より厚みがある。{br}防音対策なんだろう。",
-   "en": "",
+   "en": "It's thicker than a normal window. Probably for{br}soundproofing.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/27/01_3_001:0075",
    "jp": "厚みは普通の窓よりあるのに{br}開けたときは普通の窓と{br}そんなに変わらない重さだ。",
-   "en": "",
+   "en": "It's thicker than a normal window, but it's not{br}much heavier than a normal one to open.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/27/01_3_001:00C8",
    "jp": "いったいどういう仕組みに{br}なっているのだろうか。",
-   "en": "",
+   "en": "How does that even work?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/27/01_3_001:0101",
    "jp": "ま、窓の外に手形が！？",
-   "en": "",
+   "en": "Th-There's a handprint on the outside of the{br}window?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/27/01_3_001:011C",
    "jp": "これはいったい何なんだ…？",
-   "en": "",
+   "en": "What on earth is this...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

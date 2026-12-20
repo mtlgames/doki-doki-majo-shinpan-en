@@ -5,47 +5,47 @@
   {
    "id": "Chapter00/09/03_0_007:0034",
    "jp": "校門だ。",
-   "en": "",
+   "en": "It's the school gate.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/09/03_0_007:0053",
    "jp": "うわさでは{br}校門から学園を囲んでいる塀に{br}抜け穴があるらしい。",
-   "en": "",
+   "en": "Rumor has it there's a secret hole somewhere in{br}the wall that runs from the school gate around{br}the Academy.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/09/03_0_007:009A",
    "jp": "うわさでは{br}校門から学園を囲んでいる塀に{br}一箇所、張り手のあとがあるらしい。",
-   "en": "",
+   "en": "Rumor has it there's a single sumo palm-strike{br}mark somewhere on the wall that runs from the{br}school gate around the Academy.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/09/03_0_007:00EF",
    "jp": "うわさでは{br}校門から学園を囲んでいる塀に{br}歩いたようなあとがあるらしい。",
-   "en": "",
+   "en": "Rumor has it there are footprints, like someone{br}walked up it, on the wall that runs from the{br}school gate around the Academy.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/09/03_0_007:0140",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

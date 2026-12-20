@@ -5,20 +5,20 @@
   {
    "id": "Chapter01/22/01_3_002:000D",
    "jp": "シャーペンの芯が{br}落ちている。",
-   "en": "",
+   "en": "There's mechanical pencil lead on the floor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/22/01_3_002:0034",
    "jp": "分度器が落ちている。",
-   "en": "",
+   "en": "There's a protractor on the floor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

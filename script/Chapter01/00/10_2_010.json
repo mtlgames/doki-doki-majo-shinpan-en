@@ -5,29 +5,29 @@
   {
    "id": "Chapter01/00/10_2_010:000D",
    "jp": "この棚には{br}ファイルしか入っていないようだ。",
-   "en": "",
+   "en": "This shelf seems to have nothing but files in it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/10_2_010:0042",
    "jp": "あれ？　一番端に{br}真っ黒いノートが入っている。",
-   "en": "",
+   "en": "Huh? There's a pitch-black notebook at the{br}very end.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/10_2_010:0075",
    "jp": "……なんだか気味が悪いな。",
-   "en": "",
+   "en": "......That's kinda creepy.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

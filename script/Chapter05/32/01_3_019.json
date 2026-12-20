@@ -5,69 +5,69 @@
   {
    "id": "Chapter05/32/01_3_019:0042",
    "jp": "あなたは悪いにんげんザマス？",
-   "en": "",
+   "en": "Are you a bad human, darling?",
    "max": 127,
    "box": "dialogue",
    "speaker": "マッドマン",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:0065",
    "jp": "はい",
-   "en": "",
+   "en": "Yes",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter05/32/01_3_019:006A",
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter05/32/01_3_019:0075",
    "jp": "あなたは良い人ザマス？",
-   "en": "",
+   "en": "Are you a good person, darling?",
    "max": 127,
    "box": "dialogue",
    "speaker": "マッドマン",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:0092",
    "jp": "はい",
-   "en": "",
+   "en": "Yes",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter05/32/01_3_019:0097",
    "jp": "いいえ",
-   "en": "",
+   "en": "No",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter05/32/01_3_019:00A2",
    "jp": "オレはちょい悪だぜ。",
-   "en": "",
+   "en": "I'm a mild delinquent.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:00BB",
@@ -81,308 +81,308 @@
   {
    "id": "Chapter05/32/01_3_019:00DC",
    "jp": "ま、まぁ悪くはないんじゃないか？",
-   "en": "",
+   "en": "W-Well, I'm not bad, I guess?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:0101",
    "jp": "そうザマスか。{br}確かにそんなニオイがするザマス。",
-   "en": "",
+   "en": "Is that so, darling? You certainly smell like it,{br}darling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "マッドマン",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:0136",
    "jp": "（ホントかよ…）",
-   "en": "",
+   "en": "(Seriously...?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:014F",
    "jp": "コーヒー飲むザマス？",
-   "en": "",
+   "en": "Care for some coffee, darling?",
    "max": 127,
    "box": "dialogue",
    "speaker": "マッドマン",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:0168",
    "jp": "いや、遠慮しとく。{br}てかそれウチのだろ！",
-   "en": "",
+   "en": "No, I'll pass. Wait, that's ours!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:0195",
    "jp": "いい歳してナニ言ってるザマス。{br}コレは我がココのキッチンで{br}ドリップしたものザマス！",
-   "en": "",
+   "en": "What nonsense, at your age, darling. I dripped{br}this myself, right here in this kitchen, darling!",
    "max": 127,
    "box": "dialogue",
    "speaker": "マッドマン",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:01EE",
    "jp": "そりゃすまなかった…{br}って結局ウチのじゃねえか！",
-   "en": "",
+   "en": "Oh, sorry about that... Wait, so it IS ours!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:0227",
    "jp": "飲みにくいザマス。",
-   "en": "",
+   "en": "It's hard to drink, darling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "マッドマン",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:0242",
    "jp": "外せよ、ソレ。",
-   "en": "",
+   "en": "So take that thing off.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:0259",
    "jp": "くつろげるザマス。",
-   "en": "",
+   "en": "So relaxing, darling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "マッドマン",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:0270",
    "jp": "（{speed8}………{speed2}喋れるのか）",
-   "en": "",
+   "en": "({speed8}.........{speed2}It talks.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:0295",
    "jp": "って何勝手にいるんだよ！{br}そもそもドコから入ってきたんだ！？",
-   "en": "",
+   "en": "Wait, what are you doing in my house?! How did{br}you even get in here?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:02D6",
    "jp": "差し入れアリガトウザマス。{br}おかげでコーヒーが美味しいザマス。",
-   "en": "",
+   "en": "Thank you for the treats, darling. Thanks to{br}them, the coffee is delicious, darling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "マッドマン",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:031D",
    "jp": "話聞けよ！{br}…………差し入れ？",
-   "en": "",
+   "en": "Listen to me! ............Treats?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:0340",
    "jp": "母国以外にも{br}あんなにチョコレートのお菓子が{br}あるとはびっくりザマス！",
-   "en": "",
+   "en": "What a surprise to find so many chocolate{br}sweets outside my homeland, darling!",
    "max": 127,
    "box": "dialogue",
    "speaker": "マッドマン",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:038B",
    "jp": "な…！{br}あのチョコケーキ全部食べたのかよ！",
-   "en": "",
+   "en": "Wha...! You ate that whole chocolate cake?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:03BA",
    "jp": "ここはとてもくつろげるザマス。",
-   "en": "",
+   "en": "It's ever so relaxing here, darling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "マッドマン",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:03DD",
    "jp": "それはさっき聞いたっての！",
-   "en": "",
+   "en": "You already said that!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:03FC",
    "jp": "（くっ…。{br}　商店街の抽選で当たった、{br}　チョコ専門店のケーキセットが…）",
-   "en": "",
+   "en": "(Ugh... The cake set from that chocolate shop I{br}won in the shopping-street raffle...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:044F",
    "jp": "名を名乗れ！{br}ケーキ泥棒め！",
-   "en": "",
+   "en": "State your name, you cake thief!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:0470",
    "jp": "{speed8}………………{speed2}{color2}マッホマン{color1}。",
-   "en": "",
+   "en": "{speed8}..................{speed2}{color2}Machoman{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "マッドマン",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:0499",
    "jp": "…お前、今考えただろ？",
-   "en": "",
+   "en": "...You just made that up, didn't you?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:04B4",
    "jp": "そんなことないザマス！{br}{color2}マッホマン{color1}！{br}{color2}マッホマン{color1}に清き一票ザマス！",
-   "en": "",
+   "en": "I did no such thing, darling! {color2}Machoman{color1}! Cast your{br}honest vote for {color2}Machoman{color1}, darling!",
    "max": 127,
    "box": "dialogue",
    "speaker": "マッドマン",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:0503",
    "jp": "（うさんくせえな…）",
-   "en": "",
+   "en": "(Shady as hell...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:051C",
    "jp": "はいはい、{color2}マッホマン{color1}はわかった。{br}で、なんでウチで{br}堂々とくつろいでるんだ？",
-   "en": "",
+   "en": "Yeah, yeah, {color2}Machoman{color1}, got it. So why are you{br}lounging around my house like you own the{br}place?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:0571",
    "jp": "くつろいでるわけじゃないザマスよ。{br}ボーイを守るためです。",
-   "en": "",
+   "en": "I am not lounging, darling. It is to protect{br}you, boy.",
    "max": 127,
    "box": "dialogue",
    "speaker": "マッドマン",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:05B0",
    "jp": "守る？",
-   "en": "",
+   "en": "Protect me?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:05BB",
    "jp": "西村アクジを守れとの、{br}大地神ファーファからのお声を{br}すなおに信じたザマス。",
-   "en": "",
+   "en": "I simply believed the voice of Earth God Fafa,{br}which told me to protect Akuji Nishimura,{br}darling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "マッドマン",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:060C",
    "jp": "そ、そうか…。{br}（オレの回り、こんなのばっかか？）",
-   "en": "",
+   "en": "I-I see... (Is everyone around me like this?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:0643",
    "jp": "よろしくザマス。",
-   "en": "",
+   "en": "Pleased to meet you, darling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "マッドマン",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:0658",
    "jp": "ったく、勝手にしろ！",
-   "en": "",
+   "en": "Sheesh, do whatever you want!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:0675",
    "jp": "あんまり驚かないんザマスね。",
-   "en": "",
+   "en": "You're not very surprised, are you, darling?",
    "max": 127,
    "box": "dialogue",
    "speaker": "マッドマン",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:0696",
    "jp": "既に変なヤツが家にいるからな。",
-   "en": "",
+   "en": "There's already a weirdo living in my house.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:06B9",
    "jp": "ああ、天使ザマスね。",
-   "en": "",
+   "en": "Ah, the angel, darling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "マッドマン",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:06D2",
@@ -396,74 +396,74 @@
   {
    "id": "Chapter05/32/01_3_019:06DB",
    "jp": "我は精霊戦士、{br}それ位はニオイでわかるザマス。",
-   "en": "",
+   "en": "I am a Spirit Warrior. I can tell that much by{br}smell, darling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "マッドマン",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:070E",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:071D",
    "jp": "…他に変わったニオイはするのか？",
-   "en": "",
+   "en": "...Do you smell anything else unusual?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:0742",
    "jp": "ゲーム屋さんのニオイがするザマス。{br}それぐらいザマス。",
-   "en": "",
+   "en": "I smell a game shop, darling. That is all, darling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "マッドマン",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:077D",
    "jp": "（…れんげが持ち込んだゲームの量は、{br}　既にゲーム屋のレベルなのか）",
-   "en": "",
+   "en": "(...So the amount of games Renge's brought over{br}is already game-shop level?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:07CA",
    "jp": "ごしょーたーーい！",
-   "en": "",
+   "en": "You're invitaaaaated!",
    "max": 127,
    "box": "dialogue",
    "speaker": "マッドマン",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:07FC",
    "jp": "どこからともなく現れた{br}{color2}マッチョ{color1}な二人がオレの肩をつかみ、{br}上へと引っ張っていく。",
-   "en": "",
+   "en": "Two {color2}macho{color1} guys appear out of nowhere, grab me{br}by the shoulders, and start hauling me upward.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_019:085F",
    "jp": "ちょ、ちょっと待て！",
-   "en": "",
+   "en": "H-Hey, wait a sec!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

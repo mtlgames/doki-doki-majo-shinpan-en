@@ -5,29 +5,29 @@
   {
    "id": "Chapter05/33/01_2_011:000D",
    "jp": "カレンダーが貼ってある。",
-   "en": "",
+   "en": "There's a calendar on the wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/33/01_2_011:002A",
    "jp": "って、これ去年のじゃねぇか！！",
-   "en": "",
+   "en": "Wait, this is last year's!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/33/01_2_011:0051",
    "jp": "まほはこのカレンダーを{br}どこから手に入れたのだろう。",
-   "en": "",
+   "en": "Where did Maho get this calendar, I wonder.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

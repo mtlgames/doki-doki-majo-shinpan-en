@@ -5,38 +5,38 @@
   {
    "id": "Chapter04/00/10_0_006:0034",
    "jp": "学校へつづく道だ。",
-   "en": "",
+   "en": "The road leading to school.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/10_0_006:0053",
    "jp": "校門前の道だ。{br}特に何も落ちていない。",
-   "en": "",
+   "en": "The road in front of the school gate. Nothing's{br}lying around.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/10_0_006:0084",
    "jp": "ゴミひとつ落ちていないキレイな道だ。",
-   "en": "",
+   "en": "A clean road without a single scrap of trash.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/10_0_006:00B3",
    "jp": "（毎日事務の人が掃除してるのか…？）",
-   "en": "",
+   "en": "(Do the office staff clean it every day...?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

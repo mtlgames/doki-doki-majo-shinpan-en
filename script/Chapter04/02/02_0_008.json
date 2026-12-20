@@ -5,65 +5,65 @@
   {
    "id": "Chapter04/02/02_0_008:0034",
    "jp": "部屋を暗くするための黒い{br}カーテンがある。",
-   "en": "",
+   "en": "There are black curtains for darkening the room.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/02_0_008:0067",
    "jp": "このカーテンを使って、遮光しないと{br}いけない実験をする。",
-   "en": "",
+   "en": "We use these curtains for experiments that{br}need the light blocked out.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/02_0_008:00A4",
    "jp": "どんな実験かは忘れたが…。",
-   "en": "",
+   "en": "Not that I remember what experiments those{br}were...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/02_0_008:00C7",
    "jp": "理科室の窓だ。{br}特に変わったところは見当たらない。",
-   "en": "",
+   "en": "The science room windows. I don't see anything{br}unusual about them.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/02_0_008:0102",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/02_0_008:0115",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/02_0_008:0128",
    "jp": "何もありませんよー。",
-   "en": "",
+   "en": "There's nothing here, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

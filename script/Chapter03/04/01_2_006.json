@@ -5,38 +5,38 @@
   {
    "id": "Chapter03/04/01_2_006:000E",
    "jp": "このくつ箱は、縦に５個{br}横に６個あるから…。",
-   "en": "",
+   "en": "These shoe lockers are five high and six{br}across, so...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/04/01_2_006:0043",
    "jp": "下級生用のくつ箱だ。",
-   "en": "",
+   "en": "The underclassmen's shoe lockers.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/04/01_2_006:005C",
    "jp": "この学園では学年ごとに{br}くつ箱が分けられている。",
-   "en": "",
+   "en": "At this school, the shoe lockers are divided by{br}grade.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/04/01_2_006:0095",
    "jp": "（意外とキレイに使われてるよな）",
-   "en": "",
+   "en": "(They're kept surprisingly clean.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

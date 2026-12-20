@@ -5,47 +5,47 @@
   {
    "id": "Chapter00/01/02_2_002:0034",
    "jp": "確かここが{color2}カギ置き場{color1}だったはずだ。{br}人が来ないうちに持っていくとしよう。",
-   "en": "",
+   "en": "The {color2}key rack{color1} should be around here. Better grab{br}it before anyone shows up.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/01/02_2_002:0089",
    "jp": "カギがいくつも並んでいる。",
-   "en": "",
+   "en": "There's a whole row of keys.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/01/02_2_002:00B2",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/01/02_2_002:00C5",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/01/02_2_002:00DB",
    "jp": "何もありませんよー。",
-   "en": "",
+   "en": "There's nothing here, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

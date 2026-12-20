@@ -5,29 +5,29 @@
   {
    "id": "Chapter01/29/01_3_005:000D",
    "jp": "棚の上には水晶玉や{br}ペナントが置かれている。",
-   "en": "",
+   "en": "Crystal balls and pennants sit on the shelf.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/29/01_3_005:0042",
    "jp": "この棚…近づくと冷や汗が{br}出てくるんだけれど。{br}なんでなんだ？",
-   "en": "",
+   "en": "Whenever I get near this shelf, I break into a{br}cold sweat. Why is that?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/29/01_3_005:0085",
    "jp": "くっ！　これ以上近づけないな…。",
-   "en": "",
+   "en": "Ngh! I can't get any closer...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

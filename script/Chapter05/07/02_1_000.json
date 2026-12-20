@@ -59,11 +59,11 @@
   {
    "id": "Chapter05/07/02_1_000:0194",
    "jp": "そうだな…。",
-   "en": "",
+   "en": "Let's see...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:01A8",
@@ -233,11 +233,11 @@
   {
    "id": "Chapter05/07/02_1_000:0544",
    "jp": "そうだな…。",
-   "en": "",
+   "en": "Let's see...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:0558",
@@ -262,11 +262,11 @@
   {
    "id": "Chapter05/07/02_1_000:056A",
    "jp": "両方！",
-   "en": "",
+   "en": "Both!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
@@ -389,11 +389,11 @@
   {
    "id": "Chapter05/07/02_1_000:0702",
    "jp": "おう！",
-   "en": "",
+   "en": "Yeah!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:070D",
@@ -524,11 +524,11 @@
   {
    "id": "Chapter05/07/02_1_000:08BF",
    "jp": "おう！",
-   "en": "",
+   "en": "Yeah!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:08CA",
@@ -560,11 +560,11 @@
   {
    "id": "Chapter05/07/02_1_000:093F",
    "jp": "そうだな！",
-   "en": "",
+   "en": "Sure is!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:094E",
@@ -614,11 +614,11 @@
   {
    "id": "Chapter05/07/02_1_000:0A37",
    "jp": "ん？",
-   "en": "",
+   "en": "Hm?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/07/02_1_000:0A40",
@@ -677,11 +677,11 @@
   {
    "id": "Chapter05/07/02_1_000:0B52",
    "jp": "おう！",
-   "en": "",
+   "en": "Yeah!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

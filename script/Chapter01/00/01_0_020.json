@@ -5,20 +5,20 @@
   {
    "id": "Chapter01/00/01_0_020:000D",
    "jp": "天井だ。{br}特に気になるところはない。",
-   "en": "",
+   "en": "It's the ceiling. Nothing worth noting.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/01_0_020:003A",
    "jp": "天井に目立った汚れはない。",
-   "en": "",
+   "en": "There are no noticeable stains on the ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

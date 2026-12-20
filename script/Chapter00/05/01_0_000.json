@@ -5,56 +5,56 @@
   {
    "id": "Chapter00/05/01_0_000:001B",
    "jp": "……いないみたいだな。",
-   "en": "",
+   "en": "......Looks like she's not here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/05/01_0_000:0047",
    "jp": "おや？　朝っぱらから{br}下級生の教室に乗り込んで{br}どうしたんですか、シモベよ？",
-   "en": "",
+   "en": "Oh? Barging into an underclassman's classroom{br}first thing in the morning? What's up, minion?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/05/01_0_000:0098",
    "jp": "ああ、赤井まほがいればちょっと話でも{br}してみようかと思ったんだけれど、{br}さすがに朝早すぎたかな。",
-   "en": "",
+   "en": "Yeah, I figured if Maho Akai was here I'd try{br}talking to her a bit, but I guess it's way too{br}early.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/05/01_0_000:0103",
    "jp": "ふむふむー。{br}まぁせっかく足を運んだことですし、{br}調べていくとするですよ。",
-   "en": "",
+   "en": "Hmm, hmm~. Well, since we came all this way,{br}let's look around, you know.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/05/01_0_000:0158",
    "jp": "ほれ、シモベよ。{br}さっさとするがいいです。",
-   "en": "",
+   "en": "Come on, minion. Get a move on.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/05/01_0_000:0187",
    "jp": "ったく…わかったよ。{br}（相変わらずえらそうだなぁ）",
-   "en": "",
+   "en": "Sheesh... Fine. (Bossy as ever...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -14,65 +14,65 @@
   {
    "id": "Chapter03/07/01_2_000:002A",
    "jp": "（どう？　なにか聞こえる？）",
-   "en": "",
+   "en": "(Well? Hear anything?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/07/01_2_000:004B",
    "jp": "（いや、なにも聞こえねぇぜ？）",
-   "en": "",
+   "en": "(Nope, I don't hear a thing.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/07/01_2_000:006E",
    "jp": "（仕方ないわね…じゃあ入るわよ！）",
-   "en": "",
+   "en": "(Oh, fine... Then we're going in!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/07/01_2_000:00B1",
    "jp": "誰もいねぇな。",
-   "en": "",
+   "en": "Nobody's here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/07/01_2_000:00D1",
    "jp": "…そうね。",
-   "en": "",
+   "en": "...Right.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/07/01_2_000:00E0",
    "jp": "それにしても、屋上から笑い声か…。{br}誰もいないんだろ？{br}何なんだろうな？",
-   "en": "",
+   "en": "Still, laughter from the rooftop, huh... There's{br}nobody up here, right? What could it be?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/07/01_2_000:0133",
    "jp": "とにかく、調べるわよ！",
-   "en": "",
+   "en": "Anyway, let's investigate!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

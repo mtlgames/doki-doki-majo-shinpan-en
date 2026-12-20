@@ -17,6 +17,8 @@
     python -X utf8 tools/batches.py fit "text" [--box GROUP | --id ID]   width per line against that box's limit;
                                                           --id: that entry's limit and every check, as check runs them
     python -X utf8 tools/batches.py terms                 names and term families in 2+ batches missing from glossary.md
+    python -X utf8 tools/batches.py fill                  copy English to untranslated copies of the same line (split
+                                                          batches only the first copy; merge and fix copy it on)
 
 Copied from the skill's assets/batches.py. Fit the ADAPTER section to this game's text format; the rest is shared.
 --selftest exercises the shipped ADAPTER's format ([n], [var], max): refit its fixture or drop it once you fit yours.
@@ -125,6 +127,12 @@ def needs_english(entry):
     return bool(JAPANESE.search(TOKEN.sub("", entry.get("jp") or ""))) and not entry.get("en")
 
 
+def same_line(entry):
+    """Branch copies of a scene repeat lines word for word (31% of the script): one translation serves every entry
+    with the same speaker, box group and JP. split batches the first; merge copies its English to the rest."""
+    return (entry.get("speaker", ""), group(entry), entry.get("jp", ""))
+
+
 def group_of(entry):
     """Entries with the same value stay in one batch: fragments of one sentence, split around a drawn number."""
     return entry.get("dup") or entry["id"]
@@ -196,15 +204,18 @@ def greedy(entry, en, px):
         if width(lines(para)[0], entry) <= px:  # fits: kept as written (leading blanks centre a notice)
             out.append(para)
             continue
-        cur = ""
-        for word in para.split(" "):
-            trial = f"{cur} {word}" if cur else word
-            if cur and width(lines(trial)[0], entry) > px:
+        # leading blanks (an indent) stay on the first line, trailing ones (the JP's padding) on the last
+        body = para.strip(" ")
+        lead, tail = para[:len(para) - len(para.lstrip(" "))], para[len(para.rstrip(" ")):]
+        cur = lead
+        for word in body.split(" "):
+            trial = f"{cur} {word}" if cur.strip() else cur + word
+            if cur.strip() and width(lines(trial)[0], entry) > px:
                 out.append(cur)
                 cur = word
             else:
                 cur = trial
-        out.append(cur)
+        out.append(cur + tail)
     return NEWLINE.join(out)
 
 
@@ -214,7 +225,7 @@ def width_problems(entry, en):
     px, nmax, bmax = check_boxes.GROUP_LIMITS[g]
     shown = lines(wrap(entry, en))
     out = []
-    if px and (w := max(width(line, entry) for line in shown)) > px:
+    if px and (w := max(width(line.rstrip(" "), entry) for line in shown)) > px:  # trailing pad draws nothing
         out.append(f"line {w}px over the {px}px box")
     if len(shown) > nmax:
         out.append(f"{len(shown)} lines over the box's {nmax}")
@@ -392,11 +403,12 @@ def split(size):
     (ROOT / "build").mkdir(exist_ok=True)
     taken = {r[0] for p in existing() for r in read_tsv(p)}
     n = max((int(p.stem[1:]) for p in existing()), default=0)
-    groups = {}
+    groups, seen = {}, set()
     for _, _, entries in docs():
         for e in entries:
-            if needs_english(e) and entry_key(e) not in taken:
+            if needs_english(e) and entry_key(e) not in taken and same_line(e) not in seen:
                 groups.setdefault(group_of(e), []).append(e)
+            seen.add(same_line(e))
     batches, cur, chars = [], [], 0
     for group in groups.values():
         c = sum(len(TOKEN.sub("", e["jp"])) for e in group)
@@ -460,6 +472,13 @@ def merge(new, overwrite):
     (wrap): the translator's line breaks are not kept."""
     by_key = {entry_key(e): e for _, _, es in docs() for e in es}
     new = {k: wrap(by_key[k], v) if k in by_key else v for k, v in new.items()}
+    # copies of the same line (same_line) take the same English, if they had none or the source's old English
+    line_en = {same_line(by_key[k]): v for k, v in new.items() if k in by_key}
+    old_en = {same_line(by_key[k]): by_key[k].get("en", "") for k in new if k in by_key}
+    for k, e in by_key.items():
+        line = same_line(e)
+        if k not in new and line in line_en and e.get("en", "") in ("", old_en[line]):
+            new[k] = line_en[line]
     if not overwrite:
         for _, _, entries in docs():
             for e in entries:
@@ -508,7 +527,9 @@ def overflow(path, rows, entries):
 
 
 def digest(en):
-    return hashlib.sha1(en.encode("utf-8")).hexdigest()[:10]
+    """Hash of the English as the translator wrote it: merge's re-wrap ({br} placement) is not an edit."""
+    flat = re.sub(r" *\{br\} *", " ", en).strip()
+    return hashlib.sha1(flat.encode("utf-8")).hexdigest()[:10]
 
 
 def stale(rows, since):
@@ -632,6 +653,9 @@ def main(argv):
         return split(int(args[args.index("--size") + 1]) if "--size" in args else 3500)
     if cmd == "terms":
         return terms()
+    if cmd == "fill":  # copy shipped English to untranslated copies of the same line (same_line)
+        merge({k: e["en"] for k, e in index().items() if e.get("en")}, False)
+        return 0
     if cmd == "fit":
         box, key = opt(args, "--box"), opt(args, "--id")
         return fit(" ".join(args), box, key)

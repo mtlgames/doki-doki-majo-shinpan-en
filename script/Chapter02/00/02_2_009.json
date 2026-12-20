@@ -5,29 +5,29 @@
   {
    "id": "Chapter02/00/02_2_009:000E",
    "jp": "バスケットボールがある。",
-   "en": "",
+   "en": "There are basketballs.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/02_2_009:002F",
    "jp": "空気の入っていない{br}バスケットボールが{br}いくつか入っている。",
-   "en": "",
+   "en": "There are a few deflated basketballs in here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/02_2_009:0074",
    "jp": "バスケットボールの他に{br}なぜかラグビーのボールが入っている。",
-   "en": "",
+   "en": "Along with the basketballs, for some reason{br}there's a rugby ball in here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,101 +5,101 @@
   {
    "id": "Chapter04/02/02_0_009:0034",
    "jp": "蛍光色のラクガキが、{br}天井に一直線に書かれている。",
-   "en": "",
+   "en": "Fluorescent graffiti is written across the{br}ceiling in a straight line.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/02_0_009:006B",
    "jp": "蛍光にこだわりでもあったのか？",
-   "en": "",
+   "en": "Was somebody obsessed with fluorescent ink or{br}something?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/02_0_009:0092",
    "jp": "蛍光色のラクガキを、{br}読んでいってみる。",
-   "en": "",
+   "en": "I try reading the fluorescent graffiti.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/02_0_009:00BF",
    "jp": "『{color2}あまのがわあまのがわあまのがわ{br}　あまのがわあまのがわあまのがわ{br}　あまのがわあまのがわあまの{icon1}{icon0}{color1}』",
-   "en": "",
+   "en": "\"{color2}Milky Way Milky Way Milky Way Milky Way Milky{br}Way Milky Way Milky Way Milky Way Milky{icon1}{icon0}{color1}\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/02_0_009:012E",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/02_0_009:013D",
    "jp": "確かに{color2}点々{color1}よりは、{br}{color2}天の川{color1}としてみれるけれど…。",
-   "en": "",
+   "en": "I guess it does look more like the {color2}Milky Way{color1}{br}than a bunch of {color2}dots{color1}, but...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/02_0_009:017E",
    "jp": "『{color2}あまのがわあまのがわあ{color1}まのがわ{br}　あまのがわあまのがわあまの{icon1}{icon2}』",
-   "en": "",
+   "en": "\"{color2}Milky Way Milky Way Mil{color1}ky Way Milky Way Milky{br}Way Milky{icon1}{icon2}\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/02_0_009:01CB",
    "jp": "インク無くなるまで描くなよ…。",
-   "en": "",
+   "en": "Don't keep drawing till the ink runs out...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/02_0_009:01F2",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/02_0_009:0205",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/02_0_009:0218",
    "jp": "何もありませんよー。",
-   "en": "",
+   "en": "There's nothing here, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,38 +5,38 @@
   {
    "id": "Chapter03/00/04_2_004:000E",
    "jp": "神社の周りには{br}木がたくさん生えている。",
-   "en": "",
+   "en": "Lots of trees grow around the shrine.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/04_2_004:003F",
    "jp": "セミの鳴き声が聞こえる。",
-   "en": "",
+   "en": "I can hear cicadas buzzing.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/04_2_004:0060",
    "jp": "木々が立ち並んでいて{br}林の向こうは真っ暗だ。",
-   "en": "",
+   "en": "The trees stand in rows, and beyond the grove{br}it's pitch-black.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/04_2_004:0091",
    "jp": "林を抜けた向こうはいったい{br}どこにつながっているのか…。",
-   "en": "",
+   "en": "Where on earth does it lead, past the grove...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

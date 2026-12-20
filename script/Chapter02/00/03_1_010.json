@@ -5,20 +5,20 @@
   {
    "id": "Chapter02/00/03_1_010:0025",
    "jp": "渡り廊下の窓だ。{br}謎のおっさんがいるので、{br}あまり近づかないようにしよう。",
-   "en": "",
+   "en": "It's a window in the connecting corridor. There's{br}a mysterious old guy here, so I'd better not get{br}too close.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_010:0078",
    "jp": "ここの窓は、{br}教室の窓と同じもののようだ。",
-   "en": "",
+   "en": "These windows seem to be the same as the{br}classroom ones.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

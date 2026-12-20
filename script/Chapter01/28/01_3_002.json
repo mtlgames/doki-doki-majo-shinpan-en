@@ -5,38 +5,38 @@
   {
    "id": "Chapter01/28/01_3_002:000F",
    "jp": "視聴覚室ならではの机だ。",
-   "en": "",
+   "en": "It's the kind of desk you only find in an AV room.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/28/01_3_002:0030",
    "jp": "机には魔法陣が書かれている。",
-   "en": "",
+   "en": "A magic circle is drawn on the desk.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/28/01_3_002:0051",
    "jp": "これって、誰が消すんだ？",
-   "en": "",
+   "en": "Who's supposed to erase this, anyway?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/28/01_3_002:0072",
    "jp": "机には落書きがされている。",
-   "en": "",
+   "en": "There's graffiti on the desk.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/28/01_3_002:00A2",
@@ -50,11 +50,11 @@
   {
    "id": "Chapter01/28/01_3_002:00B1",
    "jp": "落書きなんかしてんじゃねぇ！！",
-   "en": "",
+   "en": "Quit scribbling on stuff!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

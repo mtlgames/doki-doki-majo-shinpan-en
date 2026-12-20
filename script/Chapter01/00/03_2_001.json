@@ -5,47 +5,47 @@
   {
    "id": "Chapter01/00/03_2_001:0012",
    "jp": "うーむ、先日と一緒ですかー。",
-   "en": "",
+   "en": "Hmm, same as the other day, huh~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_001:0033",
    "jp": "これだけゴチャゴチャしてると{br}どれが呪いの原因か{br}さっぱり分かりませんねー。",
-   "en": "",
+   "en": "With all this clutter, there's no telling which{br}one's causing the curse~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_001:0084",
    "jp": "ここで調べてる時間はないし、{br}落ち着ける場所まで運ぶとするか。",
-   "en": "",
+   "en": "No time to check it all here. Guess I'll carry it{br}someplace I can calm down.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_001:00D1",
    "jp": "それならルル様も手伝いますよ。{br}ひひひ、{color2}あやしいモノ{color1}は{br}片っ端から持っていくのですよ！！",
-   "en": "",
+   "en": "Then Lulu-sama will help too. Hehehe, we'll take{br}every {color2}suspicious item{color1} we can find!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_001:0136",
    "jp": "なんだか嫌な予感がするな…。",
-   "en": "",
+   "en": "I've got a bad feeling about this...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

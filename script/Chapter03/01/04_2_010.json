@@ -5,29 +5,29 @@
   {
    "id": "Chapter03/01/04_2_010:0012",
    "jp": "場所は{icon1}{icon0}",
-   "en": "",
+   "en": "The places are{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/01/04_2_010:0021",
    "jp": "保健室、渡り廊下、くつ箱、{br}購買部、職員室、屋上、階段{br}の７箇所ね。",
-   "en": "",
+   "en": "the nurse's office, connecting corridor, shoe{br}lockers, School Store, faculty room, rooftop,{br}and stairs. Seven in all.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/01/04_2_010:0070",
    "jp": "早く調査をしに行きましょう！",
-   "en": "",
+   "en": "Let's hurry and go investigate!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

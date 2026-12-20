@@ -5,38 +5,38 @@
   {
    "id": "Chapter04/00/13_1_002:0034",
    "jp": "薬品や色々な瓶がある。",
-   "en": "",
+   "en": "There are medicines and all sorts of bottles.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/13_1_002:0057",
    "jp": "勝手に触ってはまずそうだ。",
-   "en": "",
+   "en": "Touching them without permission seems like a{br}bad idea.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/13_1_002:007C",
    "jp": "キレイに整頓されている。{br}さすがイブ先生だ。",
-   "en": "",
+   "en": "Everything's neatly organized. That's Eve-sensei{br}for you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/13_1_002:00B3",
    "jp": "ジロジロ見るのは失礼だよな。",
-   "en": "",
+   "en": "Snooping around would be rude.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

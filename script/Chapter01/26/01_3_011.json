@@ -5,29 +5,29 @@
   {
    "id": "Chapter01/26/01_3_011:0032",
    "jp": "ここのくつ箱、中から音が…。",
-   "en": "",
+   "en": "There's a noise coming from inside this shoe{br}locker...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/26/01_3_011:0057",
    "jp": "よし、開けてみるか…。",
-   "en": "",
+   "en": "All right, let's open it up...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/26/01_3_011:0085",
    "jp": "逆パンダ……、{br}なんでこんなところに…。",
-   "en": "",
+   "en": "A Reverse Panda...... What's it doing in here...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

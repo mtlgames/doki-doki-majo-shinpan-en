@@ -5,56 +5,56 @@
   {
    "id": "Chapter05/00/01_0_007:0025",
    "jp": "時計塔が見える。",
-   "en": "",
+   "en": "I can see the clock tower.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/01_0_007:003A",
    "jp": "改めて見ると、けっこう{br}高いんだよなあの時計塔。",
-   "en": "",
+   "en": "Looking at it again, that clock tower's{br}pretty tall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/01_0_007:0073",
    "jp": "ここからだと時間が見える。",
-   "en": "",
+   "en": "From here, I can read the time.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/01_0_007:0092",
    "jp": "今は１０時２０分か。",
-   "en": "",
+   "en": "It's 10:20 right now, huh.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/01_0_007:00AF",
    "jp": "それにしても、{br}あんなに高かっただろうか。",
-   "en": "",
+   "en": "Still, was it always that tall?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/01_0_007:00DE",
    "jp": "もしかして{br}年々成長していたりして…。",
-   "en": "",
+   "en": "Maybe it's been growing year by year...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

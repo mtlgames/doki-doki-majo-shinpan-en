@@ -5,29 +5,29 @@
   {
    "id": "Chapter01/27/01_3_009:000E",
    "jp": "天井に変わったところはない。",
-   "en": "",
+   "en": "Nothing unusual about the ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/27/01_3_009:0033",
    "jp": "（蛍光灯の間には、{br}　なんで出っ張りのようなものが{br}　あるんだ？）",
-   "en": "",
+   "en": "(Why are there these bumps between the{br}fluorescent lights?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/27/01_3_009:0089",
    "jp": "天井に変わったところは{br}なさそうですねー。",
-   "en": "",
+   "en": "Nothing unusual about the ceiling, it seems~",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,38 +5,38 @@
   {
    "id": "Chapter03/28/01_3_010:000D",
    "jp": "机には実験用具が置かれている。",
-   "en": "",
+   "en": "There's lab equipment on the desk.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/28/01_3_010:0030",
    "jp": "これはマリアの私物か？",
-   "en": "",
+   "en": "Is this Maria's personal stuff?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/28/01_3_010:004F",
    "jp": "よく見ると液体が{br}こぼれていたりしている。",
-   "en": "",
+   "en": "Looking closer, some liquid has been spilled.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/28/01_3_010:007E",
    "jp": "拭かないと危ないんじゃないのか？",
-   "en": "",
+   "en": "Isn't it dangerous to leave that without wiping{br}it up?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

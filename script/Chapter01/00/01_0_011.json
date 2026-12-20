@@ -5,20 +5,20 @@
   {
    "id": "Chapter01/00/01_0_011:001A",
    "jp": "先生の顔になにかついてる？",
-   "en": "",
+   "en": "Is there something on Sensei's face?",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/01_0_011:0044",
    "jp": "赤くなっちゃう…。",
-   "en": "",
+   "en": "I'm turning red...",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,83 +5,83 @@
   {
    "id": "Chapter00/00/01_0_004:003C",
    "jp": "人の顔のシミ付きの天井だ。",
-   "en": "",
+   "en": "A ceiling with a stain shaped like a{br}person's face.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/01_0_004:0077",
    "jp": "あそこのシミが{br}人の顔になってますよ！",
-   "en": "",
+   "en": "That stain over there looks like a person's face!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/01_0_004:00A2",
    "jp": "ほんとだな…{br}ユウレイでも出るのか？",
-   "en": "",
+   "en": "Huh, so it does... Is there a ghost or something?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/01_0_004:00D1",
    "jp": "何言ってるんですかアクジ、{br}そんなのいるわけないですよ！",
-   "en": "",
+   "en": "What are you saying, Akuji? There's no such{br}thing!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/01_0_004:0114",
    "jp": "まさかアクジは{br}ユウレイを信じてるですか～？",
-   "en": "",
+   "en": "Don't tell me you believe in ghosts, Akuji~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/01_0_004:0145",
    "jp": "…まぁ、天使がいることだし、{br}ユウレイくらいいるんじゃねぇか？",
-   "en": "",
+   "en": "...Well, if angels exist, I bet ghosts do too,{br}right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/01_0_004:0192",
    "jp": "{icon1}{icon2}そうなんですか！",
-   "en": "",
+   "en": "{icon1}{icon2}They DO?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/01_0_004:01AB",
    "jp": "た、大変ですよアクジ！{br}し、しお…塩をまくのです！",
-   "en": "",
+   "en": "Th-This is bad, Akuji! S-Salt... Throw salt, quick!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/01_0_004:01E2",
    "jp": "塩なんて持ってねぇよ。",
-   "en": "",
+   "en": "I don't carry salt around.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/01_0_004:020B",
@@ -95,56 +95,56 @@
   {
    "id": "Chapter00/00/01_0_004:0225",
    "jp": "むむむ、どうかしましたかアクジ。",
-   "en": "",
+   "en": "Hmmm, what's the matter, Akuji?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/01_0_004:024A",
    "jp": "え？　あ…、なんでもないって！",
-   "en": "",
+   "en": "Huh? Ah... it's nothing!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/01_0_004:0277",
    "jp": "隠しごとはいけませんよー。",
-   "en": "",
+   "en": "No keeping secrets now~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/01_0_004:0296",
    "jp": "ほんとに何もないって！",
-   "en": "",
+   "en": "Seriously, it's nothing!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/01_0_004:02BF",
    "jp": "テンジョウ",
-   "en": "",
+   "en": "Ceiling",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/01_0_004:02D2",
    "jp": "…聞いてるの？",
-   "en": "",
+   "en": "...Are you listening?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

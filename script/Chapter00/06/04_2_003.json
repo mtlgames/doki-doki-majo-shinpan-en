@@ -14,38 +14,38 @@
   {
    "id": "Chapter00/06/04_2_003:0051",
    "jp": "黒板になにかあるの？",
-   "en": "",
+   "en": "Is there something on the blackboard?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/06/04_2_003:006E",
    "jp": "黒板は掃除された後なので{br}キレイなはずなのだけれど{br}すでにラクガキされている。",
-   "en": "",
+   "en": "The blackboard's been cleaned, so it should be{br}spotless, but somebody's already doodled on it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/06/04_2_003:00C5",
    "jp": "猫っぽい絵が描かれている。",
-   "en": "",
+   "en": "There's a drawing of something cat-like.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/06/04_2_003:00E8",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

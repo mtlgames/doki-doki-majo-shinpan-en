@@ -5,320 +5,320 @@
   {
    "id": "Chapter01/03/01_2_000:0023",
    "jp": "あら、西村クン。{br}痛っ{icon1}{icon0}{icon0}",
-   "en": "",
+   "en": "Oh, Nishimura-kun. Ow{icon1}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/01_2_000:004E",
    "jp": "イブ先生、手から血が…！",
-   "en": "",
+   "en": "Eve-sensei, your hand's bleeding...!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/01_2_000:007C",
    "jp": "うふふっ、{br}これくらい自分で治療できるわよ。",
-   "en": "",
+   "en": "Ufufu, I can treat something like this myself.",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/01_2_000:00B0",
    "jp": "手伝おうか？",
-   "en": "",
+   "en": "Want some help?",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter01/03/01_2_000:00BD",
    "jp": "さすがは保健の先生",
-   "en": "",
+   "en": "Just what you'd expect of a nurse",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter01/03/01_2_000:00D0",
    "jp": "じっと見つめる",
-   "en": "",
+   "en": "Stare at her",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter01/03/01_2_000:00E3",
    "jp": "イブ先生、手伝おうか？",
-   "en": "",
+   "en": "Eve-sensei, want some help?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/01_2_000:0108",
    "jp": "先生ったらドジやっちゃったわ。",
-   "en": "",
+   "en": "Silly Sensei went and slipped up.",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/01_2_000:0141",
    "jp": "西村クン、ありがと。",
-   "en": "",
+   "en": "Thank you, Nishimura-kun.",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/01_2_000:015A",
    "jp": "誰にでもドジをする時はあるさ。",
-   "en": "",
+   "en": "Everybody slips up sometimes.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/01_2_000:0198",
    "jp": "うひひ…。{br}アクジはこの前タンスの角に小指を{icon1}{icon0}",
-   "en": "",
+   "en": "Uhihi... Just the other day, Akuji stubbed his{br}little toe on the corner of the dresse{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/01_2_000:01CD",
    "jp": "な！？{br}いちいちそんなこと{br}言わなくてもいいだろ！！",
-   "en": "",
+   "en": "Wha?! You don't have to go blabbing every little{br}thing!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/01_2_000:0227",
    "jp": "うふふっ。{br}今度、西村クンが怪我した場合は{br}先生が優しくしてあげるわ…ね？",
-   "en": "",
+   "en": "Ufufu. Next time you get hurt, Nishimura-kun,{br}Sensei will be extra gentle with you... okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/01_2_000:0276",
    "jp": "（優しくって…な、なんだ？）",
-   "en": "",
+   "en": "(Extra gentle... Wh-What does she mean?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/01_2_000:029B",
    "jp": "さすがというか、{br}保健医ってのもダテじゃないんだな。",
-   "en": "",
+   "en": "As expected, I guess. You're not the school{br}nurse for nothing.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/01_2_000:02F5",
    "jp": "あらあら、言ってくれるわね。{br}これでもこの学園の{br}みんなの健康を預かってるのよ？",
-   "en": "",
+   "en": "My, my, aren't you flattering. I'm the one{br}looking after everyone's health at this{br}academy, you know?",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/01_2_000:034A",
    "jp": "そうだよな。",
-   "en": "",
+   "en": "Yeah, that's true.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/01_2_000:035F",
    "jp": "オレはイブ先生をじっと見つめた。",
-   "en": "",
+   "en": "I stared intently at Eve-sensei.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/01_2_000:0384",
    "jp": "オレが急に保健室に来たせいで{br}気を取られたイブ先生はナイフで{br}指先を切ってしまったようだ。",
-   "en": "",
+   "en": "It looks like I distracted Eve-sensei by barging{br}into the infirmary, and she cut her fingertip with{br}a knife.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/01_2_000:03E3",
    "jp": "少し申し訳ない気持ちになる。",
-   "en": "",
+   "en": "I feel a little bad about it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/01_2_000:040A",
    "jp": "大丈夫よ、これくらい。{br}すぐに治るわ。",
-   "en": "",
+   "en": "It's all right, this is nothing. It'll heal in no time.",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/01_2_000:0435",
    "jp": "あ、ああ。",
-   "en": "",
+   "en": "O-Oh, okay.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/01_2_000:0453",
    "jp": "ところで、なにか{br}用があったんじゃないのかしら？",
-   "en": "",
+   "en": "By the way, didn't you come here for something?",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/01_2_000:048C",
    "jp": "いや、まほのヤツも{br}すっかり元気になったみたいだし、{br}ありがとな、先生。",
-   "en": "",
+   "en": "Nah, Maho seems totally back on her feet, so...{br}thanks, Sensei.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/01_2_000:04D9",
    "jp": "まほちゃんと随分仲がいいみたいだけど{br}どういう関係なのかしら？",
-   "en": "",
+   "en": "You and Maho-chan seem awfully close. What{br}kind of relationship do you two have?",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/01_2_000:051C",
    "jp": "！！{br}ど、どういうって？",
-   "en": "",
+   "en": "!! Wh-What kind?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/01_2_000:0543",
    "jp": "うふふっ、保健医としてはこういうこと{br}きっちり把握しておかないと、ね？",
-   "en": "",
+   "en": "Ufufu, as the school nurse, I need to keep{br}proper track of these things, you see?",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/01_2_000:058E",
    "jp": "まほは妹みたいなもんだよ。{br}ほら、あれで結構人気あるみたいだし{br}ストーカーとかも流行ってるだろ？",
-   "en": "",
+   "en": "Maho's kind of like a little sister. I mean, she's{br}pretty popular, and stalkers are all the rage{br}these days, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/01_2_000:05F3",
    "jp": "オレみたいな奴が{br}ついててやらないと心配でさ。",
-   "en": "",
+   "en": "I worry unless a guy like me is looking out{br}for her.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/01_2_000:063D",
    "jp": "おやおや、生粋のストーカーが{br}なにを言っておるですかー。",
-   "en": "",
+   "en": "My, my, look who's talking, Mr. Born-and-Bred{br}Stalker~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/01_2_000:067A",
    "jp": "お前は黙ってろ！",
-   "en": "",
+   "en": "You shut up!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/01_2_000:06A6",
    "jp": "ど、どうしたの西村クン？",
-   "en": "",
+   "en": "Wh-What's the matter, Nishimura-kun?",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/01_2_000:06C3",
    "jp": "い、いや、悪ぃ、こっちの話だ！{br}じゃあイブ先生、オレはこれで！",
-   "en": "",
+   "en": "N-No, sorry, just talking to myself! Well,{br}Eve-sensei, I'll be going now!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/01_2_000:0710",
    "jp": "うふふ、そういうことなら{br}先生も暖かく見守ることにするわ。{br}じゃあ西村クン、またね。",
-   "en": "",
+   "en": "Ufufu, if that's how it is, then Sensei will watch{br}over you two warmly. Bye now, Nishimura-kun.",
    "max": 127,
    "box": "dialogue",
    "speaker": "聖夜イブ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/01_2_000:0769",
    "jp": "ああ。",
-   "en": "",
+   "en": "Yeah.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

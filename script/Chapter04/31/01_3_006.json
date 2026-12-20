@@ -5,367 +5,367 @@
   {
    "id": "Chapter04/31/01_3_006:000E",
    "jp": "昇降口だけあって、{br}土ぼこりなどが目立つ。",
-   "en": "",
+   "en": "It's the entrance, so dirt and dust really{br}stand out.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_006:003D",
    "jp": "（土落としの為のマットがなけりゃ、{br}　更にヒドくなってたんだろうなぁ…）",
-   "en": "",
+   "en": "(Without the mat for wiping off dirt, it'd{br}probably be even worse...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_006:008E",
    "jp": "アリの行列がくつ箱に向かっている。",
-   "en": "",
+   "en": "A line of ants is heading for the shoe cubbies.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_006:00B5",
    "jp": "（まちがっても靴を履こうとするなよ、{br}　踏まれるぞ）",
-   "en": "",
+   "en": "(Don't anybody try putting on their shoes now.{br}You'll get stepped on.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_006:00F2",
    "jp": "床はかなり汚れている。",
-   "en": "",
+   "en": "The floor is pretty dirty.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_006:010D",
    "jp": "この土ぼこりの中に、{br}もしかしたら手がかりが…",
-   "en": "",
+   "en": "There might be a clue somewhere in this dust...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_006:0142",
    "jp": "軽く掃除をしてみる",
-   "en": "",
+   "en": "Try a quick cleanup",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter04/31/01_3_006:0155",
    "jp": "他を探そう",
-   "en": "",
+   "en": "Look somewhere else",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter04/31/01_3_006:0164",
    "jp": "とは思ったものの、{br}掃除用具がないな…。",
-   "en": "",
+   "en": "That's what I thought, but there aren't any{br}cleaning supplies...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_006:0194",
    "jp": "息で！",
-   "en": "",
+   "en": "With my breath!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter04/31/01_3_006:019B",
    "jp": "手で！",
-   "en": "",
+   "en": "With my hands!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter04/31/01_3_006:01A2",
    "jp": "両方！",
-   "en": "",
+   "en": "Both!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter04/31/01_3_006:01AF",
    "jp": "スゥ{icon1}{icon0}{icon0}{icon0}",
-   "en": "",
+   "en": "Hhhh{icon1}{icon0}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_006:01C0",
    "jp": "フゥーーーー！！",
-   "en": "",
+   "en": "FWOOOOOOSH!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_006:01D6",
    "jp": "息の力、かなわず…",
-   "en": "",
+   "en": "The power of breath fell short...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_006:01F0",
    "jp": "手で！",
-   "en": "",
+   "en": "With my hands!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter04/31/01_3_006:01F7",
    "jp": "両方！",
-   "en": "",
+   "en": "Both!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter04/31/01_3_006:01FE",
    "jp": "諦める",
-   "en": "",
+   "en": "Give up",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter04/31/01_3_006:0209",
    "jp": "（いくぞ………）",
-   "en": "",
+   "en": "(Here goes.........)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_006:0222",
    "jp": "ハッ！",
-   "en": "",
+   "en": "Hah!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_006:0232",
    "jp": "ハッ！",
-   "en": "",
+   "en": "Hah!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_006:0242",
    "jp": "ハッ！",
-   "en": "",
+   "en": "Hah!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_006:0252",
    "jp": "うりゃ！",
-   "en": "",
+   "en": "Hyah!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_006:0264",
    "jp": "ハッ！",
-   "en": "",
+   "en": "Hah!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_006:0274",
    "jp": "ハッ！",
-   "en": "",
+   "en": "Hah!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_006:0284",
    "jp": "ハッ！",
-   "en": "",
+   "en": "Hah!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_006:0294",
    "jp": "ていや！",
-   "en": "",
+   "en": "Teyah!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_006:02A4",
    "jp": "手の力、かなわず…",
-   "en": "",
+   "en": "The power of hands fell short...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_006:02BE",
    "jp": "息で！",
-   "en": "",
+   "en": "With my breath!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter04/31/01_3_006:02C5",
    "jp": "両方！",
-   "en": "",
+   "en": "Both!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter04/31/01_3_006:02CC",
    "jp": "諦める",
-   "en": "",
+   "en": "Give up",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter04/31/01_3_006:02D7",
    "jp": "（６…３…４…極！）",
-   "en": "",
+   "en": "(6... 3... 4... Ultimate!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_006:02F4",
    "jp": "ハフーーーーー！",
-   "en": "",
+   "en": "HAFOOOOOOO!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_006:030C",
    "jp": "（へ、変な声でちまったな）",
-   "en": "",
+   "en": "(Wh-Whoa, that came out sounding weird.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_006:032B",
    "jp": "全力でも、かなわず…",
-   "en": "",
+   "en": "Even at full power, it fell short...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_006:0347",
    "jp": "諦める",
-   "en": "",
+   "en": "Give up",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter04/31/01_3_006:034E",
    "jp": "諦めよう",
-   "en": "",
+   "en": "Let's give up",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter04/31/01_3_006:0357",
    "jp": "諦めが肝心",
-   "en": "",
+   "en": "Knowing when to quit is key",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter04/31/01_3_006:0366",
    "jp": "（諦めて、他を探そう）",
-   "en": "",
+   "en": "(I'll give up and look somewhere else.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,20 +5,20 @@
   {
    "id": "Chapter01/00/03_2_005:000D",
    "jp": "天井には新品の蛍光灯が{br}つけられている。",
-   "en": "",
+   "en": "A brand-new fluorescent light is installed in the{br}ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_005:003E",
    "jp": "天井に気になるところはない。",
-   "en": "",
+   "en": "Nothing noteworthy about the ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

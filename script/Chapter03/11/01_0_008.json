@@ -5,38 +5,38 @@
   {
    "id": "Chapter03/11/01_0_008:000E",
    "jp": "ここのカーテンは遮光カーテンだ。",
-   "en": "",
+   "en": "The curtains here are blackout curtains.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/11/01_0_008:0033",
    "jp": "さすが理科室だな。",
-   "en": "",
+   "en": "Guess that's a science room for you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/11/01_0_008:004E",
    "jp": "実験で使うのか{br}窓際に何か植物がおいてある。",
-   "en": "",
+   "en": "There are some plants by the window. Maybe{br}they use them for experiments.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/11/01_0_008:0083",
    "jp": "日の光が入ってきている。{br}窓は意外とキレイにされていた。",
-   "en": "",
+   "en": "Sunlight is coming in. The windows were{br}surprisingly clean.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

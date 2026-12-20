@@ -5,74 +5,74 @@
   {
    "id": "Chapter03/30/01_3_023:0013",
    "jp": "お買い上げアルか！？{br}毎度ありがとネ！",
-   "en": "",
+   "en": "You're buying?! Much obliged, come again!",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/30/01_3_023:003E",
    "jp": "いや、まだ買うって{br}言ったわけじゃ…。",
-   "en": "",
+   "en": "No, I didn't say I was buying it yet...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/30/01_3_023:006F",
    "jp": "ならさっさと{br}元の場所に戻すヨロシ。",
-   "en": "",
+   "en": "Then hurry and put it back where it was,{br}chop-chop.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/30/01_3_023:0098",
    "jp": "このワルサーＰ３８が{br}火を噴く前に。",
-   "en": "",
+   "en": "Before this Walther P38 breathes fire.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/30/01_3_023:00C1",
    "jp": "なんでそんなもんまで{br}置いてあるんだよ！",
-   "en": "",
+   "en": "Why do you even have something like that?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/30/01_3_023:00FE",
    "jp": "買う気がないなら{br}さっさと帰るネ。",
-   "en": "",
+   "en": "Not buying? Then shoo, beat it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/30/01_3_023:0125",
    "jp": "指紋をつけられて{br}商品価値が下がったら{br}たまったもんじゃないアルよー。",
-   "en": "",
+   "en": "You get fingerprints on it and tank the value,{br}I'm out of luck--no thanks!",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/30/01_3_023:0170",
    "jp": "相変わらず口が悪い店員だな…。",
-   "en": "",
+   "en": "Foul-mouthed clerk, as always...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

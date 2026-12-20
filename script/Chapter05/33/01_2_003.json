@@ -5,20 +5,20 @@
   {
    "id": "Chapter05/33/01_2_003:000D",
    "jp": "天井裏になにかいそうだな…。",
-   "en": "",
+   "en": "Feels like there's something living above the{br}ceiling...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/33/01_2_003:0032",
    "jp": "天井は少し変色している。",
-   "en": "",
+   "en": "The ceiling is a little discolored.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,29 +5,29 @@
   {
    "id": "Chapter03/01/02_2_001:000E",
    "jp": "体育倉庫だ。{br}バットやらボールやら{br}色々としまわれている。",
-   "en": "",
+   "en": "The gym storehouse. Bats, balls, and all sorts{br}of stuff are stored inside.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/01/02_2_001:0051",
    "jp": "（体育倉庫の屋根を{br}　斜めにする意味はなんなんだろう…）",
-   "en": "",
+   "en": "(What's the point of giving the gym storehouse{br}a slanted roof, anyway...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/01/02_2_001:0092",
    "jp": "（壁の溝は意味があるのか…？）",
-   "en": "",
+   "en": "(Do the grooves in the wall actually do{br}anything...?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

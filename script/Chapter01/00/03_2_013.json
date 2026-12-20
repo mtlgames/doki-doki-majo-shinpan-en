@@ -5,65 +5,65 @@
   {
    "id": "Chapter01/00/03_2_013:0016",
    "jp": "タオルが落ちている。",
-   "en": "",
+   "en": "There's a towel on the floor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_013:0040",
    "jp": "くんかくんか。",
-   "en": "",
+   "en": "*Sniff, sniff.*",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_013:0059",
    "jp": "どうやら、このタオルは{br}まだ使用されていない{br}みたいですねー。",
-   "en": "",
+   "en": "Looks like this towel hasn't been used yet, you{br}know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_013:009C",
    "jp": "お前、よくそんなことわかるな…。",
-   "en": "",
+   "en": "How the heck can you tell that...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_013:00C7",
    "jp": "天使にとって、この程度のことは{br}雑作のないことなのです。",
-   "en": "",
+   "en": "For an angel, something like this is child's play,{br}indeed!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_013:0104",
    "jp": "（て、天使って……）",
-   "en": "",
+   "en": "(Wh-What kind of angel...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_013:012F",
    "jp": "新品のタオルが{br}落ちている。",
-   "en": "",
+   "en": "There's a brand-new towel on the floor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

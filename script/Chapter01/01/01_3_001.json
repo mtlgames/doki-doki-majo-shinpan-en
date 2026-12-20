@@ -5,101 +5,101 @@
   {
    "id": "Chapter01/01/01_3_001:001A",
    "jp": "ん！？{br}このお札、まほの机に{br}貼られてたやつに似てるな…。",
-   "en": "",
+   "en": "Huh?! This talisman looks like the ones stuck on{br}Maho's desk...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_001:005F",
    "jp": "お目が高いネー。{br}それは最近の人気商品{br}{color2}魔女診断のお札{color1}ネ！",
-   "en": "",
+   "en": "Sharp eye! That's a popular item lately--the{br}{color2}Witch-Diagnosis Talisman{color1}!",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_001:00A2",
    "jp": "人気商品？{br}こんなもん誰が買うんだよ？",
-   "en": "",
+   "en": "Popular item? Who'd buy junk like this?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_001:00D3",
    "jp": "いつもメガネの娘が買っていくネ。{br}他には…う～ん……う～ん{icon1}{icon0}",
-   "en": "",
+   "en": "A girl with glasses always buys 'em. Besides her...{br}hmmm... hmmm{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_001:011A",
    "jp": "別にいいよ…{br}どうせ他には売れてないんだろ？{br}しかしメガネの女子か…まさかな…。",
-   "en": "",
+   "en": "Never mind... Nobody else buys them anyway,{br}right? But a girl with glasses... No way...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_001:0175",
    "jp": "謝謝。お買い上げありがとうネ！",
-   "en": "",
+   "en": "Much obliged! Thanks for your purchase!",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_001:01B8",
    "jp": "{color2}魔女診断のお札{color1}を手に入れた。",
-   "en": "",
+   "en": "Obtained a {color2}Witch-Diagnosis Talisman{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_001:01F4",
    "jp": "それにしても、魔女診断だ？{br}本当に効果あるのかよ…？",
-   "en": "",
+   "en": "Still, \"Witch-Diagnosis\"? Does this thing really{br}work...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_001:0233",
    "jp": "当たるも八卦、当たらぬも八卦、{br}信じる者は救われるネ！",
-   "en": "",
+   "en": "Sometimes it's a hit, sometimes a miss--that's{br}fortune-telling! Believe, and you shall be saved!",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_001:0272",
    "jp": "だから、そ{icon2}いうのを{br}インチキって言うんだよっ！！",
-   "en": "",
+   "en": "See{icon2}that's exactly what people call a scam!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_001:02BC",
    "jp": "たくさんのお札が{br}吊るされている。",
-   "en": "",
+   "en": "Lots of talismans are hanging here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

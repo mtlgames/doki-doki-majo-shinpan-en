@@ -5,47 +5,47 @@
   {
    "id": "Chapter00/00/05_0_000:001B",
    "jp": "帰り道の尾行に失敗{icon1}{icon2}というか{br}学校を出ることなく消えてしまった。{br}赤井まほはどこから来ているのか？",
-   "en": "",
+   "en": "Tailing her home failed{icon1}{icon2}or rather, she{br}vanished without ever leaving school. Where{br}does Maho Akai come from?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/05_0_000:0084",
    "jp": "それを知るために朝早くから{br}校門前で張り込むことにした。",
-   "en": "",
+   "en": "To find out, I decided to stake out the school{br}gate early in the morning.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/05_0_000:00C1",
    "jp": "（確か登下校も{br}　部活の格好のままなんだよな…？）",
-   "en": "",
+   "en": "(She comes and goes in her club outfit too,{br}right...?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/05_0_000:00F8",
    "jp": "まれに体操着で{br}登校してくる生徒は見かけるが…。",
-   "en": "",
+   "en": "Once in a while I see a student come to school in{br}gym clothes, but...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/05_0_000:012D",
    "jp": "赤井まほのように{br}目立つ服装の生徒はいない。{br}彼女を見逃すはずはないのだけれど。",
-   "en": "",
+   "en": "None of them are dressed as eye-catchingly as{br}Maho Akai. There's no way I'd miss her.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/05_0_000:0182",
@@ -77,20 +77,20 @@
   {
    "id": "Chapter00/00/05_0_000:01B3",
    "jp": "来ないのかよ…。",
-   "en": "",
+   "en": "She's not coming...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/05_0_000:01C8",
    "jp": "仕方がない、教室へ戻ろう。",
-   "en": "",
+   "en": "Can't be helped. Back to the classroom.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

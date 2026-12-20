@@ -5,239 +5,239 @@
   {
    "id": "Chapter04/05/07_1_000:0025",
    "jp": "ん…。あとちょっとで…{br}あの本に届くのに…。",
-   "en": "",
+   "en": "Nngh... Just a little more... and I can reach that{br}book...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:005A",
    "jp": "ん…？　あれは、まほ…？",
-   "en": "",
+   "en": "Hm...? Is that Maho...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:007A",
    "jp": "本を取る",
-   "en": "",
+   "en": "Get the book",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter04/05/07_1_000:0083",
    "jp": "本を取らない",
-   "en": "",
+   "en": "Don't get the book",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter04/05/07_1_000:0090",
    "jp": "見守る",
-   "en": "",
+   "en": "Watch over her",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter04/05/07_1_000:009B",
    "jp": "ほら、まほ、この本だろ？",
-   "en": "",
+   "en": "Here, Maho. This is the one, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:00C6",
    "jp": "あ、アクジさん！",
-   "en": "",
+   "en": "Ah, Akuji-san!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:00F0",
    "jp": "ふぅん…。{br}その子には優しいのね。",
-   "en": "",
+   "en": "Hmm... You're kind to that girl, aren't you?",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:011B",
    "jp": "お、司書さん。",
-   "en": "",
+   "en": "Oh, Ms. Librarian.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:014D",
    "jp": "アクジさん、{br}ありがとうございました！",
-   "en": "",
+   "en": "Thank you very much, Akuji-san!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:018F",
    "jp": "ここでは静かにしてね。",
-   "en": "",
+   "en": "Please keep it quiet in here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:01C5",
    "jp": "あ、すいません…。",
-   "en": "",
+   "en": "Oh, I'm sorry...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:01F3",
    "jp": "じゃあ、その本貸して。",
-   "en": "",
+   "en": "Now, let me have that book.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0229",
    "jp": "え…？",
-   "en": "",
+   "en": "Huh...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0234",
    "jp": "借りたいんでしょ？{br}手続きしてあげるから。",
-   "en": "",
+   "en": "You want to borrow it, don't you? I'll check it{br}out for you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:027E",
    "jp": "あ、ありがとうございます！",
-   "en": "",
+   "en": "Th-Thank you very much!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:02B4",
    "jp": "その格好…チアリーディング部かしら？",
-   "en": "",
+   "en": "That outfit... Are you on the cheerleading{br}squad?",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:02E1",
    "jp": "はい！",
-   "en": "",
+   "en": "Okay!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:02EC",
    "jp": "まほはチア部に入って、{br}いつも熱心に活動してるんだぜ？",
-   "en": "",
+   "en": "Maho joined the cheer squad, and she always{br}works really hard at it, y'know?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:033E",
    "jp": "ふぅん。詳しいのね。{br}はい、これでいいわ。{br}返却期限は守ってね？",
-   "en": "",
+   "en": "Hmm. You know a lot about her. There, all done.{br}Return it by the due date, all right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:039E",
    "jp": "ありがとうございます！{br}司書さん、お仕事頑張ってくださいね！",
-   "en": "",
+   "en": "Thank you very much! Good luck with your work,{br}Ms. Librarian!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:03DF",
    "jp": "まほ、早く行こうぜ。{br}昼飯食えなくなっちまうぞ。",
-   "en": "",
+   "en": "Maho, let's hurry up. We won't have time to eat{br}lunch.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:042F",
    "jp": "は、はい！",
-   "en": "",
+   "en": "O-Okay!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0455",
    "jp": "あなたも頑張ってね。",
-   "en": "",
+   "en": "You do your best too.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0472",
    "jp": "はい！",
-   "en": "",
+   "en": "Okay!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:04AA",
    "jp": "ふぅん…。{br}あの子、いい子ね。",
-   "en": "",
+   "en": "Hmm... That girl's a good kid.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:04D4",
@@ -251,362 +251,362 @@
   {
    "id": "Chapter04/05/07_1_000:04FD",
    "jp": "ひゃ！",
-   "en": "",
+   "en": "Hyaa!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:051D",
    "jp": "はい。この本でしょ？",
-   "en": "",
+   "en": "Here. This is the book you wanted, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0551",
    "jp": "あ、ありがとうございます！",
-   "en": "",
+   "en": "Th-Thank you very much!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0587",
    "jp": "あなた、その格好…ふぅん。",
-   "en": "",
+   "en": "You, in that outfit... Hmm.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:05C5",
    "jp": "あ、あの…。",
-   "en": "",
+   "en": "U-Um...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:05ED",
    "jp": "くすっ。なんでもないわ。{br}それ借りたいんでしょ？{br}それなら手続きしてあげるわ。",
-   "en": "",
+   "en": "*Chuckle.* It's nothing. You want to borrow{br}that, don't you? Then I'll check it out for you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:065B",
    "jp": "あっ、ありがとうございます！",
-   "en": "",
+   "en": "Oh, th-thank you very much!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:067C",
    "jp": "お礼なんていいのよ。{br}これが仕事なんだから。",
-   "en": "",
+   "en": "There's no need to thank me. This is my job.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:06AD",
    "jp": "でも…。",
-   "en": "",
+   "en": "But...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:06D1",
    "jp": "いいって言ってるでしょ？",
-   "en": "",
+   "en": "I told you it's fine, didn't I?",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:06EE",
    "jp": "は、はいっ！　お願いします！",
-   "en": "",
+   "en": "O-Okay! Yes, please!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0726",
    "jp": "くすっ。わかったわ。{br}あなた、初めてよね？",
-   "en": "",
+   "en": "*Chuckle.* All right. This is your first time,{br}isn't it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0755",
    "jp": "少し時間がかかるから{br}その辺を見てくるといいわ。",
-   "en": "",
+   "en": "It'll take a little while, so why don't you go look{br}around?",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:07A5",
    "jp": "はい！",
-   "en": "",
+   "en": "Okay!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:07DD",
    "jp": "くすっ。{br}困っている女の子を{br}助けてあげないなんて酷い男ね。",
-   "en": "",
+   "en": "*Chuckle.* Not helping a girl in trouble? What a{br}cruel man you are.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:081E",
    "jp": "ち…バレてたか…。",
-   "en": "",
+   "en": "Tch... She caught me...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0835",
    "jp": "あの子、あなたのなんなの？",
-   "en": "",
+   "en": "What is that girl to you?",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0854",
    "jp": "ん？　嫉妬か？",
-   "en": "",
+   "en": "Hm? Jealous?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0867",
    "jp": "なに言ってるの？　違うわよ。{br}あの子、気に入っちゃったから{br}気になっただけよ。",
-   "en": "",
+   "en": "What are you talking about? Of course not. I've{br}just taken a liking to her, so I was curious,{br}that's all.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:08BA",
    "jp": "ま、まさか司書さんって…{br}そっちの趣味が{icon1}{icon0}{icon0}",
-   "en": "",
+   "en": "N-No way... Ms. Librarian, are you into that{br}kinda{icon1}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0908",
    "jp": "失礼ね！",
-   "en": "",
+   "en": "How rude!",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0919",
    "jp": "じ、冗談だよ。",
-   "en": "",
+   "en": "J-Just kidding.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0947",
    "jp": "さて…あの子は…、{br}そういえばあの子の名前は？",
-   "en": "",
+   "en": "Now... that girl is... Come to think of it, what's{br}her name?",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0982",
    "jp": "ああ、赤井まほっていうんだ。",
-   "en": "",
+   "en": "Oh, her name's Maho Akai.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:09A3",
    "jp": "そう、ありがとう。",
-   "en": "",
+   "en": "I see. Thank you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:09BA",
    "jp": "赤井さん。",
-   "en": "",
+   "en": "Akai-san.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:09E2",
    "jp": "あ、司書さん！",
-   "en": "",
+   "en": "Oh, Ms. Librarian!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:09F5",
    "jp": "はい、これ。{br}返却期限はちゃんと守ってね。",
-   "en": "",
+   "en": "Here you are. Be sure to return it by the{br}due date.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0A3F",
    "jp": "はい！{br}あれ…？　なんでまほの名前…。",
-   "en": "",
+   "en": "Okay! Huh...? How do you know Maho's name...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0A6A",
    "jp": "くすっ。{br}あなたチアリーディング部でしょ？{br}知ってるわ、有名だもの。",
-   "en": "",
+   "en": "*Chuckle.* You're on the cheerleading squad,{br}aren't you? Of course I know. You're famous.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0AB3",
    "jp": "そ、そんな有名だなんて…。",
-   "en": "",
+   "en": "F-Famous? Maho's not...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0AD2",
    "jp": "それよりいいの？{br}もうそろそろ、お昼休み終わるわよ？",
-   "en": "",
+   "en": "More importantly, is this all right? Lunch break{br}is about to end, you know.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0B0F",
    "jp": "あ！　ご、ご飯！！",
-   "en": "",
+   "en": "Ah! L-Lunch!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0B45",
    "jp": "くすっ。{br}じゃあね。",
-   "en": "",
+   "en": "*Chuckle.* Goodbye, then.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0B62",
    "jp": "はい！{br}司書さん、ありがとうございました！",
-   "en": "",
+   "en": "Okay! Thank you very much, Ms. Librarian!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0BA3",
    "jp": "なにが有名だよ…。{br}オレが教えてやっただろ…。",
-   "en": "",
+   "en": "\"Famous,\" my butt... I'm the one who told you...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0BF1",
    "jp": "くすっ。{br}いいじゃない、それくらい。",
-   "en": "",
+   "en": "*Chuckle.* What's the harm in a little thing{br}like that?",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0C1A",
    "jp": "まぁな。{br}さーて、オレも飯食ってくるかな。",
-   "en": "",
+   "en": "Fair enough. Welp, guess I'll go grab some{br}lunch too.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0C49",
    "jp": "じゃあね。",
-   "en": "",
+   "en": "Goodbye.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0C58",
    "jp": "おう！",
-   "en": "",
+   "en": "Yeah!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0C6A",
@@ -620,110 +620,110 @@
   {
    "id": "Chapter04/05/07_1_000:0C8F",
    "jp": "あ！",
-   "en": "",
+   "en": "Ah!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0CAD",
    "jp": "はい。{br}この本でしょ？",
-   "en": "",
+   "en": "Here. This is the book, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0CCC",
    "jp": "あ、ありがとうございます！",
-   "en": "",
+   "en": "Th-Thank you very much!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0CEB",
    "jp": "あなたその格好…ふぅん。",
-   "en": "",
+   "en": "You, in that outfit... Hmm.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0D27",
    "jp": "あ、あの…。",
-   "en": "",
+   "en": "U-Um...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0D38",
    "jp": "くすっ、なんでもないわ。{br}それ借りたいんでしょ？{br}なら手続きしてあげるわ。",
-   "en": "",
+   "en": "*Chuckle.* It's nothing. You want to borrow{br}that, don't you? Then I'll check it out for you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0DA2",
    "jp": "あっ、ありがとうございます！",
-   "en": "",
+   "en": "Oh, th-thank you very much!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0DC3",
    "jp": "お礼なんていいのよ。{br}これが仕事なんだから。",
-   "en": "",
+   "en": "There's no need to thank me. This is my job.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0DF4",
    "jp": "でも…。",
-   "en": "",
+   "en": "But...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0E18",
    "jp": "いいって言ってるでしょ？",
-   "en": "",
+   "en": "I told you it's fine, didn't I?",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0E50",
    "jp": "は、はいっ、お願いします！",
-   "en": "",
+   "en": "O-Okay, yes, please!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0E86",
    "jp": "くすっ。わかったわ。",
-   "en": "",
+   "en": "*Chuckle.* All right.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0E9F",
@@ -746,164 +746,164 @@
   {
    "id": "Chapter04/05/07_1_000:0EEC",
    "jp": "はい、これでいいわ。{br}返却期限は守ってね？",
-   "en": "",
+   "en": "There, all done. Return it by the due date, all{br}right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0F36",
    "jp": "はい！{br}お姉さん、ありがとうございます！",
-   "en": "",
+   "en": "Okay! Thank you very much, miss!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0F63",
    "jp": "お姉さんじゃなくて、司書よ。",
-   "en": "",
+   "en": "Not \"miss.\" I'm the librarian.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0F9B",
    "jp": "し、司書さん！？",
-   "en": "",
+   "en": "M-Ms. Librarian!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0FC7",
    "jp": "そう、それでいいわ。",
-   "en": "",
+   "en": "Yes, that's right.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:0FE4",
    "jp": "あっ！",
-   "en": "",
+   "en": "Ah!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:1006",
    "jp": "どうしたの？",
-   "en": "",
+   "en": "What's wrong?",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:102E",
    "jp": "お、お昼休み終わっちゃう！{br}は、早く行かないと{icon1}{icon0}{icon0}",
-   "en": "",
+   "en": "L-Lunch break is almost over! I-I have to{br}hurry{icon1}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:107E",
    "jp": "ねぇ、あなたチアリーディング部よね？",
-   "en": "",
+   "en": "Say, you're on the cheerleading squad,{br}aren't you?",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:10C2",
    "jp": "は、はい！　そうです！",
-   "en": "",
+   "en": "Y-Yes! That's right!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:10DD",
    "jp": "よく声が聞こえてくるんだけど{br}頑張ってるみたいね？",
-   "en": "",
+   "en": "I hear your voices all the time. You seem to be{br}working hard.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:112B",
    "jp": "い、いえ…そんな…。",
-   "en": "",
+   "en": "N-No... not really...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:1144",
    "jp": "…あなた気に入ったわ。",
-   "en": "",
+   "en": "...I like you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:115F",
    "jp": "え？",
-   "en": "",
+   "en": "Huh?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:1168",
    "jp": "また今度きなさい。{br}そのときは色々教えてあげるわ。",
-   "en": "",
+   "en": "Come by again sometime. When you do, I'll teach{br}you all sorts of things.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:11A3",
    "jp": "は、はい！",
-   "en": "",
+   "en": "O-Okay!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:11C9",
    "jp": "くすっ。{br}あなたも頑張ってね？",
-   "en": "",
+   "en": "*Chuckle.* You do your best too, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/07_1_000:1207",
    "jp": "はい！{br}司書さんもふぁいとです！",
-   "en": "",
+   "en": "Okay! Fighto to you too, Ms. Librarian!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

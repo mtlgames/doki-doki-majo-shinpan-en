@@ -5,74 +5,74 @@
   {
    "id": "Chapter05/00/03_1_002:000E",
    "jp": "教室への扉だ。",
-   "en": "",
+   "en": "The door to the classroom.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/03_1_002:0021",
    "jp": "扉に向かおうとしたが{br}足が動かない！？",
-   "en": "",
+   "en": "I tried to head for the door, but my legs won't{br}move?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/03_1_002:004C",
    "jp": "なるほど、次の授業を{br}休めと言う神のお告げか。",
-   "en": "",
+   "en": "I see. It's a divine message telling me to skip{br}the next class.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/03_1_002:0083",
    "jp": "教室の中をのぞくと{br}弁当箱を片付けて次の授業の{br}準備をしている生徒たちが見える。",
-   "en": "",
+   "en": "Peeking into the classroom, I see students{br}putting away their lunch boxes and getting{br}ready for the next class.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/03_1_002:00D8",
    "jp": "もう昼休みが終わるのか。",
-   "en": "",
+   "en": "Lunch break's already ending, huh.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/03_1_002:00F5",
    "jp": "…あれ？　オレ昼飯食べたっけ？",
-   "en": "",
+   "en": "...Huh? Did I eat lunch?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/03_1_002:011C",
    "jp": "扉をスライドさせる部分に{br}ガムが引っ付いている。",
-   "en": "",
+   "en": "There's gum stuck in the door's sliding track.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/03_1_002:0151",
    "jp": "ストッパーのつもりなのか？",
-   "en": "",
+   "en": "Is it supposed to be a doorstop?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,29 +5,29 @@
   {
    "id": "Chapter01/00/05_3_011:000D",
    "jp": "実習室用の椅子だ。",
-   "en": "",
+   "en": "It's a lab stool.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_011:0024",
    "jp": "壊れているものがある。",
-   "en": "",
+   "en": "Some of them are broken.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_011:0043",
    "jp": "椅子には刃物でつけられたような{br}傷がある。",
-   "en": "",
+   "en": "The stool has scratches like someone took a{br}blade to it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

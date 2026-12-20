@@ -5,47 +5,47 @@
   {
    "id": "Chapter01/29/01_3_013:000B",
    "jp": "水晶玉はキラキラと{br}光っている。",
-   "en": "",
+   "en": "The crystal ball is sparkling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/29/01_3_013:0030",
    "jp": "この水晶の反応は{br}{color2}２００トルカ{color1}くらいかな？",
-   "en": "",
+   "en": "I'd say this crystal's reading is about {color2}200{br}toruka{color1}?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/29/01_3_013:0063",
    "jp": "{speed8}………{speed2}トルカってなんだ？",
-   "en": "",
+   "en": "{speed8}.........{speed2}What's a toruka?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/29/01_3_013:008C",
    "jp": "これはマリアの水晶と{br}同じタイプのものなのか？",
-   "en": "",
+   "en": "Is this the same type as Maria's crystal?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/29/01_3_013:00BF",
    "jp": "まぁ、どっちでもいいんだけれどな。",
-   "en": "",
+   "en": "Well, doesn't really matter either way.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

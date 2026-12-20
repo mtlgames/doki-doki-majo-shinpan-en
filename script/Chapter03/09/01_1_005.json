@@ -5,47 +5,47 @@
   {
    "id": "Chapter03/09/01_1_005:0014",
    "jp": "非常ベルがある。{br}使う機会はめったにない。",
-   "en": "",
+   "en": "There's a fire alarm. Hardly ever gets used.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/09/01_1_005:0067",
    "jp": "いひひひひ。{br}このボタンを押せば{br}慌てふためく愚民どもの姿が{icon1}{icon0}",
-   "en": "",
+   "en": "Heh-heh-heh-heh. Press this button, and all the{br}peons will go running around in a panic{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/09/01_1_005:00AC",
    "jp": "絶対に押すなよ？{br}はた迷惑この上ないからな。",
-   "en": "",
+   "en": "Don't you dare press it, okay? That'd be a royal{br}pain for everyone.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/09/01_1_005:00FB",
    "jp": "う～ん、一度でいいから{br}押してみたいものですねー。",
-   "en": "",
+   "en": "Hmmm, Lulu-sama would love to press it, just{br}once, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/09/01_1_005:0132",
    "jp": "頼むから止めてくれ。",
-   "en": "",
+   "en": "I'm begging you, don't.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

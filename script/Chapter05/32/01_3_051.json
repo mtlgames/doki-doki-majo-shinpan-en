@@ -5,11 +5,11 @@
   {
    "id": "Chapter05/32/01_3_051:05C5",
    "jp": "（今日の天気は{speed8}………{speed2}{color2}くもり{color1}か）",
-   "en": "",
+   "en": "(Today's weather is{speed8}.........{speed2}{color2}cloudy{color1}, huh.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_051:05F8",
@@ -41,20 +41,20 @@
   {
    "id": "Chapter05/32/01_3_051:06E7",
    "jp": "（今日の天気は{speed8}………{speed2}{color2}雨{color1}か）",
-   "en": "",
+   "en": "(Today's weather is{speed8}.........{speed2}{color2}rain{color1}, huh.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_051:0716",
    "jp": "（今日の天気は{speed8}………{speed2}{color2}晴れ{color1}か）",
-   "en": "",
+   "en": "(Today's weather is{speed8}.........{speed2}{color2}sunny{color1}, huh.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/32/01_3_051:0747",

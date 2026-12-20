@@ -5,158 +5,158 @@
   {
    "id": "Chapter02/14/01_3_001:000D",
    "jp": "他のもやっていくのね。{br}さあ、選んで。",
-   "en": "",
+   "en": "Trying the others too? Go on, pick one.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:003B",
    "jp": "水晶玉占い",
-   "en": "",
+   "en": "Crystal ball reading",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter02/14/01_3_001:0046",
    "jp": "コックリさん",
-   "en": "",
+   "en": "Kokkuri-san",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter02/14/01_3_001:0053",
    "jp": "ダウジング結果",
-   "en": "",
+   "en": "Dowsing results",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter02/14/01_3_001:006C",
    "jp": "水晶ね！　ちょっと待ってなさい。",
-   "en": "",
+   "en": "The crystal ball! Wait right there.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:0091",
    "jp": "ああ…。",
-   "en": "",
+   "en": "Sure...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:00B3",
    "jp": "特になにも見えないわね。",
-   "en": "",
+   "en": "I don't really see anything.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:00D0",
    "jp": "他のを試してみるか。",
-   "en": "",
+   "en": "Guess I'll try one of the others.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:00FB",
    "jp": "…白い壁に無数の穴が見えるわ。",
-   "en": "",
+   "en": "...I see a white wall with countless holes in it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:011E",
    "jp": "なんだよそれ？",
-   "en": "",
+   "en": "What's that supposed to mean?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:0131",
    "jp": "なんだろ？{br}どこかで見た気もするんだけど…。",
-   "en": "",
+   "en": "Who knows? I feel like I've seen it somewhere,{br}though...",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:016C",
    "jp": "{color2}旋律は奥から５つめの人物に響き渡る{color1}{br}…だって。",
-   "en": "",
+   "en": "{color2}The melody resounds to the fifth figure from{br}the back{color1}... it says.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:01A3",
    "jp": "旋律…奥から５人目…。",
-   "en": "",
+   "en": "The melody... the fifth person from the back...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:01C8",
    "jp": "{color2}うどんつゆに気をつけなさい{color1}{br}…っていうお告げが見えるわ。",
-   "en": "",
+   "en": "I see a revelation: {color2}Beware of the udon broth{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:020D",
    "jp": "なんだよそれ…関係あるのか？",
-   "en": "",
+   "en": "What's that supposed to mean...? Does it have{br}anything to do with this?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:0234",
    "jp": "今回の件には関係なさそうね…。{br}でも、気をつけておいた方がいいわよ。{br}私の占い、当たるんだから！",
-   "en": "",
+   "en": "Doesn't look like it has anything to do with this{br}case... But you'd better watch out anyway. My{br}fortunes always come true!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:0299",
    "jp": "はいはい。",
-   "en": "",
+   "en": "Yeah, yeah.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:02B2",
@@ -170,65 +170,65 @@
   {
    "id": "Chapter02/14/01_3_001:02BB",
    "jp": "どうした？",
-   "en": "",
+   "en": "What's up?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:02D0",
    "jp": "な、なんでもない…。{br}なんか私が白いのに{br}罵られてるのが見えただけよ…。",
-   "en": "",
+   "en": "N-Nothing... I just saw myself getting chewed{br}out by something white, that's all...",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:031D",
    "jp": "…ったく、ちゃんと{br}小田れんげの方を占ってくれよ。",
-   "en": "",
+   "en": "...Jeez, do a proper reading on Renge Oda,{br}would you?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:035A",
    "jp": "わ、わかってるわ！",
-   "en": "",
+   "en": "I-I know that!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:037B",
    "jp": "コックリさんね！{br}じゃあアクジ、{br}ちょっと手を貸しなさい。",
-   "en": "",
+   "en": "Kokkuri-san! All right, Akuji, lend me your hand{br}for a sec.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:03BA",
    "jp": "あ、ああ…。",
-   "en": "",
+   "en": "Y-Yeah...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:03E0",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:03EF",
@@ -242,236 +242,236 @@
   {
    "id": "Chapter02/14/01_3_001:0404",
    "jp": "特に反応はないわね…。",
-   "en": "",
+   "en": "No particular response...",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:041F",
    "jp": "他のを試してみるか。",
-   "en": "",
+   "en": "Guess I'll try one of the others.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:0443",
    "jp": "{color2}み・ず・い・の・き・し・ち・{br}は・し・め・と・も",
-   "en": "",
+   "en": "{color2}M-O-D-S-I-W-F-O-T-N-U-O-F",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:047A",
    "jp": "な、なんだよこれ…？",
-   "en": "",
+   "en": "Wh-What the heck is this...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:0499",
    "jp": "さぁ？",
-   "en": "",
+   "en": "Who knows?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:04A4",
    "jp": "ったく…。",
-   "en": "",
+   "en": "Sheesh...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:04B7",
    "jp": "{color2}ら・く・せ・き・ち・ゆ・う・い{color1}",
-   "en": "",
+   "en": "{color2}F-A-L-L-I-N-G-R-O-C-K-S{color1}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:04DE",
    "jp": "落石注意？{br}これ、なんか関係あるのかよ？",
-   "en": "",
+   "en": "Beware of falling rocks? Does this have{br}anything to do with it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:0511",
    "jp": "…この学園で石が{br}降ってくるようなところはないけど…{br}でも、何かあるのかもね！",
-   "en": "",
+   "en": "...There aren't any places at this school{br}where rocks fall from above... But maybe{br}something's up!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:0564",
    "jp": "なんにせよ、{br}今回の件には関係なさそうだな…。",
-   "en": "",
+   "en": "Either way, it doesn't look like it has anything{br}to do with this case...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:059B",
    "jp": "{color2}ほ・ん{color1}",
-   "en": "",
+   "en": "{color2}B-O-O-K{color1}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:05AA",
    "jp": "本…？",
-   "en": "",
+   "en": "Book...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:05BB",
    "jp": "図書室になにかあるってことじゃない？",
-   "en": "",
+   "en": "Doesn't that mean there's something in the{br}library?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:05E4",
    "jp": "図書室か。よし、行ってみるぜ！",
-   "en": "",
+   "en": "The library, huh. All right, I'm on my way!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:0611",
    "jp": "ダウジング結果が聞きたいって？{br}いいわ。教えてあげる！",
-   "en": "",
+   "en": "You want to hear the dowsing results? Fine. I'll{br}tell you!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:0659",
    "jp": "グラウンド方面には{br}特に反応はないみたい。",
-   "en": "",
+   "en": "There doesn't seem to be any particular{br}response toward the sports field.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:0688",
    "jp": "…開けてる場所に{br}魔力は留まりにくいのかもね。",
-   "en": "",
+   "en": "...Maybe magic has a hard time lingering in open{br}spaces.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:06D4",
    "jp": "ふふっ、渡り廊下からは{br}強い反応を感じてたのよ。ダウジングも{br}捨てたもんじゃないわね！",
-   "en": "",
+   "en": "Fufu, I sensed a strong response from the{br}connecting corridor. Dowsing's not so bad{br}after all!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:0739",
    "jp": "渡り廊下…あそこには{br}あんたも見たとおり強い力を感じたわ！",
-   "en": "",
+   "en": "The connecting corridor... Just like you saw, I{br}sensed a strong power there!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:0778",
    "jp": "あそこに何かあるのは間違いないわね！",
-   "en": "",
+   "en": "There's definitely something there!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:07A5",
    "jp": "校門付近に強い反応を感じたわ。",
-   "en": "",
+   "en": "I sensed a strong response near the{br}school gate.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:07C8",
    "jp": "本当か！？",
-   "en": "",
+   "en": "Seriously?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:07DD",
    "jp": "ええ。きっと埋蔵金か何かよ！",
-   "en": "",
+   "en": "Yes. It's gotta be buried treasure or something!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:07FE",
    "jp": "そっちかよ！",
-   "en": "",
+   "en": "THAT'S what you found?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:0815",
    "jp": "でもコンクリートで埋められてるから{br}そう簡単には掘り出せないわね…。",
-   "en": "",
+   "en": "But it's sealed under concrete, so digging it up{br}won't be easy...",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/14/01_3_001:085E",
    "jp": "埋蔵金とかはどうでもいいから{br}小田れんげの話をしてくれ…。",
-   "en": "",
+   "en": "Forget the buried treasure and tell me about{br}Renge Oda...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

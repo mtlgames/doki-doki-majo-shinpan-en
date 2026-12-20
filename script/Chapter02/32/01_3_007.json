@@ -5,65 +5,65 @@
   {
    "id": "Chapter02/32/01_3_007:000E",
    "jp": "ピアノがある。",
-   "en": "",
+   "en": "There's a piano.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/32/01_3_007:0021",
    "jp": "ふっ、{br}ちょい悪にはピアノは{br}似合わないぜ。",
-   "en": "",
+   "en": "Heh, pianos don't suit a mild delinquent.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/32/01_3_007:0056",
    "jp": "オレにはピアノは弾けねぇ。",
-   "en": "",
+   "en": "I can't play the piano.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/32/01_3_007:008A",
    "jp": "シモベよ、ルル様のために{br}一曲弾きなさい！！",
-   "en": "",
+   "en": "Minion, play a song for Lulu-sama!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/32/01_3_007:00BF",
    "jp": "なに言ってんだ？{br}オレはピアノなんか弾けねぇぞ。",
-   "en": "",
+   "en": "What are you talking about? I can't play the{br}piano.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/32/01_3_007:00FE",
    "jp": "ふん！　これだから{br}役立たずの愚民は……。",
-   "en": "",
+   "en": "Hmph! This is why useless peons are so...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/32/01_3_007:012D",
    "jp": "（オレ、なんでピアノが弾けないだけで{br}　ここまで言われてんだ？）",
-   "en": "",
+   "en": "(Why am I getting chewed out this bad just for{br}not playing the piano?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

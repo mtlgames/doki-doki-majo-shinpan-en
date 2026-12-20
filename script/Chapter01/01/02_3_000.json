@@ -5,245 +5,245 @@
   {
    "id": "Chapter01/01/02_3_000:0036",
    "jp": "いらっしゃい、いらっしゃい。{br}鉛筆、消しゴム、筆記用具以外なら{br}なんでも取り揃えてるアルよー。",
-   "en": "",
+   "en": "Welcome, welcome! Pencils, erasers, writing{br}supplies? None of that--everything else, we've{br}got in stock!",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_000:00AA",
    "jp": "おおっ、この店は！",
-   "en": "",
+   "en": "Ooh, this shop!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_000:00C1",
    "jp": "ああ、この購買部。{br}まだ潰れてなかったんだな…。{br}まさか、儲かってるのか？",
-   "en": "",
+   "en": "Oh, this school store. So it still hasn't gone{br}under... Don't tell me it's actually making money?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_000:011A",
    "jp": "シモベよ、肉まんを{icon1}{icon0}",
-   "en": "",
+   "en": "Minion, the steamed pork bu{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_000:0135",
    "jp": "だから、それは売ってねぇんだよ！",
-   "en": "",
+   "en": "Like I said, they don't sell those!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_000:0160",
    "jp": "では、あんまんで我慢するですよ。",
-   "en": "",
+   "en": "Then Lulu-sama will settle for a sweet bean{br}bun, you know.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_000:0185",
    "jp": "どっちも、ねぇんだよっ！",
-   "en": "",
+   "en": "They don't have either one!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_000:01B2",
    "jp": "あ、お兄さん。また来たネ？{br}今日もナニか買ってくヨロシ！",
-   "en": "",
+   "en": "Ah, young man, back again? Pick out something{br}nice to buy today, deal?",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_000:01EF",
    "jp": "お札なら、もういらねぇよ。{br}オカルトは趣味じゃないんだ。",
-   "en": "",
+   "en": "If it's talismans, I'm done with those. Occult{br}stuff isn't my thing.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_000:0232",
    "jp": "まぁまぁ、筆記用具以外なら{br}色々揃えてるアルよ！",
-   "en": "",
+   "en": "Now, now. Long as it's not writing supplies, we've{br}got all kinds of goods!",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_000:026B",
    "jp": "相変わらずワケの分からないもの{br}ばかり置いてあるな…ん？{br}何か落ちてるぞ？",
-   "en": "",
+   "en": "Still nothing but weird stuff in here as usual...{br}Hm? Something's on the floor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_000:02C0",
    "jp": "お兄さん、どしたネ？",
-   "en": "",
+   "en": "Young man, what's wrong?",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_000:02D9",
    "jp": "生徒手帳か。誰かの落し物だな…。",
-   "en": "",
+   "en": "A student handbook. Somebody must've{br}dropped it...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_000:0304",
    "jp": "一冊１５００円アルよ！",
-   "en": "",
+   "en": "1,500 yen a pop!",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_000:0323",
    "jp": "これは売りもんじゃねぇだろうが！{br}しかも高いんだよっ！",
-   "en": "",
+   "en": "That's not merchandise, dammit! And it's{br}overpriced!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_000:0364",
    "jp": "短気は損気、{br}そんなに怒っては駄目アルよ。",
-   "en": "",
+   "en": "Lose your temper, lose your profit--no good{br}getting all worked up.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_000:0393",
    "jp": "それじゃ今日はお兄さんだけに{br}特別な物、お売りするネ！",
-   "en": "",
+   "en": "Then today, just for you, young man, I'll sell{br}you something special!",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_000:03CE",
    "jp": "特別だ？　なんなんだよ？？",
-   "en": "",
+   "en": "Special? What is it??",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_000:03F3",
    "jp": "一家に一冊、{br}{color2}月刊ヌゥー増刊・魔法陣特集号{color1}アル！{br}どうネ？　安くしとくヨ。",
-   "en": "",
+   "en": "One for every home: {color2}Monthly Nuu Special: Magic{br}Circle Issue{color1}! Interested? I'll cut you a deal.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_000:044A",
    "jp": "この表紙の写真{br}どこかで見たような気がするな…。",
-   "en": "",
+   "en": "I feel like I've seen the photo on this cover{br}somewhere...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_000:0485",
    "jp": "お？　興味津々みたいアルネ！",
-   "en": "",
+   "en": "Oh? Looks like that caught your eye!",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_000:04AA",
    "jp": "いらねーよ。{br}そういう趣味はないって言ってるだろ？",
-   "en": "",
+   "en": "I don't want it. I told you I'm not into that{br}stuff, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_000:04E7",
    "jp": "あいやー、おかしいネ？{br}喜んで買っていった娘もいるアルが…。",
-   "en": "",
+   "en": "Oh my, strange, isn't it? Another girl practically{br}jumped for joy buying a copy...",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_000:052C",
    "jp": "こんなもん買ったヤツがいるのかよ？{br}…それで買ったのはどんな奴なんだ？",
-   "en": "",
+   "en": "Somebody actually bought this thing? ...So what{br}kind of person bought it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_000:057D",
    "jp": "まず、アナタ買う。ワタシ話す。{br}そこからネ♪",
-   "en": "",
+   "en": "You buy first, I talk after--that's how it{br}works♪",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_000:05CE",
    "jp": "{color2}月刊ヌゥー増刊・魔法陣特集号{color1}を{br}手に入れた。",
-   "en": "",
+   "en": "Obtained the {color2}Monthly Nuu Special: Magic Circle{br}Issue{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_000:0623",
    "jp": "本を買ったのは、またメガネの女子か。{br}しかし…こんなくそぶ厚い本、{br}一体どうしろっていうんだよ…。",
-   "en": "",
+   "en": "A girl with glasses bought the magazine too,{br}huh. But what am I supposed to do with this{br}stupidly thick thing...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

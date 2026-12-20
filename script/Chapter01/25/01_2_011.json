@@ -5,56 +5,56 @@
   {
    "id": "Chapter01/25/01_2_011:000E",
    "jp": "カレンダーが貼ってある。",
-   "en": "",
+   "en": "There's a calendar on the wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_011:002B",
    "jp": "って、これ去年のじゃねぇか！！",
-   "en": "",
+   "en": "Wait, this is last year's!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_011:0052",
    "jp": "まほはこのカレンダーを{br}どこから手に入れたのだろう。",
-   "en": "",
+   "en": "Where did Maho get this calendar, I wonder.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_011:009C",
    "jp": "シモベよ！{br}カレンダーに赤丸が{br}付いているのです。",
-   "en": "",
+   "en": "Minion! There's a red circle on the calendar.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_011:00D3",
    "jp": "きっと、まほさんにとって{br}とても大事な日に違いないですよ！！",
-   "en": "",
+   "en": "It must be a very important day for Maho-san,{br}no doubt about it!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_011:0118",
    "jp": "ルル、そういうウソは手に持ってる{br}赤ペンを隠してから言え。",
-   "en": "",
+   "en": "Lulu, if you're gonna tell a lie like that, hide the{br}red pen in your hand first.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

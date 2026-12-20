@@ -5,191 +5,191 @@
   {
    "id": "Chapter01/00/05_3_000:0020",
    "jp": "ここなら滅多に人も来ないだろ。{br}ルル！　始めるぞ。",
-   "en": "",
+   "en": "Hardly anyone ever comes here. Lulu! Let's get{br}started.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_000:005B",
    "jp": "ルル様の協力に感謝するですよー。",
-   "en": "",
+   "en": "You should be grateful for Lulu-sama's{br}cooperation, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_000:008A",
    "jp": "{color2}めぼしいモノ{color1}はバッグに{br}ちゃんと詰めて来たですからね。{br}ぐふふふ…じゅるっ。",
-   "en": "",
+   "en": "I packed all the {color2}good stuff{color1} in the bag, after all.{br}Guhuhuhu... *slurp*.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_000:00E3",
    "jp": "{color2}怪しい物{color1}…だろ？{br}…それになんだよ、{br}気持ち悪い笑い方だな。",
-   "en": "",
+   "en": "You mean {color2}suspicious stuff{color1}... right? ...And what's{br}with that creepy laugh?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_000:012E",
    "jp": "つべこべ言わずに始めるですよー！",
-   "en": "",
+   "en": "Quit your yapping and get started already!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_000:017E",
    "jp": "あれ、西村じゃない？{br}こんなところでなにやってるの？",
-   "en": "",
+   "en": "Huh, isn't that Nishimura? What are you doing in{br}a place like this?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_000:01BB",
    "jp": "げっ！　い、いやちょっとな…。{br}お前こそなんで{br}こんなところにいるんだよ？",
-   "en": "",
+   "en": "Gah! N-Nothing, just... What are YOU doing here,{br}anyway?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_000:0214",
    "jp": "ここはオカ研の部室だもの。{br}私に言わせれば、そっちが部外者よ！",
-   "en": "",
+   "en": "This is the Occult Club's clubroom. If you ask{br}me, you're the outsider here!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_000:0257",
    "jp": "オカ研？　…ああ、オカルト研究会な。{br}（部室ができたのか…）",
-   "en": "",
+   "en": "Occult Club? ...Oh, the Occult Research Club.{br}(They got a clubroom, huh...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_000:0298",
    "jp": "で、私の城でなにしてたの！",
-   "en": "",
+   "en": "So what were you doing in my castle?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_000:02B7",
    "jp": "…そういえばお前、{br}オカルトマニアだったな。",
-   "en": "",
+   "en": "...Come to think of it, you're an occult nut,{br}right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_000:02E8",
    "jp": "こういうの詳しいんだろ？{br}ちょっと教えてくれよ。",
-   "en": "",
+   "en": "You know all about this kinda thing, don't you?{br}Fill me in a little.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_000:0327",
    "jp": "お札？　へぇ～、{br}あんたもこういうの興味あったんだ！",
-   "en": "",
+   "en": "Talismans? Well, well~. So you're into this kind{br}of thing too!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_000:0366",
    "jp": "（あ、これ{icon1}{icon2}）",
-   "en": "",
+   "en": "(Oh, this is{icon1}{icon2})",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_000:0381",
    "jp": "そ、そんなもの、私は知らないわよ！",
-   "en": "",
+   "en": "I-I don't know anything about stuff like that!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_000:03AC",
    "jp": "おいおい、ロクに見もしないで{br}知らねーはねぇだろうが。",
-   "en": "",
+   "en": "Whoa, whoa. You can't say you don't know when{br}you barely even looked.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_000:03E7",
    "jp": "魔法とかいえば、{br}飛びついてくるようなヤツが…{br}熱でもあるんじゃねーの？",
-   "en": "",
+   "en": "You, of all people, who jumps at anything about{br}magic... You running a fever or something?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_000:0438",
    "jp": "うるさいわね！{br}そんな{color2}魔女診断のお札{color1}なんて{br}見たこともないって言ってるの！",
-   "en": "",
+   "en": "Oh, be quiet! I'm telling you, I've never even{br}seen a {color2}Witch-Diagnosis Talisman{color1} like that!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_000:048B",
    "jp": "ごちゃごちゃ言ってないで、{br}ちゃんと見ろって。ほら！",
-   "en": "",
+   "en": "Quit grumbling and take a proper look. Here!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_000:04CA",
    "jp": "見たってわからないって何回言ったら…{br}なっ！？{br}こ、これ…チアの……じゃない！？",
-   "en": "",
+   "en": "How many times do I have to say looking won't{br}help... Wha?! Th-This is... the cheerleaders'......{br}isn't it?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_000:0523",
    "jp": "あ、あんた！　私にこんなモノ{br}見せてどうする気よっ！？",
-   "en": "",
+   "en": "Y-You! What are you planning, showing me stuff{br}like this?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_000:055E",
@@ -203,65 +203,65 @@
   {
    "id": "Chapter01/00/05_3_000:056D",
    "jp": "とにかく！　学級委員長の名において、{br}これは私が預からせてもらうわよ。{br}没収よ。ボ・ッ・シ・ュ・ウ！",
-   "en": "",
+   "en": "Anyway! In the name of the class rep, I'm taking{br}custody of this! It's confiscated.{br}Con-fis-ca-ted!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_000:05E0",
    "jp": "いいわね？　このヘンタイッ！！",
-   "en": "",
+   "en": "Got it? You PERVERT!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_000:061D",
    "jp": "変態？　なんだあいつ？",
-   "en": "",
+   "en": "Pervert? What's her deal?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_000:0645",
    "jp": "さぁ？{br}なんだか嵐のような女でしたねー。",
-   "en": "",
+   "en": "Who knows? She sure was a whirlwind of a{br}woman, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_000:0672",
    "jp": "バッグごと持っていっちまったし…。{br}なぁルル。お前、{br}何か変な物入れたりしなかったか？",
-   "en": "",
+   "en": "And she took the whole bag with her... Hey, Lulu.{br}You didn't put anything weird in there, did you?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_000:06D7",
    "jp": "失礼な！　天使的観点から{br}{color2}あやしいモノ{color1}を借りてきたに{br}すぎないのですよー。",
-   "en": "",
+   "en": "How rude! Lulu-sama merely borrowed a few{br}{color2}suspicious items{color1} from an angelic point of view!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_000:072E",
    "jp": "それが一番信用できないんだよ…。",
-   "en": "",
+   "en": "That's exactly what I trust least...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

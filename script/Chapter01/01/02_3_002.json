@@ -5,38 +5,38 @@
   {
    "id": "Chapter01/01/02_3_002:000D",
    "jp": "朱色の壁だ。",
-   "en": "",
+   "en": "A vermilion wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_002:001E",
    "jp": "なんでこの色をチョイスしたんだ？",
-   "en": "",
+   "en": "Why'd they pick this color?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_002:0047",
    "jp": "壁には怪しい面がかけられている。",
-   "en": "",
+   "en": "A suspicious mask hangs on the wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_002:006C",
    "jp": "これ、呪いの品とかじゃないよな……。",
-   "en": "",
+   "en": "This isn't some cursed object or something,{br}right...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

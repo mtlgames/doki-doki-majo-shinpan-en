@@ -5,38 +5,38 @@
   {
    "id": "Chapter05/26/01_2_008:000E",
    "jp": "店頭には花がたくさん{br}並べられている。",
-   "en": "",
+   "en": "Lots of flowers are lined up out front.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/26/01_2_008:003D",
    "jp": "（こんなに花があると{br}　手入れとか大変じゃないのか？）",
-   "en": "",
+   "en": "(With this many flowers, isn't it a pain to take{br}care of them?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/26/01_2_008:007C",
    "jp": "赤とか青とか黄色とか紫とか{br}色々な花があるけれど…。",
-   "en": "",
+   "en": "There are red ones, blue ones, yellow ones,{br}purple ones, all kinds of flowers, but...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/26/01_2_008:00B5",
    "jp": "一つも名前が分かんないってのは{br}ちょっとどうしたもんか…。",
-   "en": "",
+   "en": "Not knowing the name of a single one is kinda{br}sad...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

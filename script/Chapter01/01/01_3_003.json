@@ -5,20 +5,20 @@
   {
    "id": "Chapter01/01/01_3_003:000D",
    "jp": "天井にプロペラがある。",
-   "en": "",
+   "en": "There's a propeller on the ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_003:002C",
    "jp": "変わった天井だ…。",
-   "en": "",
+   "en": "What a weird ceiling...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

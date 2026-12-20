@@ -5,74 +5,74 @@
   {
    "id": "Chapter03/27/01_3_009:000E",
    "jp": "楽譜立てには何も書かれていない{br}楽譜ノートが置かれている。",
-   "en": "",
+   "en": "There's a blank music notebook on the music{br}stand.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/27/01_3_009:0051",
    "jp": "とりあえず、何か書き込んでおくか。",
-   "en": "",
+   "en": "Guess I'll scribble something in it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/27/01_3_009:0078",
    "jp": "二部休符、四部休符、全休符っと。",
-   "en": "",
+   "en": "Half rest, quarter rest, whole rest, and done.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/27/01_3_009:009D",
    "jp": "何か休んでばっかだな…。",
-   "en": "",
+   "en": "All I'm doing is resting...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/27/01_3_009:00BE",
    "jp": "音符は確かおたまじゃくしに{br}似ていると言われた。",
-   "en": "",
+   "en": "Somebody once told me music notes look like{br}tadpoles.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/27/01_3_009:00F3",
    "jp": "じゃあ、その通りにやってみるか。",
-   "en": "",
+   "en": "Then I'll draw them exactly like that.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/27/01_3_009:0118",
    "jp": "カキカキ。",
-   "en": "",
+   "en": "*Scribble scribble.*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/27/01_3_009:0127",
    "jp": "って！！{br}どこの世界に手足が生えた{br}音符が存在すんだよ！！",
-   "en": "",
+   "en": "Wait!! Where in the world do music notes grow{br}arms and legs?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

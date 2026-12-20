@@ -5,29 +5,29 @@
   {
    "id": "Chapter02/33/01_3_007:000E",
    "jp": "蛍光灯が明るく照らしている。",
-   "en": "",
+   "en": "The fluorescent lights are shining brightly.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/33/01_3_007:0033",
    "jp": "天井に気になるところはない。",
-   "en": "",
+   "en": "Nothing noteworthy about the ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/33/01_3_007:0058",
    "jp": "天井を目を凝らして見ても、{br}なにも見つからない。",
-   "en": "",
+   "en": "Even squinting at the ceiling, I can't find{br}anything.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

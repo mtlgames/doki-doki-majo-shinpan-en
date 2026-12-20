@@ -5,38 +5,38 @@
   {
    "id": "Chapter02/25/01_3_007:000F",
    "jp": "壁だ。{br}よく見るとあちこち{br}汚れている。",
-   "en": "",
+   "en": "It's a wall. Look closely and it's dirty all over.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/25/01_3_007:0040",
    "jp": "壁には駄天使が書いた落書きがある。",
-   "en": "",
+   "en": "There's graffiti on the wall drawn by the failed{br}angel.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/25/01_3_007:0078",
    "jp": "ムムッ！{br}ここの壁は少々汚いですねー。",
-   "en": "",
+   "en": "Hmm! This wall is a tad dirty, isn't it~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/25/01_3_007:00BE",
    "jp": "おお、ルル様の作品が{br}残っているのですよ。",
-   "en": "",
+   "en": "Ooh, Lulu-sama's masterpiece is still here,{br}you know.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

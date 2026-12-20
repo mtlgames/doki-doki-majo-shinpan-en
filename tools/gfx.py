@@ -12,7 +12,10 @@ ASSET is a NitroFS path (`_Data/Title/MainTitleObject_01.NCBR`). VIEW says which
   map          through the same-stem .NSCR (or map=PATH)   cell:N       NCER cell N (same-stem .NCER, or ncer=PATH)
 Every picture pixel maps to one byte of character data, so import writes indices back exactly where they came
 from. A byte shown twice (a tile the map repeats, flipped or not) must get the same new value twice, or import
-fails and names the pixels: then the art needs new tiles, which this tool does not allocate.
+fails and names the pixels. For a map view, the option `retile=1` instead rebuilds the tile set from the
+picture (deduplicated, flips found) and rewrites the NSCR; `maxtiles=N` caps it at the BG's VRAM room (the boss
+skill cards: 416, since their map sits at 0x6800 - screen base 13 is hardcoded, `mov r1, #0xd` at 0x0203C1E8,
+found with tools/debug/watch_bgctl.lua; bank H's 32 KB would allow 480 tiles with base 15).
 
 The palette: `pal=PATH` in the row, else the same-stem .NCLR, else the one NCLR in the folder. 8bpp throughout;
 index 0 is transparent. Import takes an indexed PNG (indices used as is) or RGB(A) whose every colour is in the
@@ -23,7 +26,9 @@ gfx/<GROUP>.tsv (one row per picture to change; # comments):
 png is relative to gfx/out/<GROUP>/. The generator `gen` reads optional lettering rows instead:
   asset<TAB>view<TAB>png<TAB>options<TAB>rect x,y,w,h<TAB>English<TAB>style
 style: key=value list: font=fredoka|nunito|vwf size=N wght=N ink=IDX outline=IDX fill=IDX|keep align=c|l|r
-  valign=c|t|b xscale=F lines separated by \\n in English.
+  valign=c|t|b xscale=F lh=N (line height) dx=N dy=N (nudge) cut=N (ink threshold 0-255) rotate=90|270
+  (vertical labels: 90 reads top to bottom). Lines separated by \\n in English. Several rows may letter the same
+  png: they apply in order on one picture.
 """
 import argparse
 import struct
@@ -259,6 +264,71 @@ def import_png(asset, view, png, opts, files=None):
     return bytes(data)
 
 
+def _tile_keys(px, tx, ty):
+    """The 8x8 tile at (tx, ty) as bytes, plain and h/v/hv flipped."""
+    rows = [bytes(px[tx * 8 + x, ty * 8 + y] for x in range(8)) for y in range(8)]
+    plain = b"".join(rows)
+    h = b"".join(r[::-1] for r in rows)
+    v = b"".join(rows[::-1])
+    hv = b"".join(r[::-1] for r in rows[::-1])
+    return plain, h, v, hv
+
+
+def import_retile(asset, png, opts, files=None):
+    """Map view with new tiles: rebuild the NCGR's character data from the PNG (8x8 tiles deduplicated, flips
+    included) and rewrite the NSCR to point at them. Returns {path: bytes} for both files. maxtiles=N (option)
+    is the VRAM room for this BG's characters; more distinct tiles than that fails."""
+    data = bytearray(read(asset, files))
+    nscr_path = opts.get("map") or sibling(asset, "NSCR")
+    m = bytearray(read(nscr_path, files))
+    ch = Char(data)
+    if ch.linear:
+        raise ValueError(f"{asset}: retile needs tiled character data")
+    p, _ = block(m, b"NRCS")
+    sw, sh, _mode, _fmt, msize = struct.unpack_from("<HHHHI", m, p)
+    img = Image.open(png)
+    if img.size != (sw, sh):
+        raise ValueError(f"{png}: {img.size}, the map is {(sw, sh)}")
+    px = indices(img, palette(find_palette(asset, opts), files))
+    tiles, seen = [], {}
+    entries = []
+    tw = sw // 8
+    for i in range(msize // 2):
+        tx, ty = i % tw, i // tw
+        old = struct.unpack_from("<H", m, p + 12 + i * 2)[0]
+        keys = _tile_keys(px, tx, ty)
+        for flip, k in enumerate(keys):  # 0 plain, 1 h, 2 v, 3 hv
+            if k in seen:
+                t = seen[k]
+                break
+        else:
+            t, flip = len(tiles), 0
+            tiles.append(keys[0])
+            seen.setdefault(keys[0], t)
+        hf, vf = flip & 1, flip >> 1
+        entries.append((old & 0xF000) | (vf << 11) | (hf << 10) | t)
+    limit = int(opts.get("maxtiles", 1024))
+    if len(tiles) > limit:
+        raise ValueError(f"{png}: {len(tiles)} distinct tiles, over maxtiles={limit}")
+    for i, e in enumerate(entries):
+        struct.pack_into("<H", m, p + 12 + i * 2, e)
+    rows_t = (len(tiles) + 31) // 32
+    tiles += [bytes(64)] * (rows_t * 32 - len(tiles))
+    chars = b"".join(tiles)
+    rp, rsize = block(data, b"RAHC")
+    start, end = rp - 8, rp - 8 + rsize          # the RAHC block, header included
+    head = bytearray(data[start:ch.off])         # block header + RAHC fields
+    struct.pack_into("<I", head, 4, len(head) + len(chars))
+    struct.pack_into("<HH", head, 8, rows_t, 32)
+    struct.pack_into("<I", head, 8 + 16, len(chars))
+    rest = bytearray(data[end:])
+    if rest[:4] == b"SOPC":                      # SOPC keeps the sheet's width/height in tiles
+        struct.pack_into("<HH", rest, 12, 32, rows_t)
+    out = bytearray(data[:start]) + head + chars + rest
+    struct.pack_into("<I", out, 8, len(out))
+    return {asset: bytes(out), nscr_path: bytes(m)}
+
+
 def parse_opts(s):
     return dict(kv.split("=", 1) for kv in (s or "").split() if "=" in kv)
 
@@ -338,6 +408,8 @@ def letter(base, rect, text, style):
     if scale != 1:
         glyphs = glyphs.resize((max(1, round(glyphs.width * scale)), glyphs.height), Image.LANCZOS)
     glyphs = glyphs.point(lambda v: 255 if v >= int(st.get("cut", 110)) else 0)
+    if st.get("rotate"):  # vertical labels: 90 = reads top to bottom, 270 = bottom to top
+        glyphs = glyphs.rotate(-int(st["rotate"]), expand=True)
     gw, gh = glyphs.size
     align, valign = st.get("align", "c"), st.get("valign", "c")
     ox = x + pad + {"l": 0, "r": w - 2 * pad - gw}.get(align, (w - 2 * pad - gw) // 2) + int(st.get("dx", 0))
@@ -390,8 +462,11 @@ def apply_all(rom_obj, check=False):
                 raise FileNotFoundError(f"{tsv.name}: {path} missing (run gfx.py gen {group})")
             fid = rom_obj.filenames.idOf(asset)
             cur = {asset: bytes(rom_obj.files[fid])}
-            new = import_png(asset, view, path, parse_opts(opts), files={**cur, **files})
-            files[asset] = new
+            o = parse_opts(opts)
+            if view == "map" and o.get("retile"):
+                files.update(import_retile(asset, path, o, files={**cur, **files}))
+            else:
+                files[asset] = import_png(asset, view, path, o, files={**cur, **files})
             count += 1
     if not check:
         for asset, data in files.items():

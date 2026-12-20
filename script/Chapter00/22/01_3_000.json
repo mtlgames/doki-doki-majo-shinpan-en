@@ -5,65 +5,65 @@
   {
    "id": "Chapter00/22/01_3_000:005E",
    "jp": "こんなところに何か用ですか？",
-   "en": "",
+   "en": "Got some business out here?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/22/01_3_000:007F",
    "jp": "別に？",
-   "en": "",
+   "en": "Not really.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/22/01_3_000:0090",
    "jp": "じゃあ、{br}遊んでないで魔女探しするですよー！",
-   "en": "",
+   "en": "Then quit goofing off and go hunt for witches~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/22/01_3_000:00DC",
    "jp": "校門…{br}漢字を間違えると大変なことに…。",
-   "en": "",
+   "en": "The school's front entrance... Slip up and say{br}\"rear entrance\" and things get real awkward,{br}you know...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/22/01_3_000:0124",
    "jp": "ん？　校門で待ち伏せですか？",
-   "en": "",
+   "en": "Hm? Lying in wait at the school gate?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/22/01_3_000:0160",
    "jp": "犯人は学園の中にいるのです！！",
-   "en": "",
+   "en": "The culprit is inside the Academy!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/22/01_3_000:0183",
    "jp": "犯人ってなんだよ？",
-   "en": "",
+   "en": "What culprit?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

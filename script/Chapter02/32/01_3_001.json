@@ -5,92 +5,92 @@
   {
    "id": "Chapter02/32/01_3_001:000F",
    "jp": "厚いガラスの窓だ。",
-   "en": "",
+   "en": "It's a window with thick glass.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/32/01_3_001:0026",
    "jp": "教室の窓よりも厚いな。{br}防音用か？",
-   "en": "",
+   "en": "It's thicker than the classroom windows. For{br}soundproofing?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/32/01_3_001:0051",
    "jp": "窓からグラウンドが見える。",
-   "en": "",
+   "en": "I can see the sports grounds from the window.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/32/01_3_001:0070",
    "jp": "見知った顔はいないみたいだ。",
-   "en": "",
+   "en": "Doesn't look like there's anyone I know out{br}there.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/32/01_3_001:0095",
    "jp": "グラウンドには一人で{br}チアの練習をしている男子生徒がいる。",
-   "en": "",
+   "en": "There's a guy on the sports grounds practicing{br}cheerleading all by himself.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/32/01_3_001:00D4",
    "jp": "……チア部に男子って、いるのか？",
-   "en": "",
+   "en": "......Are there even guys in the Cheer Club?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/32/01_3_001:00FD",
    "jp": "男子生徒がチアの練習をしている。",
-   "en": "",
+   "en": "A guy is practicing cheerleading.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/32/01_3_001:012F",
    "jp": "し、シモベ！{br}なんですかあれは！？",
-   "en": "",
+   "en": "M-Minion! What on earth is that?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/32/01_3_001:0156",
    "jp": "さ、さあな。",
-   "en": "",
+   "en": "B-Beats me.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/32/01_3_001:0171",
    "jp": "うぅ…、気持ち悪いものを{br}見てしまったのです。",
-   "en": "",
+   "en": "Ugh... Lulu-sama has seen something gross,{br}you know.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

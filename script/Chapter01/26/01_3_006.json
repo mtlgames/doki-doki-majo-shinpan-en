@@ -5,29 +5,29 @@
   {
    "id": "Chapter01/26/01_3_006:000E",
    "jp": "床は意外とキレイにされている。",
-   "en": "",
+   "en": "The floor is surprisingly clean.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/26/01_3_006:0035",
    "jp": "床にはなにも{br}落ちていない。",
-   "en": "",
+   "en": "There's nothing lying on the floor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/26/01_3_006:005A",
    "jp": "ここには、ときどき{color2}黒い悪魔{color1}が{br}出るらしい。",
-   "en": "",
+   "en": "Apparently, the {color2}black devil{color1} shows up here now{br}and then.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

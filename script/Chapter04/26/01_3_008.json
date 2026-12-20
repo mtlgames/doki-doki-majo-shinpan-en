@@ -5,20 +5,20 @@
   {
    "id": "Chapter04/26/01_3_008:0028",
    "jp": "　{br}　　　逆パンダをつかまえた！！",
-   "en": "",
+   "en": " {br}   You caught a Reverse Panda!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/26/01_3_008:0056",
    "jp": "…どうやって入ってたんだ？",
-   "en": "",
+   "en": "...How did it get in there?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

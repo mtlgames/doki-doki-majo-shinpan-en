@@ -5,119 +5,119 @@
   {
    "id": "Chapter00/03/01_1_001:003E",
    "jp": "アクジは{color2}ナマ足{color1}に{br}興味はないのですか～？",
-   "en": "",
+   "en": "Aren't you interested in {color2}bare legs{color1}, Akuji~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/03/01_1_001:006F",
    "jp": "それより{icon1}{icon0}",
-   "en": "",
+   "en": "More importantly{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/03/01_1_001:008B",
    "jp": "まさか、ストッキング派ですか！？",
-   "en": "",
+   "en": "Don't tell me you're a stockings man?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/03/01_1_001:00B0",
    "jp": "それもいい{icon1}{icon0}",
-   "en": "",
+   "en": "Those are nice too{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/03/01_1_001:00CA",
    "jp": "いやいやいや、{br}やっぱりそれは邪道ですよ！",
-   "en": "",
+   "en": "No, no, no, that's just heresy after all!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/03/01_1_001:00FD",
    "jp": "…もう好きにしてくれ…。",
-   "en": "",
+   "en": "...Do whatever you want...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/03/01_1_001:0130",
    "jp": "ほれほれ、こっちを見るのです。",
-   "en": "",
+   "en": "Come on, come on, look over here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/03/01_1_001:0153",
    "jp": "どうです、アクジ？{br}ルル様のしなやかでぷにっとした{br}この足…グッときませんか？",
-   "en": "",
+   "en": "Well, Akuji? Lulu-sama's supple, squishy-soft{br}legs... Don't they just get your heart racing?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/03/01_1_001:01AA",
    "jp": "いや…べつにこないな。",
-   "en": "",
+   "en": "Nope... Not really.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/03/01_1_001:01CB",
    "jp": "く、屈辱なのですよ…。",
-   "en": "",
+   "en": "Th-The humiliation...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/03/01_1_001:01E6",
    "jp": "仮の姿とはいえ、{br}アクジごときを悩殺できないなんて…。",
-   "en": "",
+   "en": "Even if this is only Lulu-sama's temporary form,{br}to fail to knock dead the likes of Akuji...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/03/01_1_001:0221",
    "jp": "てか、仮の姿ってなんだよ？",
-   "en": "",
+   "en": "Wait, what do you mean, \"temporary form\"?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/03/01_1_001:0254",
    "jp": "…所詮はアクジも愚民のひとり、{br}この脚線美がわからないのですねぇ。",
-   "en": "",
+   "en": "...In the end, Akuji's just another peon who can't{br}appreciate the beauty of these legs.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/03/01_1_001:029F",
@@ -149,11 +149,11 @@
   {
    "id": "Chapter00/03/01_1_001:02C0",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

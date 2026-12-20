@@ -5,256 +5,256 @@
   {
    "id": "Chapter03/03/01_2_030:001C",
    "jp": "ここに人骨を埋めたのね？{br}…雰囲気はバッチリだわ！",
-   "en": "",
+   "en": "So this is where they buried the human bones?{br}...The atmosphere's perfect!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/03/01_2_030:0057",
    "jp": "ったく…ただの設計ミスだろ？",
-   "en": "",
+   "en": "Sheesh... It's just a design flaw, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/03/01_2_030:007E",
    "jp": "いいえ！　よく見てみなさいよ。{br}中に骨が埋まってそうな{br}模様に見えない？",
-   "en": "",
+   "en": "No! Take a good look. Doesn't that pattern look{br}like there are bones buried inside?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/03/01_2_030:00CD",
    "jp": "そう言われれば確かに",
-   "en": "",
+   "en": "Now that you mention it...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter03/03/01_2_030:00E2",
    "jp": "気のせいだって",
-   "en": "",
+   "en": "It's just your imagination",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter03/03/01_2_030:00F5",
    "jp": "んー…？{br}確かに…そんな感じもするな。",
-   "en": "",
+   "en": "Hmm...? Yeah... I guess it kinda does.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/03/01_2_030:0126",
    "jp": "でしょ！？　絶対そうよ！{br}間違いないわ！{br}よし、ここは本物ね。",
-   "en": "",
+   "en": "Right?! It totally does! No doubt about it! Okay,{br}this one's the real deal.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/03/01_2_030:0170",
    "jp": "気のせいだって。{br}塗装だってキレイじゃねぇか。",
-   "en": "",
+   "en": "It's just your imagination. The paint job's even{br}nice and clean.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/03/01_2_030:01A3",
    "jp": "こんなとこに人骨が{br}埋まってるわけないだろ。",
-   "en": "",
+   "en": "There's no way human bones are buried in a place{br}like this.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/03/01_2_030:01DA",
    "jp": "もうっ！{br}ロマンの欠片もないの！？",
-   "en": "",
+   "en": "Honestly! Don't you have a shred of romance{br}in you?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/03/01_2_030:0201",
    "jp": "自分の学園に人骨が埋まってる{br}ロマンなんていらねぇよ！",
-   "en": "",
+   "en": "I don't need the \"romance\" of human bones{br}buried in my own school!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/03/01_2_030:0258",
    "jp": "ふぅ。{br}これで７ヶ所全部ね？",
-   "en": "",
+   "en": "Phew. That makes all seven places, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/03/01_2_030:027F",
    "jp": "ありがとうアクジ、助かったわ！",
-   "en": "",
+   "en": "Thanks, Akuji, you were a big help!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/03/01_2_030:02A2",
    "jp": "まっ、どういたしましてってヤツだ。",
-   "en": "",
+   "en": "Eh, \"you're welcome,\" or whatever.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/03/01_2_030:02CF",
    "jp": "この調査結果をもとに{br}オカ研の全勢力を投入して{br}さらに詳しく調べてみせるわ！",
-   "en": "",
+   "en": "Based on these findings, I'll throw the full{br}might of the Occult Club into investigating even{br}further!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/03/01_2_030:0320",
    "jp": "あとで本にまとめるから。{br}あっ！　もちろん{br}あんたの名前も載せるわよ？",
-   "en": "",
+   "en": "I'll compile it all into a book later. Oh! Of{br}course, I'll put your name in it too, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/03/01_2_030:036B",
    "jp": "載せなくていいっつーの！",
-   "en": "",
+   "en": "I said you don't have to put it in!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/03/01_2_030:038E",
    "jp": "じゃあね、アクジ！{br}本当に感謝してるから！",
-   "en": "",
+   "en": "See you, Akuji! I really mean it, thank you!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/03/01_2_030:03C7",
    "jp": "…はぁ、やっと一仕事終わったぜ。",
-   "en": "",
+   "en": "...Phew, one job finally done.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/03/01_2_030:0415",
    "jp": "マリア、もうそろそろ{br}遅くなってきたし、{br}今日はこの辺までにしないか？",
-   "en": "",
+   "en": "Maria, it's starting to get late. Why don't we{br}call it a day?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/03/01_2_030:0466",
    "jp": "そうね、次の場所は{br}また明日にしましょう。",
-   "en": "",
+   "en": "You're right. Let's do the next place tomorrow.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/03/01_2_030:0495",
    "jp": "え！？{br}明日もやんの！？",
-   "en": "",
+   "en": "What?! We're doing this tomorrow too?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/03/01_2_030:04B8",
    "jp": "当然でしょ？{br}学園七不思議はまだ{br}解明されていないんだから。",
-   "en": "",
+   "en": "Obviously! The Seven School Mysteries haven't{br}been solved yet.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/03/01_2_030:04F9",
    "jp": "はぁ…。",
-   "en": "",
+   "en": "Sigh...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/03/01_2_030:0510",
    "jp": "アクジ。{br}また明日もよろしくね？",
-   "en": "",
+   "en": "Akuji. I'm counting on you again tomorrow, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/03/01_2_030:0535",
    "jp": "しょうがねぇな。{br}分かったよ。{br}付き合わせていただきますよ。",
-   "en": "",
+   "en": "Can't be helped. Fine. I'll humbly tag along.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/03/01_2_030:0590",
    "jp": "さっ、次に行くわよ！",
-   "en": "",
+   "en": "Come on, on to the next one!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/03/01_2_030:05A9",
    "jp": "まだやんのかよ…。",
-   "en": "",
+   "en": "We're still going...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

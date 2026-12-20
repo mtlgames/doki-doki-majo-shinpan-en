@@ -5,56 +5,56 @@
   {
    "id": "Chapter01/00/03_2_007:000E",
    "jp": "壁に変わったところは{br}見られない。",
-   "en": "",
+   "en": "Nothing unusual about the wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_007:0039",
    "jp": "ＭのＢは○○センチと書かれている。",
-   "en": "",
+   "en": "It says \"M's B: XX cm.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_007:0060",
    "jp": "センチの前の部分…、{br}塗りつぶされててなにが{br}書いてあったかわからないな。",
-   "en": "",
+   "en": "The part before \"cm\"... It's blacked out, so I{br}can't tell what it said.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_007:00B3",
    "jp": "　{br}　　　　　　{color2}覗き撃退数{color1}",
-   "en": "",
+   "en": " {br}      {color2}Peepers Repelled{color1}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_007:00D6",
    "jp": "正正正正正正正正正正{br}正正正正正正正{icon1}{icon0}",
-   "en": "",
+   "en": "||||/ ||||/ ||||/ ||||/ ||||/ ||||/ ||||/ ||||/ ||||/ ||||/{br}||||/ ||||/ ||||/ ||||/ ||||/ ||||/ ||||/{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_007:0103",
    "jp": "かなり多いな…。",
-   "en": "",
+   "en": "That's a lot...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

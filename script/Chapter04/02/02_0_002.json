@@ -5,56 +5,56 @@
   {
    "id": "Chapter04/02/02_0_002:0034",
    "jp": "理科準備室の扉だ。",
-   "en": "",
+   "en": "The door to the science prep room.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/02_0_002:004F",
    "jp": "実験器具や{br}危険な薬品がおかれた部屋だ。",
-   "en": "",
+   "en": "It's the room where they keep lab equipment and{br}dangerous chemicals.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/02_0_002:0080",
    "jp": "カギがかかっていて{br}普段は入ることができない。",
-   "en": "",
+   "en": "It's locked, so you normally can't get in.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/02_0_002:00B7",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/02_0_002:00CA",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/02_0_002:00DD",
    "jp": "何もありませんよー。",
-   "en": "",
+   "en": "There's nothing here, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,110 +5,110 @@
   {
    "id": "Chapter04/31/01_3_004:000D",
    "jp": "１階部分の廊下だ。{br}何人か生徒が歩いている。",
-   "en": "",
+   "en": "The first-floor hallway. A few students are{br}walking by.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_004:004D",
    "jp": "（走っているヤツが１人もいない。{br}　平和な証拠だ）",
-   "en": "",
+   "en": "(Not a single person running. Proof of peace.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_004:0088",
    "jp": "（走っているヤツが、{br}　今は１人もいない。{br}　ヤツが戻ってこない限り平和だ）",
-   "en": "",
+   "en": "(Not a single person running right now. It's{br}peaceful, as long as that guy doesn't come{br}back.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_004:00EF",
    "jp": "ゴミ袋が置いてある。{br}誰かが置き忘れてるのか？",
-   "en": "",
+   "en": "There's a garbage bag here. Did someone{br}forget it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_004:0122",
    "jp": "（このパターンだと、{br}　オレが持っていく羽目に…{br}　ん？）",
-   "en": "",
+   "en": "(The way this usually goes, I'll be the one stuck{br}hauling it... Hm?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_004:0161",
    "jp": "右側から男子生徒が走りこんできた。{br}そして彼は、{br}ゴミ袋の前で踏みとどまり{icon1}{icon0}",
-   "en": "",
+   "en": "A boy came running in from the right. And{br}then he skidded to a stop in front of the{br}garbage bag{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_004:01B4",
    "jp": "くんかくんか！{br}オタカラハッケーーーーン！！",
-   "en": "",
+   "en": "*Sniff sniff!* TREASURE SPOTTEEEEEED!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "男子生徒",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_004:01E5",
    "jp": "そして彼は、{br}ゴミ袋をかかえて去っていった。",
-   "en": "",
+   "en": "And then he hugged the garbage bag and{br}ran off.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_004:0216",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_004:0229",
    "jp": "か、関わりたくねぇ…",
-   "en": "",
+   "en": "I-I don't wanna get involved...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_004:0246",
    "jp": "{color2}オタカラ{color1}は持ち去られた後だ。",
-   "en": "",
+   "en": "The {color2}treasure{color1} has already been carried off.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_004:026B",
    "jp": "（どこらへんが、{br}　{color2}オタカラ{color1}だったのだろう…？）",
-   "en": "",
+   "en": "(What part of that was {color2}treasure{color1}, exactly...?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

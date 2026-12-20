@@ -5,56 +5,56 @@
   {
    "id": "Chapter04/28/01_3_006:000E",
    "jp": "バスゲットゴールだ。",
-   "en": "",
+   "en": "A basketball hoop.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/28/01_3_006:0027",
    "jp": "（今は閉まってるみたいだな）",
-   "en": "",
+   "en": "(Looks like it's closed for now.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/28/01_3_006:004C",
    "jp": "すごいダンクシュートを、{br}響かせるバスケットゴールだ。",
-   "en": "",
+   "en": "A basketball hoop that rings out with awesome{br}slam dunks.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/28/01_3_006:0087",
    "jp": "（もっともそれは{br}　デキるヤツの話だけれど）",
-   "en": "",
+   "en": "(Well, that's only if you're any good.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/28/01_3_006:00BC",
    "jp": "ぶら下がり健康器だ。",
-   "en": "",
+   "en": "A hang-from-it fitness gadget.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/28/01_3_006:00D5",
    "jp": "違う、{br}バスケットゴールの皮を被った、{br}ぶら下がり健康器だ。",
-   "en": "",
+   "en": "No, it's a hang-from-it fitness gadget in{br}basketball-hoop clothing.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,56 +5,56 @@
   {
    "id": "Chapter04/00/15_0_004:0038",
    "jp": "校内用スピーカーだ。{br}特におかしなところはない。",
-   "en": "",
+   "en": "The school's PA speaker. Nothing weird about it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/15_0_004:0075",
    "jp": "このスピーカーに呼び出されたことが{br}結構あったりする。",
-   "en": "",
+   "en": "I've actually been called in over this speaker a{br}fair number of times.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/15_0_004:00B6",
    "jp": "（まぁ、オレはちょい悪だから{br}　呼ばれても{br}　たまにしか行かないけどな）",
-   "en": "",
+   "en": "(Well, I'm a mild delinquent, so even when they{br}call me, I only show up once in a while.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/15_0_004:0153",
    "jp": "校内用スピーカーだが、{br}特に変わった様子はないな。",
-   "en": "",
+   "en": "The school's PA speaker. Nothing appears out of{br}the ordinary.",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/15_0_004:01A9",
    "jp": "（お昼の放送が楽しみだ…）",
-   "en": "",
+   "en": "(I look forward to the lunchtime broadcast...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/15_0_004:01E7",
    "jp": "（今週の可愛い物ベスト１０の{br}　コーナーがあたしのお気に入りだ）",
-   "en": "",
+   "en": "(The \"Top 10 Cute Things of the Week\" segment{br}is my favorite.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "御堂あやめ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

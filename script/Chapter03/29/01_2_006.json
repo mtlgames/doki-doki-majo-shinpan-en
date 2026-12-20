@@ -5,29 +5,29 @@
   {
    "id": "Chapter03/29/01_2_006:000E",
    "jp": "上には色とりどりな{br}旗がつるされている。",
-   "en": "",
+   "en": "Colorful flags are strung up overhead.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/29/01_2_006:003F",
    "jp": "祭りの時期になると{br}旗がちょうちんに変わる{br}という話を聞いたことがある。",
-   "en": "",
+   "en": "I've heard that when festival season comes{br}around, the flags get swapped out for paper{br}lanterns.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/29/01_2_006:0090",
    "jp": "よく見ると旗に混じって{br}一つだけペナントが{br}つるされている。",
-   "en": "",
+   "en": "Looking closer, there's a single pennant hanging{br}among the flags.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

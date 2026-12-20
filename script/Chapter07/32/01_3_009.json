@@ -5,11 +5,11 @@
   {
    "id": "Chapter07/32/01_3_009:0039",
    "jp": "天井ですよー。",
-   "en": "",
+   "en": "It's the ceiling, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/32/01_3_009:0050",
@@ -23,20 +23,20 @@
   {
    "id": "Chapter07/32/01_3_009:0064",
    "jp": "天井に変わったところはない。",
-   "en": "",
+   "en": "Nothing unusual about the ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/32/01_3_009:0089",
    "jp": "天井に変わったところはない。",
-   "en": "",
+   "en": "Nothing unusual about the ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/32/01_3_009:00AA",
@@ -59,11 +59,11 @@
   {
    "id": "Chapter07/32/01_3_009:00EE",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,38 +5,38 @@
   {
    "id": "Chapter03/26/01_3_007:000E",
    "jp": "照明は今体育館を明るく照らしている。",
-   "en": "",
+   "en": "The lights are brightly illuminating the gym{br}right now.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/26/01_3_007:003B",
    "jp": "そういえば、体育館の照明って{br}切れることがあるのだろうか。",
-   "en": "",
+   "en": "Come to think of it, do gym lights ever{br}burn out?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/26/01_3_007:007A",
    "jp": "切れたとしたら、いったい{br}どういう風に替えるのか少し気になる。",
-   "en": "",
+   "en": "If they did, I'm kinda curious how they'd even{br}change them.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/26/01_3_007:00C1",
    "jp": "体育館の照明は点くときも{br}消えるときもやたらと{br}ゆっくりしている。",
-   "en": "",
+   "en": "The gym lights are ridiculously slow, both{br}turning on and turning off.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

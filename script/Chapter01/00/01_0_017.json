@@ -5,29 +5,29 @@
   {
    "id": "Chapter01/00/01_0_017:000F",
    "jp": "プリントが２枚貼ってある。",
-   "en": "",
+   "en": "Two handouts are posted here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/01_0_017:0032",
    "jp": "体の部位の名称が書かれた{br}プリントが貼ってある。",
-   "en": "",
+   "en": "There's a handout posted with the names of{br}body parts.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/01_0_017:006B",
    "jp": "今月配られたプリントが貼ってある。",
-   "en": "",
+   "en": "This month's handout is posted here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

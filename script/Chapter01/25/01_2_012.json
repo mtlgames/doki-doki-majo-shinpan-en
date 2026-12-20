@@ -5,56 +5,56 @@
   {
    "id": "Chapter01/25/01_2_012:000E",
    "jp": "{color2}火の用心{color1}と書かれている。",
-   "en": "",
+   "en": "It says {color2}BEWARE OF FIRE{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_012:002F",
    "jp": "（この家に火の元があるのか？）",
-   "en": "",
+   "en": "(Is there even anything in this house that could{br}start a fire?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_012:0056",
    "jp": "そういえば、{br}この家に消火具って{br}置いてあるのか？",
-   "en": "",
+   "en": "Come to think of it, does this house even have a{br}fire extinguisher?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_012:00A2",
    "jp": "用心するにこしたことはないのです！！",
-   "en": "",
+   "en": "You can never be too careful!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_012:00CB",
    "jp": "な、なんだよいきなり…。",
-   "en": "",
+   "en": "Wh-What's with you all of a sudden...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_012:00EE",
    "jp": "いえいえ、特に意味はないのですよー。",
-   "en": "",
+   "en": "Oh, no no, it doesn't mean anything in particular,{br}you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

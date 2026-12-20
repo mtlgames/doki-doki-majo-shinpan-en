@@ -5,47 +5,47 @@
   {
    "id": "Chapter04/00/10_0_002:0025",
    "jp": "正門をくぐると、時計塔と{br}購買部と食堂があって、{br}その先に校舎がある。",
-   "en": "",
+   "en": "Through the main gate are the clock tower, the{br}School Store and the cafeteria, with the school{br}building beyond them.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/10_0_002:0070",
    "jp": "時間がない時には{br}この道のりが少し辛い。",
-   "en": "",
+   "en": "When I'm short on time, this route is a bit of{br}a pain.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/10_0_002:00A4",
    "jp": "走って登校する生徒を{br}ちらほら見かける。",
-   "en": "",
+   "en": "I spot a few students running to school.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/10_0_002:00D1",
    "jp": "結構時間がおしてるのか？",
-   "en": "",
+   "en": "Am I running pretty late?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/10_0_002:00F5",
    "jp": "一日の始まりと終わりは{br}必ずこの門を通っている。",
-   "en": "",
+   "en": "Every one of my days begins and ends with{br}passing through this gate.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

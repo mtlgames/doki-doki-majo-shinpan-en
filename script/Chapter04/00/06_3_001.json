@@ -5,38 +5,38 @@
   {
    "id": "Chapter04/00/06_3_001:0034",
    "jp": "１{icon2}Ｃの教室の扉だ。",
-   "en": "",
+   "en": "The door to Class 1{icon2}C.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/06_3_001:005A",
    "jp": "ん？　この扉…{br}うちの教室より開けにくいな…。",
-   "en": "",
+   "en": "Hm? This door... is harder to open than ours...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/06_3_001:0095",
    "jp": "教室の扉だ。{br}少しだけ開けづらい。",
-   "en": "",
+   "en": "A classroom door. It's a little hard to open.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/06_3_001:00C4",
    "jp": "たてつけが悪いな…。",
-   "en": "",
+   "en": "It's badly fitted...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

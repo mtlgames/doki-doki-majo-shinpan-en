@@ -5,65 +5,65 @@
   {
    "id": "Chapter03/32/01_3_006:000D",
    "jp": "天井には蛍光灯がある。",
-   "en": "",
+   "en": "There's a fluorescent light on the ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_006:0028",
    "jp": "どこに行っても同じ蛍光灯だから{br}少し面白みがないような気がする。",
-   "en": "",
+   "en": "It's the same fluorescent lights everywhere I{br}go, so it feels a little boring.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_006:006D",
    "jp": "蛍光灯じゃなくて{br}別のものにしてはどうだ。",
-   "en": "",
+   "en": "Why not use something other than fluorescent{br}lights?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_006:009C",
    "jp": "例えばシャンデリアとか。",
-   "en": "",
+   "en": "A chandelier, for example.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_006:00B9",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_006:00C8",
    "jp": "落ち着かねぇよ、そんな部屋…。",
-   "en": "",
+   "en": "I'd never be able to relax in a room like that...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_006:00EF",
    "jp": "蛍光灯以外、特に何もない。",
-   "en": "",
+   "en": "Nothing in particular besides the fluorescent{br}lights.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

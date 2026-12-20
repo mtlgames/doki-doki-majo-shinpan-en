@@ -5,68 +5,68 @@
   {
    "id": "Chapter04/23/01_2_006:0007",
    "jp": "ん？",
-   "en": "",
+   "en": "Hm?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/23/01_2_006:0013",
    "jp": "この蛍光灯…",
-   "en": "",
+   "en": "This fluorescent light...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter04/23/01_2_006:0020",
    "jp": "その蛍光灯…",
-   "en": "",
+   "en": "That fluorescent light...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter04/23/01_2_006:002D",
    "jp": "あの蛍光灯…",
-   "en": "",
+   "en": "That light over there...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter04/23/01_2_006:003E",
    "jp": "（この蛍光灯、{br}　紙ひこうきが挟まってる…）",
-   "en": "",
+   "en": "(There's a paper airplane stuck in this{br}fluorescent light...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/23/01_2_006:0073",
    "jp": "（その蛍光灯、{br}　チカチカ点滅してる。{br}　今が交換時期かな？）",
-   "en": "",
+   "en": "(That fluorescent light is flickering. Is it time{br}to replace it?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/23/01_2_006:00BA",
    "jp": "（あの蛍光灯、{br}　他の蛍光灯と色が違う）",
-   "en": "",
+   "en": "(That light over there is a different color from{br}the others.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

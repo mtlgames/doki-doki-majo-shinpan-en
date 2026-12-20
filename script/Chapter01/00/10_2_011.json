@@ -5,20 +5,20 @@
   {
    "id": "Chapter01/00/10_2_011:0016",
    "jp": "担任のブックスタンドだ。{br}マリアのことを調べられそうな物は{br}なさそうだ。",
-   "en": "",
+   "en": "It's my homeroom teacher's bookstand. Doesn't{br}look like anything here will tell me about Maria.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/10_2_011:006A",
    "jp": "机のほうを探そう。",
-   "en": "",
+   "en": "I'll search the desk instead.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

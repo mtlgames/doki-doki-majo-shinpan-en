@@ -5,83 +5,83 @@
   {
    "id": "Chapter04/02/02_0_003:0034",
    "jp": "実験器具の取り扱いが書かれた{br}紙が貼られている。",
-   "en": "",
+   "en": "There's a sheet posted about how to handle lab{br}equipment.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/02_0_003:006D",
    "jp": "『実験器具の取り扱いについて』",
-   "en": "",
+   "en": "\"On the Handling of Lab Equipment\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/02_0_003:0090",
    "jp": "実験器具の中にはとても高価で{br}壊れやすい物があるので、{br}丁寧に扱ってください。",
-   "en": "",
+   "en": "Some lab equipment is very expensive and{br}fragile, so please handle it with care.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/02_0_003:00E3",
    "jp": "ビーカーや試験管などの{br}ガラス器具は割れたりすると…、",
-   "en": "",
+   "en": "If glassware such as beakers and test tubes{br}breaks...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/02_0_003:011E",
    "jp": "ガラスの破片や中の薬品に触れてしまう{br}ことがあるので取り扱いには{br}十分注意してください。",
-   "en": "",
+   "en": "...you may come into contact with glass shards{br}or the chemicals inside, so please take great{br}care when handling it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/02_0_003:017F",
    "jp": "他に気になるものはない。",
-   "en": "",
+   "en": "Nothing else catches my eye.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/02_0_003:01A0",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/02_0_003:01B3",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/02/02_0_003:01C6",
    "jp": "何もありませんよー。",
-   "en": "",
+   "en": "There's nothing here, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

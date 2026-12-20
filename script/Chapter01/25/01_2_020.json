@@ -5,29 +5,29 @@
   {
    "id": "Chapter01/25/01_2_020:0025",
    "jp": "逆パンダが眠っている…。",
-   "en": "",
+   "en": "A Reverse Panda is sleeping...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_020:0049",
    "jp": "と、思ったら畳のにおいを{br}かいでいるだけだった。",
-   "en": "",
+   "en": "Or so I thought, but it was just sniffing the{br}tatami.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_020:0085",
    "jp": "逆パンダが畳のにおいをかいでいる。",
-   "en": "",
+   "en": "A Reverse Panda is sniffing the tatami.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

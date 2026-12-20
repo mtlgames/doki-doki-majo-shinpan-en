@@ -5,56 +5,56 @@
   {
    "id": "Chapter04/04/01_0_003:0034",
    "jp": "教室の窓からは校門が見える。",
-   "en": "",
+   "en": "From the classroom window, you can see the{br}school gate.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/01_0_003:0059",
    "jp": "ＵＦＯ型の雲が浮かんでいる。",
-   "en": "",
+   "en": "There's a UFO-shaped cloud floating by.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/01_0_003:007A",
    "jp": "（マリア、惜しかったな）",
-   "en": "",
+   "en": "(Too bad you missed it, Maria.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/01_0_003:009B",
    "jp": "うかつに窓を調べると、{br}オレの冒険が終わってしまうので、{br}注意が必要だ。",
-   "en": "",
+   "en": "If I examine the window carelessly, my{br}adventure could come to an end, so I need to be{br}careful.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/01_0_003:00EC",
    "jp": "うかつに窓を調べると、{br}オレの冒険が終わってしまうので、{br}注意が必要だ。",
-   "en": "",
+   "en": "If I examine the window carelessly, my{br}adventure could come to an end, so I need to be{br}careful.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/01_0_003:0139",
    "jp": "（オレはちょい悪だから、{br}　何も起こらないと信じたい）",
-   "en": "",
+   "en": "(I'm a mild delinquent, so I'd like to believe{br}nothing will happen.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

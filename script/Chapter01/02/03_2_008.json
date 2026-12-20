@@ -5,20 +5,20 @@
   {
    "id": "Chapter01/02/03_2_008:000D",
    "jp": "空は晴れている。{br}今日もいい天気だ。",
-   "en": "",
+   "en": "The sky is clear. Another nice day today.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/02/03_2_008:003A",
    "jp": "今日は雲の流れが速い……{br}気がする。",
-   "en": "",
+   "en": "The clouds seem to be moving fast today...... I{br}think.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

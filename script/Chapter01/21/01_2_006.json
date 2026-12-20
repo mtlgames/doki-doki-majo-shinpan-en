@@ -5,29 +5,29 @@
   {
    "id": "Chapter01/21/01_2_006:000E",
    "jp": "床にはバッグやタオルが{br}置かれている。",
-   "en": "",
+   "en": "There are bags and towels on the floor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/21/01_2_006:003D",
    "jp": "髪を束ねるときに使う{br}ゴムが落ちている。",
-   "en": "",
+   "en": "There's a hair tie on the floor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/21/01_2_006:006E",
    "jp": "床には長い髪の毛が落ちている。",
-   "en": "",
+   "en": "There are long strands of hair on the floor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

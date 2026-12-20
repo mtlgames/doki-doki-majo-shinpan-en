@@ -5,56 +5,56 @@
   {
    "id": "Chapter01/21/01_2_001:000F",
    "jp": "バケツが置かれている。",
-   "en": "",
+   "en": "There's a bucket here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/21/01_2_001:002A",
    "jp": "そういえば、{br}昔テレビで『バケツでプリン』という{br}企画モノがあったな…。",
-   "en": "",
+   "en": "Come to think of it, there used to be a TV{br}segment called \"Bucket Pudding\"...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/21/01_2_001:007B",
    "jp": "バケツだ。",
-   "en": "",
+   "en": "It's a bucket.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/21/01_2_001:008A",
    "jp": "昔は、生徒を廊下に立たせるときに{br}使っていたらしい…。",
-   "en": "",
+   "en": "Apparently they used to make students stand in{br}the hall holding these...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/21/01_2_001:00C9",
    "jp": "バケツだ。{br}特に変わったところはない。",
-   "en": "",
+   "en": "A bucket. Nothing unusual about it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/21/01_2_001:00F8",
    "jp": "このバケツ…、{br}けっこう高い位置にあるな。",
-   "en": "",
+   "en": "This bucket's sitting pretty high up.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

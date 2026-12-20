@@ -5,47 +5,47 @@
   {
    "id": "Chapter04/30/01_3_005:0025",
    "jp": "扉がある。{br}こういう扉は大抵開かない。",
-   "en": "",
+   "en": "There's a door. Doors like this usually{br}don't open.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/30/01_3_005:0050",
    "jp": "わかっていながらもノブをひね{icon1}{icon0}{icon0}{icon0}",
-   "en": "",
+   "en": "Knowing full well, I turn the kno{icon1}{icon0}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/30/01_3_005:007F",
    "jp": "ん？{br}あ、開いた。",
-   "en": "",
+   "en": "Hm? Oh, it opened.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/30/01_3_005:009A",
    "jp": "（中は真っ暗だ。{br}　入るのはやめておこう）",
-   "en": "",
+   "en": "(It's pitch-black inside. Better not go in.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/30/01_3_005:00CD",
    "jp": "（中は真っ暗だ。{br}　今は入ることができないようだ）",
-   "en": "",
+   "en": "(It's pitch-black inside. Looks like I can't go in{br}right now.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

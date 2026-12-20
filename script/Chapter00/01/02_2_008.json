@@ -5,11 +5,11 @@
   {
    "id": "Chapter00/01/02_2_008:0034",
    "jp": "ただの天井だ。",
-   "en": "",
+   "en": "Just a ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/01/02_2_008:004B",
@@ -23,20 +23,20 @@
   {
    "id": "Chapter00/01/02_2_008:0069",
    "jp": "どうかしましたか？",
-   "en": "",
+   "en": "What's the matter?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/01/02_2_008:0080",
    "jp": "{icon1}{icon2}ん？　なんでもない。",
-   "en": "",
+   "en": "{icon1}{icon2}Hm? Nothing.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/01/02_2_008:00AB",
@@ -50,29 +50,29 @@
   {
    "id": "Chapter00/01/02_2_008:00BC",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/01/02_2_008:00CF",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/01/02_2_008:00E5",
    "jp": "何もありませんよー。",
-   "en": "",
+   "en": "There's nothing here, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

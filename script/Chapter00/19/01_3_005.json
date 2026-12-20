@@ -5,171 +5,171 @@
   {
    "id": "Chapter00/19/01_3_005:000C",
    "jp": "ソファーだ。",
-   "en": "",
+   "en": "It's the sofa.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/19/01_3_005:0021",
    "jp": "ゆっくりしていくかな…。",
-   "en": "",
+   "en": "Maybe I'll kick back for a bit...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/19/01_3_005:0042",
    "jp": "ソファーを見てると眠気が…。",
-   "en": "",
+   "en": "Looking at the sofa is making me sleepy...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/19/01_3_005:0088",
    "jp": "午後まで昼寝しよう",
-   "en": "",
+   "en": "Nap until the afternoon",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter00/19/01_3_005:009B",
    "jp": "放課後まで寝るか",
-   "en": "",
+   "en": "Sleep until after school",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter00/19/01_3_005:00AC",
    "jp": "寝てるヒマはないな",
-   "en": "",
+   "en": "No time for sleeping",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter00/19/01_3_005:00C3",
    "jp": "少し寝るか…。",
-   "en": "",
+   "en": "Guess I'll sleep a little...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/19/01_3_005:00DA",
    "jp": "（放課後まで寝て、{br}　次の行動に備えようか）",
-   "en": "",
+   "en": "(I'll sleep till after school and rest up for my{br}next move.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/19/01_3_005:010B",
    "jp": "ふぁ～ぁあ…。",
-   "en": "",
+   "en": "Yaaawn...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/19/01_3_005:0124",
    "jp": "放課後まで昼寝するか",
-   "en": "",
+   "en": "Nap until after school",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter00/19/01_3_005:0139",
    "jp": "寝てるヒマはないな",
-   "en": "",
+   "en": "No time for sleeping",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter00/19/01_3_005:0150",
    "jp": "放課後まで寝よう…。",
-   "en": "",
+   "en": "I'll sleep until after school...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/19/01_3_005:016F",
    "jp": "今日はもうゆっくりしよう",
-   "en": "",
+   "en": "Take it easy for the rest of today",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter00/19/01_3_005:0188",
    "jp": "まだ落ち着くのは早いな",
-   "en": "",
+   "en": "Too early to settle down",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter00/19/01_3_005:01A3",
    "jp": "続きは明日にまわそう。",
-   "en": "",
+   "en": "I'll pick this up tomorrow.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/19/01_3_005:01CC",
    "jp": "今はゆっくりする時じゃないな。",
-   "en": "",
+   "en": "Now's not the time to relax.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/19/01_3_005:01FC",
    "jp": "{speed4}だが…オレもすぐに行く…。",
-   "en": "",
+   "en": "{speed4}But... I'll be joining you soon...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/19/01_3_005:021F",
    "jp": "{speed4}フッ…。{br}{speed4}とうとう最期の時がきたらしい。",
-   "en": "",
+   "en": "{speed4}Heh... {speed4}Looks like my final hour has come at last.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

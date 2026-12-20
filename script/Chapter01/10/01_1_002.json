@@ -5,47 +5,47 @@
   {
    "id": "Chapter01/10/01_1_002:000D",
    "jp": "体育館から声が聞こえない…。",
-   "en": "",
+   "en": "No sound coming from the gym...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/10/01_1_002:002E",
    "jp": "どうやら体育館には{br}誰もいないようだ。",
-   "en": "",
+   "en": "Looks like nobody's in the gym.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/10/01_1_002:005D",
    "jp": "体育館の近くで寝ている生徒がいる。",
-   "en": "",
+   "en": "There's a student sleeping near the gym.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/10/01_1_002:0084",
    "jp": "うーん、見てたら{br}オレも眠くなってきた…。",
-   "en": "",
+   "en": "Man, watching him is making me sleepy too...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/10/01_1_002:00C0",
    "jp": "ルル様もなのですよ～。",
-   "en": "",
+   "en": "Lulu-sama too, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

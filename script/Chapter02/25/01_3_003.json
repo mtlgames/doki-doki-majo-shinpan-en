@@ -5,65 +5,65 @@
   {
    "id": "Chapter02/25/01_3_003:000F",
    "jp": "ここの窓は金網が入っている{br}タイプではない。",
-   "en": "",
+   "en": "The windows here aren't the wire-mesh kind.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/25/01_3_003:0044",
    "jp": "窓に目隠しシートは貼られてないな…。",
-   "en": "",
+   "en": "No privacy film on the windows...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/25/01_3_003:006D",
    "jp": "まぁ、貼る必要もないしな…。",
-   "en": "",
+   "en": "Well, there's no need for any...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/25/01_3_003:0092",
    "jp": "窓は少しベトベトしている。",
-   "en": "",
+   "en": "The window's a little sticky.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/25/01_3_003:00B1",
    "jp": "うぉ、なんだよこれ…。",
-   "en": "",
+   "en": "Ugh, what the heck is this...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/25/01_3_003:00DD",
    "jp": "アクジ、見なさい！！{br}不細工な顔が写っているです！！",
-   "en": "",
+   "en": "Akuji, look!! There's an ugly mug reflected in it!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/25/01_3_003:0116",
    "jp": "お前の顔だぞ…それ。",
-   "en": "",
+   "en": "That's your face... you know.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

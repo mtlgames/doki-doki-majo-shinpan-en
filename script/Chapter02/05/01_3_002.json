@@ -5,110 +5,110 @@
   {
    "id": "Chapter02/05/01_3_002:0014",
    "jp": "（オレにはただの窓に見える…）",
-   "en": "",
+   "en": "(Looks like an ordinary window to me...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/05/01_3_002:0066",
    "jp": "ここには、まほの魔力が{br}少し残っていますね。",
-   "en": "",
+   "en": "There's a little of Maho's magic left here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/05/01_3_002:00A8",
    "jp": "ここにも、まほの魔力が{br}少し残っていますね。",
-   "en": "",
+   "en": "There's a little of Maho's magic left here too.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/05/01_3_002:00DD",
    "jp": "何でその窓に{br}まほの魔力があるんだ？",
-   "en": "",
+   "en": "Why would that window have your magic on it,{br}Maho?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/05/01_3_002:010C",
    "jp": "ここはよく、まほが出入りしていた{br}ところだったので、魔力も{br}たまっていたんだと思います。",
-   "en": "",
+   "en": "Maho used to go in and out through here a lot,{br}so I think magic built up here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/05/01_3_002:0169",
    "jp": "なるほど、まほは{br}いつもここを通って{br}学校に行ってたんだよな。",
-   "en": "",
+   "en": "Right, you always came through here to get to{br}school, huh, Maho?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/05/01_3_002:01AC",
    "jp": "それで、魔力の結晶{br}ってのはあったのか？",
-   "en": "",
+   "en": "So, was there any of that crystallized magic?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/05/01_3_002:01DF",
    "jp": "魔力は確かにあるんですが、{br}結晶になるほどの魔力は{br}ありませんでした。",
-   "en": "",
+   "en": "There's definitely magic, but not enough of it to{br}form a crystal.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/05/01_3_002:022A",
    "jp": "そっか、じゃあ別の{br}場所を探してみるか。",
-   "en": "",
+   "en": "Gotcha. Then let's try looking somewhere else.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/05/01_3_002:025D",
    "jp": "そうですね。",
-   "en": "",
+   "en": "Yes, let's.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/05/01_3_002:0292",
    "jp": "ここには魔力の結晶は{br}ないみたいですよ？{br}アクジさん。",
-   "en": "",
+   "en": "It doesn't look like there's any crystallized{br}magic here, Akuji-san.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/05/01_3_002:02CD",
    "jp": "よし、次いくか。",
-   "en": "",
+   "en": "All right, on to the next one.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

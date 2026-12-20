@@ -5,47 +5,47 @@
   {
    "id": "Chapter01/01/02_3_017:0016",
    "jp": "お兄さん、他にもなにか{br}買っていくアルか？",
-   "en": "",
+   "en": "Buying anything else today, young man?",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_017:0049",
    "jp": "いや、もういいよ。",
-   "en": "",
+   "en": "Nah, I'm good.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_017:0060",
    "jp": "そうアルか。{br}それなら気をつけて帰るアルよ。",
-   "en": "",
+   "en": "Is that so? Then get home safe now.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_017:0091",
    "jp": "…………………。{br}（商品を買う買わないでここまで{br}　態度に差が出るのか……）",
-   "en": "",
+   "en": "..................... (So whether I buy something or not{br}makes THAT much difference in her attitude......)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/02_3_017:00E6",
    "jp": "気をつけて帰るアルよ。",
-   "en": "",
+   "en": "Get home safe now.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

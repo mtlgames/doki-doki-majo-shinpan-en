@@ -5,74 +5,74 @@
   {
    "id": "Chapter04/00/12_2_005:0027",
    "jp": "ＵＭＡに関係するものが{br}あるかもしれない。{br}調べてみよう。",
-   "en": "",
+   "en": "There might be something connected to the UMA{br}here. Let's take a look.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/12_2_005:0077",
    "jp": "シモベよ。{br}はやくしらべるのですよー。",
-   "en": "",
+   "en": "Minion. Hurry up and investigate, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/12_2_005:00E9",
    "jp": "駐車場にはもう{br}なにも落ちてないようだ。",
-   "en": "",
+   "en": "There doesn't seem to be anything else lying{br}around the parking lot.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/12_2_005:011E",
    "jp": "特に気になることはない。",
-   "en": "",
+   "en": "Nothing in particular catches my eye.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/12_2_005:0143",
    "jp": "うぉ！{br}今、ゴキブリがいなかったかっ！？",
-   "en": "",
+   "en": "Whoa! Was that a cockroach just now?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/12_2_005:01BF",
    "jp": "ここには、{br}ルル様の空腹を満たすものは{br}ないのですよー。",
-   "en": "",
+   "en": "There's nothing here to fill Lulu-sama's empty{br}tummy, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/12_2_005:021B",
    "jp": "そろそろ帰るのですよー。",
-   "en": "",
+   "en": "It's about time to go home, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/12_2_005:0257",
    "jp": "まだなのですかー？",
-   "en": "",
+   "en": "Are we done yet~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

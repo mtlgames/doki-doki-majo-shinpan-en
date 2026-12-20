@@ -5,74 +5,74 @@
   {
    "id": "Chapter03/00/04_2_002:0014",
    "jp": "（あやめがいる内は{br}　あやめに話しかけてみよう）",
-   "en": "",
+   "en": "(While Ayame's here, I should try talking to her.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/04_2_002:0063",
    "jp": "１戸建ての建物が見える。",
-   "en": "",
+   "en": "I can see a small standalone building.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/04_2_002:0080",
    "jp": "きっと、あそこでお守りなどを{br}売っているのだろう。",
-   "en": "",
+   "en": "That's probably where they sell charms{br}and such.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/04_2_002:00BB",
    "jp": "閉まっている。{br}今はやっていないのだろうか。",
-   "en": "",
+   "en": "It's closed. Maybe it's not open right now.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/04_2_002:00F0",
    "jp": "中をのぞこうとしてみたけれど…。",
-   "en": "",
+   "en": "I tried to peek inside, but...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/04_2_002:0115",
    "jp": "あっちで掃除をしている{br}巫女の人ににらまれて{br}しまったのであきらめよう…。",
-   "en": "",
+   "en": "The shrine maiden sweeping over there glared at{br}me, so I'd better give up...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/04_2_002:0168",
    "jp": "そういえば、あやめって{br}どこに住んでるんだ？",
-   "en": "",
+   "en": "Come to think of it, where does Ayame live?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/04_2_002:0199",
    "jp": "この建物…ってわけじゃないと{br}思うんだけれど…。",
-   "en": "",
+   "en": "I don't think it's this building, though...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

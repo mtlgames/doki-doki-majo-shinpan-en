@@ -5,20 +5,20 @@
   {
    "id": "Chapter02/00/01_0_008:0025",
    "jp": "ふつうの壁だ｡",
-   "en": "",
+   "en": "It's a normal wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/01_0_008:003B",
    "jp": "特に変わったところは………",
-   "en": "",
+   "en": "Nothing unusual about.........",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/01_0_008:005A",
@@ -32,38 +32,38 @@
   {
    "id": "Chapter02/00/01_0_008:006D",
    "jp": "落書きがある。",
-   "en": "",
+   "en": "There's graffiti.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/01_0_008:0080",
    "jp": "これは、間違いなく{br}ルルが描いたものだな…。",
-   "en": "",
+   "en": "There's no doubt about it, Lulu drew this...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/01_0_008:00B1",
    "jp": "（見なかったことにしよう）",
-   "en": "",
+   "en": "(I'll pretend I didn't see it.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/01_0_008:00D4",
    "jp": "ルルが描いた絵がある壁だ｡",
-   "en": "",
+   "en": "It's the wall with Lulu's drawing on it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

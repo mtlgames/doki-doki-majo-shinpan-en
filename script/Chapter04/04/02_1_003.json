@@ -5,56 +5,56 @@
   {
    "id": "Chapter04/04/02_1_003:000E",
    "jp": "ゴミひとつ落ちていない。",
-   "en": "",
+   "en": "There's not a single piece of trash lying around.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/02_1_003:002B",
    "jp": "（何も落ちてないな）",
-   "en": "",
+   "en": "(Nothing on the floor.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/02_1_003:0048",
    "jp": "（よく走り回っている{br}　男子を見かけるな…）",
-   "en": "",
+   "en": "(I see guys running around here a lot...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/02_1_003:0079",
    "jp": "（オレはちょい悪だから{br}　そんなことはしねぇけどな）",
-   "en": "",
+   "en": "(I'm a mild delinquent, so I'd never do that,{br}though.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/02_1_003:00B6",
    "jp": "廊下はピカピカだ。",
-   "en": "",
+   "en": "The hallway is spotless.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/04/02_1_003:00CD",
    "jp": "誰かが掃除をしたんだろう。",
-   "en": "",
+   "en": "Someone must have cleaned up.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

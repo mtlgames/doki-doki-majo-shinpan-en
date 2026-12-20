@@ -5,83 +5,83 @@
   {
    "id": "Chapter04/03/05_2_003:0034",
    "jp": "ん、窓が開かない･･･。",
-   "en": "",
+   "en": "Hm, the window won't open...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/03/05_2_003:005B",
    "jp": "窓の鍵が掛かりっぱなしですよー。{br}ホント愚民は頭が悪いですねー。",
-   "en": "",
+   "en": "The window's still locked, you know~. Peons{br}really are dim, aren't they~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/03/05_2_003:00A0",
    "jp": "うるせぇ。",
-   "en": "",
+   "en": "Shut up.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/03/05_2_003:00BD",
    "jp": "ん、窓が開かない･･･。{br}たてつけが悪いのかな？",
-   "en": "",
+   "en": "Hm, the window won't open... Is it warped?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/03/05_2_003:00FC",
    "jp": "窓の鍵が掛かりっぱなし{br}･･･ってわけでもないですねー。",
-   "en": "",
+   "en": "The window's still locked... Well, actually, no, it{br}isn't~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/03/05_2_003:0144",
    "jp": "あいかわらず窓は開かない。",
-   "en": "",
+   "en": "The window still won't open.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/03/05_2_003:0167",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/03/05_2_003:017A",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/03/05_2_003:018D",
    "jp": "何もありませんよー。",
-   "en": "",
+   "en": "There's nothing here, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

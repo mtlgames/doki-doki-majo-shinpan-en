@@ -5,65 +5,65 @@
   {
    "id": "Chapter04/03/02_1_005:0034",
    "jp": "『３{icon2}Ａ』と書かれた{br}クラスの表札がある。",
-   "en": "",
+   "en": "There's a classroom sign that reads \"3{icon2}A.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/03/02_1_005:0067",
    "jp": "オレが日々勉強している…{br}そんな３{icon2}Ａの教室だ。",
-   "en": "",
+   "en": "This is the 3{icon2}A classroom, where I study{br}hard... every single day.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/03/02_1_005:009C",
    "jp": "（『…』とかついてたら{br}　嘘っぽくなるじゃねぇか！）",
-   "en": "",
+   "en": "(Sticking a \"...\" in there makes it sound like{br}a lie!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/03/02_1_005:00D9",
    "jp": "（ちゃ、ちゃんと勉強してるぞ…？{br}　たぶん…）",
-   "en": "",
+   "en": "(I-I do study properly, you know...? Probably...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/03/02_1_005:0110",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/03/02_1_005:0123",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/03/02_1_005:0136",
    "jp": "何もありませんよー。",
-   "en": "",
+   "en": "There's nothing here, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

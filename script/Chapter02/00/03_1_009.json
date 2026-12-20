@@ -5,29 +5,29 @@
   {
    "id": "Chapter02/00/03_1_009:001C",
    "jp": "天井には強い光を放つ蛍光灯がある。",
-   "en": "",
+   "en": "There are fluorescent lights shining brightly on{br}the ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_009:0043",
    "jp": "うぉっ、まぶしっ！",
-   "en": "",
+   "en": "Whoa, bright!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_009:005E",
    "jp": "天井には気になるところはない。",
-   "en": "",
+   "en": "Nothing about the ceiling catches my eye.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

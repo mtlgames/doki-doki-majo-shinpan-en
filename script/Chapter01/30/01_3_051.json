@@ -5,74 +5,74 @@
   {
    "id": "Chapter01/30/01_3_051:05C5",
    "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}一定時間炎の嵐{color1}！？）",
-   "en": "",
+   "en": "(Today's weather is{speed8}.........{speed2} {color2}a firestorm for a set{br}duration{color1}?!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/30/01_3_051:0606",
    "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}凍り付いて大ダメージ{color1}！？）",
-   "en": "",
+   "en": "(Today's weather is{speed8}.........{speed2} {color2}frozen solid, massive{br}damage{color1}?!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/30/01_3_051:064D",
    "jp": "（今日の天気は{speed8}………{speed2}{color2}晴れ{color1}か）",
-   "en": "",
+   "en": "(Today's weather is{speed8}.........{speed2}{color2}sunny{color1}, huh.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/30/01_3_051:067E",
    "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}真空状態なので{br}　天候の影響はありません{color1}！？）",
-   "en": "",
+   "en": "(Today's weather is{speed8}.........{speed2} {color2}a vacuum, so weather{br}has no effect{color1}?!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/30/01_3_051:06D9",
    "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}隠されたモノに{br}　敏感に反応できる一日{color1}！？）",
-   "en": "",
+   "en": "(Today's weather is{speed8}.........{speed2} {color2}a day for keenly sensing{br}hidden things{color1}?!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/30/01_3_051:0732",
    "jp": "（今日の天気は{speed8}………{speed2}{br}　{color2}迷子の心配はないでしょう{color1}！？）",
-   "en": "",
+   "en": "(Today's weather is{speed8}.........{speed2} {color2}no need to worry about{br}getting lost{color1}?!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/30/01_3_051:077D",
    "jp": "（今日の天気は{speed8}………{speed2}{color2}雨{color1}か）",
-   "en": "",
+   "en": "(Today's weather is{speed8}.........{speed2}{color2}rain{color1}, huh.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/30/01_3_051:07AC",
    "jp": "（今日の天気は{speed8}………{speed2}{color2}くもり{color1}か）",
-   "en": "",
+   "en": "(Today's weather is{speed8}.........{speed2}{color2}cloudy{color1}, huh.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

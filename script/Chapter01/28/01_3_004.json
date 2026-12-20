@@ -5,29 +5,29 @@
   {
    "id": "Chapter01/28/01_3_004:000E",
    "jp": "天井に気になるところはない。",
-   "en": "",
+   "en": "Nothing noteworthy about the ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/28/01_3_004:0033",
    "jp": "蛍光灯が部屋全体を{br}照らしている。",
-   "en": "",
+   "en": "The fluorescent lights illuminate the{br}whole room.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/28/01_3_004:005E",
    "jp": "視聴覚室の蛍光灯は新品だ。",
-   "en": "",
+   "en": "The AV room's fluorescent lights are brand new.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

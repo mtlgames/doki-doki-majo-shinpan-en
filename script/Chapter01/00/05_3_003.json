@@ -5,29 +5,29 @@
   {
    "id": "Chapter01/00/05_3_003:000D",
    "jp": "実験用の器具が置いてある。",
-   "en": "",
+   "en": "Lab equipment is set out here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_003:0030",
    "jp": "試験管やビーカーには{br}液体が入っている。",
-   "en": "",
+   "en": "The test tubes and beakers have liquid in them.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/05_3_003:005D",
    "jp": "{speed8}………{speed2}触らないようにしよう。",
-   "en": "",
+   "en": "{speed8}.........{speed2}Better not touch any of it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

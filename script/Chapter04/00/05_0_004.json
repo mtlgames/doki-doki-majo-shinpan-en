@@ -5,38 +5,38 @@
   {
    "id": "Chapter04/00/05_0_004:0034",
    "jp": "アスファルトの道だ。",
-   "en": "",
+   "en": "An asphalt road.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/05_0_004:0055",
    "jp": "最近、舗装された{br}ばかりのようでキレイだ。",
-   "en": "",
+   "en": "It looks freshly paved, so it's nice and clean.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/05_0_004:008C",
    "jp": "道の舗装とかってどういう{br}タイミングでやるんだろうな？",
-   "en": "",
+   "en": "I wonder how they decide when to repave roads?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/05_0_004:00CF",
    "jp": "（まぁ、あんまり{br}　深く考えても仕方ないか）",
-   "en": "",
+   "en": "(Well, no point thinking too hard about it.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

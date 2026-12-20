@@ -5,38 +5,38 @@
   {
    "id": "Chapter02/32/01_3_004:000E",
    "jp": "天井だ。{br}よく見ると音符の形をした{br}シミがある。",
-   "en": "",
+   "en": "It's the ceiling. Looking closely, there are stains{br}shaped like musical notes.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/32/01_3_004:0043",
    "jp": "音楽室に相応しいな。",
-   "en": "",
+   "en": "Fitting for a music room.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/32/01_3_004:0060",
    "jp": "蛍光灯が白い光を放っている。",
-   "en": "",
+   "en": "The fluorescent lights give off a white glow.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/32/01_3_004:0096",
    "jp": "おお、ここの天井は{br}触っても手が汚れないですよ。",
-   "en": "",
+   "en": "Ooh, you can touch the ceiling here and your{br}hands don't get dirty, you know.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

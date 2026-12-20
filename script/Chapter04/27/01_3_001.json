@@ -5,104 +5,104 @@
   {
    "id": "Chapter04/27/01_3_001:0005",
    "jp": "奥には誰もいない。{br}今なら色々なことが出来そうだ。",
-   "en": "",
+   "en": "There's nobody down the hall. I could do all{br}sorts of things right now.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:004B",
    "jp": "よし…。",
-   "en": "",
+   "en": "All right...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:005F",
    "jp": "よし…{br}（まぁ、ロクなことは{br}　浮かばないわけだけれど）",
-   "en": "",
+   "en": "All right... (Not that I can think of anything{br}decent to do.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:00A3",
    "jp": "時速１００ｋｍで壁に",
-   "en": "",
+   "en": "Hit the wall at 100 km/h",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter04/27/01_3_001:00B8",
    "jp": "華麗にドリフト",
-   "en": "",
+   "en": "Drift in style",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter04/27/01_3_001:00C7",
    "jp": "自己ベストに挑む",
-   "en": "",
+   "en": "Go for a personal best",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter04/27/01_3_001:00DC",
    "jp": "（時速１００ｋｍ以上で{br}　壁にぶつかれば、{br}　何か世界が変わるかもしれない…）",
-   "en": "",
+   "en": "(If I slam into a wall at over 100 km/h, maybe{br}my whole world would change...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:012F",
    "jp": "…悪い意味で。",
-   "en": "",
+   "en": "...In a bad way.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:0142",
    "jp": "はぁぁぁぁぁ{icon1}{icon0}",
-   "en": "",
+   "en": "Haaaaaaah{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:015D",
    "jp": "しまった！{br}そんなに加速できない！",
-   "en": "",
+   "en": "Crap! I can't speed up that much!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:01A4",
    "jp": "あれ…？{br}世界が反転してるような……。",
-   "en": "",
+   "en": "Huh...? It's like the world's turned upside{br}down......",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:01CF",
@@ -116,167 +116,167 @@
   {
    "id": "Chapter04/27/01_3_001:01DC",
    "jp": "ってオレが寝そべってるだけか。",
-   "en": "",
+   "en": "Oh, I'm just lying flat on the floor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:0203",
    "jp": "ドリフトキングにオレはなる！",
-   "en": "",
+   "en": "I'm gonna be the Drift King!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:0224",
    "jp": "ここから走っていき、{br}奥の曲がり角でケツをふる。{br}これが廊下ドリフトの流れだ。",
-   "en": "",
+   "en": "Run from here, then swing your butt out at{br}the corner down the hall. That's how a hallway{br}drift goes.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:0277",
    "jp": "はぁぁぁぁぁ{icon1}{icon0}",
-   "en": "",
+   "en": "Haaaaaaah{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:0292",
    "jp": "ここで体を左に曲げつつ！",
-   "en": "",
+   "en": "Now lean my body left while...!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:02B2",
    "jp": "ケツを右に",
-   "en": "",
+   "en": "Butt to the right",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter04/27/01_3_001:02BD",
    "jp": "ジャンプしつつケツを右に",
-   "en": "",
+   "en": "Jump and swing butt right",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter04/27/01_3_001:02D6",
    "jp": "インド人を右に！",
-   "en": "",
+   "en": "Turn the Indian to the right!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter04/27/01_3_001:02EF",
    "jp": "せい！",
-   "en": "",
+   "en": "Hyah!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:02FA",
    "jp": "プルン。",
-   "en": "",
+   "en": "*Jiggle.*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:030E",
    "jp": "き、きまった{icon1}{icon0}",
-   "en": "",
+   "en": "N-Nailed it{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:0323",
    "jp": "（って、このままオレは何処に…{br}　…特に用も無かったしいいか）",
-   "en": "",
+   "en": "(Wait, where am I going like this... Eh, I had no{br}business here anyway.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:036E",
    "jp": "せい！{br}せい！{br}せい！",
-   "en": "",
+   "en": "Hyah! Hyah! Hyah!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:0389",
    "jp": "プルン。{br}プルン。{br}プルン。",
-   "en": "",
+   "en": "*Jiggle.* *Jiggle.* *Jiggle.*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:03AF",
    "jp": "よし、きまった{icon1}{icon0}{icon0}{icon0}{icon0}{icon0}",
-   "en": "",
+   "en": "All right, nailed it{icon1}{icon0}{icon0}{icon0}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:03D8",
    "jp": "ん！？{br}さっきより加速してるじゃねえか！",
-   "en": "",
+   "en": "Huh?! I'm going faster than before!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:0405",
    "jp": "（もういい、{br}　このまま別の場所にいこう！）",
-   "en": "",
+   "en": "(Forget it. I'll just keep going somewhere else!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:043A",
    "jp": "{color2}インド人を右に！{color1}",
-   "en": "",
+   "en": "{color2}Turn the Indian to the right!{color1}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:045D",
@@ -290,203 +290,203 @@
   {
    "id": "Chapter04/27/01_3_001:0474",
    "jp": "残念ながら、{br}インド人はいなかった。",
-   "en": "",
+   "en": "Unfortunately, there was no Indian to turn.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:04A1",
    "jp": "いてもどうにもならねえよ！",
-   "en": "",
+   "en": "Wouldn't help even if there was!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:04C4",
    "jp": "スピードキングにオレはなる！",
-   "en": "",
+   "en": "I'm gonna be the Speed King!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:04E5",
    "jp": "コース名、{br}アクジオリジナル廊下コース。",
-   "en": "",
+   "en": "Course name: Akuji's Original Hallway Course.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:0512",
    "jp": "今いる地点から奥に向かい、{br}曲がった先の階段の壁までを測る。",
-   "en": "",
+   "en": "The time is measured from here, down the hall,{br}and around the corner to the wall by the stairs.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:0553",
    "jp": "いくぞ！",
-   "en": "",
+   "en": "Here I go!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:0566",
    "jp": "カーブだっ！",
-   "en": "",
+   "en": "Here's the curve!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:057A",
    "jp": "スピードをほんの少し緩める",
-   "en": "",
+   "en": "Ease off the speed just a bit",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter04/27/01_3_001:0595",
    "jp": "ケツを使ってドリフト",
-   "en": "",
+   "en": "Drift with my butt",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter04/27/01_3_001:05AA",
    "jp": "ジャンプしつつケツドリフト",
-   "en": "",
+   "en": "Jumping butt drift",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter04/27/01_3_001:05C9",
    "jp": "必要なだけの減速で{icon1}{icon0}{icon0}{icon0}",
-   "en": "",
+   "en": "Slowing down only as much as I need{icon1}{icon0}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:05E9",
    "jp": "よし！{br}このまま一直線に走り抜けるぜ！",
-   "en": "",
+   "en": "All right! I'll blast straight through like this!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:0614",
    "jp": "（…そもそも、{br}　オレ、何してたんだっけ？）",
-   "en": "",
+   "en": "(...Wait, what was I even doing again?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:0645",
    "jp": "（まぁいい、{br}　このまま別の場所へ行こう）",
-   "en": "",
+   "en": "(Whatever. I'll just keep going somewhere else.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:067C",
    "jp": "せい！{br}せい！{br}せい！",
-   "en": "",
+   "en": "Hyah! Hyah! Hyah!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:0697",
    "jp": "プルン。{br}プルン。{br}プルン。",
-   "en": "",
+   "en": "*Jiggle.* *Jiggle.* *Jiggle.*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:06BD",
    "jp": "よし、きまった{icon1}{icon0}{icon0}{icon0}{icon0}{icon0}",
-   "en": "",
+   "en": "All right, nailed it{icon1}{icon0}{icon0}{icon0}{icon0}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:06E6",
    "jp": "ん！？{br}さっきより加速してるじゃねえか！",
-   "en": "",
+   "en": "Huh?! I'm going faster than before!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:0713",
    "jp": "（この調子でいけば、{br}　自己ベストも夢じゃねえ！）",
-   "en": "",
+   "en": "(At this rate, a personal best isn't just a{br}dream!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:074A",
    "jp": "勢いつき過ぎて止まれないけれど{icon1}{icon0}",
-   "en": "",
+   "en": "I've got too much momentum to stop, but{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:0771",
    "jp": "もうこのまま別の場所へ行こう！{br}せい！",
-   "en": "",
+   "en": "I'll just keep going somewhere else! Hyah!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_001:079C",
    "jp": "プルン。",
-   "en": "",
+   "en": "*Jiggle.*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

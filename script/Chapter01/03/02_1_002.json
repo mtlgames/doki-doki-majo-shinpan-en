@@ -5,29 +5,29 @@
   {
    "id": "Chapter01/03/02_1_002:000B",
    "jp": "扉がある。",
-   "en": "",
+   "en": "There's a door.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/02_1_002:001A",
    "jp": "別に壊れていたりしない。",
-   "en": "",
+   "en": "It isn't broken or anything.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/02_1_002:003B",
    "jp": "扉には黒板消しは{br}仕掛けられてないようだ。",
-   "en": "",
+   "en": "Doesn't look like anyone's rigged a blackboard{br}eraser over the door.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

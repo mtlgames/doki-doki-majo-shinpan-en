@@ -5,47 +5,47 @@
   {
    "id": "Chapter03/27/01_3_008:000E",
    "jp": "黒板の横に扉がある。",
-   "en": "",
+   "en": "There's a door next to the blackboard.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/27/01_3_008:0027",
    "jp": "確か音楽準備室の扉だったはず。",
-   "en": "",
+   "en": "If I remember right, that's the door to the{br}music prep room.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/27/01_3_008:004E",
    "jp": "音楽準備室の中は、{br}一通りの楽器や練習用の{br}楽譜が置いている。",
-   "en": "",
+   "en": "The music prep room holds a full set of{br}instruments and practice sheet music.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/27/01_3_008:0095",
    "jp": "準備室の中にはタンバリンや{br}カスタネットとかも置いてあった。",
-   "en": "",
+   "en": "There were even tambourines and castanets in{br}the prep room.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/27/01_3_008:00D6",
    "jp": "使う機会あるのかよ、それ…。",
-   "en": "",
+   "en": "Does anybody ever actually use those...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

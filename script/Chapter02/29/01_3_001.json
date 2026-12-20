@@ -5,74 +5,74 @@
   {
    "id": "Chapter02/29/01_3_001:000F",
    "jp": "実験用の器具がある。",
-   "en": "",
+   "en": "There's lab equipment.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/29/01_3_001:002C",
    "jp": "試験管には液体が少し残っている。",
-   "en": "",
+   "en": "There's a little liquid left in the test tube.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/29/01_3_001:0051",
    "jp": "ちゃんと洗っておけよ…。",
-   "en": "",
+   "en": "Wash it properly, people...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/29/01_3_001:0072",
    "jp": "フラスコがある。",
-   "en": "",
+   "en": "There's a flask.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/29/01_3_001:0087",
    "jp": "マリアのフラスコって、{br}ここで調達してるのか？",
-   "en": "",
+   "en": "Is this where Maria gets her flasks?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/29/01_3_001:00BE",
    "jp": "液体の入ったビーカーがある。",
-   "en": "",
+   "en": "There's a beaker with liquid in it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/29/01_3_001:00DF",
    "jp": "ビーカーには小さく{br}『飲むな！！』と書かれている。",
-   "en": "",
+   "en": "Written small on the beaker: \"DON'T DRINK!!\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/29/01_3_001:0116",
    "jp": "飲まねぇよ！！",
-   "en": "",
+   "en": "Like I would!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,20 +5,20 @@
   {
    "id": "Chapter02/04/01_3_004:0014",
    "jp": "（呪いの仮面だ…）",
-   "en": "",
+   "en": "(A cursed mask...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_004:005A",
    "jp": "このお面は…。",
-   "en": "",
+   "en": "This mask is...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_004:0073",
@@ -32,164 +32,164 @@
   {
    "id": "Chapter02/04/01_3_004:0088",
    "jp": "魔力は感じますけど、{br}少ししかないですね。",
-   "en": "",
+   "en": "I sense magic, but only a little.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_004:00D8",
    "jp": "このお面に、魔力の{br}結晶はないみたいです。",
-   "en": "",
+   "en": "It seems there's no crystallized magic in{br}this mask.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_004:0118",
    "jp": "ええっと、ここは…。",
-   "en": "",
+   "en": "Um, this one is...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_004:0137",
    "jp": "おっと、約束の{br}回数を超えたネ。",
-   "en": "",
+   "en": "Oops, that is more times than promised.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_004:015C",
    "jp": "そのへんまでに{br}してほしいアルよ。",
-   "en": "",
+   "en": "You stop right there, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_004:0183",
    "jp": "あ、そうですね。{br}ありがとうございました！",
-   "en": "",
+   "en": "Oh, you're right. Thank you very much!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_004:01B2",
    "jp": "またのご利用{br}お待ちしているアル。",
-   "en": "",
+   "en": "Please come again. I am waiting.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_004:01D9",
    "jp": "はい！　改めて、{br}ありがとうございました！",
-   "en": "",
+   "en": "Okay! Thank you again, so much!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_004:021D",
    "jp": "まほ、どうだった？",
-   "en": "",
+   "en": "Maho, how'd it go?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_004:023A",
    "jp": "はい、購買部の店員さんは{br}とてもいい人でした。",
-   "en": "",
+   "en": "Yes, the School Store clerk was a very nice{br}person.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_004:026D",
    "jp": "（オレには危険人物第１位に{br}　なるやつだと思うけどな…）",
-   "en": "",
+   "en": "(I'd say that clerk's Public Enemy Number One{br}for me...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_004:02AA",
    "jp": "そっちじゃなくて、{br}魔力の結晶の方はあったか？",
-   "en": "",
+   "en": "Not that. Did you find any crystallized magic?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_004:02E3",
    "jp": "えっと、少し魔力を{br}感じるものもありましたけど、",
-   "en": "",
+   "en": "Um, some things gave off a little magic, but...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_004:0318",
    "jp": "魔力の結晶ができるほどの{br}ものはありませんでした。",
-   "en": "",
+   "en": "...there wasn't anything with enough to form{br}crystallized magic.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_004:034F",
    "jp": "そっか、ここはもう{br}探さなくても大丈夫だな？",
-   "en": "",
+   "en": "Gotcha. So we don't need to search here{br}anymore, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_004:0386",
    "jp": "特に気になるところも{br}ないので大丈夫です。",
-   "en": "",
+   "en": "Nothing really caught my attention, so it's fine.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_004:03B5",
    "jp": "じゃあ、次に行くか！",
-   "en": "",
+   "en": "Then let's move on!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/04/01_3_004:03D4",
    "jp": "はい！",
-   "en": "",
+   "en": "Okay!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

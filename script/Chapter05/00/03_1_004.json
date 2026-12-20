@@ -5,47 +5,47 @@
   {
    "id": "Chapter05/00/03_1_004:000E",
    "jp": "壁がある。",
-   "en": "",
+   "en": "There's a wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/03_1_004:001D",
    "jp": "他に気にすることは{br}あまりないだろう。",
-   "en": "",
+   "en": "There's probably not much else to worry about.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/03_1_004:004C",
    "jp": "壁には焦げたように黒い点が{br}できている場所がある。",
-   "en": "",
+   "en": "There's a spot on the wall with black marks, like{br}scorch marks.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/03_1_004:0083",
    "jp": "誰がやったんだろうか…。",
-   "en": "",
+   "en": "I wonder who did it...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/03_1_004:00A4",
    "jp": "壁には何か書かれている。",
-   "en": "",
+   "en": "There's something written on the wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/03_1_004:00C1",
@@ -59,11 +59,11 @@
   {
    "id": "Chapter05/00/03_1_004:00E4",
    "jp": "何かの暗号だろうか？",
-   "en": "",
+   "en": "Is it some kind of code?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

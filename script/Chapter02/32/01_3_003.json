@@ -5,74 +5,74 @@
   {
    "id": "Chapter02/32/01_3_003:000F",
    "jp": "ここの壁は教室とは違う素材で{br}作られているようだ。",
-   "en": "",
+   "en": "The walls here seem to be made of a different{br}material from the classrooms.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/32/01_3_003:004A",
    "jp": "壁には、校歌の歌詞が書いてある。",
-   "en": "",
+   "en": "The lyrics to the school song are written on{br}the wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/32/01_3_003:006F",
    "jp": "なんで、壁なんかに書いたんだ？",
-   "en": "",
+   "en": "Why'd they write them on the wall, of all{br}places?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/32/01_3_003:0096",
    "jp": "壁には、校歌の替え歌バージョンの{br}歌詞が書いてある。",
-   "en": "",
+   "en": "Parody lyrics to the school song are written on{br}the wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/32/01_3_003:00CF",
    "jp": "へぇ、意外と面白いな…。",
-   "en": "",
+   "en": "Huh, these are actually pretty funny...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/32/01_3_003:00FD",
    "jp": "そういえば、音楽室にはまだ{br}なにも書いていませんでしたねー。",
-   "en": "",
+   "en": "Come to think of it, Lulu-sama hasn't written{br}anything in the music room yet~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/32/01_3_003:013E",
    "jp": "書くなよ？",
-   "en": "",
+   "en": "Don't you dare.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/32/01_3_003:0153",
    "jp": "仕方ない、書かないでおきましょう。{br}（今はですけどねー）",
-   "en": "",
+   "en": "Oh, fine, Lulu-sama won't write anything. (For{br}now, that is~)",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

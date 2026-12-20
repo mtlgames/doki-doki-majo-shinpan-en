@@ -5,212 +5,212 @@
   {
    "id": "Chapter03/33/01_3_015:0033",
    "jp": "テレビに寄り添うような形で、{br}虫のようなぬいぐるみが置いてある。",
-   "en": "",
+   "en": "A bug-like stuffed toy is sitting snuggled up{br}against the TV.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_015:0078",
    "jp": "変なぬいぐるみだな…。",
-   "en": "",
+   "en": "What a weird stuffed toy...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_015:0097",
    "jp": "よう、ねおぽけくん、{br}っとな{icon1}{icon0}",
-   "en": "",
+   "en": "Yo, Neo-Poke. So, uh{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_015:00BF",
    "jp": "テレビは好きか？",
-   "en": "",
+   "en": "Do you like TV?",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter03/33/01_3_015:00D0",
    "jp": "ラジオは好きか？",
-   "en": "",
+   "en": "Do you like radio?",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter03/33/01_3_015:00E1",
    "jp": "ゲームは好きか？",
-   "en": "",
+   "en": "Do you like games?",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter03/33/01_3_015:00F6",
    "jp": "テレビが好きだから、{br}そんな変なところにいるのか？",
-   "en": "",
+   "en": "Is that why you're in such a weird spot? 'Cause{br}you like TV?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_015:012D",
    "jp": "そんなにすきじゃないニョ。{br}けどキレイなおねえさんが{br}いっぱいみれるのはすばらしいニョ！",
-   "en": "",
+   "en": "Neo-Poke doesn't like it that much, nyo. But{br}getting to see lots of pretty ladies is{br}wonderful, nyo!",
    "max": 127,
    "box": "dialogue",
    "speaker": "ねおぽけｸﾝ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_015:018E",
    "jp": "なるほどな。{br}テレビの使い方はみな同じってことか。",
-   "en": "",
+   "en": "I see. So everybody uses the TV for the same{br}thing.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_015:01C5",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_015:01D4",
    "jp": "（…同意してしまった）",
-   "en": "",
+   "en": "(...I just agreed with him.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_015:01F3",
    "jp": "ラジオは好きか？{br}そもそも、ラジオってわかるか？",
-   "en": "",
+   "en": "Do you like radio? Do you even know what a{br}radio is?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_015:0228",
    "jp": "わかるニョ！{br}すきニョ！{br}すごくいやされるニョ～。",
-   "en": "",
+   "en": "Neo-Poke knows, nyo! Neo-Poke loves it, nyo!{br}It's sooo soothing, nyo~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "ねおぽけｸﾝ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_015:025F",
    "jp": "お、ちゃんとした趣味があるんだな。{br}どんなの聞くんだ？",
-   "en": "",
+   "en": "Oh, so you've got a decent hobby. What do you{br}listen to?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_015:029A",
    "jp": "{color2}がちゃがちゃきゅ～っと{color1}ニョ！",
-   "en": "",
+   "en": "{color2}Gacha Gacha Cute{color1}, nyo!",
    "max": 127,
    "box": "dialogue",
    "speaker": "ねおぽけｸﾝ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_015:02C3",
    "jp": "ん？{br}なんだそれ？",
-   "en": "",
+   "en": "Hm? What's that?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_015:02DA",
    "jp": "{color2}がちゃがちゃきゅ～っと{color1}だニョ！{br}いやされてもえもえだニョ～。",
-   "en": "",
+   "en": "It's {color2}Gacha Gacha Cute{color1}, nyo! So soothing it{br}makes Neo-Poke go all moe-moe, nyo~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "ねおぽけｸﾝ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_015:031F",
    "jp": "そ、そうか…。{br}（趣味は合いそうにないな）",
-   "en": "",
+   "en": "O-Oh, okay... (Guess our tastes don't match.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_015:0352",
    "jp": "やっぱり{color2}ねおぽけくん{color1}は{br}ゲームが好きなのか？",
-   "en": "",
+   "en": "So, {color2}Neo-Poke{color1}, I bet you like games, huh?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_015:0387",
    "jp": "すき…というかいきがいだったニョ！",
-   "en": "",
+   "en": "Like them... More like they were Neo-Poke's{br}reason for living, nyo!",
    "max": 127,
    "box": "dialogue",
    "speaker": "ねおぽけｸﾝ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_015:03AE",
    "jp": "そうか…{br}ってなんで過去形なんだ？",
-   "en": "",
+   "en": "I see... Wait, why the past tense?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_015:03D5",
    "jp": "じだいのながれに{br}ついていけなかったんだニョ…。",
-   "en": "",
+   "en": "Neo-Poke couldn't keep up with the times, nyo...",
    "max": 127,
    "box": "dialogue",
    "speaker": "ねおぽけｸﾝ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/33/01_3_015:040A",
    "jp": "{speed8}………{speed2}良く判らないが、{br}苦労してんだな。",
-   "en": "",
+   "en": "{speed8}.........{speed2}I don't really get it, but sounds like you've{br}been through a lot.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,65 +5,65 @@
   {
    "id": "Chapter03/31/01_3_003:007F",
    "jp": "グラウンドでは{br}野球とサッカーの試合が{br}行われている。",
-   "en": "",
+   "en": "There's a baseball game and a soccer match{br}going on in the schoolyard.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/31/01_3_003:00C1",
    "jp": "野球の試合を見てみる。",
-   "en": "",
+   "en": "I watch the baseball game.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/31/01_3_003:00DC",
    "jp": "現在４{icon2}３の６回裏、{br}２アウト２・３塁という{br}状況みたいだ。",
-   "en": "",
+   "en": "Looks like it's 4{icon2}3, bottom of the sixth, two{br}outs, runners on second and third.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/31/01_3_003:011D",
    "jp": "今後どう転ぶか分からない{br}均衡した試合だな。",
-   "en": "",
+   "en": "It's a close game. No telling which way it'll go.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/31/01_3_003:0155",
    "jp": "サッカーの試合を見てみる。",
-   "en": "",
+   "en": "I watch the soccer match.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/31/01_3_003:0174",
    "jp": "なんだありゃ…？",
-   "en": "",
+   "en": "What the heck is that...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/31/01_3_003:0189",
    "jp": "サッカーの試合は凄いことに{br}なっている。",
-   "en": "",
+   "en": "The soccer match has gotten crazy.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/31/01_3_003:01B6",
@@ -77,155 +77,155 @@
   {
    "id": "Chapter03/31/01_3_003:01C5",
    "jp": "オレに見えているのはサッカー{br}みたいで、実はバスケの試合とか？",
-   "en": "",
+   "en": "It looks like soccer to me, but is it actually a{br}basketball game or something?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/31/01_3_003:020F",
    "jp": "なんかサッカーの試合は{br}ひどいことになってるな…。",
-   "en": "",
+   "en": "That soccer match is turning into a total{br}massacre...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/31/01_3_003:0253",
    "jp": "仕方ないわよ。{br}向こうのチーム全員{br}サッカー部なんだから。",
-   "en": "",
+   "en": "It can't be helped. Everyone on the other team{br}is from the soccer club.",
    "max": 127,
    "box": "dialogue",
    "speaker": "紫仔ゆかり",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/31/01_3_003:0292",
    "jp": "なんでそんな組み合わせに{br}なってんのかすげぇ疑問だ。",
-   "en": "",
+   "en": "I seriously wonder how they ended up with a{br}matchup like that.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/31/01_3_003:02CB",
    "jp": "今こそチア部の応援が{br}必要な時なんじゃないのか？",
-   "en": "",
+   "en": "Isn't now exactly when they need the{br}cheerleading squad cheering them on?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/31/01_3_003:0306",
    "jp": "私たちの声でも{br}もう届かないぐらい{br}茫然自失になっているわよ。",
-   "en": "",
+   "en": "They're so dazed and shell-shocked that even{br}our voices couldn't reach them anymore.",
    "max": 127,
    "box": "dialogue",
    "speaker": "紫仔ゆかり",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/31/01_3_003:0349",
    "jp": "確かに動く屍って感じだな…。",
-   "en": "",
+   "en": "Yeah, they do look like the walking dead...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/31/01_3_003:037B",
    "jp": "見ているのも辛いから{br}とりあえず場所を変えるか…。",
-   "en": "",
+   "en": "It's painful just watching. Guess I'll go{br}somewhere else for now...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/31/01_3_003:03C3",
    "jp": "西村クンが助っ人として入ったら？",
-   "en": "",
+   "en": "Why don't you jump in as a ringer,{br}Nishimura-kun?",
    "max": 127,
    "box": "dialogue",
    "speaker": "紫仔ゆかり",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/31/01_3_003:03E8",
    "jp": "メンドい…。",
-   "en": "",
+   "en": "Too much hassle...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/31/01_3_003:03FF",
    "jp": "予想通りの反応ね…。",
-   "en": "",
+   "en": "Exactly the reaction I expected...",
    "max": 127,
    "box": "dialogue",
    "speaker": "紫仔ゆかり",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/31/01_3_003:042D",
    "jp": "昼間ＭＳＧ１",
-   "en": "",
+   "en": "Daytime MSG 1",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/31/01_3_003:0442",
    "jp": "昼間ＭＳＧ２",
-   "en": "",
+   "en": "Daytime MSG 2",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/31/01_3_003:0457",
    "jp": "昼間ＭＳＧ３",
-   "en": "",
+   "en": "Daytime MSG 3",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/31/01_3_003:0473",
    "jp": "夜ＭＳＧ１",
-   "en": "",
+   "en": "Night MSG 1",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/31/01_3_003:0486",
    "jp": "夜ＭＳＧ２",
-   "en": "",
+   "en": "Night MSG 2",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/31/01_3_003:0499",
    "jp": "夜ＭＳＧ３",
-   "en": "",
+   "en": "Night MSG 3",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

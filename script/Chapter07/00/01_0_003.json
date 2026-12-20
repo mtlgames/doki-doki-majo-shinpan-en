@@ -14,20 +14,20 @@
   {
    "id": "Chapter07/00/01_0_003:0049",
    "jp": "まあ、そうだろうな。",
-   "en": "",
+   "en": "Well, figures.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/00/01_0_003:0076",
    "jp": "受付には誰もいない。",
-   "en": "",
+   "en": "There's nobody at reception.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/00/01_0_003:00A0",
@@ -50,11 +50,11 @@
   {
    "id": "Chapter07/00/01_0_003:00F6",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

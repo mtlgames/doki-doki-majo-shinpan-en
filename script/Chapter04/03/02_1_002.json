@@ -5,74 +5,74 @@
   {
    "id": "Chapter04/03/02_1_002:0034",
    "jp": "３{icon2}Ａ教室の扉がある。",
-   "en": "",
+   "en": "There's the door to Class 3{icon2}A.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/03/02_1_002:004F",
    "jp": "扉の滑りはいいようだ。",
-   "en": "",
+   "en": "The door seems to slide smoothly.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/03/02_1_002:006E",
    "jp": "最近まで教室の扉はとても{br}閉まりにくかったのだけれど…。",
-   "en": "",
+   "en": "Until recently, the classroom door was really{br}hard to close, but...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/03/02_1_002:00AB",
    "jp": "いつのまにか直っていたようだ。",
-   "en": "",
+   "en": "Looks like it got fixed at some point.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/03/02_1_002:00D2",
    "jp": "いったいいつ直したんだろう？",
-   "en": "",
+   "en": "When did they fix it, anyway?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/03/02_1_002:00F7",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/03/02_1_002:010A",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/03/02_1_002:011D",
    "jp": "何もありませんよー。",
-   "en": "",
+   "en": "There's nothing here, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

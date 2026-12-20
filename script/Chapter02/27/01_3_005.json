@@ -5,29 +5,29 @@
   {
    "id": "Chapter02/27/01_3_005:000D",
    "jp": "非常ベルがある。",
-   "en": "",
+   "en": "There's a fire alarm.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/27/01_3_005:0022",
    "jp": "これを押したら、{br}シャレにならない事態になるだろう。",
-   "en": "",
+   "en": "If I pressed this, things would get way past{br}funny.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/27/01_3_005:005F",
    "jp": "消火栓だ。{br}火災の時にお世話になろう。",
-   "en": "",
+   "en": "It's a fire hose. I'll be counting on it if there's{br}ever a fire.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

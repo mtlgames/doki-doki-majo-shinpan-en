@@ -5,29 +5,29 @@
   {
    "id": "Chapter02/31/01_3_005:0007",
    "jp": "この本棚には、{br}外国の本がしまってあるようだ。",
-   "en": "",
+   "en": "This bookshelf seems to hold foreign books.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/31/01_3_005:0041",
    "jp": "よ、読めない…。{br}見たことない字だぞ、これ。",
-   "en": "",
+   "en": "I-I can't read it... I've never seen these letters{br}before.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/31/01_3_005:0076",
    "jp": "お、これは英語の本か？",
-   "en": "",
+   "en": "Oh, is this one in English?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/31/01_3_005:0091",
@@ -41,47 +41,47 @@
   {
    "id": "Chapter02/31/01_3_005:009E",
    "jp": "読めない……。",
-   "en": "",
+   "en": "Can't read it...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/31/01_3_005:00B5",
    "jp": "さすが外国の本……{br}全然読めねぇな…。",
-   "en": "",
+   "en": "Figures, it's a foreign book... I can't read a word{br}of it...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/31/01_3_005:00E0",
    "jp": "ん？　最後のページは{br}日本語で書かれてるな。",
-   "en": "",
+   "en": "Hm? The last page is written in Japanese.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/31/01_3_005:0111",
    "jp": "この本の文字は架空の文字であり、{br}実在いたしません。",
-   "en": "",
+   "en": "The script in this book is fictional and does not{br}actually exist.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/31/01_3_005:014E",
    "jp": "それじゃ読めねぇだろ！！",
-   "en": "",
+   "en": "Then nobody can read it!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

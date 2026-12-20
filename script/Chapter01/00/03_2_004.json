@@ -5,11 +5,11 @@
   {
    "id": "Chapter01/00/03_2_004:0034",
    "jp": "ロッカーだ。{br}中には、チア部員の服や荷物が{br}入っているのだろう。",
-   "en": "",
+   "en": "It's a locker. There are probably cheer club{br}members' clothes and things inside.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_004:007D",
@@ -23,74 +23,74 @@
   {
    "id": "Chapter01/00/03_2_004:009B",
    "jp": "何をためらっているのですか？{br}シモベよ。",
-   "en": "",
+   "en": "What are you hesitating for, minion?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_004:00C8",
    "jp": "さぁっ！{br}全てのロッカーを隅々まで{br}調べるのです！",
-   "en": "",
+   "en": "Now! Search every last corner of every locker!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_004:0105",
    "jp": "その程度のことが出来なければ、{br}{color2}立派な変態{color1}にはなれませんですよ。",
-   "en": "",
+   "en": "If you can't manage something that simple,{br}you'll never become a {color2}first-class pervert{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_004:014E",
    "jp": "ならねぇよ！！",
-   "en": "",
+   "en": "I'm not trying to!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_004:01A5",
    "jp": "さてさてー。{br}まずはこのロッカーから{br}物色してやるですかねー。",
-   "en": "",
+   "en": "Well, well~. Shall Lulu-sama start by rummaging{br}through this locker~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_004:01EC",
    "jp": "ガチャガチャ。",
-   "en": "",
+   "en": "*Rattle rattle.*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_004:0220",
    "jp": "おやぁ？",
-   "en": "",
+   "en": "Oh my?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_004:0231",
    "jp": "ガチャガチャガチャ。",
-   "en": "",
+   "en": "*Rattle rattle rattle.*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_004:024A",
@@ -104,20 +104,20 @@
   {
    "id": "Chapter01/00/03_2_004:0274",
    "jp": "やめろっ！！",
-   "en": "",
+   "en": "Knock it off!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_004:02A4",
    "jp": "とりあえず、ここは{br}見逃してやるのですよー。",
-   "en": "",
+   "en": "For now, Lulu-sama shall let this one slide~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

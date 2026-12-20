@@ -5,166 +5,166 @@
   {
    "id": "Chapter00/00/02_2_000:004B",
    "jp": "放課後のグラウンドでは{br}様々な部活が練習を行っている。",
-   "en": "",
+   "en": "After school, all kinds of clubs are practicing{br}out on the sports grounds.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_000:0086",
    "jp": "熱のこもった掛け声が響く中、{br}チアリーディング部が{br}声援を送っている。",
-   "en": "",
+   "en": "Amid the fiery shouts echoing around, the{br}cheerleading club is cheering everyone on.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_000:00D1",
    "jp": "その中でもひときわ目立っているのが{br}ターゲットである{color2}赤井まほ{color1}だ。",
-   "en": "",
+   "en": "Standing out most of all among them is my{br}target, {color2}Maho Akai{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_000:012B",
    "jp": "地区大会突破おめでとうございますっ！{br}この調子でがんばってくださいっ！",
-   "en": "",
+   "en": "Congratulations on making it through the{br}district tournament! Keep up the great work!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_000:017C",
    "jp": "ふ・ぁ・い・と・ぉ・♪",
-   "en": "",
+   "en": "F-i-g-h-t-o~♪",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_000:01A1",
    "jp": "他の子たちと比べても{br}一人だけ気合い入ってるな。",
-   "en": "",
+   "en": "Compared to the other girls, she's the only one{br}who's really fired up.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_000:01E7",
    "jp": "魔女のくせに一番かわいいですねー。{br}ルル様の若い頃そっくりですよ。",
-   "en": "",
+   "en": "Cutest of the bunch, even for a witch, you{br}know~. Just like Lulu-sama in her younger days.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_000:0230",
    "jp": "つっこむ",
-   "en": "",
+   "en": "Call her out on it",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter00/00/02_2_000:0239",
    "jp": "つっこまない",
-   "en": "",
+   "en": "Let it slide",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter00/00/02_2_000:024E",
    "jp": "それはねぇ！！{br}大体、お前の方が小さいだろ！",
-   "en": "",
+   "en": "No way!! Besides, you're the smaller one!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_000:0285",
    "jp": "なんですとー！{br}シモベアクジ風情が、{br}ルル様に向かって何たる暴言！",
-   "en": "",
+   "en": "Whaaat?! How dare a mere minion like Akuji hurl{br}such insults at Lulu-sama!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_000:02D6",
    "jp": "…それに好きでこんなに{br}プチなわけじゃないのですよぉ？",
-   "en": "",
+   "en": "...Besides, it's not like Lulu-sama chose to be{br}this petite, you know...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_000:0311",
    "jp": "な、なんだよ？{br}泣くことないだろ！？",
-   "en": "",
+   "en": "Wh-What? There's no need to cry!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_000:0340",
    "jp": "まぁ、それは置いといて{icon1}{icon0}",
-   "en": "",
+   "en": "Well, setting that aside{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_000:036A",
    "jp": "さっさと{br}聞き込みでもするがいいですよ！",
-   "en": "",
+   "en": "Go forth and ask around already!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_000:0397",
    "jp": "一体なんなんだよ…。",
-   "en": "",
+   "en": "What the heck's with her...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_000:03BE",
    "jp": "（つっこむのはやめておこう…）",
-   "en": "",
+   "en": "(Better not call her out on it...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/02_2_000:03EB",
    "jp": "せっかくだから{br}ちょっとこいつらに聞いてみるか。",
-   "en": "",
+   "en": "While I'm here, might as well ask these girls.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

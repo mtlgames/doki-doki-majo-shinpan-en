@@ -5,47 +5,47 @@
   {
    "id": "Chapter03/09/03_0_004:000E",
    "jp": "遠巻きにこっちを見ている{br}男子生徒が見える。",
-   "en": "",
+   "en": "I can see some guys watching us from a{br}distance.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/09/03_0_004:003F",
    "jp": "そんなにイブ先生が気になってるのか？",
-   "en": "",
+   "en": "Are you guys that curious about Eve-sensei?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/09/03_0_004:006C",
    "jp": "墨で汚れている。書道部だろうか…。",
-   "en": "",
+   "en": "It's stained with ink. The calligraphy club,{br}maybe...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/09/03_0_004:0097",
    "jp": "廊下には数人の生徒がいる。",
-   "en": "",
+   "en": "There are a few students in the hallway.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/09/03_0_004:00B6",
    "jp": "まほ！{br}って、なんだ、そっくりさんか…。",
-   "en": "",
+   "en": "Maho! ...Wait, never mind, just a look-alike...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

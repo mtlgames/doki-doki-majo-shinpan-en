@@ -5,47 +5,47 @@
   {
    "id": "Chapter02/31/01_3_000:0053",
    "jp": "シモベ！{br}ルル様をこんなところに連れてきて{br}どうするつもりですか！？",
-   "en": "",
+   "en": "Minion! What do you intend to do, bringing{br}Lulu-sama to a place like this?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/31/01_3_000:00A0",
    "jp": "知るか！！{br}お前が勝手に着いて来たんだろうが。",
-   "en": "",
+   "en": "How should I know?! You're the one who tagged{br}along on your own.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/31/01_3_000:00D9",
    "jp": "来てしまったものは仕方ない…。{br}ルル様は久しぶりに{br}読書に耽るとしましょう。",
-   "en": "",
+   "en": "Well, what's done is done... Lulu-sama shall lose{br}herself in a good book for the first time in ages.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/31/01_3_000:0152",
    "jp": "ルル様はもう読書など{br}うんざりなのですよ。",
-   "en": "",
+   "en": "Lulu-sama is already sick and tired of reading,{br}you know.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/31/01_3_000:0187",
    "jp": "というわけで、さらばなのです。",
-   "en": "",
+   "en": "And so, farewell, you know.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

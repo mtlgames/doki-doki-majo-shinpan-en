@@ -5,83 +5,83 @@
   {
    "id": "Chapter04/26/01_3_004:0005",
    "jp": "登下校はいつもここを通っている。",
-   "en": "",
+   "en": "I always come through here on my way to and{br}from school.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/26/01_3_004:0033",
    "jp": "（ここで短距離を測れば、{br}　面白そうな結果になりそうだな）",
-   "en": "",
+   "en": "(If I timed a sprint here, I bet I'd get some{br}interesting results.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/26/01_3_004:0072",
    "jp": "遅刻ギリギリのダッシュは、{br}きっとグラウンドより速いはずだ。",
-   "en": "",
+   "en": "My last-second dash to beat the bell has gotta{br}be faster than anything on the track.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/26/01_3_004:00BB",
    "jp": "うわっ！",
-   "en": "",
+   "en": "Whoa!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/26/01_3_004:00C8",
    "jp": "突風だと…？{br}砂ボコリも舞っている。",
-   "en": "",
+   "en": "A gust of wind...? Sand and dust are swirling{br}up, too.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/26/01_3_004:00F1",
    "jp": "（そういえばここの掃除は、{br}　誰がしているんだろう？）",
-   "en": "",
+   "en": "(Come to think of it, who cleans this area,{br}anyway?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/26/01_3_004:0130",
    "jp": "タイヤの跡が、{br}学園内まで続いている。",
-   "en": "",
+   "en": "Tire tracks lead all the way onto school{br}grounds.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/26/01_3_004:015B",
    "jp": "（…でもなぜか、{br}　タイヤの跡は一本しかない）",
-   "en": "",
+   "en": "(...But for some reason, there's only one tire{br}track.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/26/01_3_004:018E",
    "jp": "（……一輪車か？）",
-   "en": "",
+   "en": "(......A unicycle?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

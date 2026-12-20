@@ -5,65 +5,65 @@
   {
    "id": "Chapter05/27/01_2_002:000D",
    "jp": "この建物はおそらく神社に{br}仕えている人が巫女装束などに{br}着替えたり、準備をする場所だろう。",
-   "en": "",
+   "en": "This building's probably where the shrine staff{br}change into their shrine maiden outfits and get{br}ready.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/27/01_2_002:006C",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/27/01_2_002:007B",
    "jp": "はっ！？{br}いや別に変なことを{br}考えていたわけじゃないぞ！？",
-   "en": "",
+   "en": "Huh?! N-No, I wasn't thinking anything weird,{br}okay?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/27/01_2_002:00BA",
    "jp": "…って誰に言ってんだオレ？",
-   "en": "",
+   "en": "...Who am I even talking to?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/27/01_2_002:00DD",
    "jp": "正月になるとここで色々と{br}売るのだろう。",
-   "en": "",
+   "en": "They probably sell all kinds of stuff here at{br}New Year's.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/27/01_2_002:010A",
    "jp": "（そういえば去年の破魔の矢が{br}　家にあったな…）",
-   "en": "",
+   "en": "(Come to think of it, we've still got last year's{br}demon-breaking arrow at home...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/27/01_2_002:013F",
    "jp": "（あれであの天使を{br}　浄化できないもんか？）",
-   "en": "",
+   "en": "(Couldn't I purify that angel with it?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

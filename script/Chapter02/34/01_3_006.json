@@ -5,56 +5,56 @@
   {
    "id": "Chapter02/34/01_3_006:000E",
    "jp": "防音効果があるカーテンだ。",
-   "en": "",
+   "en": "It's a soundproof curtain.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/34/01_3_006:0031",
    "jp": "視聴覚室のカーテンがある。{br}包まると暖かそうだ。",
-   "en": "",
+   "en": "It's the A/V room curtain. Looks like it'd be{br}warm to wrap up in.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/34/01_3_006:0066",
    "jp": "冬だったらな…。",
-   "en": "",
+   "en": "If it were winter, maybe...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/34/01_3_006:0090",
    "jp": "くんか、くんか。",
-   "en": "",
+   "en": "*Sniff, sniff.*",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/34/01_3_006:00AB",
    "jp": "このカーテン、{br}少し変なにおいがしますねー。",
-   "en": "",
+   "en": "This curtain smells kinda funny, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/34/01_3_006:00DC",
    "jp": "洗ってないからだろ。",
-   "en": "",
+   "en": "Probably 'cause nobody's ever washed it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/34/01_3_006:00F5",
@@ -68,11 +68,11 @@
   {
    "id": "Chapter02/34/01_3_006:0114",
    "jp": "ひぎゃーーーーーーーー！！！！",
-   "en": "",
+   "en": "Hyaaaaaaaaaaaah!!!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

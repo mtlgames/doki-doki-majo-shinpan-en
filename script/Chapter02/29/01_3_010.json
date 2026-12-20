@@ -5,29 +5,29 @@
   {
    "id": "Chapter02/29/01_3_010:000D",
    "jp": "理科室用の机だ。",
-   "en": "",
+   "en": "It's a science lab table.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/29/01_3_010:0022",
    "jp": "よく見ると液体がこぼれている。{br}触らないでおこう。",
-   "en": "",
+   "en": "Looking closely, some liquid has spilled on it. I'll{br}leave it alone.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/29/01_3_010:005D",
    "jp": "蛇口付きの机だ。{br}実験器具をいつでも{br}洗えるようになっている。",
-   "en": "",
+   "en": "It's a lab bench with a faucet, so you can wash{br}experiment equipment anytime.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

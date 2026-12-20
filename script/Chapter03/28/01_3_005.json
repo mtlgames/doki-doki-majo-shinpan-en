@@ -5,38 +5,38 @@
   {
    "id": "Chapter03/28/01_3_005:000D",
    "jp": "木製で出来た理科室用の椅子だ。",
-   "en": "",
+   "en": "A wooden chair for the science room.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/28/01_3_005:0030",
    "jp": "木製にする意味は{br}何かあるのだろうか？",
-   "en": "",
+   "en": "Is there some reason they're made of wood?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/28/01_3_005:005F",
    "jp": "座る部分が壊れかけている{br}椅子がある。",
-   "en": "",
+   "en": "One chair's seat is about to break.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/28/01_3_005:008A",
    "jp": "取り替えないと危ない気がする。",
-   "en": "",
+   "en": "Seems dangerous if they don't replace it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

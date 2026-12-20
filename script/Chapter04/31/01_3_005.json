@@ -5,29 +5,29 @@
   {
    "id": "Chapter04/31/01_3_005:000E",
    "jp": "２階側にも、{br}見知った顔はいない。",
-   "en": "",
+   "en": "No familiar faces on the second floor either.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_005:0039",
    "jp": "２階の廊下だ。{br}ここからじゃ人の行き来しか見れない。",
-   "en": "",
+   "en": "The second-floor hallway. From here, all I can{br}see is people coming and going.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/31/01_3_005:0076",
    "jp": "（上の廊下は、{br}　特に何もなさそうだ…）",
-   "en": "",
+   "en": "(Doesn't look like there's anything up in that{br}hallway...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

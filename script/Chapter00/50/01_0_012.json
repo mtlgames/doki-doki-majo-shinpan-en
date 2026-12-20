@@ -5,29 +5,29 @@
   {
    "id": "Chapter00/50/01_0_012:002D",
    "jp": "それは{color2}取る{color1}なのですよー。{br}素直に調べるがいいです。",
-   "en": "",
+   "en": "That's {color2}Take{color1}, you know~. Just Examine it like{br}you're told.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/50/01_0_012:0079",
    "jp": "それは{color2}取る{color1}なのですよー。",
-   "en": "",
+   "en": "That's {color2}Take{color1}, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/50/01_0_012:009A",
    "jp": "はやくＬボタンかＲボタンで{br}ルル様に切り替えて調べるがいいです。",
-   "en": "",
+   "en": "Hurry up, switch to Lulu-sama with the L or R{br}Button and examine it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

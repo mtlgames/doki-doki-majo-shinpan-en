@@ -149,11 +149,11 @@
   {
    "id": "Chapter08/00/00_0_001:026F",
    "jp": "お、おい！",
-   "en": "",
+   "en": "H-Hey!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_001:027E",
@@ -167,11 +167,11 @@
   {
    "id": "Chapter08/00/00_0_001:029B",
    "jp": "え？",
-   "en": "",
+   "en": "Huh?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter08/00/00_0_001:02AA",
@@ -311,11 +311,11 @@
   {
    "id": "Chapter08/00/00_0_001:04C0",
    "jp": "はいはい。",
-   "en": "",
+   "en": "Yeah, yeah.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

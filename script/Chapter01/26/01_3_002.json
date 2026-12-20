@@ -5,110 +5,110 @@
   {
    "id": "Chapter01/26/01_3_002:0011",
    "jp": "開閉式のくつ箱だ。",
-   "en": "",
+   "en": "It's a shoe locker with doors.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/26/01_3_002:002C",
    "jp": "オレ宛の手紙が{br}こっそり入ってたりは…。",
-   "en": "",
+   "en": "Maybe there's a secret letter for me in here...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/26/01_3_002:0059",
    "jp": "してないか……。",
-   "en": "",
+   "en": "Guess not......",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/26/01_3_002:0072",
    "jp": "恐ろしいにおいを放つくつ箱がある。",
-   "en": "",
+   "en": "There's a shoe locker giving off a horrifying{br}smell.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/26/01_3_002:00AA",
    "jp": "シモベよ！{br}果たし状は入っていないのですか！！",
-   "en": "",
+   "en": "Minion! Isn't there a letter of challenge in{br}there?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/26/01_3_002:00DD",
    "jp": "入ってねぇよ……。",
-   "en": "",
+   "en": "No, there isn't......",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/26/01_3_002:0113",
    "jp": "シモベよ。{br}魔女に関するものはありましたか？",
-   "en": "",
+   "en": "Minion. Did you find anything about witches?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/26/01_3_002:0148",
    "jp": "いや、あるわけねぇだろ…。",
-   "en": "",
+   "en": "No, like there'd be anything...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/26/01_3_002:0182",
    "jp": "し、シモベよ…。{br}{color2}怪しいモノ{color1}はありましたか？",
-   "en": "",
+   "en": "M-Minion... Did you find anything {color2}suspicious{color1}?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/26/01_3_002:01B7",
    "jp": "逆に聞こう……、{br}あると思うのか？",
-   "en": "",
+   "en": "Let me ask you instead...... Do you think there'd{br}be anything?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/26/01_3_002:01E4",
    "jp": "いいえ、思ってませんですよ。",
-   "en": "",
+   "en": "No, Lulu-sama does not think so.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/26/01_3_002:0205",
    "jp": "………。{br}（この駄天使め…）",
-   "en": "",
+   "en": "......... (This failed angel...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

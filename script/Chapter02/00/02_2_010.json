@@ -5,20 +5,20 @@
   {
    "id": "Chapter02/00/02_2_010:000D",
    "jp": "ライン引きだ。{br}この白い粉には気を付けよう。",
-   "en": "",
+   "en": "It's a line marker. Better watch out for this{br}white powder.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/02_2_010:0042",
    "jp": "ライン引きは白く汚れている。",
-   "en": "",
+   "en": "The line marker is caked in white.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

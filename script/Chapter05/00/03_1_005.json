@@ -5,20 +5,20 @@
   {
    "id": "Chapter05/00/03_1_005:000D",
    "jp": "『１{icon2}Ｃ』と書かれた{br}クラスの表札がある。",
-   "en": "",
+   "en": "There's a class nameplate that reads \"1{icon2}C\".",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/03_1_005:0040",
    "jp": "１{icon2}Ｃ教室。{br}ここは確かゆーまの教室だよな？",
-   "en": "",
+   "en": "Classroom 1{icon2}C. This is Yuma's class, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

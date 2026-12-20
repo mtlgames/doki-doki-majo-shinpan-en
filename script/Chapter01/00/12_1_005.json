@@ -5,38 +5,38 @@
   {
    "id": "Chapter01/00/12_1_005:0025",
    "jp": "扉がある。",
-   "en": "",
+   "en": "There's a door.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/12_1_005:0038",
    "jp": "この扉の向こうには、{br}スクリーンを操作する{br}デッキなどがあったはずだ。",
-   "en": "",
+   "en": "Past this door, there should be the decks and{br}stuff for running the projector screen.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/12_1_005:0087",
    "jp": "ガチャガチャ！",
-   "en": "",
+   "en": "*Rattle rattle!*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/12_1_005:00A5",
    "jp": "カギがかかっている。",
-   "en": "",
+   "en": "It's locked.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

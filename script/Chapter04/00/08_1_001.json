@@ -5,83 +5,83 @@
   {
    "id": "Chapter04/00/08_1_001:0034",
    "jp": "火災警報機だ。",
-   "en": "",
+   "en": "A fire alarm.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/08_1_001:0047",
    "jp": "警報機のボタンをうっかり{br}押したくなるのはどうしてだろう？",
-   "en": "",
+   "en": "Why do I always get the urge to accidentally{br}press the alarm button?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/08_1_001:008E",
    "jp": "ダメだ！　このままだと{br}溢れる衝動が抑えきれない…！",
-   "en": "",
+   "en": "No good! At this rate, I won't be able to hold{br}back this overflowing urge...!",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/08_1_001:00C7",
    "jp": "いや、押してはいけない…。",
-   "en": "",
+   "en": "No, I mustn't press it...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/08_1_001:00E6",
    "jp": "しかし、やってはいけないといわれると{br}やりたくなるのが人間って生物の性だ。",
-   "en": "",
+   "en": "But tell a human not to do something, and it's in{br}our nature to want to do it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/08_1_001:0135",
    "jp": "…オレは溢れんばかりの衝動を{br}ぐっとこらえた…！",
-   "en": "",
+   "en": "...I held back my overflowing urge with all my{br}might...!",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/08_1_001:0170",
    "jp": "いつまでも警報機を見ていると{br}せっかくの決心が揺らいでしまう…。",
-   "en": "",
+   "en": "If I keep staring at the alarm, my hard-won{br}resolve will start to waver...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/08_1_001:01B5",
    "jp": "戦場では少しの油断が命取りになる…。{br}{color2}決めたら迷うな！{color1}　だ。",
-   "en": "",
+   "en": "On the battlefield, one moment of carelessness{br}can be fatal... {color2}Once you decide, don't hesitate!{color1}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/08_1_001:0200",
    "jp": "（オレの{br}　ちょい悪人生にかけて押せない…！）",
-   "en": "",
+   "en": "(On my mild-delinquent life, I will NOT press{br}it...!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

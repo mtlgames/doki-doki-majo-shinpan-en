@@ -5,47 +5,47 @@
   {
    "id": "Chapter03/00/02_2_002:000E",
    "jp": "教室に入るための扉だ。",
-   "en": "",
+   "en": "It's the door into the classroom.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/02_2_002:0029",
    "jp": "教室が全て引き戸で統一されているのは{br}どうしてだろうか。",
-   "en": "",
+   "en": "I wonder why every classroom has a sliding door.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/02_2_002:006A",
    "jp": "開きかけの扉を見ていると{br}この前ルルに黒板消しトラップを{br}引っかけられたことを思い出す。",
-   "en": "",
+   "en": "Looking at the half-open door reminds me of{br}when Lulu got me with the eraser-on-the-door{br}trap the other day.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/02_2_002:00C7",
    "jp": "いつか仕返ししてやるからなぁ…。",
-   "en": "",
+   "en": "I'll get you back for that someday...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/00/02_2_002:00F0",
    "jp": "扉の向こうを見ると生徒たちが{br}弁当を広げている姿が見える。",
-   "en": "",
+   "en": "Through the door, I can see students spreading{br}out their lunches.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

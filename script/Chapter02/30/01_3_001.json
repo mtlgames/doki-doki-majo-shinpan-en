@@ -5,47 +5,47 @@
   {
    "id": "Chapter02/30/01_3_001:000E",
    "jp": "下を見ると、地面が{br}かなり遠くに感じる。",
-   "en": "",
+   "en": "Looking down, the ground feels really far away.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/30/01_3_001:003B",
    "jp": "ここから落ちたら…{br}と、思うとゾッとする。",
-   "en": "",
+   "en": "Just thinking about falling from here gives me{br}the chills.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/30/01_3_001:006E",
    "jp": "ここからだと、{br}グラウンド全体が一望できる。",
-   "en": "",
+   "en": "From here, you can see the whole sports{br}grounds.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/30/01_3_001:00A3",
    "jp": "一人で黙々と短距離走の{br}練習をしている生徒がいる。",
-   "en": "",
+   "en": "There's a student silently practicing sprints all{br}alone.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/30/01_3_001:00DA",
    "jp": "すごい頑張りようだな…。{br}まほじゃないけど、{br}応援したくなってくるな。",
-   "en": "",
+   "en": "He's really giving it his all... I'm no Maho, but it{br}makes me want to cheer him on.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

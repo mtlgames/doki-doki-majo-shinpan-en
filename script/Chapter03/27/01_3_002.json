@@ -5,38 +5,38 @@
   {
    "id": "Chapter03/27/01_3_002:000E",
    "jp": "音楽室の床は壁は窓と同様、{br}音漏れがしないよう防音加工が{br}施されている。",
-   "en": "",
+   "en": "Like the walls and windows, the music room floor{br}is soundproofed so no sound leaks out.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/27/01_3_002:005F",
    "jp": "この床は傷がつきにくく{br}汚れが取れやすい。",
-   "en": "",
+   "en": "This floor doesn't scratch easily, and dirt comes{br}right off.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/27/01_3_002:008E",
    "jp": "そのうえ人と環境に{br}優しいエコロジー仕様だ。",
-   "en": "",
+   "en": "On top of that, it's eco-friendly, kind to people{br}and the environment.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/27/01_3_002:00C3",
    "jp": "今気づいたのだけれど、{br}この床はショック吸収加工も{br}されているのか。",
-   "en": "",
+   "en": "I just noticed, but is this floor{br}shock-absorbent too?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

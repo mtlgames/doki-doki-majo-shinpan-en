@@ -5,38 +5,38 @@
   {
    "id": "Chapter05/00/06_1_008:000E",
    "jp": "切れかかっている照明がある。{br}チカチカしていて目が痛い。",
-   "en": "",
+   "en": "One of the lights is about to burn out. Its{br}flickering hurts my eyes.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/06_1_008:004F",
    "jp": "蛍光灯の光は白いものではなく、{br}うっすらと緑色をおびている。",
-   "en": "",
+   "en": "The fluorescent light isn't white, but faintly{br}tinged with green.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/06_1_008:0090",
    "jp": "目に優しい配慮ってわけか。",
-   "en": "",
+   "en": "Guess it's meant to be easy on the eyes.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/06_1_008:00B3",
    "jp": "ここの蛍光灯を換えるのって{br}他の場所と違って苦労しそうだな。",
-   "en": "",
+   "en": "Changing the fluorescent lights here looks like{br}it'd be harder than anywhere else.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

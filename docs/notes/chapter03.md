@@ -7,7 +7,7 @@ Review-agent read of the whole chapter (characters, voices, terms, puns). Glossa
 
 Early one morning, Angel Lulu drags Akuji Nishimura, Maria Abe, Maho Akai, and Renge Oda to Mido Shrine after receiving a drool-soaked angelic directive (`エンペ`) bearing one word: "shrine maiden" (`Logue/Chapter03/00_0_000.json`, `0367`). Maria identifies the lone shrine maiden sweeping outside as Ayame Mido, the shrine's only daughter and Akuji's 3-A classmate (`0B5F`–`0BDC`).
 
-Akuji wants to finish the witch hunt and get Lulu off his back; Ayame wants to be left alone. At school, Ayame brushes Akuji off (`00/01_0_060`, `00/02_2_000`). Following a tip from Ayame's friend Yukari Murasakiko (`31/02_3_000`, `0493`), Akuji and Maho hear a surprisingly giddy voice on the rooftop (`00/03_1_000`, `000E`), only to find an icy Ayame claiming she was watching the sky. At Mido Shrine, Akuji buys a charm for Maho; Ayame mistakes Maho for his sister and nearly recognizes her as cheerleader "Akai Maho" before Akuji covers (`00/04_2_060`, `038A`–`04B9`). The charm then sickens Maho because sacred charms clash with witch magic, forcing Akuji to empty out its inner talisman (`00/05_4_000`, `0125`–`01C1`).
+Akuji wants to finish the witch hunt and get Lulu off his back; Ayame wants to be left alone. At school, Ayame brushes Akuji off (`00/01_0_060`, `00/02_2_000`). Following a tip from Ayame's friend Yukari Shiko (`31/02_3_000`, `0493`), Akuji and Maho hear a surprisingly giddy voice on the rooftop (`00/03_1_000`, `000E`), only to find an icy Ayame claiming she was watching the sky. At Mido Shrine, Akuji buys a charm for Maho; Ayame mistakes Maho for his sister and nearly recognizes her as cheerleader "Akai Maho" before Akuji covers (`00/04_2_060`, `038A`–`04B9`). The charm then sickens Maho because sacred charms clash with witch magic, forcing Akuji to empty out its inner talisman (`00/05_4_000`, `0125`–`01C1`).
 
 Next, Renge's shoe locker is sealed by Shrine Power (`巫力`, *furyoku*)—usable only by angels, priests, and shrine maidens—which Lulu struggles to break (`00/07_2_001`, `03D0`–`06BE`). Later, Ayame gets so absorbed in a cute book (*Princess Sakura and the Eight Peaches*) that she abandons her bag (`00/08_1_000`–`002`), revealing her own charm is hollowed out too (`00/08_1_001`, `011A`); Lulu yanks it off as evidence. Renge then drags Akuji to a retro-game maid café where Ayame secretly works (`00/09_2_000`, `03DA`–`042D`). To buy his silence, Ayame treats them to food, and Akuji snaps a photo of her in her maid uniform (`0AFC`).
 
@@ -49,11 +49,11 @@ Side setups for later: Masaru Masaraku suddenly gains the ability to see and hea
   - **Speech:** Mature, teasing feminine register (`先生` as first-person, `西村クン`, `あら`, `うふふ`, `～かしら？`, `～のよ`, `～わ`, trailing ellipses).
   - **English device:** Smooth, velvety, playfully suggestive adult tone with lingering pauses ("Oh my...", "Well now, Nishimura-kun...", "Hehe...").
 
-- **紫仔ゆかり** (Yukari Murasakiko) — **Female** (3rd-year classmate, long blonde hair `金髪ロング`, cheerleading club senior, longtime friend of Ayame, `31/02_3_000`, `02B8`). Gives Akuji the rooftop lead and teases him in the courtyard.
+- **紫仔ゆかり** (Yukari Shiko) — **Female** (3rd-year classmate, long blonde hair `金髪ロング`, cheerleading club senior, longtime friend of Ayame, `31/02_3_000`, `02B8`). Gives Akuji the rooftop lead and teases him in the courtyard.
   - **Speech:** Composed, wry feminine register (`私`, `西村クン`, `～わよ`, `～のね`, `ええ`).
   - **English device:** Relaxed, witty, slightly mature classmate tone with dry teasing.
 
-- **代千ちよ** (Chiyo Daichi) — **Female** (1st-year student, Maho's close friend—calls her `まほ` without honorific). Teases Akuji at the shoe lockers (`22/01_3_*`).
+- **代千ちよ** (Chiyo Daisen) — **Female** (1st-year student, Maho's close friend—calls her `まほ` without honorific). Teases Akuji at the shoe lockers (`22/01_3_*`).
   - **Speech:** Polite surface (`です/ます`, `あたし`, `センパイ`/`ストーカーセンパイ`) delivering absurd deadpan accusations followed by her catchphrase `冗談ですよ～。`.
   - **English device:** Cheerfully polite, faux-innocent teasing ("Stalker-senpai!") punctuated by breezy "Just kidding~".
 
@@ -87,7 +87,7 @@ Side setups for later: Masaru Masaraku suddenly gains the ability to see and hea
 - `メイド姿の写真` -> **Maid Photo / Maid-Uniform Photo** — Blackmail photo Akuji snaps at the maid café (`00/09_2_000`, `0AFC`).
 - `サクラ姫と８つの桃` -> ***Princess Sakura and the Eight Peaches*** — Cute story/picture book Ayame secretly reads (`00/08_1_002`, `0054`).
 - `御堂神社` -> **Mido Shrine** — Ayame's family shrine (`24/01_2_003`, `000E`).
-- `星嶺鷹守学園` -> **Seirei Takamori Academy** — The school's full name; joked about for its huge kanji stroke count (`25/01_3_005`, `000D`).
+- `星嶺鷹守学園` -> **Seirei Takagami Academy** — The school's full name; joked about for its huge kanji stroke count (`25/01_3_005`, `000D`).
 - `ＭＭＦＩＬＥ` (`マリアミステリーファイル`) -> **M.M. File (Maria Mystery File)** — Maria's notebook of the Seven School Mysteries (`01/04_2_000`, `04F6`).
 - `オカ研` / `アンチオカ研` -> **Occult Club** / **Anti-Occult Club** — Maria's club and a resistance graffiti gag (`28/01_3_006`, `00C7`).
 - `月刊ヌゥー` -> ***Monthly Nuu*** — Parody of real Japanese occult magazine *Monthly Mu* (`30/01_3_018`, `0005`).
@@ -101,7 +101,7 @@ Side setups for later: Masaru Masaraku suddenly gains the ability to see and hea
 #### Nicknames
 - `ちょい悪` / `ミクロ悪` / `ちょい悪暑苦アクジ` -> **Mildly Bad / Micro-Bad / Stuffy Mildly-Bad Akuji** — Akuji's self-styled delinquent brand and Lulu's mocking variants (`00/01_0_060`, `02D2`; `10/01_2_003`, `01A5`).
 - `あーたん` / `ルーたん` -> **Ah-tan** / **Lu-tan** — Renge's cutesy nicknames for Akuji and Lulu.
-- `ネオポケ君` -> **NeoPoke-kun** — Name Renge keeps trying to force onto Akuji (`13/01_0_050`, `02CF`).
+- `ネオポケ君` -> **Neo-Poke-kun** — Name Renge keeps trying to force onto Akuji (`13/01_0_050`, `02CF`).
 - `巫女魔女` -> **Shrine-Maiden Witch / Miko-Witch** — Lulu's label for Ayame (`00/04_2_000`, `017E`).
 - `ストーカーセンパイ` -> **Stalker-senpai** — Chiyo's running nickname for Akuji (`22/01_3_020`, `0021`).
 - `フトル君` -> **Tubby / Fatty-kun** — Lulu's weight-pun nickname for Masaru (`14/01_0_000`, `002A`).

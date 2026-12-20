@@ -5,56 +5,56 @@
   {
    "id": "Chapter04/20/01_3_002:0043",
    "jp": "教室の床はキレイに掃除されている。",
-   "en": "",
+   "en": "The classroom floor has been cleaned nicely.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:007D",
    "jp": "教室の床は少し汚れている。",
-   "en": "",
+   "en": "The classroom floor is a little dirty.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:00AF",
    "jp": "教室の床はとても汚くなっている。",
-   "en": "",
+   "en": "The classroom floor has gotten really filthy.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:00E7",
    "jp": "しっかり掃除されている床だ。",
-   "en": "",
+   "en": "A thoroughly cleaned floor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:011B",
    "jp": "だいぶ汚れてきたな。",
-   "en": "",
+   "en": "It's gotten pretty dirty.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:0147",
    "jp": "今日の掃除当番は誰だ？",
-   "en": "",
+   "en": "Who's on cleaning duty today?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:0162",
@@ -68,31 +68,31 @@
   {
    "id": "Chapter04/20/01_3_002:018E",
    "jp": "西村アクジ",
-   "en": "",
+   "en": "Akuji Nishimura",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter04/20/01_3_002:0199",
    "jp": "そういえば掃除当番って…",
-   "en": "",
+   "en": "Come to think of it, cleaning duty...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter04/20/01_3_002:01B2",
    "jp": "ご、ごき…",
-   "en": "",
+   "en": "R-Roa...",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
@@ -107,402 +107,402 @@
   {
    "id": "Chapter04/20/01_3_002:01D6",
    "jp": "……まぁいいや。",
-   "en": "",
+   "en": "......Eh, whatever.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:01EF",
    "jp": "（そういえば掃除当番って、{br}　日直の仕事なんだよな）",
-   "en": "",
+   "en": "(Come to think of it, cleaning duty is the day{br}monitor's job, isn't it.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:022C",
    "jp": "（今日の日直は…）",
-   "en": "",
+   "en": "(And today's day monitor is...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:0243",
    "jp": "うわっ、オレじゃねえか！",
-   "en": "",
+   "en": "Whoa, it's me!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:0264",
    "jp": "カサカサ…………",
-   "en": "",
+   "en": "*Skitter skitter*............",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:0279",
    "jp": "ご、ごき………",
-   "en": "",
+   "en": "R-Roa.........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:028C",
    "jp": "（…いや、{br}　認めたら負けのような気がする！）",
-   "en": "",
+   "en": "(...No, I feel like if I admit it, I lose!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:02BF",
    "jp": "ん、んんっ。",
-   "en": "",
+   "en": "Ahem, ahem.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:02D0",
    "jp": "ご、ご近所さんは元気してるかなー。",
-   "en": "",
+   "en": "R-Ro... Rosie next door, I wonder how she's{br}doing~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:02F7",
    "jp": "カサカサカサカサ…………",
-   "en": "",
+   "en": "*Skitter skitter skitter skitter*............",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:033D",
    "jp": "（ここまでキレイなら、{br}　寝転んでも大丈夫そうだな）",
-   "en": "",
+   "en": "(With it this clean, I could probably lie down on{br}it no problem.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:0376",
    "jp": "（教科書を枕にして、{br}　服を布団代わりに…）",
-   "en": "",
+   "en": "(Textbook for a pillow, clothes for a blanket...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:03A7",
    "jp": "（朝っぱらから昼寝のことを考える{br}　オレってやっぱちょい悪だ）",
-   "en": "",
+   "en": "(Thinking about naps first thing in the morning...{br}I really am a mild delinquent.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:03EE",
    "jp": "ここまでキレイなら、{br}スライディングしてみるのも{br}気持ちよさそうだ。",
-   "en": "",
+   "en": "With it this clean, it'd probably feel great to{br}try sliding across it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:0437",
    "jp": "（そんなことしてるから、{br}　上履きがすり減るんだけどな）",
-   "en": "",
+   "en": "(That's exactly why my indoor shoes keep{br}wearing out, though.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:0476",
    "jp": "スライディングを決行",
-   "en": "",
+   "en": "Go for the slide",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter04/20/01_3_002:048B",
    "jp": "床を眺めつづける",
-   "en": "",
+   "en": "Keep staring at the floor",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter04/20/01_3_002:04A0",
    "jp": "自己ベストを目指して{icon1}{icon0}",
-   "en": "",
+   "en": "Going for a personal best{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:04C1",
    "jp": "どりゃあ！",
-   "en": "",
+   "en": "Hyaaah!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:04E2",
    "jp": "うわーっ！{br}勢い余って出口にー！",
-   "en": "",
+   "en": "Whoaaa! Too much momentum! Right out the door!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:050B",
    "jp": "（平和にいこう、平和に）{br}ああ今日も床がキレイだ。",
-   "en": "",
+   "en": "(Keep it peaceful. Peaceful.) Ah, the floor's so{br}clean again today.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:054A",
    "jp": "（ここまでキレイだと、{br}　逆に変な感じがするな…）",
-   "en": "",
+   "en": "(When it's this clean, it actually feels kinda{br}weird...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:0583",
    "jp": "手入れをする",
-   "en": "",
+   "en": "Give it some care",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter04/20/01_3_002:0590",
    "jp": "キレイなままでいい",
-   "en": "",
+   "en": "It's fine clean",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter04/20/01_3_002:05A7",
    "jp": "（仕方がない、{br}　ちょい悪なりに手入れをしよう）",
-   "en": "",
+   "en": "(Can't be helped. I'll give it some care, in my own{br}mild delinquent way.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:05E0",
    "jp": "ていっ。",
-   "en": "",
+   "en": "Hyah.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:05ED",
    "jp": "アクジの机から飛び立った{br}色々な形の消しゴムのカスが{br}床に命を吹き込んでいく。",
-   "en": "",
+   "en": "Eraser crumbs of every shape take flight from{br}Akuji's desk, breathing life into the floor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:0644",
    "jp": "そらっ。",
-   "en": "",
+   "en": "There.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:0651",
    "jp": "アクジのふで箱から舞い降りた{br}大小さまざまのシャープペンの芯が{br}床の上でダンスを始める。",
-   "en": "",
+   "en": "Pencil leads big and small flutter down from{br}Akuji's pencil case and begin to dance on the{br}floor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:06B2",
    "jp": "極めつけは！",
-   "en": "",
+   "en": "And the finishing touch!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:06C3",
    "jp": "黒板消しから放たれた{br}粉雪のようなチョークの粉が{br}床を彩っていく。",
-   "en": "",
+   "en": "Chalk dust released from the eraser paints the{br}floor like powder snow.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:070A",
    "jp": "（…これでみんなも気兼ねなく、{br}　勉強に集中できるな）",
-   "en": "",
+   "en": "(...Now everyone can focus on studying without{br}feeling uptight.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:074C",
    "jp": "（キレイなんだから、{br}　特に何もしなくていいよな）",
-   "en": "",
+   "en": "(It's clean, so I don't really need to do{br}anything, right?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:0783",
    "jp": "こうして{br}床の平和は守られた。",
-   "en": "",
+   "en": "And so, peace on the floor was preserved.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:07AA",
    "jp": "床がひどく汚れている。",
-   "en": "",
+   "en": "The floor is horribly dirty.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:07C5",
    "jp": "（やりすぎたかな…）",
-   "en": "",
+   "en": "(Did I overdo it...?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:07F7",
    "jp": "（今日の掃除当番のヤツ、大変だな）",
-   "en": "",
+   "en": "(Whoever's on cleaning duty today has it rough.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:0822",
    "jp": "とうもろこしの粒が落ちている。{br}誰かが食べていたのだろう。",
-   "en": "",
+   "en": "There's a kernel of corn on the floor. Someone{br}must have been eating it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:0861",
    "jp": "（もしかしたら、{br}　床で育ててるのかもしれないけどな）",
-   "en": "",
+   "en": "(Or maybe somebody's growing it on the floor.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:089C",
    "jp": "コンクリートジャングルの中で、{br}必死に生きようと頑張っている、{br}とうもろこしの粒達がいる。",
-   "en": "",
+   "en": "Kernels of corn, struggling desperately to{br}survive in the concrete jungle.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:08FB",
    "jp": "（あきらめが肝心だぜ）",
-   "en": "",
+   "en": "(Sometimes you gotta know when to give up.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:091A",
    "jp": "教室の床はとても汚いままだ。",
-   "en": "",
+   "en": "The classroom floor is still really filthy.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:093B",
    "jp": "そして明日まで汚いままだろう。",
-   "en": "",
+   "en": "And it'll probably stay filthy until tomorrow.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/20/01_3_002:0962",
    "jp": "何もありませんよー。",
-   "en": "",
+   "en": "There's nothing here, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

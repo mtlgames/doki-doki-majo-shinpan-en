@@ -5,65 +5,65 @@
   {
    "id": "Chapter00/00/06_3_003:0034",
    "jp": "体育倉庫だ。",
-   "en": "",
+   "en": "The gym storehouse.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/06_3_003:0049",
    "jp": "どうやってここから出たんだ？",
-   "en": "",
+   "en": "How did she get out of here?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/06_3_003:0077",
    "jp": "それを調べるのが{br}アクジの役目なのですよ？",
-   "en": "",
+   "en": "Figuring that out is Akuji's job, you know?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/06_3_003:00A6",
    "jp": "はいはい、お前も考えろって。",
-   "en": "",
+   "en": "Yeah, yeah. You think about it too.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/06_3_003:00DB",
    "jp": "体育倉庫自体は普通だな…。",
-   "en": "",
+   "en": "The gym storehouse itself seems normal...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/06_3_003:00FE",
    "jp": "やっぱり中を調べるしかないか。",
-   "en": "",
+   "en": "Guess I've got no choice but to check inside.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/06_3_003:0125",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

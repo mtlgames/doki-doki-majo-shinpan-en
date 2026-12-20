@@ -5,74 +5,74 @@
   {
    "id": "Chapter03/27/01_3_006:000E",
    "jp": "音楽室の黒板は{br}他の教室の黒板と違って{br}専用の黒板を使用している。",
-   "en": "",
+   "en": "Unlike the ones in other classrooms, the music{br}room uses a special blackboard.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/27/01_3_006:0059",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/27/01_3_006:0068",
    "jp": "こういう黒板を見ていると{br}何かを描きたくなる衝動にかられる。",
-   "en": "",
+   "en": "Looking at a blackboard like this makes me want{br}to draw something.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/27/01_3_006:00A9",
    "jp": "とりあえず、全休符でも描いておこう。",
-   "en": "",
+   "en": "For now, I'll just draw a whole rest.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/27/01_3_006:00D6",
    "jp": "楽譜の一番左に書いてあるやつ{br}なんだっけ…？",
-   "en": "",
+   "en": "What's that thing written at the far left of{br}sheet music again...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/27/01_3_006:0107",
    "jp": "ああ！{br}確かト音記号だったか！{br}ちょっと描いてみよう。",
-   "en": "",
+   "en": "Oh! It was a treble clef, right?! Let's try{br}drawing one.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/27/01_3_006:0142",
    "jp": "シュッ、シュッ。",
-   "en": "",
+   "en": "*Swish, swish.*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/27/01_3_006:0157",
    "jp": "こうだったか？",
-   "en": "",
+   "en": "Like this?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/27/01_3_006:016A",
@@ -86,11 +86,11 @@
   {
    "id": "Chapter03/27/01_3_006:0175",
    "jp": "なんか違う気がすんな…。",
-   "en": "",
+   "en": "Something about it looks off...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

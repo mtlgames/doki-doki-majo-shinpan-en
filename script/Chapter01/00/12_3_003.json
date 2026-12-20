@@ -5,29 +5,29 @@
   {
    "id": "Chapter01/00/12_3_003:000D",
    "jp": "壁には魔法陣はないようだ。",
-   "en": "",
+   "en": "There don't seem to be any magic circles on{br}the wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/12_3_003:002C",
    "jp": "ただ、どこかの{br}{color2}駄天使作の落書き{color1}はある。",
-   "en": "",
+   "en": "There is, however, {color2}graffiti by a certain failed{br}angel{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/12_3_003:006E",
    "jp": "さて、このルル様が{br}腕を奮ってやるとするですかねー。",
-   "en": "",
+   "en": "Now then, shall Lulu-sama show off her skills~?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

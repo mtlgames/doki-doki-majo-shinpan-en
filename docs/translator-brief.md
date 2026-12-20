@@ -34,7 +34,10 @@ Do NOT write `{br}` in dialogue: the merge wraps each line to the box by pixel w
 break (a notice laid out on purpose, like `{br}   You caught a Reverse Panda!!` whose JP starts with a blank line and
 indent: keep the leading blank line and spaces). Copy every other code exactly: `{color2}`..`{color1}` around the same
 highlighted words, `{icon0}`/`{icon1}`/`{icon2}` (small inline icons, e.g. a heart or note) where the JP has them,
-`{speedN}` typing-speed codes at the same point of the line.
+`{speedN}` typing-speed codes at the same point of the line. `{icon1}{icon0}` where a line breaks off or trails
+("もしも{icon1}{icon0}", "...使命を{icon1}{icon0}") is the game's long cut-off dash drawn as two sprites: keep the pair at
+the same point and do not add your own `--` or `...` before it ("Hello{icon1}{icon0}", "and capture{icon1}{icon0}").
+A line that appears in several branch copies of a scene is batched once; your English is copied to the others.
 
 ## Fit
 A dialogue box holds 3 lines of 212 px (about 40-45 characters each, ~120 characters total, 127 bytes including
@@ -52,7 +55,7 @@ Run `python -X utf8 tools/batches.py check <batch>` from the repo root and fix e
 - Natural, punchy, modern English dialogue. Not stiff, not over-localised with memes or slang that will date.
 - Keep the speaker audible (see the style reference): Akuji's gruff casual teen voice and deadpan retorts; Lulu's
   pompous third-person "Lulu-sama" bragging, sing-song faux-polite です/ですよー ("you know~", "indeed!"), and sleazy
-  old-man leering (いひひ "Ehehehe", ぐへへ "Guhehehe"); Maria's bossy ～わよ/～なさい; Maho's earnest cheer
+  old-man leering (Lulu's いひひ "Heh-heh-heh" - sleazy, never the cute "Ehehe", which is Maho's えへへ; ぐへへ "Guhehehe"); Maria's bossy ～わよ/～なさい; Maho's earnest cheer
   catchphrases. JP register markers carry voice and must become English devices, not vanish. A line any speaker could
   have said is a mistake.
 - Use names and terms exactly as in the glossary. Never abbreviate a name or term to fit; if a line can't fit
@@ -63,7 +66,7 @@ Run `python -X utf8 tools/batches.py check <batch>` from the repo root and fix e
   name stays bare (`西村` -> `Nishimura`). No honorific in JP, none in English.
 - Punctuation: 「」 -> "...", 『』 (titles, quoted speech on a sign or PA) -> "...", ・・・/… -> `...`, ！？ ->
   `?!`, ！！ -> `!!` (keep doubled marks when the JP doubles them), ― / ── -> `--`. Stammers `あ、あの` -> `U-Um`.
-  Laughs and cries romanised or Englished by feel: `いひひひ` -> `Ehehehe`, `ふふふ` -> `Fufufu`, `うわっ` ->
+  Laughs and cries romanised or Englished by feel: `いひひひ` (Lulu) -> `Heh-heh-heh`, `えへへ` (Maho) -> `Ehehe`, `ふふふ` -> `Fufufu`, `うわっ` ->
   `Whoa!`. Sound effects as plain words: `*thud*` style is fine for narration-less SFX lines.
 - Akuji's narration (speaker empty, his thoughts) is first person, present or past to match the JP.
 - `{color2}..{color1}` highlights names, clues and key words: wrap the English equivalent of the highlighted words.
@@ -73,3 +76,11 @@ Never edit `glossary.md`. For a recurring name or term not in it, pick a form, u
 
 ## Report (reply with only this)
 Files written and entry count; then any lines: `NEW TERM: jp -> en`, `UNSURE: id - note`, `LONG: id - note`.
+
+## Lessons from review (wave 1)
+- Lulu's いひひ is a leer: "Heh-heh-heh". Translations from before this rule are normalised in one pass later.
+- Spelled-out letters and acrostics (Kokkuri-san boards, chants) must spell a grammatical English result end to end,
+  across every line the spelling spans, including lines shared with other branches.
+- Idioms: translate the meaning, not the image (ピンと来る = "jumps out at", not "rings a bell" unless memory).
+- Trailing spaces: the check wants the JP's trailing padding; the Edit tool strips them, so add them with a small
+  scratchpad script after your last edit, then re-run check.

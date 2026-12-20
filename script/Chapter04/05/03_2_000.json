@@ -5,11 +5,11 @@
   {
    "id": "Chapter04/05/03_2_000:0018",
    "jp": "ん？",
-   "en": "",
+   "en": "Hm?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/03_2_000:002E",
@@ -23,11 +23,11 @@
   {
    "id": "Chapter04/05/03_2_000:003B",
    "jp": "（本読んでんのか？）",
-   "en": "",
+   "en": "(She's reading a book?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/03_2_000:005A",
@@ -41,11 +41,11 @@
   {
    "id": "Chapter04/05/03_2_000:0067",
    "jp": "（へぇ、こう見ると結構可愛い{icon1}{icon2}）",
-   "en": "",
+   "en": "(Huh, seeing her like this, she's actually pretty{br}cute{icon1}{icon2})",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/03_2_000:008E",
@@ -59,110 +59,110 @@
   {
    "id": "Chapter04/05/03_2_000:0097",
    "jp": "お！？",
-   "en": "",
+   "en": "Whoa?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/03_2_000:00A8",
    "jp": "いるなら声かけなさい。",
-   "en": "",
+   "en": "If you're here, say something.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/03_2_000:00C7",
    "jp": "あ、ああ、すまない。",
-   "en": "",
+   "en": "Y-Yeah, sorry.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/03_2_000:00E0",
    "jp": "本を読んでるなんていいのか？",
-   "en": "",
+   "en": "Is it okay for you to be reading on the job?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/03_2_000:0101",
    "jp": "今は人も少ないから。{br}別にかまわないわ。",
-   "en": "",
+   "en": "There aren't many people here right now. It's no{br}problem.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/03_2_000:012E",
    "jp": "なにを読んでるんだ？",
-   "en": "",
+   "en": "What are you reading?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/03_2_000:014D",
    "jp": "これ？{br}これは{color2}３０４革命の軌跡{color1}という本よ。",
-   "en": "",
+   "en": "This? It's a book called {color2}The Path of the 304{br}Revolution{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/03_2_000:0180",
    "jp": "へぇ。",
-   "en": "",
+   "en": "Huh.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/03_2_000:018B",
    "jp": "読んでみる？",
-   "en": "",
+   "en": "Would you like to read it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/03_2_000:019C",
    "jp": "まぁ、面白いんならな。",
-   "en": "",
+   "en": "Well, if it's any good.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/03_2_000:01BD",
    "jp": "はい。じゃあ貸してあげるわ。{br}返却期限は守りなさいね？",
-   "en": "",
+   "en": "Here. I'll lend it to you, then. Make sure you{br}return it by the due date.",
    "max": 127,
    "box": "dialogue",
    "speaker": "司書の先生",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/05/03_2_000:021C",
    "jp": "しまった…。{br}本借りただけで出てきちまった…。",
-   "en": "",
+   "en": "Crap... All I did was borrow a book and walk right{br}back out...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

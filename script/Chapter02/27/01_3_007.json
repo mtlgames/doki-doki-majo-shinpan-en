@@ -5,56 +5,56 @@
   {
    "id": "Chapter02/27/01_3_007:0025",
    "jp": "普通の壁だ。{br}特に気になるところはない。",
-   "en": "",
+   "en": "It's an ordinary wall. Nothing in particular{br}catches my eye.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/27/01_3_007:0052",
    "jp": "まぁ、そうあちこちに…ってあれ？{br}端の方になにかあったような…。",
-   "en": "",
+   "en": "Well, it's not like there'd be stuff everywhere...{br}Huh? I thought I saw something over by the{br}edge...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/27/01_3_007:009F",
    "jp": "確かこの辺に…。",
-   "en": "",
+   "en": "It was around here somewhere...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/27/01_3_007:00B4",
    "jp": "魔法陣を見つけた。",
-   "en": "",
+   "en": "I found a magic circle.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/27/01_3_007:00CB",
    "jp": "まだあったのかよ……。",
-   "en": "",
+   "en": "Seriously, there's still more of these...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/27/01_3_007:00EE",
    "jp": "壁には魔法陣がある。",
-   "en": "",
+   "en": "There's a magic circle on the wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

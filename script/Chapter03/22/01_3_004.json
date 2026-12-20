@@ -5,56 +5,56 @@
   {
    "id": "Chapter03/22/01_3_004:000E",
    "jp": "廊下には行き来している{br}生徒の姿がある。",
-   "en": "",
+   "en": "There are students coming and going in the{br}hallway.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/22/01_3_004:003B",
    "jp": "おそらく次の授業場所に{br}向かっているのだろう。",
-   "en": "",
+   "en": "They're probably heading to their next class.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/22/01_3_004:0072",
    "jp": "１階には３年の教室があり、{br}ＡからＤクラスまである。",
-   "en": "",
+   "en": "The 1st floor has the 3rd-year classrooms,{br}classes A through D.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/22/01_3_004:00AB",
    "jp": "（オレは確か３{icon2}Ａ…だったよな？）",
-   "en": "",
+   "en": "(I'm in 3{icon2}A... right?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/22/01_3_004:00D6",
    "jp": "廊下の掃除方法は{br}モップがけだったっけか？",
-   "en": "",
+   "en": "Is the hallway supposed to be cleaned with{br}a mop?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/22/01_3_004:0105",
    "jp": "雑巾がけは腰を痛めるからな。",
-   "en": "",
+   "en": "Wiping it down with a rag on your hands and{br}knees kills your back.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

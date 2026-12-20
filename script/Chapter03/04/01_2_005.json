@@ -5,38 +5,38 @@
   {
    "id": "Chapter03/04/01_2_005:000E",
    "jp": "探すのはくつ箱だったな。",
-   "en": "",
+   "en": "I'm supposed to be looking for a shoe locker.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/04/01_2_005:002F",
    "jp": "外からゲラゲラと{br}笑い声が聞こえてくる。",
-   "en": "",
+   "en": "I can hear loud cackling from outside.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/04/01_2_005:005C",
    "jp": "（なんの話をしているんだ…？）",
-   "en": "",
+   "en": "(What are they talking about...?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/04/01_2_005:0083",
    "jp": "特になにもなさそうだ。",
-   "en": "",
+   "en": "Doesn't look like there's anything here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

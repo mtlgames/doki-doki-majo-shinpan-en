@@ -5,74 +5,74 @@
   {
    "id": "Chapter03/01/01_1_004:000F",
    "jp": "昼休み中なので{br}廊下には生徒が結構いる。",
-   "en": "",
+   "en": "It's lunch break, so there are quite a few{br}students in the hallway.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/01/01_1_004:0040",
    "jp": "楽しそうに話をしている{br}女子の姿が見える。",
-   "en": "",
+   "en": "I can see some girls chatting happily.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/01/01_1_004:006F",
    "jp": "（女子って普段どんな話をするんだ？）",
-   "en": "",
+   "en": "(What do girls usually talk about, anyway?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/01/01_1_004:009C",
    "jp": "キレイに掃除されている。",
-   "en": "",
+   "en": "It's been cleaned nicely.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/01/01_1_004:00B9",
    "jp": "（昇降口の割にはキレイにされてるな）",
-   "en": "",
+   "en": "(Pretty clean for an entrance hall.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/01/01_1_004:00E6",
    "jp": "薄っすらと汚れが見える。",
-   "en": "",
+   "en": "There's a faint layer of dirt.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/01/01_1_004:0103",
    "jp": "（掃除当番は{br}　ちゃんと掃除してんのか？）",
-   "en": "",
+   "en": "(Is the cleaning duty crew actually doing{br}their job?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/01/01_1_004:0132",
    "jp": "（って、オレは小姑か！？）",
-   "en": "",
+   "en": "(Wait, what am I, a nagging mother-in-law?!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

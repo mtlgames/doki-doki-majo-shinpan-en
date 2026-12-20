@@ -5,38 +5,38 @@
   {
    "id": "Chapter05/00/01_0_004:0016",
    "jp": "とび込み台がいくつか並んでいる。",
-   "en": "",
+   "en": "A row of diving blocks.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/01_0_004:0054",
    "jp": "（何かデッキブラシを持って{br}　ポーズを決めているやつが{br}　いるけれど……）",
-   "en": "",
+   "en": "(Somebody's striking a pose with a deck brush,{br}but......)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/01_0_004:00A3",
    "jp": "（目に入れないでおこう）",
-   "en": "",
+   "en": "(I'll pretend I didn't see that.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/01_0_004:00C4",
    "jp": "とび込み台だ。",
-   "en": "",
+   "en": "A diving block.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

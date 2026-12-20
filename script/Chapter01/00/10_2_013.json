@@ -5,47 +5,47 @@
   {
    "id": "Chapter01/00/10_2_013:0038",
    "jp": "この棚には{br}ファイルしか入っていないようだ。",
-   "en": "",
+   "en": "This shelf seems to have nothing but files in it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/10_2_013:006D",
    "jp": "どこかにマリアの情報が{br}のってるかもしれないな…。{br}調べてみるか。",
-   "en": "",
+   "en": "Maria's info might be in here somewhere... Let's{br}take a look.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/10_2_013:00BE",
    "jp": "と…取れない…。{br}無理やり詰め込み{br}すぎだろこれ。",
-   "en": "",
+   "en": "C-Can't... get it out... They crammed way too{br}much in here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/10_2_013:00F5",
    "jp": "仕方ない…。{br}ここはあきらめるか…。",
-   "en": "",
+   "en": "Can't be helped... Guess I'll give up on this one...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/10_2_013:0122",
    "jp": "ファイルがギッシリと{br}詰め込まれた棚がある。",
-   "en": "",
+   "en": "There's a shelf crammed full of files.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

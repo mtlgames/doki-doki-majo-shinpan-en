@@ -5,38 +5,38 @@
   {
    "id": "Chapter05/00/06_1_012:0011",
    "jp": "よし、とりあえず片付いたな。",
-   "en": "",
+   "en": "Okay, that's cleaned up for now.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/06_1_012:003F",
    "jp": "ちょい悪のわりには人がいいですねー。",
-   "en": "",
+   "en": "You're awfully nice for a mild delinquent,{br}aren't you~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/06_1_012:006E",
    "jp": "いっそこのまま善人に{br}転職してはどうですか？",
-   "en": "",
+   "en": "Why not just switch careers to Good Person{br}while you're at it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/00/06_1_012:009F",
    "jp": "だんじて断る！",
-   "en": "",
+   "en": "Absolutely not!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

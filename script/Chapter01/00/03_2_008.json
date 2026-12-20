@@ -5,67 +5,67 @@
   {
    "id": "Chapter01/00/03_2_008:0025",
    "jp": "バケツだ。{br}特に変わったところはない。",
-   "en": "",
+   "en": "A bucket. Nothing unusual about it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_008:0085",
    "jp": "アクジよ。{br}なぜあんなところにバケツが{br}置かれているのですか？",
-   "en": "",
+   "en": "Akuji. Why is there a bucket sitting over there?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_008:00CA",
    "jp": "掃除用だ",
-   "en": "",
+   "en": "It's for cleaning",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter01/00/03_2_008:00D3",
    "jp": "知らない",
-   "en": "",
+   "en": "No idea",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter01/00/03_2_008:00E0",
    "jp": "ここを掃除するときに{br}使ったりするからじゃないのか？",
-   "en": "",
+   "en": "Isn't it 'cause they use it when they clean{br}in here?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_008:011F",
    "jp": "掃除用だったのですか。{br}いやールル様はてっきり…。",
-   "en": "",
+   "en": "It's for cleaning? Well, Lulu-sama assumed for{br}sure that...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_008:0156",
    "jp": "てっきり？",
-   "en": "",
+   "en": "Assumed what?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_008:0165",
@@ -79,74 +79,74 @@
   {
    "id": "Chapter01/00/03_2_008:0180",
    "jp": "シモベよ！！{br}純真無垢なルル様に{br}何を言わせるつもりですか！！",
-   "en": "",
+   "en": "Minion!! What are you trying to make pure,{br}innocent Lulu-sama say?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_008:01C7",
    "jp": "はぁ！？{br}なんで切れてんだよ…。",
-   "en": "",
+   "en": "Huh?! Why are you mad...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_008:01EC",
    "jp": "って、お前のどこが{br}純真無垢なんだよ！？",
-   "en": "",
+   "en": "Wait, what part of you is pure and innocent?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_008:0219",
    "jp": "なっ！？{br}シモベの分際で{br}ルル様になんて言い草ですか！！",
-   "en": "",
+   "en": "Wha?! How dare a mere minion speak to{br}Lulu-sama like that!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_008:025C",
    "jp": "ふんっ！{br}くらうがいいです！！",
-   "en": "",
+   "en": "Hmph! Take this!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_008:02A0",
    "jp": "……あぁ、なんだか掃除をしたく{br}なってきたぞ…。",
-   "en": "",
+   "en": "......Ahh, I'm kinda starting to feel like cleaning...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_008:02DF",
    "jp": "いひひ…ルル様の{color2}カルマレーザー{color1}で{br}善人になるがいいです。",
-   "en": "",
+   "en": "Ehehe... Become a Good Person with Lulu-sama's{br}{color2}Karma Laser{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_008:0320",
    "jp": "あっ、あんなところに汚れが…。",
-   "en": "",
+   "en": "Oh, there's some dirt over there...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_008:0343",
@@ -160,47 +160,47 @@
   {
    "id": "Chapter01/00/03_2_008:035C",
    "jp": "なんだかルル様も{br}掃除がしたくなってきたような……。",
-   "en": "",
+   "en": "Somehow Lulu-sama is starting to feel like{br}cleaning too......",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_008:03C1",
    "jp": "はっ！？{br}オレはいったい何を…。",
-   "en": "",
+   "en": "Huh?! What the heck was I...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_008:03E6",
    "jp": "そうだ…、まほの荷物を{br}調べにきたんだった。",
-   "en": "",
+   "en": "Right... I came here to check Maho's stuff.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_008:041B",
    "jp": "おい、ルル！　誰かくる前に{br}早く調べちまうぞっ…ってルル？",
-   "en": "",
+   "en": "Hey, Lulu! Let's hurry and search before{br}someone comes... Lulu?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_008:0467",
    "jp": "ん～、ここの汚れも{br}落ちたのですよ～。",
-   "en": "",
+   "en": "Mmm~, this stain came right out too~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_008:0492",
@@ -214,92 +214,92 @@
   {
    "id": "Chapter01/00/03_2_008:04EC",
    "jp": "はっ！？{br}ルル様は一体なにを…？",
-   "en": "",
+   "en": "Huh?! What on earth was Lulu-sama...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_008:0511",
    "jp": "おい！{br}早くまほの荷物を調べるぞ！！",
-   "en": "",
+   "en": "Hey! Let's hurry up and check Maho's stuff!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_008:0540",
    "jp": "おお、そうでした。",
-   "en": "",
+   "en": "Ah, right you are.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_008:055D",
    "jp": "さぁ、シモベよ！{br}さっさと調べるのですよ！",
-   "en": "",
+   "en": "Now, minion! Hurry up and search!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_008:0590",
    "jp": "おう！{br}（なんか記憶があいまいだな…）",
-   "en": "",
+   "en": "Yeah! (My memory's kinda hazy...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_008:05CD",
    "jp": "さぁ、知らないな。{br}そんなことより、{br}まほの荷物を調べるぞ。",
-   "en": "",
+   "en": "Beats me. More importantly, let's check Maho's{br}stuff.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_008:0614",
    "jp": "おっと、そうでしたねー。{br}すっかり忘れていたですよー。",
-   "en": "",
+   "en": "Oops, that's right~. Lulu-sama totally forgot~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_008:064F",
    "jp": "（こいつの記憶力って……）",
-   "en": "",
+   "en": "(This one's memory...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_008:0680",
    "jp": "このバケツを見てると{br}悪寒が……。",
-   "en": "",
+   "en": "Looking at this bucket gives me chills......",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_008:06B4",
    "jp": "ルル様もなのですー。",
-   "en": "",
+   "en": "Lulu-sama too~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

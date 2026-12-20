@@ -5,38 +5,38 @@
   {
    "id": "Chapter02/00/03_1_003:0034",
    "jp": "専門教室校舎が見える。",
-   "en": "",
+   "en": "I can see the special classroom building.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_003:0057",
    "jp": "あれ？{br}今、理科室の窓からマリアが{br}見えたような……。",
-   "en": "",
+   "en": "Huh? I thought I just saw Maria through the{br}science room window......",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_003:009A",
    "jp": "そういえば、{br}マリアも動いてくれてるんだったな。",
-   "en": "",
+   "en": "Come to think of it, Maria's been working on{br}this too.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_003:00D9",
    "jp": "後で、話を聞いてみるか。",
-   "en": "",
+   "en": "I'll ask her about it later.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

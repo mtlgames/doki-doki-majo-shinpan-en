@@ -5,101 +5,101 @@
   {
    "id": "Chapter04/29/01_3_001:000E",
    "jp": "階段だ。{br}転ばないように気をつけよう。",
-   "en": "",
+   "en": "Stairs. Better be careful not to fall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/29/01_3_001:0039",
    "jp": "よっ。{br}片足ケンケンで上るのは難しいなー。",
-   "en": "",
+   "en": "Hup. Hopping up on one foot is tough.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/29/01_3_001:006C",
    "jp": "階段だ。{br}つまづかないように気をつけよう。",
-   "en": "",
+   "en": "Stairs. Better be careful not to trip.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/29/01_3_001:009B",
    "jp": "よっ。{br}目をつぶって下りるのは難しいなー。",
-   "en": "",
+   "en": "Hup. Going down with my eyes shut is tough.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/29/01_3_001:00CE",
    "jp": "階段の掃除は、{br}上側からやるのが鉄則だ。",
-   "en": "",
+   "en": "The iron rule of cleaning stairs: start from{br}the top.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/29/01_3_001:00FB",
    "jp": "（１段１段をクリアにして、{br}　最後の段でちりとりの発動だ）",
-   "en": "",
+   "en": "(Clear them one step at a time, and on the last{br}step, deploy the dustpan.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/29/01_3_001:013A",
    "jp": "（途中でごみが落としきれない場合は、{br}　１段下にちりとりを配置し、{br}　落とすついでに拾いあげるのも、",
-   "en": "",
+   "en": "(If you can't sweep all the dirt down partway,{br}setting the dustpan one step below and{br}catching it as it falls is also",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/29/01_3_001:01A3",
    "jp": "　階段掃除にかかせない、{br}　テクニックの１つといえる）",
-   "en": "",
+   "en": " one of the essential techniques of stair{br}cleaning.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/29/01_3_001:01DE",
    "jp": "掃除機ならとても簡単だろう。",
-   "en": "",
+   "en": "A vacuum cleaner would make it really easy.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/29/01_3_001:01FF",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/29/01_3_001:020E",
    "jp": "（…ハイテクなんて嫌いだ）",
-   "en": "",
+   "en": "(...I hate high tech.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

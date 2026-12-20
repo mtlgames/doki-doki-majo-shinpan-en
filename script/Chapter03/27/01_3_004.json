@@ -5,47 +5,47 @@
   {
    "id": "Chapter03/27/01_3_004:000D",
    "jp": "天井には蛍光灯がある。",
-   "en": "",
+   "en": "There's a fluorescent light on the ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/27/01_3_004:0028",
    "jp": "まぁ、当たり前なんだけれど…。",
-   "en": "",
+   "en": "Well, that's kind of a given...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/27/01_3_004:004F",
    "jp": "蛍光灯の光はいつも以上に{br}光っている気がする。",
-   "en": "",
+   "en": "The fluorescent lights seem brighter than usual.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/27/01_3_004:0082",
    "jp": "替えたばかりなのか？",
-   "en": "",
+   "en": "Did they just get replaced?",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/27/01_3_004:009F",
    "jp": "朝ＭＳＧ３",
-   "en": "",
+   "en": "Morning MSG 3",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

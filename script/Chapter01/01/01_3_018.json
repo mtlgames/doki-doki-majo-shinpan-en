@@ -5,74 +5,74 @@
   {
    "id": "Chapter01/01/01_3_018:0025",
    "jp": "お兄さん、{br}なにかお探しあるか？",
-   "en": "",
+   "en": "Looking for something, young man?",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_018:004A",
    "jp": "ああ、さっき言ってたお札って{br}どこにあるんだ？",
-   "en": "",
+   "en": "Yeah, where are those talismans you mentioned{br}earlier?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_018:007D",
    "jp": "ああ、お札なら束にして{br}そこに吊るしてあるネ。",
-   "en": "",
+   "en": "Ah, talismans are in bundles, hanging over there.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_018:00B0",
    "jp": "ただいまセール中につき{br}大変お買い得アルよ。",
-   "en": "",
+   "en": "We've got a sale on right now--huge bargain!",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_018:00E5",
    "jp": "さあ、ジャンジャン買っていくネ。",
-   "en": "",
+   "en": "Go on, stock up while you can!",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_018:011D",
    "jp": "お兄さん、実は{color2}世界のお札事典{color1}{br}というものがあるネ。{br}どうアルか？",
-   "en": "",
+   "en": "Young man, there is also something called{br}{color2}Encyclopedia of World Talismans{color1}. How about it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_018:0166",
    "jp": "いや、いらない……。",
-   "en": "",
+   "en": "Nah, I'll pass......",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_018:0183",
    "jp": "欲しくなったら言うアルよ。{br}いつでも売ってあげるネ。",
-   "en": "",
+   "en": "Change your mind, just say the word. I'll sell it{br}to you anytime.",
    "max": 127,
    "box": "dialogue",
    "speaker": "購買部店員",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

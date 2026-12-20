@@ -5,56 +5,56 @@
   {
    "id": "Chapter04/19/01_0_003:000E",
    "jp": "治療に使う薬がおいてある。",
-   "en": "",
+   "en": "There's medicine for treatments here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/19/01_0_003:002D",
    "jp": "（この薬…塗ると痛いんだよな…）",
-   "en": "",
+   "en": "(This stuff... it stings when you put it on...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/19/01_0_003:0056",
    "jp": "医学書もおいてある。",
-   "en": "",
+   "en": "There are medical books, too.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/19/01_0_003:006F",
    "jp": "難しそうだ…。",
-   "en": "",
+   "en": "They look complicated...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/19/01_0_003:0086",
    "jp": "色々なものがおいてある。",
-   "en": "",
+   "en": "There's all sorts of stuff here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/19/01_0_003:00A3",
    "jp": "（勝手にいじるのはよくないよな…）",
-   "en": "",
+   "en": "(I probably shouldn't mess with it without{br}asking...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,56 +5,56 @@
   {
    "id": "Chapter03/25/01_3_005:000D",
    "jp": "『{color2}星嶺鷹守学園{color1}』",
-   "en": "",
+   "en": "\"{color2}Seirei Takagami Academy{color1}\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/25/01_3_005:0026",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/25/01_3_005:0035",
    "jp": "…オレ、読めてるよな？",
-   "en": "",
+   "en": "...I can actually read that, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/25/01_3_005:0054",
    "jp": "『{color2}星嶺鷹守学園{color1}』",
-   "en": "",
+   "en": "\"{color2}Seirei Takagami Academy{color1}\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/25/01_3_005:006D",
    "jp": "やたら画数の多い学園だ。",
-   "en": "",
+   "en": "This academy's name has a ridiculous number of{br}strokes.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/25/01_3_005:008A",
    "jp": "たまに書かされるこっちの{br}身にもなってほしいというもんだ。",
-   "en": "",
+   "en": "They should think about those of us who get{br}stuck writing it out now and then.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

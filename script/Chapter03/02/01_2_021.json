@@ -5,11 +5,11 @@
   {
    "id": "Chapter03/02/01_2_021:0019",
    "jp": "怪音は一体どこから{br}聞こえてくるのかしら…。",
-   "en": "",
+   "en": "Where on earth are the eerie sounds coming{br}from...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/02/01_2_021:0068",
@@ -23,20 +23,20 @@
   {
    "id": "Chapter03/02/01_2_021:007D",
    "jp": "何もないわね…。",
-   "en": "",
+   "en": "There's nothing here...",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/02/01_2_021:00B0",
    "jp": "ここはどうやら違うみたい。",
-   "en": "",
+   "en": "Looks like it isn't this spot.",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

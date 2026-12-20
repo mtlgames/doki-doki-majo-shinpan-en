@@ -5,166 +5,166 @@
   {
    "id": "Chapter01/01/01_3_006:0043",
    "jp": "棚がある。",
-   "en": "",
+   "en": "There's a cabinet.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_006:0056",
    "jp": "棚だ…。",
-   "en": "",
+   "en": "A cabinet...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_006:0063",
    "jp": "この店の感じからして、{br}怪しいものが入っていることは{br}間違いなさそうだ。",
-   "en": "",
+   "en": "Judging by the vibe of this shop, there's{br}definitely something shady in there.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_006:00C5",
    "jp": "シモベ、シモベよ…。",
-   "en": "",
+   "en": "Minion, oh minion...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_006:00DE",
    "jp": "どうした？",
-   "en": "",
+   "en": "What's up?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_006:00ED",
    "jp": "ルル様のエンゼルセンサーが{br}この棚から生体反応を感知したですよ。{br}中を調べなさい！！",
-   "en": "",
+   "en": "Lulu-sama's Angel Sensor has detected life{br}signs in this cabinet. Look inside!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_006:0148",
    "jp": "調べる",
-   "en": "",
+   "en": "Look inside",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter01/01/01_3_006:014F",
    "jp": "調べない",
-   "en": "",
+   "en": "Don't look",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter01/01/01_3_006:015C",
    "jp": "……まぁ、かまわないぞ。",
-   "en": "",
+   "en": "......Well, I don't mind.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_006:0183",
    "jp": "さすがシモベ！！{br}さぁ、とっとと中を調べるですよ。",
-   "en": "",
+   "en": "That's my minion!! Now, hurry up and look inside.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_006:01BE",
    "jp": "ハァ……。",
-   "en": "",
+   "en": "Sigh......",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_006:01CD",
    "jp": "ガタガタッ",
-   "en": "",
+   "en": "*Rattle rattle*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_006:01E3",
    "jp": "……カギがかかってるみたいだな。",
-   "en": "",
+   "en": "......Looks like it's locked.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_006:020E",
    "jp": "そ、そんな……。",
-   "en": "",
+   "en": "N-No way......",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_006:0227",
    "jp": "うぅ、中が気になってしょうが{icon1}{icon0}",
-   "en": "",
+   "en": "Ugh, Lulu-sama is dying to know what's insi{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_006:0251",
    "jp": "カタッ",
-   "en": "",
+   "en": "*Clack*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_006:0260",
    "jp": "あれ？　今なにか音が……。",
-   "en": "",
+   "en": "Huh? Did I just hear something......",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_006:0283",
    "jp": "ガタガタガタガタガタガタ{br}ガタガタガタガタガタガタッ！！",
-   "en": "",
+   "en": "*Rattle rattle rattle rattle rattle rattle{br}rattle rattle rattle rattle rattle rattle!!*",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_006:02C7",
@@ -178,74 +178,74 @@
   {
    "id": "Chapter01/01/01_3_006:02ED",
    "jp": "開けてはならない棚がある。",
-   "en": "",
+   "en": "A cabinet that must not be opened.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_006:0314",
    "jp": "そのくらい、自分でやれよ。",
-   "en": "",
+   "en": "Do that much yourself.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_006:0339",
    "jp": "なっ！{br}シモベよ！　ルル様の言うことが{br}聞けないのですかっ！！",
-   "en": "",
+   "en": "Wha?! Minion! You won't listen to what{br}Lulu-sama tells you?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_006:037C",
    "jp": "ルル様はこの中が気になって{br}しょうがないのですよー！",
-   "en": "",
+   "en": "Lulu-sama is just dying to know what's inside,{br}you know~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_006:03B9",
    "jp": "じゃあ、なんで自分で調べないんだよ？",
-   "en": "",
+   "en": "Then why don't you look yourself?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_006:03EC",
    "jp": "そんなこと、中にいるなにかが{br}危険なものだった場合ルル様が{br}危ないからに決まっているですよー。",
-   "en": "",
+   "en": "Isn't it obvious? If the thing inside turned out{br}to be dangerous, Lulu-sama would be in danger,{br}you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_006:0453",
    "jp": "お前、オレが危険な目に遭うのは{br}いいのかよ！！",
-   "en": "",
+   "en": "So you're fine with ME being in danger?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_006:04A9",
    "jp": "うぅ、棚の中が気になるの{br}ですよー。",
-   "en": "",
+   "en": "Ugh, Lulu-sama wants to know what's in the{br}cabinet, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

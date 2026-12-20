@@ -5,65 +5,65 @@
   {
    "id": "Chapter01/00/09_0_007:002B",
    "jp": "くつ箱に変わったところはない。",
-   "en": "",
+   "en": "There's nothing unusual about the shoe lockers.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/09_0_007:0052",
    "jp": "早く来てしまった為か、{br}どのくつ箱にもくつは入っていない。",
-   "en": "",
+   "en": "Maybe because we came early, there aren't{br}shoes in any of the lockers.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/09_0_007:0095",
    "jp": "悪臭を放つくつ箱がある。",
-   "en": "",
+   "en": "There's a shoe locker giving off a foul stench.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/09_0_007:00D6",
    "jp": "ひゃあ！！",
-   "en": "",
+   "en": "Hyaa!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/09_0_007:0116",
    "jp": "どうしたんだ、まほ？",
-   "en": "",
+   "en": "What's wrong, Maho?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/09_0_007:0135",
    "jp": "く……くさいです…。",
-   "en": "",
+   "en": "I-It stinks...",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/09_0_007:0169",
    "jp": "……近づけません。",
-   "en": "",
+   "en": "......Maho can't get near it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

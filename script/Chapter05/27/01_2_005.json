@@ -5,20 +5,20 @@
   {
    "id": "Chapter05/27/01_2_005:000D",
    "jp": "石畳が本堂まで続いている。",
-   "en": "",
+   "en": "A stone path leads all the way to the main hall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter05/27/01_2_005:0030",
    "jp": "石畳には少し溝があって、{br}油断したらつまづきそうだ。",
-   "en": "",
+   "en": "There are little grooves in the stones. If I'm{br}not careful, I'll trip.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

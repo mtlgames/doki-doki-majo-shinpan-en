@@ -5,56 +5,56 @@
   {
    "id": "Chapter03/13/01_0_006:000E",
    "jp": "ちょっとだけホコリっぽいな。",
-   "en": "",
+   "en": "It's a little dusty.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/13/01_0_006:002F",
    "jp": "（昇降口だし仕方ねぇか）",
-   "en": "",
+   "en": "(It's the entrance, so I guess that can't be{br}helped.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/13/01_0_006:0050",
    "jp": "アリがいる。",
-   "en": "",
+   "en": "There's an ant.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/13/01_0_006:0061",
    "jp": "（踏まれないように外に出すか…）",
-   "en": "",
+   "en": "(I'll put it outside so nobody steps on it...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/13/01_0_006:008A",
    "jp": "床は、わりとキレイにされている。",
-   "en": "",
+   "en": "The floor is kept fairly clean.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/13/01_0_006:00AF",
    "jp": "（キレイな床を見ると{br}　カーリングとか{br}　やりたくなるな…）",
-   "en": "",
+   "en": "(Seeing a clean floor like this makes me wanna{br}try curling or something...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

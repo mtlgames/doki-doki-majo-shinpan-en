@@ -5,47 +5,47 @@
   {
    "id": "Chapter02/32/01_3_006:000E",
    "jp": "音楽の授業をしやすいように{br}改善された黒板だ。",
-   "en": "",
+   "en": "It's a blackboard improved to make music{br}lessons easier.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/32/01_3_006:0045",
    "jp": "ト音記号が書いてある。",
-   "en": "",
+   "en": "There's a treble clef drawn on it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/32/01_3_006:0060",
    "jp": "ト音記号…だったよな？",
-   "en": "",
+   "en": "That's a treble clef... right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/32/01_3_006:007F",
    "jp": "見覚えのない記号が書いてある。",
-   "en": "",
+   "en": "There's a symbol on it I don't recognize.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/32/01_3_006:00A2",
    "jp": "なんだこれ…。{br}まさかテストに出たりしないよな…。",
-   "en": "",
+   "en": "What is this... It's not gonna be on the test, is{br}it...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

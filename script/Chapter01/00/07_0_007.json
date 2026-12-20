@@ -5,11 +5,11 @@
   {
    "id": "Chapter01/00/07_0_007:0016",
    "jp": "黒板だ。{br}特に気になるところは…。",
-   "en": "",
+   "en": "It's the blackboard. Nothing in particular stands{br}out...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/07_0_007:003D",
@@ -23,38 +23,38 @@
   {
    "id": "Chapter01/00/07_0_007:004A",
    "jp": "よく見るとなにかを消した{br}あとがある。",
-   "en": "",
+   "en": "Looking closely, something has been erased{br}from it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/07_0_007:0075",
    "jp": "（もしかして、{br}　黒板にも魔法陣があったのか？）",
-   "en": "",
+   "en": "(Could there have been a magic circle on the{br}blackboard too?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/07_0_007:00AE",
    "jp": "シモベ！{br}余計なことをしてないで{br}早く見るですよ！",
-   "en": "",
+   "en": "Minion! Quit messing around and hurry up{br}and look!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/07_0_007:00E9",
    "jp": "なにかが描かれていた黒板だ。",
-   "en": "",
+   "en": "It's a blackboard that had something drawn{br}on it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

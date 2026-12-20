@@ -5,47 +5,47 @@
   {
    "id": "Chapter03/13/01_0_007:000E",
    "jp": "（いきなり忍者が出てきたら{br}　びっくりするだろうなぁ…）",
-   "en": "",
+   "en": "(It'd sure be a shock if a ninja suddenly popped{br}out...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/13/01_0_007:004F",
    "jp": "水漏れしている。",
-   "en": "",
+   "en": "There's a water leak.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/13/01_0_007:0064",
    "jp": "（通るときは気をつけよう）",
-   "en": "",
+   "en": "(I'll be careful when I walk past.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/13/01_0_007:0087",
    "jp": "蛍光灯が明るく照らしている。",
-   "en": "",
+   "en": "The fluorescent lights are shining brightly.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/13/01_0_007:00A8",
    "jp": "（蛍光灯の寿命っていつなんだ？）",
-   "en": "",
+   "en": "(How long do fluorescent lights last, anyway?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

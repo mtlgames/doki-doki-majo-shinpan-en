@@ -5,83 +5,83 @@
   {
    "id": "Chapter00/01/02_2_007:0034",
    "jp": "先生の机だ。",
-   "en": "",
+   "en": "A teacher's desk.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/01/02_2_007:004F",
    "jp": "先生の机は{br}きちんと整理整頓されている。",
-   "en": "",
+   "en": "The teacher's desk is neat and tidy.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/01/02_2_007:0080",
    "jp": "こ、これは…。",
-   "en": "",
+   "en": "Th-This is...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/01/02_2_007:0096",
    "jp": "{color2}テストの答え{color1}を手に入れた。",
-   "en": "",
+   "en": "Got the {color2}test answers{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/01/02_2_007:00BB",
    "jp": "って、この前のテストの答えかよ。",
-   "en": "",
+   "en": "Wait, these are the answers to the last test?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/01/02_2_007:00E4",
    "jp": "先生の机は{br}きちんと整理整頓されている。",
-   "en": "",
+   "en": "The teacher's desk is neat and tidy.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/01/02_2_007:011E",
    "jp": "アクジにも見習って欲しい{br}ものですねぇ～。",
-   "en": "",
+   "en": "Akuji ought to learn a thing or two from this{br}desk, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/01/02_2_007:0151",
    "jp": "ちらかすのはお前だろ！",
-   "en": "",
+   "en": "You're the one who makes all the mess!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/01/02_2_007:017D",
    "jp": "何もありませんよー。",
-   "en": "",
+   "en": "There's nothing here, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

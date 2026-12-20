@@ -1,0 +1,14 @@
+# HUD and menu labels: DayInfo (white ink 242 / pink outline 88 on transparent), Interface_00_00_00 (white 154, blue outline 2),
+# Interface_00_00_01 time-of-day pills (white 35, blue outline 4 on pill fill 28). VWF pixel font like the title pilot.
+# asset	view	png	options	rect	English	style
+_Data/AdvMove/DayInfo/DayInfo.NCBR	linear	DayInfo.png		0,32,56,16	Day	font=vwf size=11 ink=242 outline=88 fill=0 align=l
+_Data/AdvMove/DayInfo/DayInfo.NCBR	linear	DayInfo.png		56,32,64,16	Morning	font=vwf size=11 ink=242 outline=88 fill=0 align=l
+_Data/AdvMove/DayInfo/DayInfo.NCBR	linear	DayInfo.png		56,48,64,16	Afternoon	font=vwf size=11 ink=242 outline=88 fill=0 align=l
+_Data/AdvMove/DayInfo/DayInfo.NCBR	linear	DayInfo.png		0,64,96,16	After School	font=vwf size=11 ink=242 outline=88 fill=0 align=l
+_Data/AdvMove/DayInfo/DayInfo.NCBR	linear	DayInfo.png		0,80,96,16	Midnight	font=vwf size=11 ink=237 outline=106 fill=0 align=l
+_Data/AdvMove/MenuIcon/Interface_00_00_00_m.NCBR	linear	Interface_00_00_00_m.png		0,147,85,14	Reverse Pandas	font=vwf size=11 ink=154 outline=2 fill=0 align=l
+_Data/AdvMove/MenuIcon/Interface_00_00_00_m.NCBR	linear	Interface_00_00_00_m.png		4,183,41,16	Data	font=vwf size=11 ink=154 outline=2 fill=34
+_Data/AdvMove/MenuIcon/Interface_00_00_01_m.NCBR	linear	Interface_00_00_01_m.png		0,38,54,16	After School	font=vwf size=11 ink=35 outline=4 fill=28 xscale=0.9
+_Data/AdvMove/MenuIcon/Interface_00_00_01_m.NCBR	linear	Interface_00_00_01_m.png		0,62,54,16	Afternoon	font=vwf size=11 ink=35 outline=4 fill=28
+_Data/AdvMove/MenuIcon/Interface_00_00_01_m.NCBR	linear	Interface_00_00_01_m.png		0,86,54,16	Morning	font=vwf size=11 ink=35 outline=4 fill=28
+_Data/AdvMove/MenuIcon/Interface_00_00_01_m.NCBR	linear	Interface_00_00_01_m.png		0,222,54,16	Midnight	font=vwf size=11 ink=35 outline=4 fill=28

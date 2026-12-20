@@ -5,47 +5,47 @@
   {
    "id": "Chapter01/23/01_2_007:000E",
    "jp": "黒板には、{br}連絡事項がいくつか{br}書いてある。",
-   "en": "",
+   "en": "There are a few announcements written on the{br}blackboard.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/23/01_2_007:0043",
    "jp": "黒板には、{br}ルルが書いたと思われる{br}落書きがある。",
-   "en": "",
+   "en": "There's graffiti on the blackboard that I'm{br}guessing Lulu drew.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/23/01_2_007:007A",
    "jp": "ったく、あいつは…。",
-   "en": "",
+   "en": "Sheesh, that idiot...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/23/01_2_007:00A4",
    "jp": "さてと、ルル様が下々に{br}芸術というものを{br}教えてやるとするですかねー。",
-   "en": "",
+   "en": "Now then, perhaps Lulu-sama shall teach the{br}masses a thing or two about art~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/23/01_2_007:00EF",
    "jp": "（また描く気か…）",
-   "en": "",
+   "en": "(She's gonna draw again...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

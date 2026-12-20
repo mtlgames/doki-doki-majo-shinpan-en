@@ -5,137 +5,137 @@
   {
    "id": "Chapter00/10/02_2_003:0060",
    "jp": "机の裏に何か書いてあったり…",
-   "en": "",
+   "en": "Maybe there's something written on the{br}underside of the desk...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/10/02_2_003:0087",
    "jp": "しませんよねー。",
-   "en": "",
+   "en": "Nah, there wouldn't be~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/10/02_2_003:00A0",
    "jp": "いや。何か書いてあるぞ？",
-   "en": "",
+   "en": "Actually, there is something written here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/10/02_2_003:00C3",
    "jp": "本当ですか？{br}な、なんと書いてあるのですか？",
-   "en": "",
+   "en": "Really? Wh-What does it say?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/10/02_2_003:00FE",
    "jp": "えっと…{br}これを見つけた志を同じくする者に{br}この言葉を残す{icon1}{icon0}",
-   "en": "",
+   "en": "Let's see... \"To the kindred spirit who finds this,{br}I leave these words{icon1}{icon0}\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/10/02_2_003:0152",
    "jp": "それでそれで！",
-   "en": "",
+   "en": "And? And?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/10/02_2_003:016F",
    "jp": "そろそろ首痛くない？{br}{icon1}{icon2}だと。",
-   "en": "",
+   "en": "\"Neck getting sore yet?\"{icon1}{icon2} it says.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/10/02_2_003:01A1",
    "jp": "暗号かなにかですかね？",
-   "en": "",
+   "en": "Is it some kind of secret code?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/10/02_2_003:01BC",
    "jp": "ただの感想だと思うぞ？{br}…うぅ～、首痛てぇ。",
-   "en": "",
+   "en": "I think it's just a comment. ...Ugh~, my neck{br}hurts.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/10/02_2_003:01F3",
    "jp": "なんですかそれは！{br}次、行きますよー！",
-   "en": "",
+   "en": "What a letdown! On to the next one~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/10/02_2_003:0241",
    "jp": "ここはもういいですよー！",
-   "en": "",
+   "en": "We're done here, you know~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/10/02_2_003:026C",
    "jp": "机の裏には{br}変な文章がかかれている。",
-   "en": "",
+   "en": "Some weird message is written on the underside{br}of the desk.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/10/02_2_003:0299",
    "jp": "机自体におかしなところはない。",
-   "en": "",
+   "en": "There's nothing strange about the desk itself.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/10/02_2_003:02C0",
    "jp": "ツクエ",
-   "en": "",
+   "en": "Desk",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/10/02_2_003:02CF",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

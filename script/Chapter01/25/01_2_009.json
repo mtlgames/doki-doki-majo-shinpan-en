@@ -5,56 +5,56 @@
   {
    "id": "Chapter01/25/01_2_009:0005",
    "jp": "　{br}　　　　　　{color2}魔女界の掟{color1}",
-   "en": "",
+   "en": " {br}{color2}Laws of the Witch World{color1}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_009:0031",
    "jp": "{color2}まほうつかうな{color1}と書かれている。",
-   "en": "",
+   "en": "It says {color2}DON'T USE MAGIC{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_009:005C",
    "jp": "{color2}いのちたいせつに{color1}と書かれている。",
-   "en": "",
+   "en": "It says {color2}FOCUS ON LIVING{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_009:0089",
    "jp": "{color2}ガンガンやろうぜ{color1}と書かれている。",
-   "en": "",
+   "en": "It says {color2}SHOW NO MERCY{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_009:00B6",
    "jp": "{color2}みんなにまかせろ{color1}と書かれている。",
-   "en": "",
+   "en": "It says {color2}LEAVE IT TO EVERYONE{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_009:00E3",
    "jp": "{color2}しっかりがんばれ{color1}と書かれている。",
-   "en": "",
+   "en": "It says {color2}DO YOUR BEST{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

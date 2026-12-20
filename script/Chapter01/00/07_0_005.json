@@ -5,29 +5,29 @@
   {
    "id": "Chapter01/00/07_0_005:0025",
    "jp": "生徒用の机だ。",
-   "en": "",
+   "en": "It's a student desk.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/07_0_005:003C",
    "jp": "魔法陣がある机は{br}オレのだけか…。",
-   "en": "",
+   "en": "So mine's the only desk with a magic circle...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/07_0_005:0067",
    "jp": "魔法陣のない机がある。",
-   "en": "",
+   "en": "There's a desk with no magic circle.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

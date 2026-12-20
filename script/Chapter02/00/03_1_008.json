@@ -5,20 +5,20 @@
   {
    "id": "Chapter02/00/03_1_008:0025",
    "jp": "（あれ？　端の方になにか…）",
-   "en": "",
+   "en": "(Huh? There's something over in the corner...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_008:0046",
    "jp": "（ってこれ魔法陣じゃねぇか！！{br}　まだ残ってたのか！？）",
-   "en": "",
+   "en": "(Wait, that's a magic circle!! There's still one{br}left?!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_008:0083",
@@ -32,20 +32,20 @@
   {
    "id": "Chapter02/00/03_1_008:0090",
    "jp": "よし！{br}見なかったことにしよう。",
-   "en": "",
+   "en": "Okay! I'll pretend I didn't see it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/03_1_008:00BC",
    "jp": "端の方に、{br}魔法陣がある。",
-   "en": "",
+   "en": "There's a magic circle over in the corner.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

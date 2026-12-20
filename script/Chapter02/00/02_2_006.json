@@ -5,20 +5,20 @@
   {
    "id": "Chapter02/00/02_2_006:000D",
    "jp": "はめ込み式の窓がある。",
-   "en": "",
+   "en": "There's a fixed window.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/02_2_006:002C",
    "jp": "窓にはくもの巣がかかっている。",
-   "en": "",
+   "en": "There are cobwebs on the window.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

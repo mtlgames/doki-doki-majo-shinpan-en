@@ -5,56 +5,56 @@
   {
    "id": "Chapter02/29/01_3_005:000E",
    "jp": "実習室用の椅子だ。",
-   "en": "",
+   "en": "It's a lab stool.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/29/01_3_005:0025",
    "jp": "以前壊れていたものが{br}新品のものに取り替えられている。",
-   "en": "",
+   "en": "The one that was broken before has been{br}replaced with a new one.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/29/01_3_005:0064",
    "jp": "椅子には小さく落書きがされている。",
-   "en": "",
+   "en": "There's a tiny doodle on the chair.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/29/01_3_005:008B",
    "jp": "これ書いたヤツ、結構器用だな…。",
-   "en": "",
+   "en": "Whoever drew this is pretty skilled...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/29/01_3_005:00B4",
    "jp": "{color2}オカ研専用{color1}と書かれた椅子がある。",
-   "en": "",
+   "en": "There's a chair labeled {color2}Occult Club Only{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/29/01_3_005:00DD",
    "jp": "うわ、油性ペンで書いてるよ……。",
-   "en": "",
+   "en": "Ugh, it's written in permanent marker...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

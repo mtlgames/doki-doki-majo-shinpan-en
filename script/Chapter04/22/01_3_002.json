@@ -5,185 +5,185 @@
   {
    "id": "Chapter04/22/01_3_002:000D",
    "jp": "緑色だ。",
-   "en": "",
+   "en": "It's green.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/22/01_3_002:001A",
    "jp": "（せめて、{br}　花だとでも言っておこうか。{br}　でもこんな花見たことないぞ…）",
-   "en": "",
+   "en": "(I'll at least call it a flower. But I've never{br}seen a flower like this...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/22/01_3_002:0069",
    "jp": "花だ。{br}何から何まで緑色だ。",
-   "en": "",
+   "en": "A flower. Green from top to bottom.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/22/01_3_002:008A",
    "jp": "誰かが踏んづけたのか、{br}花びらから汁が出ている。",
-   "en": "",
+   "en": "Someone must have stepped on it. Juice is{br}oozing out of the petals.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/22/01_3_002:00BF",
    "jp": "（…紫色だ）",
-   "en": "",
+   "en": "(...It's purple.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/22/01_3_002:00D4",
    "jp": "階段には誰もいない。",
-   "en": "",
+   "en": "There's no one on the stairs.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/22/01_3_002:00ED",
    "jp": "（他を回ろうか…）",
-   "en": "",
+   "en": "(Maybe I'll check somewhere else...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/22/01_3_002:0107",
    "jp": "まだこの辺りを見て回る",
-   "en": "",
+   "en": "Keep looking around here",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/3"
   },
   {
    "id": "Chapter04/22/01_3_002:011E",
    "jp": "他の場所を見て回る",
-   "en": "",
+   "en": "Look around somewhere else",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/3"
   },
   {
    "id": "Chapter04/22/01_3_002:0131",
    "jp": "階段の上を回る",
-   "en": "",
+   "en": "Check up the stairs",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
    "id": "Chapter04/22/01_3_002:0144",
    "jp": "（もう少し見て回ろうか）",
-   "en": "",
+   "en": "(Let's look around a bit more.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/22/01_3_002:0165",
    "jp": "（何もなさそうだし、{br}　他の場所へ移動しよう）",
-   "en": "",
+   "en": "(Nothing here. Let's move on somewhere else.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/22/01_3_002:01A0",
    "jp": "よっ！",
-   "en": "",
+   "en": "Hup!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/22/01_3_002:01B0",
    "jp": "おおっと。",
-   "en": "",
+   "en": "Whoa there.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/22/01_3_002:01C4",
    "jp": "そりゃ！",
-   "en": "",
+   "en": "Hup!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/22/01_3_002:01D2",
    "jp": "クルクルクルクル……",
-   "en": "",
+   "en": "*Spin spin spin spin*......",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/22/01_3_002:01ED",
    "jp": "はぁ…。",
-   "en": "",
+   "en": "Sigh...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/22/01_3_002:01FA",
    "jp": "あの時から一体どれだけの{br}月日が経ったのだろう{icon1}{icon0}",
-   "en": "",
+   "en": "How many months and years have passed since{br}that day{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/22/01_3_002:0232",
    "jp": "プロのダンサーとなったオレは、{br}今日もブロードウェイで大活躍。",
-   "en": "",
+   "en": "Now a professional dancer, I'm wowing Broadway{br}yet again today.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/22/01_3_002:0275",
    "jp": "……………………。{br}（疲れすぎて頭が回らなくなった）",
-   "en": "",
+   "en": "......................... (I'm so tired my brain stopped{br}working.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

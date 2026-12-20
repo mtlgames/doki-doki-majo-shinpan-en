@@ -5,29 +5,29 @@
   {
    "id": "Chapter00/00/01_0_009:0034",
    "jp": "これはコルクボード。{br}学級新聞や配布プリントなどを、{br}貼り付けておく場所だ。",
-   "en": "",
+   "en": "This is the corkboard. It's where class{br}newsletters and handouts get pinned up.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/01_0_009:0096",
    "jp": "学級新聞が貼ってある。",
-   "en": "",
+   "en": "The class newsletter is posted here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/01_0_009:00B1",
    "jp": "『今月の学級目標{br}　友達を１００人作る』",
-   "en": "",
+   "en": "\"This month's class goal:{br} Make 100 friends\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/01_0_009:00DE",
@@ -41,38 +41,38 @@
   {
    "id": "Chapter00/00/01_0_009:00EF",
    "jp": "『からだのふしぎ』",
-   "en": "",
+   "en": "\"The Wonders of the Body\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/01_0_009:0106",
    "jp": "コルクボードに貼り付けてある、{br}保健だよりの見出しだ。",
-   "en": "",
+   "en": "It's the headline of the health newsletter{br}pinned to the corkboard.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/01_0_009:0141",
    "jp": "専門的過ぎて、{br}何を説明したいのか{br}さっぱりわからない。",
-   "en": "",
+   "en": "It's way too technical. I have no clue what it's{br}trying to explain.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/01_0_009:0186",
    "jp": "ほら、聞きなさいよ。",
-   "en": "",
+   "en": "Come on, listen to me!",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

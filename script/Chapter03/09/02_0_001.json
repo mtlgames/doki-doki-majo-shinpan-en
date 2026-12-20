@@ -5,56 +5,56 @@
   {
    "id": "Chapter03/09/02_0_001:000E",
    "jp": "丈夫そうな手すりがある。",
-   "en": "",
+   "en": "There's a sturdy-looking handrail.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/09/02_0_001:002B",
    "jp": "（落ちそうになったら{br}　掴まるとするかな…）",
-   "en": "",
+   "en": "(If I ever start to fall, I'll grab onto this...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/09/02_0_001:0060",
    "jp": "掴みやすい手すりだ。",
-   "en": "",
+   "en": "It's an easy handrail to grip.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/09/02_0_001:0079",
    "jp": "ボキっ！！{br}なんて壊れたりしたら{br}大変だろうなぁ…。",
-   "en": "",
+   "en": "It'd be a disaster if it went *snap!* and broke{br}off...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/09/02_0_001:00B6",
    "jp": "少し塗装がはげている。",
-   "en": "",
+   "en": "The paint is peeling a little.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/09/02_0_001:00D1",
    "jp": "（ちょっとだけ手が汚れるな…）",
-   "en": "",
+   "en": "(Gets my hands a little dirty...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

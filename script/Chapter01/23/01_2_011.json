@@ -5,65 +5,65 @@
   {
    "id": "Chapter01/23/01_2_011:000F",
    "jp": "ブックスタンドだ。{br}教科書や参考書が並んでいる。",
-   "en": "",
+   "en": "It's a bookstand. Textbooks and study guides{br}are lined up on it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/23/01_2_011:0048",
    "jp": "{color2}食通街道{color1}という本がある。",
-   "en": "",
+   "en": "There's a book called {color2}The Gourmet's Highway{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/23/01_2_011:0069",
    "jp": "食通って…。",
-   "en": "",
+   "en": "\"Gourmet,\" huh...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/23/01_2_011:007E",
    "jp": "漫画本がある。",
-   "en": "",
+   "en": "There's a manga.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/23/01_2_011:0091",
    "jp": "漫画なんか持ってくるなよ…。",
-   "en": "",
+   "en": "Don't bring manga to school...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/23/01_2_011:00B6",
    "jp": "グラビアが載ってる雑誌がある。",
-   "en": "",
+   "en": "There's a magazine with gravure pinups in it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/23/01_2_011:00D9",
    "jp": "生徒から取り上げたもの…だよな？",
-   "en": "",
+   "en": "It was confiscated from a student... right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

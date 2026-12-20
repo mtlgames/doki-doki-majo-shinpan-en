@@ -5,20 +5,20 @@
   {
    "id": "Chapter02/28/01_2_007:000D",
    "jp": "壁だ。{br}落書きなどは{br}見当たらない。",
-   "en": "",
+   "en": "It's a wall. No graffiti in sight.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/28/01_2_007:003A",
    "jp": "壁に気になるところはない。",
-   "en": "",
+   "en": "Nothing catches my eye about the wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

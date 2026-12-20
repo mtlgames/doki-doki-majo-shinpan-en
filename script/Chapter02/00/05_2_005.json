@@ -5,29 +5,29 @@
   {
    "id": "Chapter02/00/05_2_005:0016",
    "jp": "ステージだ。",
-   "en": "",
+   "en": "It's the stage.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/05_2_005:0027",
    "jp": "オレが表彰されることは{br}まずないだろう……。",
-   "en": "",
+   "en": "I doubt I'll ever be getting an award up there...",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/00/05_2_005:005C",
    "jp": "ステージがある。",
-   "en": "",
+   "en": "There's a stage.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

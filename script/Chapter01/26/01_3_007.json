@@ -5,74 +5,74 @@
   {
    "id": "Chapter01/26/01_3_007:000F",
    "jp": "蛍光灯が明るく照らしている。",
-   "en": "",
+   "en": "The fluorescent lights are shining brightly.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/26/01_3_007:0034",
    "jp": "天井にセロハンテープが{br}貼ってある。",
-   "en": "",
+   "en": "There's a strip of Scotch tape stuck to the{br}ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/26/01_3_007:005D",
    "jp": "……なんでだ？",
-   "en": "",
+   "en": "......Why?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/26/01_3_007:0074",
    "jp": "天井に魔法陣はないようだ。",
-   "en": "",
+   "en": "There don't seem to be any magic circles on the{br}ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/26/01_3_007:00A8",
    "jp": "シモベ…、{br}天井を触ったら手が汚れたのです…。",
-   "en": "",
+   "en": "Minion... Lulu touched the ceiling and got her{br}hands dirty...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/26/01_3_007:00DF",
    "jp": "ったく、どこかで拭いてこいよ。",
-   "en": "",
+   "en": "Sheesh. Go wipe them off somewhere.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/26/01_3_007:0108",
    "jp": "わかったのです…。",
-   "en": "",
+   "en": "Very well...",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/26/01_3_007:0127",
    "jp": "って、オレの服で拭いてんじゃねぇ！！",
-   "en": "",
+   "en": "Hey, don't wipe them on MY clothes!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

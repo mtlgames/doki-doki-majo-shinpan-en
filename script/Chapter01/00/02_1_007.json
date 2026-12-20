@@ -5,83 +5,83 @@
   {
    "id": "Chapter01/00/02_1_007:000F",
    "jp": "みなさん、{br}友達の輪をオープンしましょう。",
-   "en": "",
+   "en": "Everyone, let's open up our circle of amigos.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/02_1_007:003E",
    "jp": "なんで、英語なんだ？",
-   "en": "",
+   "en": "Why's that bit in Spanish?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/02_1_007:005B",
    "jp": "バスケ同好会発足！！{br}ただいま部員募集！！",
-   "en": "",
+   "en": "Basketball Hobby Group founded!! Now recruiting{br}club members!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/02_1_007:008A",
    "jp": "同好会なのに部員って言うのか？",
-   "en": "",
+   "en": "It's a hobby group, but they call them \"club{br}members\"?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/02_1_007:00B1",
    "jp": "{color2}オカ研部員募集！！{color1}",
-   "en": "",
+   "en": "{color2}Occult Club recruiting members!!{color1}",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/02_1_007:00CC",
    "jp": "プリントの空いてるところに{br}手書きかよ…。",
-   "en": "",
+   "en": "Handwritten in the blank space of a handout...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/02_1_007:00FF",
    "jp": "女子更衣室の扉を壊した犯人を{br}探しています。心当たりがある生徒は{br}先生に教えてください。",
-   "en": "",
+   "en": "Seeking the culprit who broke the girls' locker{br}room door. Students with any information,{br}please tell a teacher.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/02_1_007:015C",
    "jp": "なお、見つけたものには{br}{color2}金一封{color1}を与えます。",
-   "en": "",
+   "en": "Furthermore, whoever finds them will receive a{br}{color2}cash reward{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/02_1_007:018F",
    "jp": "賞金がついてんのかよ…。",
-   "en": "",
+   "en": "There's a bounty on it...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

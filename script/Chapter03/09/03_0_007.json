@@ -5,56 +5,56 @@
   {
    "id": "Chapter03/09/03_0_007:000E",
    "jp": "キレイな天井だ。",
-   "en": "",
+   "en": "It's a clean ceiling.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/09/03_0_007:0023",
    "jp": "特に何もなさそうだ。",
-   "en": "",
+   "en": "Doesn't look like there's anything there.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/09/03_0_007:0040",
    "jp": "（上がガラス張りだったら{br}　もっと明るいんだろうな…）",
-   "en": "",
+   "en": "(If the ceiling were glass, it'd be a lot brighter{br}in here...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/09/03_0_007:007B",
    "jp": "（でも１階じゃムリか…）",
-   "en": "",
+   "en": "(Not on the first floor, though...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/09/03_0_007:009C",
    "jp": "蛍光灯が明るく照らしている。",
-   "en": "",
+   "en": "The fluorescent lights are shining brightly.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/09/03_0_007:00BD",
    "jp": "（明るく見えるような{br}　作りになってるんだなぁ…）",
-   "en": "",
+   "en": "(I guess it's built to look bright...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,146 +5,146 @@
   {
    "id": "Chapter03/32/01_3_005:000F",
    "jp": "コルクボードがある。",
-   "en": "",
+   "en": "There's a corkboard.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_005:0028",
    "jp": "このクラスもオレのクラス同様、{br}貼られているのは体育祭などの{br}催し物についての連絡事項だ。",
-   "en": "",
+   "en": "Like in my class, the notices posted here are{br}about events like the sports festival.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_005:008B",
    "jp": "この掲示板にクラスの特色が{br}出るのはだいたい昼休みぐらいの{br}時間になる。",
-   "en": "",
+   "en": "A class's personality usually starts showing on{br}its bulletin board around lunchtime.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_005:00D8",
    "jp": "このクラスにはいったい{br}何が貼られているのだろうか。",
-   "en": "",
+   "en": "I wonder what this class has posted.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_005:0122",
    "jp": "もうすぐ体育祭ですね。",
-   "en": "",
+   "en": "The sports festival is coming up soon.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_005:013D",
    "jp": "めんどくさいから{br}オレはパスするけれどな。",
-   "en": "",
+   "en": "It's a pain, so I'm gonna skip it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_005:0172",
    "jp": "だ、ダメですよ！{br}ちゃんと出ませんと！",
-   "en": "",
+   "en": "Y-You can't do that! You have to take part{br}properly!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_005:01A3",
    "jp": "まほ、一生懸命{br}アクジさんを応援しますから{br}頑張ってください！",
-   "en": "",
+   "en": "Maho will cheer you on with all her heart,{br}Akuji-san, so please do your best!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_005:01E6",
    "jp": "うーん、考えておく。",
-   "en": "",
+   "en": "Hmm, I'll think about it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_005:020D",
    "jp": "服装を正しましょう…か。",
-   "en": "",
+   "en": "\"Let's dress properly\"... huh.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_005:0237",
    "jp": "どうしたんですか？{br}アクジさん。",
-   "en": "",
+   "en": "What's the matter, Akuji-san?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_005:025C",
    "jp": "いや、今朝の委員会からの{br}プリント読んでたんだ。{br}服装を正そう週間、だってよ。",
-   "en": "",
+   "en": "Nah, I was reading the handout from the{br}committee this morning. Says it's \"Proper Dress{br}Week.\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_005:02B5",
    "jp": "服装の乱れは風紀の乱れ、{br}って言いますから。",
-   "en": "",
+   "en": "They do say sloppy clothes lead to sloppy{br}morals.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_005:02EC",
    "jp": "アクジさんの服装は{br}ちゃんとなってますから{br}大丈夫ですね。",
-   "en": "",
+   "en": "Your clothes are nice and proper, Akuji-san, so{br}you'll be fine.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_005:032B",
    "jp": "まぁ、その辺はオレの{br}ポリシーみたいなもんだからな。",
-   "en": "",
+   "en": "Well, that's kind of a policy of mine.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/32/01_3_005:036E",
    "jp": "（といっても制服自体違うから{br}　その時が来たら逃げるけれどな…）",
-   "en": "",
+   "en": "(Then again, my uniform's not even the{br}regulation one, so when the time comes I'm{br}making a run for it...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

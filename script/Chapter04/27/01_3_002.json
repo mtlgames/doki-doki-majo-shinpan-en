@@ -5,83 +5,83 @@
   {
    "id": "Chapter04/27/01_3_002:000E",
    "jp": "窓から差し込む光が、{br}床に元気を与えている。",
-   "en": "",
+   "en": "The light pouring in through the window livens up{br}the floor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_002:003F",
    "jp": "（オレには眠気しか{br}　与えてくれないけれどな）",
-   "en": "",
+   "en": "(All it does for me is make me sleepy, though.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_002:0072",
    "jp": "ふわぁ……{br}眠い。",
-   "en": "",
+   "en": "*Yawn*...... So sleepy.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_002:008D",
    "jp": "窓からは特に何も見えない。",
-   "en": "",
+   "en": "There's nothing much to see out the window.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_002:00AC",
    "jp": "（他の場所に行くか…）",
-   "en": "",
+   "en": "(Should I go somewhere else...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_002:00CB",
    "jp": "窓はキレイに掃除されているようだ。",
-   "en": "",
+   "en": "The window seems to be nicely cleaned.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_002:00F2",
    "jp": "（…と思ったら、{br}　ここ、ガラスはまってねえや）",
-   "en": "",
+   "en": "(...Or so I thought, but there's no glass in{br}this one.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_002:0127",
    "jp": "天界へつながる窓がある。",
-   "en": "",
+   "en": "There's a window that leads to Heaven.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/27/01_3_002:0148",
    "jp": "そんな窓はいらん！",
-   "en": "",
+   "en": "I don't need a window like that!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

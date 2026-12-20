@@ -5,901 +5,901 @@
   {
    "id": "Chapter00/00/09_3_000:004E",
    "jp": "夜明け前から学校に侵入し、{br}体育倉庫に忍び込んだ。",
-   "en": "",
+   "en": "I broke into the school before dawn and snuck{br}into the gym storehouse.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:0085",
    "jp": "さすがに夜明け前は早すぎたようで、{br}何事もない、暇な時間が過ぎていく。",
-   "en": "",
+   "en": "Turns out before dawn was way too early. Time{br}drags on with nothing happening.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:00D0",
    "jp": "（少し気合いを入れすぎたな…）",
-   "en": "",
+   "en": "(Guess I got a little too gung-ho...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:00F7",
    "jp": "さて、どうするかな？",
-   "en": "",
+   "en": "Now, what should I do?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:0112",
    "jp": "帰るところを捕まえるか？",
-   "en": "",
+   "en": "Catch her on her way home?",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter00/00/09_3_000:012B",
    "jp": "明日の朝、出直そう",
-   "en": "",
+   "en": "Come back tomorrow morning",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter00/00/09_3_000:014F",
    "jp": "しかしですねー。誰かに{br}見つかっては困りますからねー。",
-   "en": "",
+   "en": "Buuut, it'd be trouble if somebody spotted us,{br}you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:018E",
    "jp": "そうなるとやっぱり早朝か…。{br}放課後だと人が{br}残ってるかもしれないしな。",
-   "en": "",
+   "en": "Then early morning it is... After school, there{br}might still be people around.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:01E1",
    "jp": "よし、ここは出直すとしましょうか！",
-   "en": "",
+   "en": "All right, let's come back another time!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:0208",
    "jp": "そうだな。じゃあ、{br}午後の授業は間に合わないし、{br}屋上で昼寝でもするか。",
-   "en": "",
+   "en": "Yeah. Well, I won't make it to afternoon classes{br}anyway, so maybe I'll take a nap up on the roof.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:0275",
    "jp": "アクジ！　起きるですよー！",
-   "en": "",
+   "en": "Akuji! Wake up, you know!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:02BE",
    "jp": "アクジ！！{br}さっさと起きるですよ！",
-   "en": "",
+   "en": "Akuji!! Wake up already!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:02E9",
    "jp": "うるせーなぁ。なんだよ…{br}って真っ暗じゃねえかよ！",
-   "en": "",
+   "en": "Shut up already. What is it... Wait, it's{br}pitch-dark!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:0320",
    "jp": "もうすぐ朝になりますよ！{br}まったく…昼寝と言いつつ{br}一体、何時間寝てるんですか！",
-   "en": "",
+   "en": "It's almost morning! Honestly... You said \"nap,\"{br}but just how many hours have you been{br}sleeping?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:037B",
    "jp": "ほれほれ、行きますよー！",
-   "en": "",
+   "en": "Come on, come on, let's go~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:03B5",
    "jp": "ふぅ…。{br}何とか間に合ったか？",
-   "en": "",
+   "en": "Phew... Made it in time, I guess?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:03DC",
    "jp": "さてと…どうするかな。",
-   "en": "",
+   "en": "Okay... now what should I do?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:03F9",
    "jp": "…朝まで待つのか？",
-   "en": "",
+   "en": "...Wait until morning?",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter00/00/09_3_000:040C",
    "jp": "明日の朝、出直そう",
-   "en": "",
+   "en": "Come back tomorrow morning",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter00/00/09_3_000:0430",
    "jp": "もちろん{br}朝まで張り込みに決まってますよー！",
-   "en": "",
+   "en": "Of course we're staking it out until morning,{br}you know!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:0465",
    "jp": "しょうがないか…{br}いつ来るかわからないしな。",
-   "en": "",
+   "en": "Guess there's no helping it... We don't know when{br}she'll show up.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:04AA",
    "jp": "　　　　　　～そして朝～",
-   "en": "",
+   "en": "                    ~And Then, Morning~",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:04D2",
    "jp": "ふぁ～ぁあ…。{br}もうそろそろ…かな？",
-   "en": "",
+   "en": "*Yaaawn*... Should be about time... I think?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:04FF",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:0512",
    "jp": "…出直すとするか。",
-   "en": "",
+   "en": "...Guess I'll come back another time.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:0546",
    "jp": "（来たか…！？）",
-   "en": "",
+   "en": "(Here she comes...?!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:0568",
    "jp": "予想通り、窓から体育倉庫に{br}入ってきたのは商店街で見た少女だ。",
-   "en": "",
+   "en": "Just as I predicted, the one who came into the{br}gym storehouse through the window was the girl{br}I saw in the shopping district.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:05AB",
    "jp": "少女は入ってきた窓をのぞき、{br}安全なことを確認したようだった。",
-   "en": "",
+   "en": "The girl peeked back out the window she came in{br}through, apparently making sure the coast was{br}clear.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:07A7",
    "jp": "やっぱり…{br}おまえが{color2}赤井まほ{color1}だったんだな。",
-   "en": "",
+   "en": "Just as I thought... You're {color2}Maho Akai{color1},{br}aren't you?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:07E8",
    "jp": "…っ！！！！",
-   "en": "",
+   "en": "...!!!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:07F9",
    "jp": "突然の呼び掛けにびくっと{br}身体を硬直させる赤井まほ。",
-   "en": "",
+   "en": "Startled by the sudden voice, Maho Akai{br}freezes up.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:0832",
    "jp": "声にならない声。{br}何かを発しようとはしているけれど、{br}擦れた声は空気と同化していく。",
-   "en": "",
+   "en": "A voiceless voice. She's trying to say something,{br}but her hoarse voice just melts into the air.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:088B",
    "jp": "無理もない。いつもカギが掛かっている{br}体育倉庫に自分以外の誰かがいるなんて{br}夢にも思っていなかっただろう。",
-   "en": "",
+   "en": "No wonder. She never dreamed anyone else would{br}be inside the gym storehouse, which is always{br}locked.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:08FA",
    "jp": "自分が追い詰められているということを{br}理解したのか、{br}必死に抵抗の言葉を探している。",
-   "en": "",
+   "en": "Maybe she realizes she's been cornered. She's{br}desperately searching for words to fight{br}back with.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:0959",
    "jp": "ま、{color2}魔女{color1}ってなんのことですかっ？{br}へ、へんなこと言わないでくださいっ！",
-   "en": "",
+   "en": "Wh-What do you mean, {color2}witch{color1}?! D-Don't say weird{br}things!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:09A8",
    "jp": "オレは{color2}魔女{color1}なんて言ってないぜ？{br}{color2}赤井まほ{color1}と言ったんだ。",
-   "en": "",
+   "en": "I never said anything about a {color2}witch{color1}, did I? I said{br}{color2}Maho Akai{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:09F5",
    "jp": "あっ！！",
-   "en": "",
+   "en": "Ah!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:0A19",
    "jp": "それにさっき子供の姿から{br}今の姿に変身するところも{br}見させてもらいましたしね！",
-   "en": "",
+   "en": "Besides, we just watched you transform from{br}your kid form into how you look now!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:0A83",
    "jp": "あ、あなたたちはなんなんですか…？{br}なんでまほに{br}こんなことをするんですか？",
-   "en": "",
+   "en": "Wh-Who are you people...? Why are you doing this{br}to Maho?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:0AD4",
    "jp": "悪いけど、オレも人生かかってるんだ。{br}魔女だって、認めてもらうぜ！",
-   "en": "",
+   "en": "Sorry, but my life's on the line here too. You're{br}gonna admit you're a witch!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:0B25",
    "jp": "こ、こないでくださいっ！{br}それ以上近づいたらゆるしませんっ！",
-   "en": "",
+   "en": "D-Don't come any closer! If you take one more{br}step, I won't forgive you!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:0B7D",
    "jp": "往生際の悪い娘ですねー。{br}こうなったら、抵抗できないようにして{br}じっくり調べるしかありませんねー。",
-   "en": "",
+   "en": "What a stubborn girl~. Then we'll just have to{br}make her unable to resist and examine her niiice{br}and thoroughly~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:0BEE",
    "jp": "ぐへへへへ。",
-   "en": "",
+   "en": "Guhehehehe.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:0BFF",
    "jp": "…おまえホントに天使なんだよな？",
-   "en": "",
+   "en": "...You really are an angel, right?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:0C2A",
    "jp": "コホン。",
-   "en": "",
+   "en": "*Ahem.*",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:0C41",
    "jp": "いい機会です。シモベよ、{br}うぬにこの剣を貸しましょう。",
-   "en": "",
+   "en": "This is a fine opportunity. Minion, Lulu-sama{br}shall lend thee this sword.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:0C7C",
    "jp": "なんだこの趣味の悪い剣は…？",
-   "en": "",
+   "en": "What's with this tacky sword...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:0C9D",
    "jp": "それは対魔女用の剣{icon1}{icon0}",
-   "en": "",
+   "en": "It is a sword for use against witches{icon1}{icon0}",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:0CBE",
    "jp": "その名も『{color2}天使剣{color1}』なのです。",
-   "en": "",
+   "en": "Its name: the \"{color2}Angel Sword{color1}\"!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:0CE7",
    "jp": "なんとこの剣は持ち主の意思で、{br}自動的に物理剣モードと{br}魔法剣モードに切り替わるのです。",
-   "en": "",
+   "en": "Get this: by its wielder's will, this sword{br}switches on its own between Physical Sword{br}Mode and Magic Sword Mode.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:0D4A",
    "jp": "物理剣モードでは物理攻撃が可能です。{br}まあ、今回はどうでもいいです。",
-   "en": "",
+   "en": "In Physical Sword Mode, you can make physical{br}attacks. Well, that doesn't matter this time.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:0D9D",
    "jp": "注目すべきは魔法剣モードです！{br}この状態だと相手の体力を削るだけで{br}肉体を傷つけることはありません！",
-   "en": "",
+   "en": "Magic Sword Mode is what to watch! In that{br}state, it only drains the foe's stamina, without{br}hurting her body!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:0E0C",
    "jp": "つまり、シモベアクジが{br}ケガさせたくないと思ってさえいれば{br}相手は体力を消耗するだけなのです！",
-   "en": "",
+   "en": "In other words, as long as minion Akuji doesn't{br}want to hurt her, the target only loses stamina!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:0E6F",
    "jp": "間違っても物理剣モードで{br}斬りつけたりしないでくださいよー！",
-   "en": "",
+   "en": "Whatever you do, don't go slashing at her in{br}Physical Sword Mode, you know!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:0EB0",
    "jp": "あ、あぁ…わかった。",
-   "en": "",
+   "en": "Y-Yeah... got it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:0ECF",
    "jp": "むぅー、しかし、{br}ここで戦うには狭すぎますねー。{br}二人ともついてくるがいいです。",
-   "en": "",
+   "en": "Mmm, but it's too cramped to fight in here~. You{br}two shall follow Lulu.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:0F2E",
    "jp": "とうっ！",
-   "en": "",
+   "en": "Hup!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:0F73",
    "jp": "さて、シモベは{br}初めての実戦なわけですが{br}戦い方を教えた方がいいですかねぇ？",
-   "en": "",
+   "en": "Now then, this is the minion's first real battle.{br}Perhaps Lulu had better teach you how to{br}fight?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:0FC6",
    "jp": "ぜひ教えてくれ！",
-   "en": "",
+   "en": "Please, teach me!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter00/00/09_3_000:0FD7",
    "jp": "なんとかなるだろ",
-   "en": "",
+   "en": "I'll figure it out",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter00/00/09_3_000:0FF2",
    "jp": "ではシモベよ、上を見るのです。",
-   "en": "",
+   "en": "Then, minion, look up.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:1015",
    "jp": "ん？　上？　なにもねぇぞ？",
-   "en": "",
+   "en": "Hm? Up? There's nothing there.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:103E",
    "jp": "いいから上を見るのです。{br}説明を始めるですよー。",
-   "en": "",
+   "en": "Just look up. Lulu will begin the explanation~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:1079",
    "jp": "　{br}　　　【{color2}ターゲットＨＰゲージ{color1}】",
-   "en": "",
+   "en": " {br}                     [{color2}Target HP Gauge{color1}]",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:10AA",
    "jp": "上に表示されているのは{br}ターゲットのＨＰゲージですよー。",
-   "en": "",
+   "en": "What's displayed up top is the target's HP{br}gauge, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:10F1",
    "jp": "これを減らしきれば{br}ルル様たちの勝ちです！",
-   "en": "",
+   "en": "Drain it all the way, and Lulu-sama and co. win!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:1120",
    "jp": "　{br}　　　　【{color2}シモベＨＰゲージ{color1}】",
-   "en": "",
+   "en": " {br}                      [{color2}Minion HP Gauge{color1}]",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:114F",
    "jp": "左下に表示されているのは{br}シモベのＨＰゲージですよー。",
-   "en": "",
+   "en": "What's displayed at the bottom left is the{br}minion's HP gauge, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:1190",
    "jp": "これが尽きれば負けなのです！{br}さっさと善人にしてあげますので{br}覚悟しておくがいいです。",
-   "en": "",
+   "en": "If it runs out, you lose! Lulu-sama will turn you{br}into a Good Person in no time, so brace yourself.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:11EB",
    "jp": "　{br}　　　　　【{color2}ＭＰゲージ{color1}】",
-   "en": "",
+   "en": " {br}                           [{color2}MP Gauge{color1}]",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:1216",
    "jp": "ルル様のＭＰゲージですよー。{br}これがなくなると{br}ルル様が突撃できなくなるのです。",
-   "en": "",
+   "en": "This is Lulu-sama's MP gauge~. When it runs out,{br}Lulu-sama can't charge in anymore.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:1271",
    "jp": "魔女を従えたあとには{br}ルル様を休ませることもできますので、{br}そうすればＭＰが回復していくですよ。",
-   "en": "",
+   "en": "Once you have witches under your command, you{br}can also let Lulu-sama rest, and then her MP{br}recovers, you know.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:12D6",
    "jp": "　{br}　　　　【{color2}リロードゲージ{color1}】",
-   "en": "",
+   "en": " {br}                        [{color2}Reload Gauge{color1}]",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:1303",
    "jp": "シモベＨＰゲージの上に表示されて{br}いるのがリロードゲージですよー。",
-   "en": "",
+   "en": "The thing displayed above the minion's HP gauge{br}is the reload gauge~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:1350",
    "jp": "シモベがなにか攻撃をすると{br}バーが表示されて{br}徐々にバーは減っていきます。",
-   "en": "",
+   "en": "Whenever the minion attacks, a bar appears and{br}gradually shrinks.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:13A5",
    "jp": "剣の上にバーが表示されていなければ{br}攻撃可能なのですよー！",
-   "en": "",
+   "en": "If there's no bar showing over the sword, you{br}can attack, you know~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:13E4",
    "jp": "　{br}　　【{color2}キャラクター切替ボタン{color1}】",
-   "en": "",
+   "en": " {br}               [{color2}Character Switch Button{color1}]",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:1415",
    "jp": "左上のボタンが明るくなっているときに{br}Ｌボタンを押すと{br}キャラクター切替画面になるですよー。",
-   "en": "",
+   "en": "When the button at the top left is lit, press{br}the L Button to open the character switch{br}screen, you know~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:1480",
    "jp": "ルル様のありがたいお告げも聞けるので{br}しっかりと耳を傾けるがいいです。",
-   "en": "",
+   "en": "You can also hear Lulu-sama's gracious oracles{br}there, so lend an attentive ear!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:14CF",
    "jp": "　{br}　　　　　　【{color2}スライド{color1}】",
-   "en": "",
+   "en": " {br}                              [{color2}Slide{color1}]",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:14FA",
    "jp": "次は攻撃の方法を説明するですよー。",
-   "en": "",
+   "en": "Next, Lulu will explain how to attack~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:1527",
    "jp": "今回のターゲットは{br}マジックミサイルという{br}技を放ってくるです。",
-   "en": "",
+   "en": "This time's target fires a technique called Magic{br}Missile.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:1572",
    "jp": "これは天使剣さえあれば{br}跳ね返すことができるのですよー！",
-   "en": "",
+   "en": "As long as you have the Angel Sword, you can{br}deflect it, you know~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:15B5",
    "jp": "画面をスライドして{br}マジックミサイルを直接斬ることで{br}跳ね返すことができるのです！",
-   "en": "",
+   "en": "Slide across the screen to slash the Magic{br}Missile directly, and you'll send it flying back!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:1616",
    "jp": "同じように２連続で撃ってきても{br}あわてずにスライドで斬り返せば{br}ルル様たち勝利は目前なのですよー。",
-   "en": "",
+   "en": "If she fires two in a row, just stay calm and{br}slide to slash them back, and victory for{br}Lulu-sama and co. is at hand~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:1681",
    "jp": "　{br}　　　　　　【{color2}チャージ{color1}】",
-   "en": "",
+   "en": " {br}                             [{color2}Charge{color1}]",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:16AC",
    "jp": "もうひとつの攻撃方法{br}チャージについてです。",
-   "en": "",
+   "en": "Now for the other way to attack: the Charge.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:16E3",
    "jp": "画面の同じ箇所をタッチし続けると{br}光が集まっていくのです。",
-   "en": "",
+   "en": "Keep touching the same spot on the screen, and{br}light will gather there.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:1728",
    "jp": "溜まりきると光が弾けるので{br}チャージ完了ですよー！",
-   "en": "",
+   "en": "When it's full, the light bursts, and the charge{br}is complete~!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:176D",
    "jp": "あとは画面から離せば{br}ルル様が突撃してやるですよ。",
-   "en": "",
+   "en": "Then just lift off the screen, and Lulu-sama{br}will charge in for you.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:17AA",
    "jp": "他にも魔女を従えると画面を{br}押し続けることで効果を発動する技{br}なんかもあるですよー。",
-   "en": "",
+   "en": "And once you have witches under your command,{br}there are skills that activate when you hold{br}down on the screen, too~.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:180A",
    "jp": "以上ですよー。{br}どうですか？　戦えそうですか？",
-   "en": "",
+   "en": "That's all~. Well? Think you can fight?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:183F",
    "jp": "バッチリオーケー！",
-   "en": "",
+   "en": "Totally got it!",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 1/2"
   },
   {
    "id": "Chapter00/00/09_3_000:1852",
    "jp": "もう一度教えてくれ",
-   "en": "",
+   "en": "Explain it one more time",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 2/2"
   },
   {
    "id": "Chapter00/00/09_3_000:186F",
    "jp": "まったくー。{br}もう一度説明してやるので{br}よく聞くがいいですよ。",
-   "en": "",
+   "en": "Honestly~. Lulu will explain it one more time, so{br}listen carefully.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:18B6",
    "jp": "よし、大体わかったぜ。{br}とにかく、うまいこと{br}この剣を使えばいいんだな？",
-   "en": "",
+   "en": "All right, I pretty much get it. Basically, I just{br}gotta use this sword right, huh?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:1909",
    "jp": "まぁそんなとこですかねぇ。{br}では、いきますよぉ！",
-   "en": "",
+   "en": "Well, something like that. Now, here we go!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:1949",
    "jp": "まっ、なんとかなるだろ。",
-   "en": "",
+   "en": "Eh, I'll figure it out.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter00/00/09_3_000:196C",
    "jp": "はいよっ！{br}では、いきますよぉ！",
-   "en": "",
+   "en": "Righty-o! Now, here we go!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

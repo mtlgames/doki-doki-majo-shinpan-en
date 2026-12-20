@@ -62,9 +62,9 @@ Chapter 08 is a post-game/bonus anthology of 13 standalone seasonal and comedy e
   - *Suggested English*: Wry, articulate, slightly sardonic adult voice ("*Chuckle*", "Honestly, how pathetic.", "Don't flatter yourself.", "I'll hold you to that.").
 
 - **Minor / Cameo Characters**:
-  - **紫仔ゆかり (Yukari Murasakiko)** — Female. Track starter at the sports festival (`00/00_0_001.json:00FC, 0124`); crisp, straightforward race call ("On your marks, get set... Bang!").
+  - **紫仔ゆかり (Yukari Shiko)** — Female. Track starter at the sports festival (`00/00_0_001.json:00FC, 0124`); crisp, straightforward race call ("On your marks, get set... Bang!").
   - **狩枝えりか (Erika Karie)** & **浪丘オミナ (Omina Namioka)** — Female classmates (`00/00_0_003.json`, `01/00_0_004.json`, `01/00_0_006.json`, `01/00_0_009.json`, `05/00_0_001.json`); casual teen-girl chatter (`～じゃない～`, `～よ～～？`, terrified yelps around Merry).
-  - **代千ちよ (Chiyo Daichi)** — Female classmate cheering for Maho (`00/00_0_008.json:0012, 00C6`); bright, friendly teen voice.
+  - **代千ちよ (Chiyo Daisen)** — Female classmate cheering for Maho (`00/00_0_008.json:0012, 00C6`); bright, friendly teen voice.
   - **女子生徒 (Female Student[s])** — Female background classmates / AV-room fortune-teller (`01/00_0_006.json:025D`, `01/00_0_007.json:0203–0433`); polite/mystical fortune-teller tone breaking into panic when Merry threatens her.
   - **ゲーム機 / 声 (Game Console / Voice)** — `11/00_0_000.json:111D, 1356, 13FF`. Garbled 8-bit audio (`○×△○×××ッ！！`) and a nasal, stuffed-up voice revealed to be **Lulu** locked outside with a cold.
 

@@ -5,65 +5,65 @@
   {
    "id": "Chapter01/25/01_2_002:000E",
    "jp": "少し変色しているところがある。",
-   "en": "",
+   "en": "There's a slightly discolored spot.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_002:0035",
    "jp": "壁には所々ひびが入っている。",
-   "en": "",
+   "en": "There are cracks here and there in the wall.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_002:0056",
    "jp": "シロアリとかいないよな…。",
-   "en": "",
+   "en": "There aren't termites or anything... right...?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_002:0079",
    "jp": "壁にはシミがかなりある。",
-   "en": "",
+   "en": "The wall is covered in stains.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_002:009A",
    "jp": "この家…、{br}強い地震がきたら{br}崩れちまうんじゃないのか？",
-   "en": "",
+   "en": "This house... wouldn't it collapse if a big{br}earthquake hit?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_002:00E8",
    "jp": "し、シモベよ…。{br}さすがに壁にひびが入っているのは{br}危険ではないですか？",
-   "en": "",
+   "en": "M-Minion... Cracks in the wall are dangerous,{br}aren't they?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/25/01_2_002:0135",
    "jp": "まぁ…、危険だろうな。",
-   "en": "",
+   "en": "Well... yeah, I guess so.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

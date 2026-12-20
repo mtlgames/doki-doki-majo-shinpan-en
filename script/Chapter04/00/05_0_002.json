@@ -5,65 +5,65 @@
   {
    "id": "Chapter04/00/05_0_002:0034",
    "jp": "いつもこの門を通って{br}この学園に通っている。",
-   "en": "",
+   "en": "I come to the academy through this gate{br}every day.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/05_0_002:006D",
    "jp": "お世辞にもセキュリティが{br}しっかりしているとはいえない。",
-   "en": "",
+   "en": "Even to be nice, you couldn't call the security{br}tight.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/05_0_002:00AA",
    "jp": "ちょっと気合いを入れれば{br}乗り越えられるしな。",
-   "en": "",
+   "en": "With a little effort, you could climb right{br}over it.",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/05_0_002:00E5",
    "jp": "学園の門だ。",
-   "en": "",
+   "en": "The academy gate.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/05_0_002:00F6",
    "jp": "オレはまだこの時点では{br}学園の本当のセキュリティの怖さを{br}知らなかったんだ…。",
-   "en": "",
+   "en": "At this point, I didn't yet know how truly{br}terrifying the academy's security was...",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/05_0_002:0149",
    "jp": "ん？",
-   "en": "",
+   "en": "Hm?",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter04/00/05_0_002:015A",
    "jp": "（い、今のは気のせいか…）",
-   "en": "",
+   "en": "(W-Was that just my imagination...?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

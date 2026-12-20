@@ -88,11 +88,11 @@
   {
    "id": "Chapter07/03/01_0_000:01B2",
    "jp": "放っておく",
-   "en": "",
+   "en": "Ignore it",
    "max": 127,
    "box": "choice",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "choice option 3/3"
   },
   {
@@ -107,11 +107,11 @@
   {
    "id": "Chapter07/03/01_0_000:01E9",
    "jp": "なによ？",
-   "en": "",
+   "en": "What?",
    "max": 127,
    "box": "dialogue",
    "speaker": "安倍マリア",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter07/03/01_0_000:01F6",

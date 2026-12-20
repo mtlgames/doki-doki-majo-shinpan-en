@@ -5,20 +5,20 @@
   {
    "id": "Chapter01/03/04_0_006:0007",
    "jp": "理科室の床だ。",
-   "en": "",
+   "en": "The science room floor.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/03/04_0_006:001A",
    "jp": "よく見ると、薬品が{br}こぼれた形跡がある。",
-   "en": "",
+   "en": "Looking closely, there are traces of spilled{br}chemicals.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

@@ -5,56 +5,56 @@
   {
    "id": "Chapter03/01/01_1_007:000E",
    "jp": "蛍光灯が明るく照らしている。",
-   "en": "",
+   "en": "The fluorescent lights are shining brightly.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/01/01_1_007:002F",
    "jp": "暗い、暗い！！{br}天帝様は闇がお嫌いだ！{br}光を！　もっと光をー！！",
-   "en": "",
+   "en": "Too dark, too dark!! His Celestial Majesty{br}despises darkness! Light! More light!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/01/01_1_007:0074",
    "jp": "（って、オレは何を言ってるんだ？{br}　天帝って誰だよ！？）",
-   "en": "",
+   "en": "(Wait, what am I saying? Who's \"His Celestial{br}Majesty\" supposed to be?!)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/01/01_1_007:00B5",
    "jp": "よく見ると違う種類の{br}蛍光灯同士組み合わせてある。",
-   "en": "",
+   "en": "Looking closely, the fluorescent lights are a mix{br}of different types.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/01/01_1_007:00F0",
    "jp": "蛍光灯の光につられ虫が飛んでいる。",
-   "en": "",
+   "en": "Bugs are flying around, drawn by the{br}fluorescent lights.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/01/01_1_007:0117",
    "jp": "（見たことない虫だな。{br}　まぁ放っておくか）",
-   "en": "",
+   "en": "(Never seen that kind of bug before. Eh, I'll{br}leave it be.)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }

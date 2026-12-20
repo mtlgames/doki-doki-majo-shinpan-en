@@ -5,56 +5,56 @@
   {
    "id": "Chapter03/04/01_2_003:000E",
    "jp": "天井や壁に変わった点はない。",
-   "en": "",
+   "en": "Nothing unusual about the ceiling or walls.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/04/01_2_003:002F",
    "jp": "（なにか変わった点が{br}　あるなら見ていみたいな…）",
-   "en": "",
+   "en": "(If there were anything unusual, I'd kinda like to{br}see it...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/04/01_2_003:006A",
    "jp": "特になにもなさそうだ。",
-   "en": "",
+   "en": "Doesn't look like there's anything here.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/04/01_2_003:0085",
    "jp": "（ん…？{br}　あんなところに靴のあと…？）",
-   "en": "",
+   "en": "(Hm...? A shoe print in a place like that...?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/04/01_2_003:00B6",
    "jp": "不審な点は何もない。",
-   "en": "",
+   "en": "Nothing suspicious at all.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/04/01_2_003:00CF",
    "jp": "（不審な点があっても困るよな…）",
-   "en": "",
+   "en": "(It'd be a problem if there WAS something{br}suspicious...)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   }
  ]
 }
