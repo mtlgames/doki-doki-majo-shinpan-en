@@ -190,3 +190,22 @@
 - [ ] `Logue/Chapter06/00_0_000:05BF` - Maria repeats Akuji's outright denial that witches exist - "might not exist" misquotes his immediately preceding statement and softens her shock - `H-Hold on a second! What do you mean "witches don't exist"?!`
 - [ ] `Chapter06/00/08_2_000:04CC` - Yuma confirms he will help - "Yes?" makes his willing agreement sound like uncertainty - `Yes, of course.`
 - [ ] `Chapter06/00/11_2_100:1632` - Eve quietly recalls that trust needs no reason - "So true..." loses the reflective recognition in her response - `Ufufufu. That's right... I'd almost forgotten.`
+- [ ] `Chapter04/00/06_3_000:025A` - Akuji is bewildered that the girls can fetch UMA - "Go get?" is an awkward fragment in an otherwise natural exchange - `UMA-kun? You're gonna go get him?`
+- [ ] `Chapter04/03/03_2_001:0084` - Akuji silently counts the seats before Lulu interrupts - The English field is empty, losing the visible counting setup if the original numerals are not retained - `(1, 2, 3, 4...)`
+- [ ] `Chapter04/05/06_1_000:02E1` - Maho confirms that she's a cheerleader - "Okay!" sounds like accepting an instruction instead of answering the librarian - `Yes!`
+- [ ] `Chapter04/05/07_1_000:02E1` - Maho confirms her club membership in the alternate branch - Same misplaced acknowledgment - `Yes!`
+- [ ] `Chapter04/15/01_0_000:0684` - Akuji agrees that running while gaming is dangerous - "Let's see..." obscures his agreement with Maho - `Yeah, you're right...`
+- [ ] `Chapter04/15/01_0_000:0E48` - Maho offers to play with Renge after their run - "Let's play games together with Maho" sounds like Maho is inviting a third person along - `Renge-san, when we're done running, would you like to play games with Maho?`
+- [ ] `Chapter04/22/01_3_005:0102` - An exercise count supplies the first audible clue to the shaking gym - The English field is empty, unlike the subsequent counts - `One, two! One, two!`
+- [ ] `Chapter04/28/01_3_006:000E` - The first hoop description uses the recurring Bass-ketball pun - Translating both variants as basketball erases the contrast with 004C - `A Bass-ketball hoop.`
+- [ ] `Chapter05/00/01_0_001:0540` - Maho offers her deck brush - Brief drift into first person amid her otherwise consistent self-reference - `Um... Maho has a deck brush.`
+- [ ] `Chapter05/00/11_2_004:0202` - Maho responds when Akuji calls her name - "Okay" sounds like agreement before he's asked anything - `Yes, Akuji-san?`
+- [ ] `Chapter05/05/03_1_000:0056` - Sleepy Akuji agrees about the lovely weather - "Let's see..." loses the relaxed agreement before Lulu's world-conquest joke - `Yeah, sure is...`
+- [ ] `Chapter05/12/01_0_000:07DD` - Yuma acknowledges the request to transform - "Yes?" sounds like a request for clarification. The same drift recurs at `0B13` and `12/01_1_000:07E5`, `0B06` - `All right.`
+- [ ] `Chapter08/02/00_0_000:3ABA` - Akuji admits he cannot break the chocolate - "O-Oh, okay" sounds like accepting an instruction instead of conceding defeat - `Y-Yeah, I can't.`
+- [ ] `Chapter08/02/00_0_000:3CA4` - Renge eagerly accepts some chocolate - First-person wording briefly drops her characteristic self-reference - `Umyu? Renge-don wants some!`
+- [ ] `Chapter08/04/00_0_002:0123` - Akuji agrees to start decorating - "Sure is!" responds to the earlier description of the bamboo instead of Maho's invitation - `Yeah, let's!`
+- [ ] `Chapter08/06/00_0_006:092F` - Akuji bashfully confirms that the present is for Eve - "O-Oh, okay" makes him sound like he's receiving instructions - `Y-Yeah.`
+- [ ] `Chapter08/08/00_0_002:038B` - Maho gently insists that Akuji share the candy - "No, you're not" sounds unusually confrontational for her - `Oh, but you have to try some!`
+- [ ] `Chapter08/10/00_0_000:05F9` - Renge announces the SNK special at Ultra Potato - The shipped developer note is currently voiced as Renge's aside. Flag for the project lead to confirm this intentional meta gag - `Uni! Guess what! Ultra Potato (that's the game shop, y'see) is having an SNK game special today!!`
+- [ ] `Chapter08/12/00_0_000:0396` - Akuji objects to Lulu shortening the parody title - "Don't mash it together!" obscures the joke about abbreviating the game's name - `Don't shorten the title!`
