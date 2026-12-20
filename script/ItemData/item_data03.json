@@ -5,31 +5,31 @@
   {
    "id": "ItemData/item_data03:000C",
    "jp": "{color2}おまもり{color1}{nl}あやめが住む神社で買ったおまもり。{nl}まほが気に入っているようだ。",
-   "en": "",
+   "en": "{color2}Good-Luck Charm{color1}{nl}A charm from the shrine where Ayame lives.{nl}Maho seems to like it.",
    "max": 0,
    "box": "item_desc",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "icon type 8"
   },
   {
    "id": "ItemData/item_data03:0060",
    "jp": "{color2}あやめのおまもり{color1}{nl}ルルがあやめのカバンから引きちぎった{nl}おまもり。いい迷惑だ。",
-   "en": "",
+   "en": "{color2}Ayame's Charm{color1}{nl}A charm Lulu tore off Ayame's school bag.{nl}Talk about a nuisance.",
    "max": 0,
    "box": "item_desc",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "icon type 8"
   },
   {
    "id": "ItemData/item_data03:00B8",
    "jp": "{color2}メイド姿の写真{color1}{nl}御堂あやめのメイド姿の写真。{nl}これさえあればどうにでもなるだろう。",
-   "en": "",
+   "en": "{color2}Maid Outfit Photo{color1}{nl}A photo of Ayame Mido dressed as a maid.{nl}With this, she's at my mercy.",
    "max": 0,
    "box": "item_desc",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "icon type 0"
   }
  ]

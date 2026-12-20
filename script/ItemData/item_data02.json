@@ -5,61 +5,61 @@
   {
    "id": "ItemData/item_data02:000C",
    "jp": "{color2}魔力の欠片{color1}{nl}学園に潜在する魔力が具現化した一部。",
-   "en": "",
+   "en": "{color2}Magic Shard{color1}{nl}A fragment of the magic hidden in the school,{nl}made solid.",
    "max": 0,
    "box": "item_desc",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "icon type 4"
   },
   {
    "id": "ItemData/item_data02:0047",
    "jp": "{color2}魔力の欠片{color1}{nl}学園に潜在する魔力が具現化した一部。",
-   "en": "",
+   "en": "{color2}Magic Shard{color1}{nl}A fragment of the magic hidden in the school,{nl}made solid.",
    "max": 0,
    "box": "item_desc",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "icon type 6"
   },
   {
    "id": "ItemData/item_data02:0082",
    "jp": "{color2}魔力の欠片{color1}{nl}学園に潜在する魔力が具現化した一部。",
-   "en": "",
+   "en": "{color2}Magic Shard{color1}{nl}A fragment of the magic hidden in the school,{nl}made solid.",
    "max": 0,
    "box": "item_desc",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "icon type 5"
   },
   {
    "id": "ItemData/item_data02:00BD",
    "jp": "{color2}魔力の欠片集合体{color1}{nl}学園に潜在する魔力が具現化したもの。{nl}強い魔力を感じる。",
-   "en": "",
+   "en": "{color2}Magic Shard Cluster{color1}{nl}The magic hidden in the school, made solid.{nl}I can feel strong magic from it.",
    "max": 0,
    "box": "item_desc",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "icon type 7"
   },
   {
    "id": "ItemData/item_data02:0111",
    "jp": "{color2}ＦＣ版『サイコソルジャー』{color1}{nl}歌うビデオゲーム。",
-   "en": "",
+   "en": "{color2}Psycho Soldier (Famicom){color1}{nl}A video game that sings.",
    "max": 0,
    "box": "item_desc",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "icon type 0"
   },
   {
    "id": "ItemData/item_data02:014A",
    "jp": "{color2}『ボク、ねおぽけくんだニョ』{color1}{nl}…謎の生物のぬいぐるみだ。{nl}妙に生暖かい。",
-   "en": "",
+   "en": "{color2}\"I'm Neo-Poke-kun, nyo!\"{color1}{nl}...A plush of some mysterious creature.{nl}It's weirdly warm.",
    "max": 0,
    "box": "item_desc",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "icon type 0"
   }
  ]

@@ -1,0 +1,8 @@
+# Pilot group: title menu labels (MainTitleObject_01.NCBR, 128x256 linear 8bpp; UV rects in .dat [4..8]).
+# White ink (22) with grey outline (3) on transparent (0), the project VWF pixel font, left-aligned like the JP.
+# asset	view	png	options	rect	English	style
+_Data/Title/MainTitleObject_01.NCBR	linear	MainTitleObject_01.png		0,180,73,13	New Game	font=vwf size=11 ink=22 outline=3 fill=0 align=l
+_Data/Title/MainTitleObject_01.NCBR	linear	MainTitleObject_01.png		0,193,84,12	Continue	font=vwf size=11 ink=22 outline=3 fill=0 align=l
+_Data/Title/MainTitleObject_01.NCBR	linear	MainTitleObject_01.png		0,205,61,13	Survival	font=vwf size=11 ink=22 outline=3 fill=0 align=l
+_Data/Title/MainTitleObject_01.NCBR	linear	MainTitleObject_01.png		0,218,108,13	Free Witch Check	font=vwf size=11 ink=22 outline=3 fill=0 align=l
+_Data/Title/MainTitleObject_01.NCBR	linear	MainTitleObject_01.png		0,231,120,13	Extra Episodes	font=vwf size=11 ink=22 outline=3 fill=0 align=l

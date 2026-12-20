@@ -5,41 +5,41 @@
   {
    "id": "ItemData/item_data05:000C",
    "jp": "{color2}綿引メリーの写真{color1}{nl}昇降口で撮った綿引メリーの写真だ。{nl}…違和感がある。",
-   "en": "",
+   "en": "{color2}Photo of Merry Watabiki{color1}{nl}Merry Watabiki, snapped at the shoe lockers.{nl}...Something about it feels off.",
    "max": 0,
    "box": "item_desc",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "icon type 0"
   },
   {
    "id": "ItemData/item_data05:005C",
    "jp": "{color2}綿引メリーの写真{color1}{nl}プールで撮った綿引メリーの写真だ。{nl}確かに水に濡れていないように見える。",
-   "en": "",
+   "en": "{color2}Photo of Merry Watabiki{color1}{nl}Merry Watabiki, snapped at the pool.{nl}She really doesn't look wet at all.",
    "max": 0,
    "box": "item_desc",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "icon type 0"
   },
   {
    "id": "ItemData/item_data05:00C0",
    "jp": "{color2}綿引メリーの写真{color1}{nl}食堂で撮った綿引メリーの写真だ。{nl}こっちの写真ではつゆが掛かっている。",
-   "en": "",
+   "en": "{color2}Photo of Merry Watabiki{color1}{nl}Merry Watabiki, snapped in the cafeteria.{nl}In this one she's splashed with broth.",
    "max": 0,
    "box": "item_desc",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "icon type 0"
   },
   {
    "id": "ItemData/item_data05:0122",
    "jp": "{color2}にんじん{color1}{nl}新鮮な人参。",
-   "en": "",
+   "en": "{color2}Carrot{color1}{nl}A fresh carrot.",
    "max": 0,
    "box": "item_desc",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "icon type 8"
   }
  ]

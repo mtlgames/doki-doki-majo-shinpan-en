@@ -24,6 +24,7 @@ from check_rom import check  # noqa: E402
 import arm9_patch  # noqa: E402
 import extract  # noqa: E402
 import font  # noqa: E402
+import gfx  # noqa: E402
 import ndsrom  # noqa: E402
 
 ORIG = ROOT / "rom" / "majo.nds"
@@ -197,6 +198,9 @@ def build(
                 fid = rom.filenames.idOf(doc["source"])
                 new_doc = dict(doc, entries=patched_entries)
                 rom.files[fid] = extract.encode_doc(rel, bytes(rom.files[fid]), new_doc)
+
+        # 2b. Redrawn graphics text (gfx/*.tsv rows -> gfx/out/<group>/*.png, written into their NitroFS files)
+        gfx.apply_all(rom)
 
         # 3. Patch ARM9 (typewriter fix, 3rd autoload block, centering hooks, relocated ARM9 strings)
         new_arm9, _info = arm9_patch.patch_arm9(bytes(rom.arm9), widths, arm9_reloc)

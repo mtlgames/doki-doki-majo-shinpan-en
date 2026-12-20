@@ -5,41 +5,41 @@
   {
    "id": "ItemData/item_data00:000C",
    "jp": "{color2}赤井まほ母の写真{color1}{nl}赤井まほの荷物から見つけた写真。{nl}恐らくは母親の姿だろう。",
-   "en": "",
+   "en": "{color2}Photo of Maho Akai's Mother{color1}{nl}A photo found among Maho Akai's things.{nl}It's probably her mother.",
    "max": 0,
    "box": "item_desc",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "icon type 0"
   },
   {
    "id": "ItemData/item_data00:0062",
    "jp": "{color2}体育倉庫のカギ{color1}{nl}職員室から借りてきたカギ。{nl}これでいつでも体育倉庫に侵入できる。",
-   "en": "",
+   "en": "{color2}Gym Storehouse Key{color1}{nl}A key I borrowed from the staff room.{nl}Now I can sneak into the storehouse anytime.",
    "max": 0,
    "box": "item_desc",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "icon type 1"
   },
   {
    "id": "ItemData/item_data00:00BC",
    "jp": "{color2}体育倉庫の写真{color1}{nl}体育倉庫内を撮影した写真。{nl}いわゆる密室だ。",
-   "en": "",
+   "en": "{color2}Photo of the Gym Storehouse{color1}{nl}A photo taken inside the gym storehouse.{nl}A locked room, so to speak.",
    "max": 0,
    "box": "item_desc",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "icon type 0"
   },
   {
    "id": "ItemData/item_data00:0102",
    "jp": "{color2}子供魔女の写真{color1}{nl}魔女かどうかわからないけれど{nl}ルルがそう言い張った子供の写真。",
-   "en": "",
+   "en": "{color2}Photo of a Child Witch{color1}{nl}A photo of a kid Lulu insists is a witch.{nl}No telling whether she really is one.",
    "max": 0,
    "box": "item_desc",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "icon type 0"
   }
  ]

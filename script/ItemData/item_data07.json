@@ -5,11 +5,11 @@
   {
    "id": "ItemData/item_data07:000C",
    "jp": "{color2}体育倉庫のカギ{color1}{nl}職員室から借りてきたカギ。{nl}これでいつでも体育倉庫に侵入できる。",
-   "en": "",
+   "en": "{color2}Gym Storehouse Key{color1}{nl}A key I borrowed from the staff room.{nl}Now I can sneak into the storehouse anytime.",
    "max": 0,
    "box": "item_desc",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "icon type 1"
   }
  ]

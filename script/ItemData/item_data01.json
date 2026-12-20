@@ -5,31 +5,31 @@
   {
    "id": "ItemData/item_data01:000C",
    "jp": "{color2}お札{color1}{nl}購買部で購入したお札。{nl}最近はやっているらしい。",
-   "en": "",
+   "en": "{color2}Paper Charm{color1}{nl}A paper charm bought at the school store.{nl}Apparently they're all the rage lately.",
    "max": 0,
    "box": "item_desc",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "icon type 2"
   },
   {
    "id": "ItemData/item_data01:004C",
    "jp": "{color2}魔法陣の写真{color1}{nl}オレの机に書かれていた魔法陣の写真。{nl}…異常なほど手が込んでいる。",
-   "en": "",
+   "en": "{color2}Photo of a Magic Circle{color1}{nl}A photo of the magic circle drawn on my desk.{nl}...It's absurdly elaborate.",
    "max": 0,
    "box": "item_desc",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "icon type 0"
   },
   {
    "id": "ItemData/item_data01:00A6",
    "jp": "{color2}月刊ヌゥー増刊・魔法陣特集号{color1}{nl}似たような魔法陣ばかりが２３４Ｐ。{nl}…需要はあるのか？",
-   "en": "",
+   "en": "{color2}Monthly Nuu Special: Magic Circles{color1}{nl}234 pages of nearly identical magic circles.{nl}...Is there really a market for this?",
    "max": 0,
    "box": "item_desc",
    "speaker": "",
-   "status": "untranslated",
+   "status": "done",
    "notes": "icon type 3"
   }
  ]
