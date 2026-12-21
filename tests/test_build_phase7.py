@@ -1,21 +1,25 @@
 """Phase 7 build, boundary, pointer, graphics, and leftover-Japanese tests.
 
 Builds a fresh English ROM into a temporary directory (never relies on stale build/majo_en.nds) and verifies:
-  1. tools/romdiff.py passes on arm9.bin using the build's write log (every modified byte matches expected
-     original bytes, zero overlaps, zero overwrites, zero unlogged writes).
-  2. Cartridge header (0x000..0x200) and binary layout: only the 7 layout-derived header fields may change,
-     their values match the rebuilt ROM exactly, all FAT entries are valid/non-overlapping, and tail padding is 0xFF.
-  3. Script command streams and text containers: original vs rebuilt bytecode/container structure is byte-identical
+  1. tools/romdiff.py passes on arm9.bin BOTH with the build's write log AND independently against the
+     explicit permitted ARM9 address ranges (with writes=[]), so a stray write cannot self-authorize.
+  2. Cartridge header (0x000..0x200), full header gap (0x200..arm9_off), relocated 12-byte ARM9 footer
+     (arm9PostData), binary section boundaries, FAT layout, and every inter-section/inter-file/tail gap (0xFF).
+  3. Built ARM9 module parameters and autoload descriptor list: parses the final footer, module_params,
+     and all 3 autoload records to derive the actual loader file-to-RAM mapping, verifying both original
+     records and the new 3rd block (hooks + string pool) fit within Main RAM and <= arena_lo.
+  4. Script command streams and text containers: original vs rebuilt bytecode/container structure is byte-identical
      once text payloads and derived lengths are masked (preserving all opcodes, operands, and D10 speaker tags),
      and every payload equals the exact encoded bytes of script/*.json.
-  4. Final graphics leaves (and font.NFTR): exact byte-for-byte match against fresh imports of gfx/*.tsv + .dat UVs
+  5. Final graphics leaves (and font.NFTR): exact byte-for-byte match against fresh imports of gfx/*.tsv + .dat UVs
      and font.patch_nftr, with exact NitroFS changed-leaf set (no missing imports, no unexpected modified files).
-  5. Repointed ARM9 string pointers: every 4-aligned xref targets its exact intended string start inside the autoload
-     string pool (4-aligned, preceded by NUL, non-overlapping, NUL-terminated, exact bytes matching script/arm9.json).
-  6. Zero leftover Japanese (including halfwidth katakana): decoded check across all containers/ARM9/banner AND an
+  6. Repointed ARM9 string pointers: every 4-aligned xref targets its exact intended string start inside the
+     loader-copied 3rd autoload block (4-aligned, preceded by NUL, non-overlapping, NUL-terminated, exact bytes).
+  7. Zero leftover Japanese (including halfwidth katakana): decoded check across all containers/ARM9/banner AND an
      independent $SKILL/scripts/jp_left.py raw scan over all 3,039 built text files (standard + halfwidth + short
-     kanji pass) and all 44 live ARM9 slots.
-  7. Negative mutation tests proving each check rejects speaker-byte edits, header game-code edits, restored
+     kanji pass) and all 44 live ARM9 slots (resolved via the parsed autoload descriptors).
+  8. Negative mutation tests proving each check rejects shortened autoload lists, stray logged ARM9 writes,
+     header gap/footer/inter-section-gap mutations, speaker-byte edits, header game-code edits, restored
      graphics leaves (ItemObj_Yamada.NCBR), swapped/interior/unterminated ARM9 pointers, halfwidth kana leftovers,
      and empty-EN/over-budget fallback regressions.
 """
@@ -59,6 +63,165 @@ ALLOWED_HEADER_RANGES = [
     range(0x15E, 0x160),
 ]
 
+ARM9_FOOTER_MAGIC = 0xDEC00621
+ARM9_MAIN_RAM_HI = 0x023E0000  # NITRO SDK ARM9 main-arena ceiling (below ARM7/shared IPC region)
+MAX_AL3_EXTENSION = 0x1000  # Bounded growth window for 3rd autoload payload + 3-entry autoload list
+
+
+def allowed_arm9_ranges() -> list[range]:
+    """Independently derive every permitted ARM9 offset span (no write-log self-authorization)."""
+    base = arm9_patch.ARM9_BASE
+    spans: list[range] = [
+        # module_params.autoload_list_start / end (8 bytes at 0x000B68..0x000B70)
+        range(arm9_patch.MP_OFF, arm9_patch.MP_OFF + 8),
+        # OS_InitArena main arena-lo literal (4 bytes at 0x00610C..0x006110)
+        range(arm9_patch.ARENA_LO_LIT_ADDR - base, arm9_patch.ARENA_LO_LIT_ADDR - base + 4),
+        # Verified fixed hook & layout sites
+        range(arm9_patch.TYPEWRITER_ADDR - base, arm9_patch.TYPEWRITER_ADDR - base + len(arm9_patch.TYPEWRITER_ORIG)),
+        range(arm9_patch.NAMEPLATE_ADDR - base, arm9_patch.NAMEPLATE_ADDR - base + len(arm9_patch.NAMEPLATE_ORIG)),
+        range(arm9_patch.UNLOCK_ADDR - base, arm9_patch.UNLOCK_ADDR - base + len(arm9_patch.UNLOCK_ORIG)),
+        range(arm9_patch.CENTER_BTN48_YES_ADDR - base, arm9_patch.CENTER_BTN48_YES_ADDR - base + 4),
+        range(arm9_patch.CENTER_BTN48_NO_ADDR - base, arm9_patch.CENTER_BTN48_NO_ADDR - base + 4),
+        range(arm9_patch.BINIT_X_ADDR - base, arm9_patch.BINIT_X_ADDR - base + 4),
+        range(arm9_patch.BINIT_DOTS_ADDR - base, arm9_patch.BINIT_DOTS_ADDR - base + 4),
+    ]
+    for addr, orig_b, _label in arm9_patch.CENTER_256_SITES:
+        spans.append(range(addr - base, addr - base + len(orig_b)))
+    for addr, orig_b, _label in arm9_patch.PROGRESS_SL_SITES:
+        spans.append(range(addr - base, addr - base + len(orig_b)))
+    for addr, orig_b, _repl, _label in arm9_patch.DOT_STEP_SITES:
+        spans.append(range(addr - base, addr - base + len(orig_b)))
+    for addr, orig_b, _hname, _label in arm9_patch.DAY_ONES_SITES:
+        spans.append(range(addr - base, addr - base + len(orig_b)))
+    for xrefs in arm9_patch.ARM9_STRING_XREFS.values():
+        for xr in xrefs:
+            spans.append(range(xr - base, xr - base + 4))
+    # Bounded 3rd autoload block + 3-entry autoload list starting at original autoload list offset (0xC39A0)
+    al_off = arm9_patch.ORIG_AL_LIST_START - base
+    spans.append(range(al_off, al_off + MAX_AL3_EXTENSION))
+    return spans
+
+
+def verify_arm9_writes_and_ranges(orig_arm9: bytes, new_arm9: bytes, writes: list) -> None:
+    """Verify ARM9 changes against both the build write log and independent permitted spans."""
+    al_off = arm9_patch.ORIG_AL_LIST_START - arm9_patch.ARM9_BASE
+    assert len(new_arm9) <= al_off + MAX_AL3_EXTENSION, (
+        f"ARM9 grew past bounded autoload extension: {len(new_arm9):#x} > {al_off + MAX_AL3_EXTENSION:#x}"
+    )
+
+    # 1. Exact write-log verification (expected orig bytes, no clobbers, no overlaps, no unlogged writes)
+    errs_w, ok_w = romdiff.check(orig_arm9, new_arm9, [], writes)
+    assert not errs_w, "ARM9 write-log check failed:\n" + "\n".join(errs_w)
+    assert ok_w > 0
+
+    # 2. Independent range-only check (writes=[] so a stray logged write cannot self-authorize)
+    allowed = allowed_arm9_ranges()
+    errs_r, ok_r = romdiff.check(orig_arm9, new_arm9, allowed, [])
+    assert not errs_r, "ARM9 independent allowed-ranges check failed:\n" + "\n".join(errs_r)
+    assert ok_r == ok_w
+
+    # 3. Also reject any logged write span (even a no-op) outside the independently permitted spans
+    for off, want_orig, _want_new, label in writes:
+        end = off + len(want_orig)
+        if not any(r.start <= off and end <= r.stop for r in allowed):
+            raise AssertionError(f"logged ARM9 write {label!r} at {off:#x}..{end:#x} lies outside permitted ranges")
+
+
+def parse_arm9_autoload_map(orig_arm9: bytes, new_arm9: bytes, new_footer: bytes) -> dict:
+    """Parse final ARM9 footer, module_params, and autoload records to derive actual loader copy regions."""
+    assert len(new_footer) == 12, f"unexpected ARM9 footer length {len(new_footer)}"
+    magic, mp_off, unk = struct.unpack("<3I", new_footer)
+    assert magic == ARM9_FOOTER_MAGIC, f"bad ARM9 footer magic: {magic:#010x}"
+    assert mp_off == arm9_patch.MP_OFF, f"unexpected module_params offset in footer: {mp_off:#x}"
+    assert unk == 0, f"unexpected ARM9 footer trailing word: {unk:#x}"
+    assert mp_off + 28 <= len(new_arm9), "module_params out of ARM9 bounds"
+
+    base = arm9_patch.ARM9_BASE
+    orig_mp = struct.unpack_from("<7I", orig_arm9, mp_off)
+    new_mp = struct.unpack_from("<7I", new_arm9, mp_off)
+    # al_data_start, bss_start, bss_end, compressed_end, sdk_version must stay intact
+    assert new_mp[2:] == orig_mp[2:], f"module_params tail changed: {orig_mp[2:]} -> {new_mp[2:]}"
+
+    orig_al_start, orig_al_end, al_data_start, _bss_start, bss_end, _comp_end, _sdk_ver = orig_mp
+    new_al_start, new_al_end = new_mp[0], new_mp[1]
+
+    assert base <= new_al_start < new_al_end, f"invalid autoload list bounds: {new_al_start:#x}..{new_al_end:#x}"
+    assert (new_al_end - new_al_start) % 12 == 0, f"unaligned autoload list size: {new_al_end - new_al_start}"
+    new_list_off = new_al_start - base
+    new_list_end_off = new_al_end - base
+    assert new_list_end_off <= len(new_arm9), (
+        f"autoload list end {new_list_end_off:#x} exceeds ARM9 size {len(new_arm9):#x}"
+    )
+
+    def _read_records(buf: bytes, start_addr: int, end_addr: int) -> list[tuple[int, int, int]]:
+        off = start_addr - base
+        count = (end_addr - start_addr) // 12
+        return [struct.unpack_from("<3I", buf, off + i * 12) for i in range(count)]
+
+    orig_recs = _read_records(orig_arm9, orig_al_start, orig_al_end)
+    new_recs = _read_records(new_arm9, new_al_start, new_al_end)
+    assert len(orig_recs) == 2
+    assert len(new_recs) == 3, f"expected 3 autoload records (2 original + 1 added), got {len(new_recs)}"
+    assert new_recs[:2] == orig_recs, f"original autoload records changed: {orig_recs} -> {new_recs[:2]}"
+
+    # Walk actual loader copy sizes from al_data_start to derive exact file offsets
+    cursor = al_data_start - base
+    mapped: list[dict] = []
+    for idx, (dst, sz, bss) in enumerate(new_recs):
+        assert sz > 0, f"autoload record {idx} has zero copy size"
+        assert cursor + sz <= new_list_off, (
+            f"autoload record {idx} copy {cursor:#x}..{cursor + sz:#x} overruns autoload list at {new_list_off:#x}"
+        )
+        mapped.append({"dst": dst, "size": sz, "bss": bss, "file_off": cursor})
+        cursor += sz
+
+    assert cursor == new_list_off, (
+        f"autoload copy data ends at {cursor:#x}, expected autoload list at {new_list_off:#x}"
+    )
+    assert new_list_end_off == len(new_arm9), (
+        f"autoload list ends at {new_list_end_off:#x}, ARM9 length is {len(new_arm9):#x}"
+    )
+
+    al3 = mapped[2]
+    assert al3["dst"] == bss_end == arm9_patch.HOOK_BASE, (
+        f"3rd autoload dst {al3['dst']:#x} != bss_end/HOOK_BASE {bss_end:#x}"
+    )
+    assert al3["bss"] == 0, f"unexpected 3rd autoload BSS size {al3['bss']:#x}"
+    assert al3["size"] % 4 == 0, f"unaligned 3rd autoload size {al3['size']:#x}"
+
+    # Verify the copied 3rd block actually contains the full hook code + 4-byte NUL guard
+    hook_blob, hooks = arm9_patch.build_hook_code(font.ascii_widths())
+    assert al3["size"] > len(hook_blob) + 4, (
+        f"3rd autoload copy size {al3['size']:#x} too small for hooks ({len(hook_blob):#x}) + string pool"
+    )
+    got_hooks = new_arm9[al3["file_off"] : al3["file_off"] + len(hook_blob)]
+    assert got_hooks == hook_blob, "copied 3rd autoload block does not match expected hook code"
+    guard_off = al3["file_off"] + len(hook_blob)
+    assert new_arm9[guard_off : guard_off + 4] == b"\x00\x00\x00\x00", "missing 4-byte NUL guard after hook code"
+    for hname, haddr in hooks.items():
+        assert al3["dst"] <= haddr < al3["dst"] + len(hook_blob), f"hook {hname} ({haddr:#x}) outside copied block"
+
+    # Verify Main RAM bounds and arena-lo literal
+    new_arena_lo = struct.unpack_from("<I", new_arm9, arm9_patch.ARENA_LO_LIT_ADDR - base)[0]
+    al3_ram_end = al3["dst"] + al3["size"]
+    assert al3_ram_end <= new_arena_lo, (
+        f"3rd autoload block ends at {al3_ram_end:#x} past OS_InitArena arena_lo {new_arena_lo:#x}"
+    )
+    assert new_arena_lo <= ARM9_MAIN_RAM_HI, (
+        f"OS_InitArena arena_lo {new_arena_lo:#x} exceeds ARM9 main RAM limit {ARM9_MAIN_RAM_HI:#x}"
+    )
+
+    return {
+        "records": mapped,
+        "al3_dst": al3["dst"],
+        "al3_size": al3["size"],
+        "al3_file_off": al3["file_off"],
+        "al3_file_end": al3["file_off"] + al3["size"],
+        "pool_start": al3["dst"] + len(hook_blob) + 4,
+        "static_end_off": al_data_start - base,
+        "arena_lo": new_arena_lo,
+    }
+
 
 # ---------------------------------------------------------------- reusable verifiers
 
@@ -80,7 +243,7 @@ def _mask_stream(data: bytes) -> tuple[bytes, list[bytes]]:
 
 
 def verify_header_and_layout(orig_bytes: bytes, new_bytes: bytes) -> None:
-    """Verify NDS header fields, CRC16, binary section boundaries, FAT layout, and 0xFF tail padding."""
+    """Verify NDS header fields, CRC16, header gap, ARM9 footer, section/FAT layout, and all 0xFF gaps."""
     assert len(new_bytes) == len(orig_bytes), f"ROM size changed: {len(orig_bytes)} -> {len(new_bytes)}"
 
     # Only the 7 layout-derived header fields may differ in 0x000..0x200
@@ -92,17 +255,31 @@ def verify_header_and_layout(orig_bytes: bytes, new_bytes: bytes) -> None:
     got_crc = struct.unpack_from("<H", new_bytes, 0x15E)[0]
     assert got_crc == want_crc, f"header CRC16 mismatch: {got_crc:#06x} != {want_crc:#06x}"
 
-    # Verify ndsrom.save preserved 0x1000..0x1004
-    assert new_bytes[0x1000:0x1004] == orig_bytes[0x1000:0x1004]
-
     orig_rom = ndspy.rom.NintendoDSRom(orig_bytes)
     new_rom = ndspy.rom.NintendoDSRom(new_bytes)
 
+    orig_arm9_off, _, _, orig_arm9_size = struct.unpack_from("<4I", orig_bytes, 0x020)
     arm9_off, _arm9_entry, _arm9_ram, arm9_size = struct.unpack_from("<4I", new_bytes, 0x020)
     arm7_off, _arm7_entry, _arm7_ram, arm7_size = struct.unpack_from("<4I", new_bytes, 0x030)
     fnt_off, fnt_size, fat_off, fat_size = struct.unpack_from("<4I", new_bytes, 0x040)
     banner_off = struct.unpack_from("<I", new_bytes, 0x068)[0]
     used_size = struct.unpack_from("<I", new_bytes, 0x080)[0]
+
+    # Entire preserved header gap (0x200..arm9_off) must match original byte-for-byte
+    assert arm9_off == orig_arm9_off, f"arm9_off changed: {orig_arm9_off:#x} -> {arm9_off:#x}"
+    gap_errs, _ = romdiff.check(orig_bytes[0x200:arm9_off], new_bytes[0x200:arm9_off], [], [])
+    assert not gap_errs, "unexpected header-gap (0x200..arm9_off) changes:\n" + "\n".join(gap_errs)
+
+    # Relocated 12-byte ARM9 footer (arm9PostData) must match original byte-for-byte
+    orig_footer = orig_bytes[orig_arm9_off + orig_arm9_size : orig_arm9_off + orig_arm9_size + 12]
+    footer_off = arm9_off + arm9_size
+    footer_end = footer_off + len(orig_footer)
+    new_footer = new_bytes[footer_off:footer_end]
+    assert len(orig_footer) == 12 and bytes(orig_rom.arm9PostData) == orig_footer
+    assert new_footer == orig_footer, (
+        f"relocated ARM9 footer at {footer_off:#x} changed: {orig_footer.hex()} -> {new_footer.hex()}"
+    )
+    assert bytes(new_rom.arm9PostData) == orig_footer, "ndspy arm9PostData mismatch"
 
     assert arm9_size == len(new_rom.arm9)
     assert new_bytes[arm9_off : arm9_off + arm9_size] == bytes(new_rom.arm9)
@@ -111,10 +288,13 @@ def verify_header_and_layout(orig_bytes: bytes, new_bytes: bytes) -> None:
     assert new_bytes[banner_off : banner_off + 0x840] == bytes(new_rom.iconBanner)
     assert fat_size == 7720 * 8
 
-    # Verify every FAT entry lies within used_size, matches new_rom.files, and never overlaps any other section
+    # Verify every FAT entry lies within used_size, matches new_rom.files, never overlaps any section,
+    # and every inter-section / inter-file gap is strictly 0xFF padding
     regions: list[tuple[int, int, str]] = [
         (0, 0x200, "header"),
+        (0x200, arm9_off, "header_gap"),
         (arm9_off, arm9_off + arm9_size, "arm9"),
+        (footer_off, footer_end, "arm9_footer"),
         (arm7_off, arm7_off + arm7_size, "arm7"),
         (fnt_off, fnt_off + fnt_size, "fnt"),
         (fat_off, fat_off + fat_size, "fat"),
@@ -131,8 +311,14 @@ def verify_header_and_layout(orig_bytes: bytes, new_bytes: bytes) -> None:
 
     assert used_size == max_end, f"header used_size {used_size:#x} != max FAT end {max_end:#x}"
     regions.sort()
+    assert regions[0][0] == 0
     for (s1, e1, n1), (s2, e2, n2) in zip(regions, regions[1:]):
         assert e1 <= s2, f"overlapping ROM regions: {n1} ({s1:#x}..{e1:#x}) and {n2} ({s2:#x}..{e2:#x})"
+        if e1 < s2:
+            gap = new_bytes[e1:s2]
+            assert gap == b"\xff" * len(gap), (
+                f"non-0xFF byte in inter-section gap between {n1} and {n2} ({e1:#x}..{s2:#x})"
+            )
 
     # Tail padding past used_size must be all 0xFF
     tail = new_bytes[used_size:]
@@ -299,18 +485,21 @@ def verify_graphics_and_nitrofs_leaves(
 def verify_arm9_string_pointers(
     orig_arm9: bytes,
     new_arm9: bytes,
+    new_footer: bytes,
     docs: dict,
-    al3_size: int,
 ) -> None:
-    """Validate every ARM9 string xref points to its intended, aligned, non-overlapping, NUL-terminated string."""
+    """Validate every ARM9 string xref via the parsed autoload descriptor mapping."""
+    al_map = parse_arm9_autoload_map(orig_arm9, new_arm9, new_footer)
+    al3_dst = al_map["al3_dst"]
+    al3_size = al_map["al3_size"]
+    al3_off = al_map["al3_file_off"]
+    al3_end = al_map["al3_file_end"]
+    pool_start = al_map["pool_start"]
+    static_end_off = al_map["static_end_off"]
+
     plain_tbl = extract.table_for("plain")
     arm9_entries = {int(e["id"].split(":")[1], 16): e for e in docs["arm9.json"]["entries"]}
     assert set(arm9_entries) == set(arm9_patch.ARM9_STRING_XREFS)
-
-    hook_blob, _ = arm9_patch.build_hook_code(font.ascii_widths())
-    pool_start = arm9_patch.HOOK_BASE + len(hook_blob) + 4  # past widths + hook code + 4B NUL guard
-    al3_off = arm9_patch.ORIG_AL_LIST_START - arm9_patch.ARM9_BASE
-    al3_end = al3_off + al3_size
 
     seen_spans: list[tuple[int, int, int]] = []  # (off, end_excl, orig_addr)
 
@@ -345,19 +534,19 @@ def verify_arm9_string_pointers(
 
         if expected_raw == orig_raw and ptr == orig_addr:
             off = orig_addr - arm9_patch.ARM9_BASE
-            end = new_arm9.find(b"\x00", off, al3_off)
+            end = new_arm9.find(b"\x00", off, static_end_off)
             assert end >= 0, f"{orig_addr:#x}: missing NUL terminator in static rodata"
             assert new_arm9[off:end] == expected_raw, f"{orig_addr:#x}: static string bytes mismatch"
             continue
 
         assert ptr != orig_addr, f"stale ARM9 literal ref to {orig_addr:#x}"
-        assert pool_start <= ptr < arm9_patch.HOOK_BASE + al3_size, (
-            f"{orig_addr:#x}: pointer {ptr:#x} outside autoload string pool "
-            f"[{pool_start:#x}, {arm9_patch.HOOK_BASE + al3_size:#x})"
+        assert pool_start <= ptr < al3_dst + al3_size, (
+            f"{orig_addr:#x}: pointer {ptr:#x} outside copied autoload string pool "
+            f"[{pool_start:#x}, {al3_dst + al3_size:#x})"
         )
-        assert (ptr - arm9_patch.HOOK_BASE) % 4 == 0, f"{orig_addr:#x}: unaligned pointer {ptr:#x}"
+        assert (ptr - al3_dst) % 4 == 0, f"{orig_addr:#x}: unaligned pointer {ptr:#x}"
 
-        off = al3_off + (ptr - arm9_patch.HOOK_BASE)
+        off = al3_off + (ptr - al3_dst)
         assert new_arm9[off - 1] == 0, f"{orig_addr:#x}: interior pointer {ptr:#x} (preceding byte {new_arm9[off - 1]:#04x})"
         end = new_arm9.find(b"\x00", off, al3_end)
         assert end >= 0, f"{orig_addr:#x}: missing NUL terminator at {ptr:#x}"
@@ -374,8 +563,8 @@ def verify_arm9_string_pointers(
 
 
 def verify_no_leftover_japanese(
+    orig_rom: ndspy.rom.NintendoDSRom,
     new_rom: ndspy.rom.NintendoDSRom,
-    al3_size: int,
     tmp_dir: Path,
 ) -> None:
     """Decoded check (with halfwidth kana) plus independent jp_left.py scan over raw text files and live ARM9 slots."""
@@ -390,22 +579,27 @@ def verify_no_leftover_japanese(
             if JP_CHAR.search(e["jp"]):
                 leftovers.append(f"{e['id']}: {e['jp']!r}")
 
-    # 2. Decoded check across all 44 live ARM9 string slots
+    # 2. Decoded check across all 44 live ARM9 string slots (resolved from parsed autoload descriptors)
     new_arm9 = bytes(new_rom.arm9)
-    al3_off = arm9_patch.ORIG_AL_LIST_START - arm9_patch.ARM9_BASE
-    al3_end = al3_off + al3_size
+    al_map = parse_arm9_autoload_map(bytes(orig_rom.arm9), new_arm9, bytes(new_rom.arm9PostData))
+    al3_dst = al_map["al3_dst"]
+    al3_size = al_map["al3_size"]
+    al3_off = al_map["al3_file_off"]
+    al3_end = al_map["al3_file_end"]
+    static_end_off = al_map["static_end_off"]
     plain_tbl = extract.table_for("plain")
     slots_lines: list[str] = []
     for orig_addr, xrefs in sorted(arm9_patch.ARM9_STRING_XREFS.items()):
         for xr in xrefs:
             xoff = xr - arm9_patch.ARM9_BASE
             ptr = struct.unpack_from("<I", new_arm9, xoff)[0]
-            if arm9_patch.HOOK_BASE <= ptr < arm9_patch.HOOK_BASE + al3_size:
-                toff = al3_off + (ptr - arm9_patch.HOOK_BASE)
+            if al3_dst <= ptr < al3_dst + al3_size:
+                toff = al3_off + (ptr - al3_dst)
                 end = new_arm9.find(b"\x00", toff, al3_end)
             else:
                 toff = ptr - arm9_patch.ARM9_BASE
-                end = new_arm9.find(b"\x00", toff, al3_off)
+                assert 0 <= toff < static_end_off, f"arm9:{orig_addr:08X} -> {ptr:08X}: unmapped runtime address"
+                end = new_arm9.find(b"\x00", toff, static_end_off)
             assert end >= 0, f"arm9:{orig_addr:08X} -> {ptr:08X}: missing NUL terminator"
             slots_lines.append(f"{xoff:X} {toff:X}")
             raw = new_arm9[toff:end]
@@ -502,26 +696,28 @@ def built_rom(tmp_path_factory):
 # ---------------------------------------------------------------- positive tests
 
 def test_arm9_romdiff_writes(built_rom):
-    """romdiff.py against the build's write log proves zero unlogged, overlapping, or clobbered ARM9 writes."""
+    """romdiff.py passes on ARM9 both with the build write log AND independently against permitted ranges."""
     writes = romdiff.load_writes(str(built_rom["writes_txt"]))
     assert len(writes) == len(built_rom["meta"]["arm9_info"]["writes"])
-    errs, ok = romdiff.check(bytes(built_rom["orig_rom"].arm9), bytes(built_rom["new_rom"].arm9), [], writes)
-    assert not errs, "\n".join(errs)
-    assert ok > 0
+    verify_arm9_writes_and_ranges(
+        bytes(built_rom["orig_rom"].arm9),
+        bytes(built_rom["new_rom"].arm9),
+        writes,
+    )
 
 
 def test_header_and_binary_layout(built_rom):
-    """NDS cartridge header and binary layout only change in the 7 permitted layout-derived fields."""
+    """NDS cartridge header, header gap, relocated ARM9 footer, layout, and all 0xFF gaps verify cleanly."""
     verify_header_and_layout(built_rom["orig_bytes"], built_rom["new_bytes"])
 
 
 def test_arm9_relocated_strings_exact(built_rom):
-    """Every ARM9 string xref targets its exact intended, aligned, non-overlapping, NUL-terminated string."""
+    """Every ARM9 string xref targets its exact intended string inside the loader-copied 3rd autoload block."""
     verify_arm9_string_pointers(
         bytes(built_rom["orig_rom"].arm9),
         bytes(built_rom["new_rom"].arm9),
+        bytes(built_rom["new_rom"].arm9PostData),
         built_rom["docs"],
-        built_rom["meta"]["arm9_info"]["al3_size"],
     )
 
 
@@ -545,10 +741,65 @@ def test_all_tables_streams_and_gfx_exact(built_rom):
 
 def test_no_leftover_japanese_and_jp_left_scan(built_rom, tmp_path):
     """Zero leftover Japanese (incl. halfwidth kana) in decoded containers and independent jp_left.py raw scans."""
-    verify_no_leftover_japanese(built_rom["new_rom"], built_rom["meta"]["arm9_info"]["al3_size"], tmp_path)
+    verify_no_leftover_japanese(built_rom["orig_rom"], built_rom["new_rom"], tmp_path)
 
 
 # ---------------------------------------------------------------- negative mutation tests
+
+def test_negative_shortened_autoload_list_rejected(built_rom):
+    """Shortening module_params.autoload_list_end (dropping the 3rd autoload record) must be caught."""
+    orig_arm9 = bytes(built_rom["orig_rom"].arm9)
+    new_arm9 = bytearray(built_rom["new_rom"].arm9)
+    footer = bytes(built_rom["new_rom"].arm9PostData)
+    al_end_off = arm9_patch.MP_OFF + 4  # 0xB6C
+    cur_end = struct.unpack_from("<I", new_arm9, al_end_off)[0]
+    struct.pack_into("<I", new_arm9, al_end_off, cur_end - 12)
+    with pytest.raises(AssertionError, match="expected 3 autoload records"):
+        verify_arm9_string_pointers(orig_arm9, bytes(new_arm9), footer, built_rom["docs"])
+
+
+def test_negative_stray_logged_arm9_write_rejected(built_rom):
+    """A stray ARM9 write at 0x10000 with a matching write-log entry must fail the independent range check."""
+    orig_arm9 = bytes(built_rom["orig_rom"].arm9)
+    new_arm9 = bytearray(built_rom["new_rom"].arm9)
+    writes = romdiff.load_writes(str(built_rom["writes_txt"]))
+    orig_4 = orig_arm9[0x10000:0x10004]
+    mut_4 = bytes([orig_4[0] ^ 1]) + orig_4[1:]
+    new_arm9[0x10000:0x10004] = mut_4
+    writes_with_stray = list(writes) + [(0x10000, orig_4, mut_4, "stray_write")]
+    # Confirm the write-log-only check would have accepted it, proving the independent range check is what catches it
+    errs_w, _ = romdiff.check(orig_arm9, bytes(new_arm9), [], writes_with_stray)
+    assert not errs_w
+    with pytest.raises(AssertionError, match="independent allowed-ranges check failed"):
+        verify_arm9_writes_and_ranges(orig_arm9, bytes(new_arm9), writes_with_stray)
+
+
+def test_negative_header_gap_and_footer_and_padding_mutations_rejected(built_rom):
+    """Mutations in header gap (0x300), relocated ARM9 footer (mp_off), and inter-section padding must be caught."""
+    orig_bytes = built_rom["orig_bytes"]
+
+    # 1. Flip byte at ROM offset 0x300 (inside 0x200..arm9_off header gap)
+    mut_gap = bytearray(built_rom["new_bytes"])
+    mut_gap[0x300] ^= 0x01
+    with pytest.raises(AssertionError, match="header-gap"):
+        verify_header_and_layout(orig_bytes, bytes(mut_gap))
+
+    # 2. Mutate relocated ARM9 footer mp_off (+4 past arm9_off + arm9_size, e.g. 0xC7F48: 0xB68 -> 0xB69)
+    mut_ftr = bytearray(built_rom["new_bytes"])
+    arm9_off, _, _, arm9_size = struct.unpack_from("<4I", mut_ftr, 0x020)
+    mp_off_pos = arm9_off + arm9_size + 4
+    struct.pack_into("<I", mut_ftr, mp_off_pos, struct.unpack_from("<I", mut_ftr, mp_off_pos)[0] + 1)
+    with pytest.raises(AssertionError, match="relocated ARM9 footer"):
+        verify_header_and_layout(orig_bytes, bytes(mut_ftr))
+
+    # 3. Mutate 0xFF inter-section padding between arm9_footer and arm7
+    mut_pad = bytearray(built_rom["new_bytes"])
+    pad_off = arm9_off + arm9_size + 12
+    arm7_off = struct.unpack_from("<I", mut_pad, 0x030)[0]
+    assert pad_off < arm7_off
+    mut_pad[pad_off] = 0x00
+    with pytest.raises(AssertionError, match="non-0xFF byte in inter-section gap"):
+        verify_header_and_layout(orig_bytes, bytes(mut_pad))
 
 def test_negative_speaker_byte_mutation_rejected(built_rom):
     """Mutating a script speaker byte (D10) inside a translated script file must be caught."""
@@ -592,8 +843,8 @@ def test_negative_swapped_arm9_pointer_rejected(built_rom):
         verify_arm9_string_pointers(
             bytes(built_rom["orig_rom"].arm9),
             bytes(new_arm9),
+            bytes(built_rom["new_rom"].arm9PostData),
             built_rom["docs"],
-            built_rom["meta"]["arm9_info"]["al3_size"],
         )
 
 
@@ -607,8 +858,8 @@ def test_negative_interior_arm9_pointer_rejected(built_rom):
         verify_arm9_string_pointers(
             bytes(built_rom["orig_rom"].arm9),
             bytes(new_arm9),
+            bytes(built_rom["new_rom"].arm9PostData),
             built_rom["docs"],
-            built_rom["meta"]["arm9_info"]["al3_size"],
         )
 
     # Also test a 4-byte-aligned interior pointer (pointing "." to a 4-aligned interior offset of another string)
@@ -621,30 +872,29 @@ def test_negative_interior_arm9_pointer_rejected(built_rom):
         verify_arm9_string_pointers(
             bytes(built_rom["orig_rom"].arm9),
             bytes(new_arm9_2),
+            bytes(built_rom["new_rom"].arm9PostData),
             built_rom["docs"],
-            built_rom["meta"]["arm9_info"]["al3_size"],
         )
 
 
 def test_negative_missing_arm9_terminator_rejected(built_rom):
     """Removing the NUL terminator of a relocated ARM9 string must be caught."""
     new_arm9 = bytearray(built_rom["new_rom"].arm9)
-    al3_off = arm9_patch.ORIG_AL_LIST_START - arm9_patch.ARM9_BASE
-    al3_size = built_rom["meta"]["arm9_info"]["al3_size"]
-    al3_end = al3_off + al3_size
-    # Clobber NUL terminators from the last relocated string through al3_end
+    footer = bytes(built_rom["new_rom"].arm9PostData)
+    al_map = parse_arm9_autoload_map(bytes(built_rom["orig_rom"].arm9), bytes(new_arm9), footer)
+    # Clobber NUL terminators from the last relocated string through al3_file_end
     last_xref = arm9_patch.ARM9_STRING_XREFS[0x020C35EC][0]
     last_ptr = struct.unpack_from("<I", new_arm9, last_xref - arm9_patch.ARM9_BASE)[0]
-    last_off = al3_off + (last_ptr - arm9_patch.HOOK_BASE)
-    for i in range(last_off, al3_end):
+    last_off = al_map["al3_file_off"] + (last_ptr - al_map["al3_dst"])
+    for i in range(last_off, al_map["al3_file_end"]):
         if new_arm9[i] == 0:
             new_arm9[i] = ord("X")
     with pytest.raises(AssertionError, match="missing NUL terminator"):
         verify_arm9_string_pointers(
             bytes(built_rom["orig_rom"].arm9),
             bytes(new_arm9),
+            footer,
             built_rom["docs"],
-            al3_size,
         )
 
 
@@ -661,7 +911,7 @@ def test_negative_halfwidth_kana_rejected(built_rom, tmp_path):
     doc["entries"][0]["en"] = "ｱｸｼ"
     mutated.files[fid] = extract.encode_doc("Talk/CharaName.json", bytes(built_rom["orig_rom"].files[fid]), doc)
     with pytest.raises(AssertionError, match="decoded leftover JP"):
-        verify_no_leftover_japanese(mutated, built_rom["meta"]["arm9_info"]["al3_size"], tmp_path)
+        verify_no_leftover_japanese(built_rom["orig_rom"], mutated, tmp_path)
 
     # Also prove jp_left.py catches 'ｱｸｼ' directly in raw CharaName.dat bytes
     cn_bin = tmp_path / "chara_hw.bin"
