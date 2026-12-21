@@ -65,18 +65,18 @@ local function inject(ptr, ent)
   local n = #ent.bytes
   if n > 127 then n = 127 end
 
-  -- Clear both 128-byte string buffers and 10x12B inline icon slots
-  for i = 0, 127 do
-    poke(mwin + 0x04 + i, 0)
-    poke(mwin + 0x84 + i, 0)
-  end
-  for i = 0, 119 do
-    poke(mwin + 0x104 + i, 0)
-  end
+  -- Write string bytes + NUL terminator into both 128-byte buffers
   for i = 1, n do
     local b = ent.bytes[i]
     poke(mwin + 0x04 + i - 1, b)
     poke(mwin + 0x84 + i - 1, b)
+  end
+  poke(mwin + 0x04 + n, 0)
+  poke(mwin + 0x84 + n, 0)
+  if shots_on then
+    for i = 0, 119, 4 do
+      poke32(mwin + 0x104 + i, 0)
+    end
   end
   poke32(mwin + 0x17C, n) -- full length
   poke32(mwin + 0x188, n) -- triggers CMsgWindow::Update completion on next tick (buf[n] == 0x00)

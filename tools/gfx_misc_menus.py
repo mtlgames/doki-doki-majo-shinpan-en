@@ -52,7 +52,7 @@ def main():
         img = gfx.letter(img, f"{x0 - 2},{y0 - 1},26,{y1 - y0 + 3}", ORD[k],
                          f"font=vwf size=11 ink={WHITE} outline={BLUE} align=l valign=c")
         x0, y0, x1, y1 = right
-        img = gfx.letter(img, f"{x0 - 1},{y0 - 1},{x1 - x0 + 3},{y1 - y0 + 3}", "Wins",
+        img = gfx.letter(img, f"{x0 - 1},{y0 - 1},{x1 - x0 + 3},{y1 - y0 + 3}", "Beaten",
                          f"font=vwf size=11 ink={WHITE} align=r valign=c")
     img.save(out / "survival_rank.png")
     print("survival_rank.png written")

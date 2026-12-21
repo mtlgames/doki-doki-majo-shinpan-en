@@ -24,9 +24,9 @@ DY = {7: 3}  # Noel's boxes have a pink bar over the first line; start the Engli
 
 # Lulu's voice; each cell is two or three lines like the Japanese.
 HINTS = [
-    ("Slash her Magic Missiles with the\nAngel Sword to knock them back!", "If she leaves an opening, you\nshould send Lulu-sama charging in!"),
-    ("Since she's far away,\nMaho's Magic Missiles\nare effective, aren't they?", "Quickly smash that pesky barricade\nwith the Angel Sword!"),
-    ("It looks like Maho's\nMagic Missiles will get\nabsorbed, won't they?", "Attack with the minion's Angel Sword\nor Maria's flask!"),
+    ("Slash her Magic Missile with the\nAngel Sword to knock it back!", "If she leaves an opening, you\nshould send Lulu-sama charging in!"),
+    ("Since she's far away,\nMaho's Magic Missile\nis effective, isn't it?", "Quickly smash that pesky barricade\nwith the Angel Sword!"),
+    ("It looks like Maho's\nMagic Missile will get\nabsorbed, won't it?", "Attack with the minion's Angel Sword\nor Maria's flask!"),
     ("Let's slice up that nasty\ntalisman before its effect\nactivates!", "Block the flames the shikigami\nspit out with the game\notaku's barrier!"),
     ("He moves so fast, he's\nquite a handful, isn't he?", "Minion, you can knock back the\nshockwaves he fires from afar\nwith the Angel Sword!"),
     ("It seems that clone doesn't\nexplode if you hit it with\nconsecutive attacks.", "Let's crush the falling meteors\nbefore they land!"),

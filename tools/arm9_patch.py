@@ -67,6 +67,7 @@ DOT_STEP_SITES: list[tuple[int, bytes, bytes, str]] = [
     (0x0204B7BC, bytes.fromhex("340060e2"), bytes.fromhex("350060e2"), "nameplate_cx"),    # rsb r0, r0, #0x35 (53)
     (0x0208D0E8, bytes.fromhex("771086e2"), bytes.fromhex("641086e2"), "slot_time_x"),     # add r1, r6, #0x64 (100)
     (0x0208D11C, bytes.fromhex("9c0086e2"), bytes.fromhex("a40086e2"), "slot_star_x"),     # add r0, r6, #0xa4 (164; 64px for Time)
+    (0x0208D018, bytes.fromhex("1d0086e2"), bytes.fromhex("270086e2"), "slot_corrupt_x"),  # add r0, r6, #0x27 (39; centers 100px 'Save data is corrupted' at r6+89)
     # CDayInfo::Draw: English "Day N" order ("Day" at X=60 -> 32..53, tens at X=68 -> 56..80)
     (0x0207B19C, bytes.fromhex("1729a0e3"), bytes.fromhex("0f29a0e3"), "day_label_x"),         # mov r2, #0x3c000 (60)
     (0x0207B220, bytes.fromhex("1729a0e3"), bytes.fromhex("0f29a0e3"), "day_label_glow_x"),    # mov r2, #0x3c000 (60)
@@ -298,20 +299,19 @@ def build_hook_code(widths: list[int]) -> tuple[bytes, dict[str, int]]:
     )
 
     # 7. Backup init dots X: loads string ptr from [0x0209CD48] -> sb = ((256 - (w + 12)) >> 1) + w + 1
+    #    Preserve Z flag from `ands r8, r1, #3` at 0x0209CCEC (`cmp r8, #0` before return) so 0x0209CCF8 addeq/popeq works!
     h_addr = HOOK_BASE + len(blob)
-    binit_p1 = _asm("push {r0, r1, r2, r3, ip, lr}\nldr r0, [pc, #20]\nldr r0, [r0]", h_addr)
+    binit_p1 = _asm("push {r0, r1, r2, r3, ip, lr}\nldr r0, [pc, #24]\nldr r0, [r0]", h_addr)
     binit_bl = encode_bl(h_addr + len(binit_p1), calc_addr)
     binit_p2 = _asm(
-        "add r1, r0, #12\nrsb r1, r1, #0x100\nlsr r1, r1, #1\nadd sb, r1, r0\nadd sb, sb, #1\npop {r0, r1, r2, r3, ip, pc}",
+        "add r1, r0, #12\nrsb r1, r1, #0x100\nlsr r1, r1, #1\nadd sb, r1, r0\nadd sb, sb, #1\ncmp r8, #0\npop {r0, r1, r2, r3, ip, pc}",
         h_addr + len(binit_p1) + 4,
     )
-    # Offset check: ldr r0, [pc, #20] is at h_addr+4; pc = h_addr+12; literal at h_addr + 32?
-    # Let's compute exact literal offset cleanly!
     lit_off = (len(binit_p1) + 4 + len(binit_p2)) - (4 + 8)
     binit_p1 = _asm(f"push {{r0, r1, r2, r3, ip, lr}}\nldr r0, [pc, #{lit_off}]\nldr r0, [r0]", h_addr)
     binit_bl = encode_bl(h_addr + len(binit_p1), calc_addr)
     binit_p2 = _asm(
-        "add r1, r0, #12\nrsb r1, r1, #0x100\nlsr r1, r1, #1\nadd sb, r1, r0\nadd sb, sb, #1\npop {r0, r1, r2, r3, ip, pc}",
+        "add r1, r0, #12\nrsb r1, r1, #0x100\nlsr r1, r1, #1\nadd sb, r1, r0\nadd sb, sb, #1\ncmp r8, #0\npop {r0, r1, r2, r3, ip, pc}",
         h_addr + len(binit_p1) + 4,
     )
     blob.extend(binit_p1 + binit_bl + binit_p2 + struct.pack("<I", BINIT_STR_PTR_ADDR))

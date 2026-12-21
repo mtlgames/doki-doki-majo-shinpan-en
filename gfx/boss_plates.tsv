@@ -1,6 +1,6 @@
 # Boss nameplates (cells 13-20 of Interface_04_00_s; cream 249, dark outline 36 on tan 211) and Lulu hint boxes (cells 0,1 of Interface_04_00_00..07_s, produced by tools/gfx_boss_plates.py).
 # asset	view	png	options	rect	English	style
-_Data/Boss/BossSubObj/Interface_04_00_s.NCGR	cell:13	bp_c13.png	pal=_Data/Boss/BossSubObj/Interface_04_s.NCLR	2,6,106,15	Akuji & Lulu	font=vwf size=11 ink=249 outline=36 fill=211 align=c valign=c
+_Data/Boss/BossSubObj/Interface_04_00_s.NCGR	cell:13	bp_c13.png	pal=_Data/Boss/BossSubObj/Interface_04_s.NCLR	2,6,106,15	Akuji Nishimura & Lulu	font=vwf size=11 ink=249 outline=36 fill=211 align=c valign=c
 _Data/Boss/BossSubObj/Interface_04_00_s.NCGR	cell:14	bp_c14.png	pal=_Data/Boss/BossSubObj/Interface_04_s.NCLR	2,6,106,15	Maho Akai	font=vwf size=11 ink=249 outline=36 fill=211 align=c valign=c
 _Data/Boss/BossSubObj/Interface_04_00_s.NCGR	cell:15	bp_c15.png	pal=_Data/Boss/BossSubObj/Interface_04_s.NCLR	2,6,106,15	Maria Abe	font=vwf size=11 ink=249 outline=36 fill=211 align=c valign=c
 _Data/Boss/BossSubObj/Interface_04_00_s.NCGR	cell:16	bp_c16.png	pal=_Data/Boss/BossSubObj/Interface_04_s.NCLR	2,6,106,15	Renge Oda	font=vwf size=11 ink=249 outline=36 fill=211 align=c valign=c

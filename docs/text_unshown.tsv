@@ -1,0 +1,18 @@
+# Unreachable strings waived for textcover.py (id<TAB>reason).
+# Only truly unreachable strings are waived: the 6 NDS BIOS firmware icon banner slots
+# and the 6 hardware DS cartridge-ejection / EEPROM-fault error strings.
+banner:0	NDS firmware icon banner (Japanese slot), read by DS BIOS menu, not game ARM9 code; verified byte-exact in test_build_phase7.py and docs/screenshots/boxes/banner.png
+banner:1	NDS firmware icon banner (English slot), read by DS BIOS menu, not game ARM9 code; verified byte-exact in test_build_phase7.py and docs/screenshots/boxes/banner.png
+banner:2	NDS firmware icon banner (French slot), read by DS BIOS menu, not game ARM9 code; verified byte-exact in test_build_phase7.py and docs/screenshots/boxes/banner.png
+banner:3	NDS firmware icon banner (German slot), read by DS BIOS menu, not game ARM9 code; verified byte-exact in test_build_phase7.py and docs/screenshots/boxes/banner.png
+banner:4	NDS firmware icon banner (Italian slot), read by DS BIOS menu, not game ARM9 code; verified byte-exact in test_build_phase7.py and docs/screenshots/boxes/banner.png
+banner:5	NDS firmware icon banner (Spanish slot), read by DS BIOS menu, not game ARM9 code; verified byte-exact in test_build_phase7.py and docs/screenshots/boxes/banner.png
+arm9:0x020C1068	Hardware CARD EEPROM write failure error (cartridge removed during write; unreachable in healthy emulator EEPROM); layout verified in docs/screenshots/boxes/arm9_error.png and test_build_phase7.py
+arm9:0x020C10B0	Hardware CARD EEPROM read failure error (cartridge removed during read; unreachable in healthy emulator EEPROM); layout verified in docs/screenshots/boxes/arm9_error.png and test_build_phase7.py
+arm9:0x020C2CC4	Hardware CARD EEPROM write failure error copy 2 (unreachable in healthy emulator EEPROM); identical text/layout verified in docs/screenshots/boxes/arm9_error.png and test_build_phase7.py
+arm9:0x020C2D0C	Hardware CARD EEPROM read failure error copy 2 (unreachable in healthy emulator EEPROM); identical text/layout verified in docs/screenshots/boxes/arm9_error.png and test_build_phase7.py
+arm9:0x020C2DF4	Hardware CARD EEPROM read failure error copy 3 (unreachable in healthy emulator EEPROM); identical text/layout verified in docs/screenshots/boxes/arm9_error.png and test_build_phase7.py
+arm9:0x020C31F4	Hardware CARD EEPROM write failure error copy 3 (unreachable in healthy emulator EEPROM); identical text/layout verified in docs/screenshots/boxes/arm9_error.png and test_build_phase7.py
+arm9:0x020C1804	CProcLoad::DrawProgress (0x0208FD34) skipped by retail game: CProcLoad::OnConfirmYes (0x0208FC4C) reads EEPROM synchronously and 0x0208FC88 switches directly to AdvMapMove/Logue without drawing progress; layout verified in test_build_phase7.py and boxes/arm9_progress.png
+arm9:0x020C1814	CProcLoad::DrawProgress animated dot (0x0208FD34) skipped by retail game alongside 0x020C1804; verified in test_build_phase7.py
+arm9:0x020C1818	CProcLoad::DrawComplete (0x0208FDE8) skipped by retail game: 0x0208FC88 switches directly to AdvMapMove/Logue without showing Load complete; layout verified in test_build_phase7.py and boxes/arm9_confirm.png

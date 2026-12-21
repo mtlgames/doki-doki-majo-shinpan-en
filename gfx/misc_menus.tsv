@@ -10,12 +10,12 @@ _Data/SurvivalRank/Interface_07_01_s.NCGR	map	survival_rank.png
 _Data/GameOver/OBJ/Interface_05_00_m.NCBR	linear	gameover_btn.png		31,134,90,28	Retry	font=fredoka size=22 wght=700 ink=66 outline=4 fill=0 align=c
 _Data/GameOver/OBJ/Interface_05_00_m.NCBR	linear	gameover_btn.png		31,166,90,30	Title	font=fredoka size=22 wght=700 ink=66 outline=4 fill=0 align=c
 _Data/ExtraMode/OBJ/Interface_09_00_s.NCGR	cell:0	extra_plate.png		2,6,127,16	Extra Episodes	font=vwf size=11 ink=251 outline=9 fill=191 align=c
-_Data/ExtraMode/OBJ/Interface_09_00_s.NCGR	cell:3	extra_which.png		0,0,120,16	Which one will you watch~?	font=vwf size=11 ink=251 outline=83 fill=0 align=l
-_Data/ExtraMode/OBJ/Interface_09_00_s.NCGR	cell:4	extra_pick.png		0,0,128,16	Pick a story~.	font=vwf size=11 ink=251 outline=83 fill=0 align=l
-_Data/GameOver/OBJ/Interface_05_00_s.NCGR	cell:4	gag_u.png		0,0,16,16	He	font=vwf size=11 ink=2 fill=0
-_Data/GameOver/OBJ/Interface_05_00_s.NCGR	cell:5	gag_fu.png		0,0,16,16	He	font=vwf size=11 ink=2 fill=0
-_Data/GameOver/OBJ/Interface_05_00_s.NCGR	cell:6	gag_a.png		0,0,16,16	Ha	font=vwf size=11 ink=2 fill=0
-_Data/GameOver/OBJ/Interface_05_00_s.NCGR	cell:7	gag_ha.png		0,0,16,16	Ha	font=vwf size=11 ink=2 fill=0
+_Data/ExtraMode/OBJ/Interface_09_00_s.NCGR	cell:3	extra_which.png		0,0,120,16	Which one will you watch~?	font=vwf size=11 ink=251 outline=83 fill=0 align=c
+_Data/ExtraMode/OBJ/Interface_09_00_s.NCGR	cell:4	extra_pick.png		0,0,128,16	Pick a story~.	font=vwf size=11 ink=251 outline=83 fill=0 align=c
+_Data/GameOver/OBJ/Interface_05_00_s.NCGR	cell:4	gag_u.png		0,0,16,16	HE	font=fredoka size=12 wght=800 xscale=0.82 cut=80 ink=2 fill=0 align=c valign=c
+_Data/GameOver/OBJ/Interface_05_00_s.NCGR	cell:5	gag_fu.png		0,0,16,16	HE	font=fredoka size=12 wght=800 xscale=0.82 cut=80 ink=2 fill=0 align=c valign=c
+_Data/GameOver/OBJ/Interface_05_00_s.NCGR	cell:6	gag_a.png		0,0,16,16	HA	font=fredoka size=12 wght=800 xscale=0.82 cut=80 ink=2 fill=0 align=c valign=c
+_Data/GameOver/OBJ/Interface_05_00_s.NCGR	cell:7	gag_ha.png		0,0,16,16	HA	font=fredoka size=12 wght=800 xscale=0.82 cut=80 ink=2 fill=0 align=c valign=c
 _Data/GameOver/OBJ/Interface_05_00_s.NCGR	cell:71	gag_nyo1.png		0,0,24,64	Nyohee!!	font=vwf size=11 ink=2 fill=0 rotate=90
 _Data/GameOver/OBJ/Interface_05_00_s.NCGR	cell:72	gag_nyo2.png		0,0,16,48	Nyohee!!	font=vwf size=11 ink=2 fill=0 rotate=90
 _Data/GameOver/OBJ/Interface_05_00_s.NCGR	cell:73	gag_nyo3.png		0,0,8,32	Nyohee!!	font=fredoka size=7 wght=800 ink=2 fill=0 rotate=90 cut=90

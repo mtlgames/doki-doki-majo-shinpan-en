@@ -664,3 +664,16 @@ with their suggested English already in the script when this list was collected 
 - [ ] `Chapter05/00/13_3_001:06F3` - Lulu reports the clones' locations - This branch makes the classrooms themselves sound like targets, unlike the parallel pursuit scene - `Ummm~. The targets are in 2{icon2}A, 2{icon2}B, and up the stairs on the 3rd floor~.`
 - [ ] `Chapter05/05/03_1_000:0056` - Akuji sleepily agrees about the lovely weather - “Let's see...” sounds like deliberation instead of the absentminded agreement that sets up Lulu's world-conquest joke - `Yeah, it is...`
 - [ ] `Chapter05/11/01_0_000:0204` - Lulu explains why Masaru can see angels - “Halfway on their way” makes the near-death punchline stumble - `Seems humans halfway to Heaven can see angels, you know~.`
+- [ ] `Chapter07/00/08_0_006:0076` - Ceiling becomes a food pun - "Veal-ing" misses the opportunity to echo the stronger ceiling-flan joke in the cafeteria - `Nothing unusual about the ceiling flan.`
+- [ ] `Chapter07/20/01_3_004:0197` - Stare at the face-shaped ceiling stain - "Her" introduces an unexplained female referent between two references to the stain as an object - `Stare at it`
+- [ ] `Chapter07/21/01_3_005:0240` - Akuji recognizes a mysterious presence - "It's that thing!" undercuts the preceding "Is it her?!" before the Reverse Panda punchline - `This feeling... Could it really be...?!`
+- [ ] `Logue/Chapter07/10_0_000:02F9` - Noel describes pushing herself to meet everyone's expectations - "I bound myself" sounds overly literal during her confession - `Even so... I tried to live up to those expectations. I pushed myself harder and harder{icon1}{icon0}`
+- [ ] `Logue/Chapter07/10_0_100:13A6` - Maho worries about accidentally hitting the departing angels - "I feel like Maho" mixes first- and third-person self-reference in the same sentence - `Maho's afraid she might end up hitting them with her magic...`
+- [ ] `Chapter07/00/08_0_006:0076` - Ceiling becomes a food pun - "Veal-ing" is awkward and misses the opportunity to repeat the cafeteria's ceiling-flan joke - `Nothing unusual about the ceiling flan.`
+- [ ] `Chapter07/00/09_0_001:0042` - Completely ready - "Totally got it!" answers a question about understanding instead of readiness - `Ready to go!`
+- [ ] `Chapter07/01/01_0_000:0527` - Yuma agrees to wait - "Yes?" makes him sound puzzled when he's simply agreeing - `Okay.`
+- [ ] `Chapter07/03/01_0_009:0051` - Akuji agrees to search elsewhere - "Yeah, it does" responds awkwardly to Maria's invitation - `Yeah, let's go.`
+- [ ] `Chapter07/20/01_3_004:0197` - Stare at the ceiling stain - "Stare at her" assigns the stain a gender before the blush gag - `Stare at it`
+- [ ] `Chapter07/39/01_3_006:00E3` - The balls are still stuck overhead as usual - Missing article in "it's same as always" - `The balls and stuff are still stuck up there. Same as always.`
+- [ ] `Logue/Chapter07/10_0_100:13A6` - Maho fears accidentally hitting the departing angels - Switching between "I" and "Maho" within one sentence sounds unnatural - `Maho's afraid she might hit them with her magic...`
+- [ ] `Logue/Chapter07/10_0_100:15EC` - Maho turns her signature cheer on herself - "Try to fighto" is awkward and inconsistent with her later "Fight-o!" spelling - `Okay... Maho will give it her best fight-o!`

@@ -240,6 +240,23 @@ def build(
     out = Path(out)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_bytes(data)
+
+    if not identity and not marker:
+        str_lines = ["# id\tkey\n"]
+        txt_lines = ["id\tgroup\tjp\ten\n"]
+        seq = 0
+        for rel, doc in sorted(docs.items()):
+            for e in doc["entries"]:
+                seq += 1
+                eid = e["id"]
+                grp = e.get("box", doc["kind"])
+                jp = e.get("jp", "").replace("\t", " ").replace("\n", "\\n")
+                en = (qa.get(eid) if qa and eid in qa else e.get(lang, "")).replace("\t", " ").replace("\n", "\\n")
+                str_lines.append(f"{eid}\t{seq:06X}\n")
+                txt_lines.append(f"{eid}\t{grp}\t{jp}\t{en}\n")
+        (out.parent / "strings.tsv").write_text("".join(str_lines), encoding="utf-8", newline="\n")
+        (out.parent / "text.tsv").write_text("".join(txt_lines), encoding="utf-8", newline="\n")
+
     return out
 
 

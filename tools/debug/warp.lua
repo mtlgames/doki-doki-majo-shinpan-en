@@ -280,6 +280,45 @@ local SCENES = {
     proc = P_STAFFROLL,
     w8 = { [SAV_CHAPTER] = 7 },
   },
+
+  -- Additional Phase 8 QA scenes (event prop CGs, boss tutorial + Search mode, BackupInit, per-chapter Item menus)
+  backup_init = {
+    proc = 0x01,
+  },
+  load_ingame = {
+    proc = P_LOAD,
+    w32 = { [RT_HASSAVE] = 1 },
+  },
+  talk_choice_raw = talk_scene(0, 50, 1, 0, 0),
+  event_yamada = {
+    proc = P_LOGUE,
+    w8 = { [SAV_CHAPTER] = 0, [SAV_PROLOGUE] = 1, [RT_SCENEIDX] = 2, [SAV_DAY] = 1, [SAV_TIME] = 0 },
+  },
+  event_tabloid = talk_scene(4, 0, 15, 0, 0),
+  event_uma     = talk_scene(4, 0, 2, 3, 1),
+  event_shadow  = {
+    proc = P_LOGUE,
+    w8 = { [SAV_CHAPTER] = 4, [SAV_PROLOGUE] = 1, [RT_SCENEIDX] = 0, [SAV_DAY] = 1, [SAV_TIME] = 3 },
+  },
+  boss_tutorial = talk_scene(0, 0, 9, 3, 0),
+  -- All 6 AdvMove area maps (00..05 daytime, 00 & 03 midnight)
+  area_00 = { proc = P_ADVMAPMOVE, charalv_ch0 = true, w8 = { [SAV_CHAPTER] = 0, [SAV_DAY] = 0, [SAV_TIME] = 0, [RT_MAPCUR] = 0 } },
+  area_01 = { proc = P_ADVMAPMOVE, charalv_ch0 = true, w8 = { [SAV_CHAPTER] = 0, [SAV_DAY] = 0, [SAV_TIME] = 0, [RT_MAPCUR] = 1 } },
+  area_02 = { proc = P_ADVMAPMOVE, charalv_ch0 = true, w8 = { [SAV_CHAPTER] = 0, [SAV_DAY] = 0, [SAV_TIME] = 0, [RT_MAPCUR] = 2 } },
+  area_03 = { proc = P_ADVMAPMOVE, charalv_ch0 = true, w8 = { [SAV_CHAPTER] = 0, [SAV_DAY] = 0, [SAV_TIME] = 0, [RT_MAPCUR] = 3 } },
+  area_04 = { proc = P_ADVMAPMOVE, charalv_ch0 = true, w8 = { [SAV_CHAPTER] = 0, [SAV_DAY] = 0, [SAV_TIME] = 0, [RT_MAPCUR] = 4 } },
+  area_05 = { proc = P_ADVMAPMOVE, charalv_ch0 = true, w8 = { [SAV_CHAPTER] = 0, [SAV_DAY] = 0, [SAV_TIME] = 0, [RT_MAPCUR] = 5 } },
+  area_night_00 = { proc = P_ADVMAPMOVE, charalv_ch0 = true, w8 = { [SAV_CHAPTER] = 3, [SAV_DAY] = 3, [SAV_TIME] = 3, [RT_MAPCUR] = 0 } },
+  area_night_03 = { proc = P_ADVMAPMOVE, charalv_ch0 = true, w8 = { [SAV_CHAPTER] = 3, [SAV_DAY] = 3, [SAV_TIME] = 3, [RT_MAPCUR] = 3 } },
+  -- Per-chapter Item menus to view all 25 ItemData descriptions in-game
+  menu_item_ch1 = { proc = P_ADVMAPMOVE, charalv_ch0 = true, w8 = { [SAV_CHAPTER] = 0, [SAV_DAY] = 0, [SAV_TIME] = 0 }, items = { 0, 1, 2, 3 } },
+  menu_item_ch2 = { proc = P_ADVMAPMOVE, charalv_ch0 = true, w8 = { [SAV_CHAPTER] = 1, [SAV_DAY] = 1, [SAV_TIME] = 0 }, items = { 0, 1, 2 } },
+  menu_item_ch3 = { proc = P_ADVMAPMOVE, charalv_ch0 = true, w8 = { [SAV_CHAPTER] = 2, [SAV_DAY] = 2, [SAV_TIME] = 0 }, items = { 0, 1, 2, 3, 4, 5 } },
+  menu_item_ch4 = { proc = P_ADVMAPMOVE, charalv_ch0 = true, w8 = { [SAV_CHAPTER] = 3, [SAV_DAY] = 3, [SAV_TIME] = 0 }, items = { 0, 1, 2 } },
+  menu_item_ch5 = { proc = P_ADVMAPMOVE, charalv_ch0 = true, w8 = { [SAV_CHAPTER] = 4, [SAV_DAY] = 4, [SAV_TIME] = 0 }, items = { 0, 1, 2 } },
+  menu_item_ch6 = { proc = P_ADVMAPMOVE, charalv_ch0 = true, w8 = { [SAV_CHAPTER] = 5, [SAV_DAY] = 5, [SAV_TIME] = 0 }, items = { 0, 1, 2, 3 } },
+  menu_item_ch7 = { proc = P_ADVMAPMOVE, charalv_ch0 = true, w8 = { [SAV_CHAPTER] = 6, [SAV_DAY] = 6, [SAV_TIME] = 0 }, items = { 0 } },
+  menu_item_ch8 = { proc = P_ADVMAPMOVE, charalv_ch0 = true, w8 = { [SAV_CHAPTER] = 7, [SAV_DAY] = 7, [SAV_TIME] = 0 }, items = { 0 } },
 }
 
 -- PROJECT 3: Trigger clean CProc transition via current_proc->next_proc_id ([*(u32*)0x021D0A54 + 8])
