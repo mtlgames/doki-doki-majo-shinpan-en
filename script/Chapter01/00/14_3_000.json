@@ -41,7 +41,7 @@
   {
    "id": "Chapter01/00/14_3_000:0148",
    "jp": "この魔女を調べ上げて{br}印を見つけ出しやがれですっ！",
-   "en": "Examine this witch and find her mark, dammit!",
+   "en": "Examine this witch and find her mark already,{br}dammit, yes indeed!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
@@ -95,7 +95,7 @@
   {
    "id": "Chapter01/00/14_3_000:02C8",
    "jp": "アクジさん。あんまり放っておくと{br}マリアさんがかわいそうです。{br}調べてあげましょうよ？",
-   "en": "Akuji-san, if you keep ignoring her, it'll be mean{br}to Maria-san. Let's examine her for her, okay?",
+   "en": "Akuji-san, Maho feels sorry for Maria-san. Let's{br}do her a favor and examine her, okay?",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
@@ -122,7 +122,7 @@
   {
    "id": "Chapter01/00/14_3_000:03A4",
    "jp": "あってもなくても{br}変わらないと思うんだけれど…。{br}それじゃ、一応調べさせてもらうぞ！",
-   "en": "I don't think it makes any difference either{br}way... Well then, I'm gonna examine you, just for{br}form's sake!",
+   "en": "I don't think it makes any difference either{br}way... Well then, I'll check you over just to be{br}thorough!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",

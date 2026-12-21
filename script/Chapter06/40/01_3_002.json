@@ -95,7 +95,7 @@
   {
    "id": "Chapter06/40/01_3_002:029A",
    "jp": "『どうしようって言ってもな…。{br}　父さんたちがどこにいるかも{br}　わからないし…』",
-   "en": "\"Even if you ask me that... We don't even know{br}where Dad and Mom are...\"",
+   "en": "\"Beats me... We don't even know where Mom and{br}Dad are...\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
@@ -131,7 +131,7 @@
   {
    "id": "Chapter06/40/01_3_002:0352",
    "jp": "妹には{br}めっぽう弱い兄のカイルであった。",
-   "en": "Kyle was a big brother who was hopelessly weak{br}against his little sister.",
+   "en": "Kyle could never say no to his little sister.",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
@@ -149,7 +149,7 @@
   {
    "id": "Chapter06/40/01_3_002:03A2",
    "jp": "『{color2}借金{color1}で逃げてるなら、{br}　その借金返して{br}　父さんたちを呼び戻すぞ！』",
-   "en": "\"If they're on the run because of {color2}debt{color1}, we'll pay{br}it back and bring Dad and Mom home!\"",
+   "en": "\"If they're on the run because of {color2}debt{color1}, we'll pay{br}it off and bring Mom and Dad home!\"",
    "max": 127,
    "box": "dialogue",
    "speaker": "",
@@ -392,7 +392,7 @@
   {
    "id": "Chapter06/40/01_3_002:0807",
    "jp": "（この展開のどこが{br}　{color2}フレンド{color1}なんだよ…）",
-   "en": "(What part of this story is {color2}friendly{color1}...?)",
+   "en": "(What do {color2}friends{color1} have to do with any of this...?)",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",

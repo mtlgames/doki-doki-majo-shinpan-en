@@ -113,7 +113,7 @@
   {
    "id": "Chapter01/00/09_0_001:01A0",
    "jp": "お、おい！　まほ！{br}しっかりしろ！",
-   "en": "H-Hey! Maho! Hang in there!",
+   "en": "H-Hey! Maho! Wake up!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
@@ -158,7 +158,7 @@
   {
    "id": "Chapter01/00/09_0_001:02E7",
    "jp": "{icon1}{icon2}とその前に、まほさんを治したら、{br}ルル様に{color2}フェーブ豆{color1}と{color2}イブローニュ{color1}の{br}セットを用意してもらうですよ。",
-   "en": "{icon1}{icon2}But first: once I heal Maho-san, you shall{br}prepare Lulu-sama a set of {color2}feve beans{color1} and{br}{color2}Ivrogne{color1}.",
+   "en": "{icon1}{icon2}But first: once Lulu-sama heals Maho-san,{br}you shall prepare a set of {color2}feve beans{color1} and{br}{color2}Ivrogne{color1}.",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",

@@ -385,7 +385,7 @@
   {
    "id": "Chapter05/00/05_0_040:0A07",
    "jp": "こ、これはもしや、{color2}結婚{color1}！？",
-   "en": "C-Could this be... signs of a {color2}wedding{color1}?!",
+   "en": "C-Could it be... someone got {color2}wed{color1}?!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
@@ -394,7 +394,7 @@
   {
    "id": "Chapter05/00/05_0_040:0A2A",
    "jp": "{color2}血痕{color1}です警部！！{br}さっそく鑑識に調べさせてみます！",
-   "en": "Signs of {color2}bleeding{color1}, Inspector!! I'll have forensics{br}examine it at once!",
+   "en": "Someone {color2}bled{color1}, Inspector!! I'll have forensics{br}check it at once!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
@@ -709,7 +709,7 @@
   {
    "id": "Chapter05/00/05_0_040:12A7",
    "jp": "動機は日々つのった{br}ストレスによる殺害ですね？",
-   "en": "Your motive was murder driven by stress building{br}up day after day, wasn't it?",
+   "en": "Your motive was stress building up day after{br}day, driving you to murder, wasn't it?",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",

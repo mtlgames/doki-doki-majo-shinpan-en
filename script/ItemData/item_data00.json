@@ -35,7 +35,7 @@
   {
    "id": "ItemData/item_data00:0102",
    "jp": "{color2}子供魔女の写真{color1}{nl}魔女かどうかわからないけれど{nl}ルルがそう言い張った子供の写真。",
-   "en": "{color2}Photo of a Child Witch{color1}{nl}A photo of a kid Lulu insists is a witch.{nl}No telling whether she really is one.",
+   "en": "{color2}Photo of the Child Witch{color1}{nl}A photo of a kid Lulu insists is a witch.{nl}No telling whether she really is one.",
    "max": 0,
    "box": "item_desc",
    "speaker": "",

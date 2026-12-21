@@ -35,7 +35,7 @@
   {
    "id": "ItemData/item_data02:00BD",
    "jp": "{color2}魔力の欠片集合体{color1}{nl}学園に潜在する魔力が具現化したもの。{nl}強い魔力を感じる。",
-   "en": "{color2}Magic Shard Cluster{color1}{nl}The magic hidden in the school, made solid.{nl}I can feel strong magic from it.",
+   "en": "{color2}Magic Shard Aggregate{color1}{nl}The magic hidden in the school, made solid.{nl}I can feel strong magic from it.",
    "max": 0,
    "box": "item_desc",
    "speaker": "",
@@ -55,7 +55,7 @@
   {
    "id": "ItemData/item_data02:014A",
    "jp": "{color2}『ボク、ねおぽけくんだニョ』{color1}{nl}…謎の生物のぬいぐるみだ。{nl}妙に生暖かい。",
-   "en": "{color2}\"I'm Neo-Poke-kun, nyo!\"{color1}{nl}...A plush of some mysterious creature.{nl}It's weirdly warm.",
+   "en": "{color2}\"I'm Neo-Poke, nyo!\"{color1}{nl}...A plush of some mysterious creature.{nl}It's weirdly warm.",
    "max": 0,
    "box": "item_desc",
    "speaker": "",

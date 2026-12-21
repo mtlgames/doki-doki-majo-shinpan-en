@@ -14,7 +14,7 @@
   {
    "id": "Chapter02/05/01_3_003:006A",
    "jp": "あ、アクジさん。{br}ここからまほの{br}魔力を感じます。",
-   "en": "Oh, Akuji-san. I sense Maho's magic coming{br}from here.",
+   "en": "Oh, Akuji-san! That's Maho's magic coming{br}from here!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
@@ -23,7 +23,7 @@
   {
    "id": "Chapter02/05/01_3_003:00B2",
    "jp": "あ、アクジさん。{br}ここからもまほの{br}魔力を感じます",
-   "en": "Oh, Akuji-san. I sense Maho's magic coming from{br}here too.",
+   "en": "Oh, Akuji-san! That's Maho's magic coming from{br}here too!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
@@ -41,7 +41,7 @@
   {
    "id": "Chapter02/05/01_3_003:0118",
    "jp": "まほはよくここのマットを{br}ベッド代わりとして{br}使わせてもらってたんです。",
-   "en": "Maho used to borrow the mats here as a bed{br}a lot.",
+   "en": "Maho used to use the mats here as a bed a lot.",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
@@ -86,7 +86,7 @@
   {
    "id": "Chapter02/05/01_3_003:0255",
    "jp": "はい！{br}ありがとうございます！",
-   "en": "Okay! Thank you so much!",
+   "en": "Yes! Thank you so much!",
    "max": 127,
    "box": "dialogue",
    "speaker": "赤井まほ",
