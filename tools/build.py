@@ -138,6 +138,8 @@ def build(
     identity: bool = False,
     marker: bool = False,
     qa: dict[str, str] | None = None,
+    writes_out: Path | None = None,
+    meta: dict | None = None,
 ) -> Path:
     check()
     orig = ORIG.read_bytes()
@@ -154,12 +156,15 @@ def build(
         docs = extract.load_docs()
         arm9_reloc: dict[int, bytes] = {}
         plain_tbl = extract.table_for("plain")
+        doc_counts: dict[str, list[int]] = {}  # kind -> [docs_written, entries_written]
+        text_sources: set[str] = set()
 
         for rel, doc in sorted(docs.items()):
             kind = doc["kind"]
             entries = doc["entries"]
             changed = False
             patched_entries = []
+            en_written = 0
 
             for idx, e in enumerate(entries):
                 eid = e["id"]
@@ -170,6 +175,7 @@ def build(
                     text = make_marker_text(rel, kind, e, idx)
                 if text:
                     changed = True
+                    en_written += 1
                     ne = dict(e)
                     ne["en"] = text
                     patched_entries.append(ne)
@@ -178,6 +184,10 @@ def build(
 
             if not changed:
                 continue
+
+            counts = doc_counts.setdefault(kind, [0, 0])
+            counts[0] += 1
+            counts[1] += en_written
 
             if kind == "arm9":
                 orig_arm9 = bytes(rom.arm9)
@@ -198,13 +208,33 @@ def build(
                 fid = rom.filenames.idOf(doc["source"])
                 new_doc = dict(doc, entries=patched_entries)
                 rom.files[fid] = extract.encode_doc(rel, bytes(rom.files[fid]), new_doc)
+                text_sources.add(doc["source"])
 
-        # 2b. Redrawn graphics text (gfx/*.tsv rows -> gfx/out/<group>/*.png, written into their NitroFS files)
-        gfx.apply_all(rom)
+        # 2b. Redrawn graphics text + sibling .dat UV patches (gfx/*.tsv rows -> gfx/out/<group>/*.png)
+        gfx_count, gfx_files = gfx.apply_all(rom)
 
-        # 3. Patch ARM9 (typewriter fix, 3rd autoload block, centering hooks, relocated ARM9 strings)
-        new_arm9, _info = arm9_patch.patch_arm9(bytes(rom.arm9), widths, arm9_reloc)
+        # 3. Patch ARM9 (typewriter fix, 3rd autoload block, UI centering/layout hooks, relocated ARM9 strings)
+        new_arm9, arm9_info = arm9_patch.patch_arm9(bytes(rom.arm9), widths, arm9_reloc)
         rom.arm9 = new_arm9
+
+        if writes_out is not None:
+            writes_out = Path(writes_out)
+            writes_out.parent.mkdir(parents=True, exist_ok=True)
+            lines = [
+                f"{off:X} {orig_b.hex()} {new_b.hex()} {label}\n"
+                for off, orig_b, new_b, label in arm9_info["writes"]
+            ]
+            writes_out.write_text("".join(lines), encoding="utf-8", newline="\n")
+
+        if meta is not None:
+            meta.update(
+                doc_counts={k: tuple(v) for k, v in doc_counts.items()},
+                text_sources=sorted(text_sources),
+                gfx_count=gfx_count,
+                gfx_files=gfx_files,
+                arm9_info=arm9_info,
+                arm9_reloc_addrs=sorted(arm9_reloc),
+            )
 
     data = ndsrom.save(rom, orig)
     out = Path(out)
@@ -220,8 +250,16 @@ def main(argv=None):
     ap.add_argument("--identity", action="store_true", help="unpack and repack with no edits")
     ap.add_argument("--marker", action="store_true", help="fill untranslated entries with [id] markers")
     ap.add_argument("--qa", action="append", metavar="ID=TEXT", help="override one entry by id (repeatable)")
+    ap.add_argument("--writes", type=Path, help="write ARM9 romdiff write-log to PATH")
     a = ap.parse_args(argv)
-    out = build(a.out, lang=a.lang, identity=a.identity, marker=a.marker, qa=parse_qa_overrides(a.qa))
+    out = build(
+        a.out,
+        lang=a.lang,
+        identity=a.identity,
+        marker=a.marker,
+        qa=parse_qa_overrides(a.qa),
+        writes_out=a.writes,
+    )
     try:
         shown = out.resolve().relative_to(ROOT).as_posix()
     except ValueError:

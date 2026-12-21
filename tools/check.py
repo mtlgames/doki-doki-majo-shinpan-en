@@ -21,7 +21,7 @@ def main():
         rc = subprocess.call(args, cwd=ROOT)
         if rc:
             return rc
-    for tool, extra in (("lint.py", []), ("batches.py", ["check"])):
+    for tool, extra in (("lint.py", []), ("batches.py", ["lint"])):
         path = ROOT / "tools" / tool
         if path.exists() and (tool != "batches.py" or (ROOT / "work" / "tl").exists() or (ROOT / "script").exists()):
             rc = subprocess.call(PY + [str(path)] + extra, cwd=ROOT)

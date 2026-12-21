@@ -67,6 +67,26 @@ DOT_STEP_SITES: list[tuple[int, bytes, bytes, str]] = [
     (0x0204B7BC, bytes.fromhex("340060e2"), bytes.fromhex("350060e2"), "nameplate_cx"),    # rsb r0, r0, #0x35 (53)
     (0x0208D0E8, bytes.fromhex("771086e2"), bytes.fromhex("641086e2"), "slot_time_x"),     # add r1, r6, #0x64 (100)
     (0x0208D11C, bytes.fromhex("9c0086e2"), bytes.fromhex("a40086e2"), "slot_star_x"),     # add r0, r6, #0xa4 (164; 64px for Time)
+    # CDayInfo::Draw: English "Day N" order ("Day" at X=60 -> 32..53, tens at X=68 -> 56..80)
+    (0x0207B19C, bytes.fromhex("1729a0e3"), bytes.fromhex("0f29a0e3"), "day_label_x"),         # mov r2, #0x3c000 (60)
+    (0x0207B220, bytes.fromhex("1729a0e3"), bytes.fromhex("0f29a0e3"), "day_label_glow_x"),    # mov r2, #0x3c000 (60)
+    (0x0207AE20, bytes.fromhex("0208a0e3"), bytes.fromhex("1109a0e3"), "day_tens_flip1_x"),    # mov r0, #0x44000 (68)
+    (0x0207AF38, bytes.fromhex("0238a0e3"), bytes.fromhex("1139a0e3"), "day_tens_flip2_x"),    # mov r3, #0x44000 (68)
+    (0x0207B08C, bytes.fromhex("0228a0e3"), bytes.fromhex("1129a0e3"), "day_tens_glow_x"),     # mov r2, #0x44000 (68)
+    (0x0207B12C, bytes.fromhex("0228a0e3"), bytes.fromhex("1129a0e3"), "day_tens_static_x"),   # mov r2, #0x44000 (68)
+    # CDataMenu: widen Reverse Pandas header ("Reverse Pandas Caught", w=108) and adjust wings + 1/2 counter
+    (0x0209C3F0, bytes.fromhex("7410a0e3"), bytes.fromhex("7310a0e3"), "data_panda_hdr_x"),    # mov r1, #0x73 (115 -> 61..169)
+    (0x0209C434, bytes.fromhex("3d10a0e3"), bytes.fromhex("3510a0e3"), "data_wing_l_x"),       # mov r1, #0x35 (53 -> 47..59)
+    (0x0209C478, bytes.fromhex("c100a0e3"), bytes.fromhex("c500a0e3"), "data_wing_r_x"),       # mov r0, #0xc5 (197 -> 191..203)
+    (0x0209C4D0, bytes.fromhex("ae10a0e3"), bytes.fromhex("b410a0e3"), "data_page_slash_x"),   # mov r1, #0xb4 (180 -> 174..186)
+    (0x0209C51C, bytes.fromhex("a920a0e3"), bytes.fromhex("af20a0e3"), "data_page_num_x"),     # mov r2, #0xaf (175 -> 172..178)
+]
+# CDayInfo ones-digit dynamic X sites (68 if <10 else 92)
+DAY_ONES_SITES: list[tuple[int, bytes, str, str]] = [
+    (0x0207B164, bytes.fromhex("0e29a0e3"), "day_ones_x", "day_ones_static_x"),
+    (0x0207AEB0, bytes.fromhex("0e29a0e3"), "day_ones_x", "day_ones_flip1_x"),
+    (0x0207AF78, bytes.fromhex("0e29a0e3"), "day_next_ones_x_r2", "day_ones_flip2_x"),
+    (0x0207B0BC, bytes.fromhex("0ec9a0e3"), "day_next_ones_x_ip", "day_ones_glow_x"),
 ]
 BINIT_X_ADDR = 0x0209CCBC
 BINIT_X_ORIG = bytes.fromhex("0e00a0e3")
@@ -298,6 +318,27 @@ def build_hook_code(widths: list[int]) -> tuple[bytes, dict[str, int]]:
     segments.append((h_addr, len(binit_p1) + 4 + len(binit_p2)))
     hooks["binit_dots"] = h_addr
 
+    # 8. CDayInfo ones-digit dynamic X: 0x44000 (68px) for 1-digit days (<10), 0x5c000 (92px) for 2-digit days (>=10)
+    def add_leaf(name: str, src: str):
+        h_a = HOOK_BASE + len(blob)
+        code = _asm(src, h_a)
+        blob.extend(code)
+        segments.append((h_a, len(code)))
+        hooks[name] = h_a
+
+    add_leaf(
+        "day_ones_x",
+        "ldrb r2, [r5, #0xcc]\ncmp r2, #10\nmovlo r2, #0x44000\nmovhs r2, #0x5c000\nbx lr",
+    )
+    add_leaf(
+        "day_next_ones_x_r2",
+        "ldrb r2, [r5, #0xcc]\nadd r2, r2, #1\ncmp r2, #10\nmovlo r2, #0x44000\nmovhs r2, #0x5c000\nbx lr",
+    )
+    add_leaf(
+        "day_next_ones_x_ip",
+        "ldrb ip, [r5, #0xcc]\nadd ip, ip, #1\ncmp ip, #10\nmovlo ip, #0x44000\nmovhs ip, #0x5c000\nbx lr",
+    )
+
     # Sanity-verify every assembled code segment disassembles cleanly with capstone
     md = Cs(CS_ARCH_ARM, CS_MODE_ARM)
     for seg_start, seg_len in segments:
@@ -361,6 +402,7 @@ def patch_arm9(
     fixed_checks.extend(CENTER_256_SITES)
     fixed_checks.extend(PROGRESS_SL_SITES)
     fixed_checks.extend((addr, orig_b, label) for addr, orig_b, _, label in DOT_STEP_SITES)
+    fixed_checks.extend((addr, orig_b, label) for addr, orig_b, _, label in DAY_ONES_SITES)
     for addr, expected, label in fixed_checks:
         off = addr - ARM9_BASE
         if orig_arm9[off : off + len(expected)] != expected:
@@ -407,11 +449,27 @@ def patch_arm9(
     out += new_al_list
     new_al_list_end = ARM9_BASE + len(out)
 
+    writes: list[tuple[int, bytes, bytes, str]] = []
+
+    def put_off(off: int, data: bytes, label: str):
+        orig_slice = orig_arm9[off : off + len(data)]
+        if len(orig_slice) < len(data):
+            orig_slice = orig_slice + b"\xff" * (len(data) - len(orig_slice))
+        writes.append((off, orig_slice, bytes(data), label))
+        out[off : off + len(data)] = data
+
+    def put_addr(addr: int, data: bytes, label: str):
+        put_off(addr - ARM9_BASE, data, label)
+
+    # Record the appended 3rd autoload payload + 3-entry autoload list
+    al_off = ORIG_AL_LIST_START - ARM9_BASE
+    put_off(al_off, bytes(out[al_off:]), "autoload3_and_list")
+
     # Update module_params autoload_list_start / end (leave bss_end at 0x021E4A60!)
-    struct.pack_into("<II", out, MP_OFF, new_al_list_start, new_al_list_end)
+    put_off(MP_OFF, struct.pack("<II", new_al_list_start, new_al_list_end), "module_params_al_list")
     # Raise OS_InitArena main arena-lo literal past our 3rd autoload block
     new_arena_lo = HOOK_BASE + al3_size
-    struct.pack_into("<I", out, ARENA_LO_LIT_ADDR - ARM9_BASE, new_arena_lo)
+    put_addr(ARENA_LO_LIT_ADDR, struct.pack("<I", new_arena_lo), "arena_lo_lit")
 
     # Patch 1: Typewriter +1/+2 step
     tw_code = (
@@ -419,33 +477,29 @@ def patch_arm9(
         + encode_b(TYPEWRITER_ADDR + 12, 0x02047A70)
     )
     assert len(tw_code) == 16
-    out[TYPEWRITER_ADDR - ARM9_BASE : TYPEWRITER_ADDR - ARM9_BASE + 16] = tw_code
+    put_addr(TYPEWRITER_ADDR, tw_code, "typewriter")
 
     # Patch 2: Nameplate pixel-width centering
     np_patch = encode_bl(NAMEPLATE_ADDR, hooks["nameplate"]) + _asm("nop", NAMEPLATE_ADDR + 4)
     assert len(np_patch) == 8
-    out[NAMEPLATE_ADDR - ARM9_BASE : NAMEPLATE_ADDR - ARM9_BASE + 8] = np_patch
+    put_addr(NAMEPLATE_ADDR, np_patch, "nameplate_halfw")
 
     # Patch 3: Unlock notice banner pixel-width centering
-    out[UNLOCK_ADDR - ARM9_BASE : UNLOCK_ADDR - ARM9_BASE + 4] = encode_bl(UNLOCK_ADDR, hooks["unlock"])
+    put_addr(UNLOCK_ADDR, encode_bl(UNLOCK_ADDR, hooks["unlock"]), "unlock_halfw")
 
-    # Patch 4: Save/Load confirm, complete, Yes/No buttons, progress + animated dots centering
-    for addr, _, _ in CENTER_256_SITES:
-        out[addr - ARM9_BASE : addr - ARM9_BASE + 4] = encode_bl(addr, hooks["center_256"])
-    out[CENTER_BTN48_YES_ADDR - ARM9_BASE : CENTER_BTN48_YES_ADDR - ARM9_BASE + 4] = encode_bl(
-        CENTER_BTN48_YES_ADDR, hooks["btn48_yes"]
-    )
-    out[CENTER_BTN48_NO_ADDR - ARM9_BASE : CENTER_BTN48_NO_ADDR - ARM9_BASE + 4] = encode_bl(
-        CENTER_BTN48_NO_ADDR, hooks["btn48_no"]
-    )
-    for addr, _, _ in PROGRESS_SL_SITES:
-        out[addr - ARM9_BASE : addr - ARM9_BASE + 4] = encode_bl(addr, hooks["progress_sl"])
-    for addr, _, repl, _ in DOT_STEP_SITES:
-        out[addr - ARM9_BASE : addr - ARM9_BASE + 4] = repl
-    out[BINIT_X_ADDR - ARM9_BASE : BINIT_X_ADDR - ARM9_BASE + 4] = encode_bl(BINIT_X_ADDR, hooks["binit_x"])
-    out[BINIT_DOTS_ADDR - ARM9_BASE : BINIT_DOTS_ADDR - ARM9_BASE + 4] = encode_bl(
-        BINIT_DOTS_ADDR, hooks["binit_dots"]
-    )
+    # Patch 4: Save/Load confirm, complete, Yes/No buttons, progress + animated dots, DayInfo & DataMenu
+    for addr, _, label in CENTER_256_SITES:
+        put_addr(addr, encode_bl(addr, hooks["center_256"]), label)
+    put_addr(CENTER_BTN48_YES_ADDR, encode_bl(CENTER_BTN48_YES_ADDR, hooks["btn48_yes"]), "yes_btn_draw")
+    put_addr(CENTER_BTN48_NO_ADDR, encode_bl(CENTER_BTN48_NO_ADDR, hooks["btn48_no"]), "no_btn_draw")
+    for addr, _, label in PROGRESS_SL_SITES:
+        put_addr(addr, encode_bl(addr, hooks["progress_sl"]), label)
+    for addr, _, repl, label in DOT_STEP_SITES:
+        put_addr(addr, repl, label)
+    for addr, _, hname, label in DAY_ONES_SITES:
+        put_addr(addr, encode_bl(addr, hooks[hname]), label)
+    put_addr(BINIT_X_ADDR, encode_bl(BINIT_X_ADDR, hooks["binit_x"]), "binit_x")
+    put_addr(BINIT_DOTS_ADDR, encode_bl(BINIT_DOTS_ADDR, hooks["binit_dots"]), "binit_dots")
 
     # Patch 5: Rewrite verified literal pointer xrefs for relocated ARM9 strings
     for orig_addr, new_addr in reloc_addrs.items():
@@ -454,7 +508,7 @@ def patch_arm9(
             cur = struct.unpack_from("<I", out, xoff)[0]
             if cur != orig_addr:
                 raise ValueError(f"xref {xref:#x} held {cur:#x}, expected {orig_addr:#x}")
-            struct.pack_into("<I", out, xoff, new_addr)
+            put_addr(xref, struct.pack("<I", new_addr), f"xref_{orig_addr:08x}")
 
     info = {
         "hook_base": HOOK_BASE,
@@ -463,5 +517,6 @@ def patch_arm9(
         "hooks": hooks,
         "relocated": len(reloc_addrs),
         "new_arm9_len": len(out),
+        "writes": writes,
     }
     return bytes(out), info

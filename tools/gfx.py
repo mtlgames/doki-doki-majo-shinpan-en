@@ -450,8 +450,34 @@ def gen(group):
 
 # ---- build hook ----
 
+def patch_uv(dat: bytes, spec: str) -> bytes:
+    """Patch one or more UV rects in a sibling .dat table (`u8 count` + `count * (u8 x0, y0, x1, y1, flags)`).
+
+    spec format: `INDEX:x0,y0,x1,y1` (semicolon-separated for multiple entries). Preserves flags and tail bytes.
+    """
+    out = bytearray(dat)
+    if not out:
+        raise ValueError("empty .dat table")
+    count = out[0]
+    for item in spec.split(";"):
+        idx_s, sep, coords_s = item.partition(":")
+        if not sep:
+            raise ValueError(f"bad uv spec {item!r}; want IDX:x0,y0,x1,y1")
+        idx = int(idx_s)
+        x0, y0, x1, y1 = (int(v) for v in coords_s.split(","))
+        if not (0 <= idx < count):
+            raise ValueError(f"uv index {idx} out of range (count={count})")
+        off = 1 + idx * 5
+        if off + 5 > len(out):
+            raise ValueError(f"uv entry {idx} past end of .dat ({len(out)} bytes)")
+        if not (0 <= x0 <= x1 <= 255 and 0 <= y0 <= y1 <= 255):
+            raise ValueError(f"uv coords out of byte range: {(x0, y0, x1, y1)}")
+        out[off : off + 4] = bytes((x0, y0, x1, y1))
+    return bytes(out)
+
+
 def apply_all(rom_obj, check=False):
-    """Write every gfx/*.tsv row's PNG into rom_obj (an ndspy ROM), several rows per asset in order."""
+    """Write every gfx/*.tsv row's PNG (and optional sibling .dat UV edits) into rom_obj, in order."""
     files, count = {}, 0
     for tsv in sorted(GFX.glob("*.tsv")):
         group = tsv.stem
@@ -467,6 +493,12 @@ def apply_all(rom_obj, check=False):
                 files.update(import_retile(asset, path, o, files={**cur, **files}))
             else:
                 files[asset] = import_png(asset, view, path, o, files={**cur, **files})
+            if o.get("uv"):
+                dat_path = sibling(asset, "dat")
+                if not dat_path:
+                    raise FileNotFoundError(f"{tsv.name}: no sibling .dat for {asset}")
+                dat_cur = files.get(dat_path) or bytes(rom_obj.files[rom_obj.filenames.idOf(dat_path)])
+                files[dat_path] = patch_uv(dat_cur, o["uv"])
             count += 1
     if not check:
         for asset, data in files.items():

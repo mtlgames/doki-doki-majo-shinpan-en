@@ -6,7 +6,7 @@ _Data/AdvMove/DayInfo/DayInfo.NCBR	linear	DayInfo.png		56,32,64,16	Morning	font=
 _Data/AdvMove/DayInfo/DayInfo.NCBR	linear	DayInfo.png		56,48,64,16	Afternoon	font=vwf size=11 ink=242 outline=88 fill=0 align=l
 _Data/AdvMove/DayInfo/DayInfo.NCBR	linear	DayInfo.png		0,64,96,16	After School	font=vwf size=11 ink=242 outline=88 fill=0 align=l
 _Data/AdvMove/DayInfo/DayInfo.NCBR	linear	DayInfo.png		0,80,96,16	Midnight	font=vwf size=11 ink=237 outline=106 fill=0 align=l
-_Data/AdvMove/MenuIcon/Interface_00_00_00_m.NCBR	linear	Interface_00_00_00_m.png		0,147,85,14	Reverse Pandas	font=vwf size=11 ink=154 outline=2 fill=0 align=l
+_Data/AdvMove/MenuIcon/Interface_00_00_00_m.NCBR	linear	Interface_00_00_00_m.png	uv=4:0,147,107,160	0,147,108,14	Reverse Pandas Caught	font=vwf size=11 ink=154 outline=2 fill=0 align=c
 _Data/AdvMove/MenuIcon/Interface_00_00_00_m.NCBR	linear	Interface_00_00_00_m.png		4,183,41,16	Data	font=vwf size=11 ink=154 outline=2 fill=34
 _Data/AdvMove/MenuIcon/Interface_00_00_01_m.NCBR	linear	Interface_00_00_01_m.png		0,38,54,16	After School	font=vwf size=11 ink=35 outline=4 fill=28 xscale=0.9
 _Data/AdvMove/MenuIcon/Interface_00_00_01_m.NCBR	linear	Interface_00_00_01_m.png		0,62,54,16	Afternoon	font=vwf size=11 ink=35 outline=4 fill=28
