@@ -15,8 +15,8 @@ arm9_confirm	px	240	docs/screenshots/boxes/arm9_confirm.png	Save/Load confirm an
 arm9_progress	px	220	docs/screenshots/boxes/arm9_progress.png	Saving/Loading progress text centered with +12px for 3 animated dots (4px step) by ARM9 hook; 1 line
 arm9_dot	none	2	docs/screenshots/boxes/arm9_progress.png	Animated progress dot drawn 1-3x at 4px step after progress text (JP fullwidth 2 cells; EN '.' 1 cell)
 arm9_yesno	px	40	docs/screenshots/boxes/arm9_confirm.png	Yes/No 48px pill button centered by ARM9 hook; 1 line
-arm9_slot_digit	none	2	docs/screenshots/boxes/arm9_slot.png	Save slot digit 0..9 formatted into Ch.%s and Day %s%s (JP fullwidth 2 cells; EN ASCII 1 cell)
-arm9_slot_col_ch	px	44	docs/screenshots/boxes/arm9_slot.png	Save slot col 1 Chapter (x=r6+11..r6+59=48px; Ch.%s expanded with widest digit, Final); 1 line, max 31 B
+arm9_slot_digit	none	2	docs/screenshots/boxes/arm9_slot.png	Save slot digit 0..9 formatted into Chapter %s and Day %s%s (JP fullwidth 2 cells; EN ASCII 1 cell)
+arm9_slot_col_ch	px	44	docs/screenshots/boxes/arm9_slot.png	Save slot col 1 Chapter (x=r6+11..r6+59=48px; Chapter %s measures 43-44px for 0..9, Final); 1 line, max 31 B
 arm9_slot_col_day	px	38	docs/screenshots/boxes/arm9_slot.png	Save slot col 2 Day (x=r6+59..r6+100=41px; Day %s%s expanded with widest digits, End); 1 line, max 31 B
 arm9_slot_col_time	px	60	docs/screenshots/boxes/arm9_slot.png	Save slot col 3 Time of day (x=r6+100..r6+164=64px before clear star; After School 57px clear); 1 line
 arm9_slot_wide	px	140	docs/screenshots/boxes/arm9_slot.png	Save slot wide banner (Clear Data / Corrupted save, spans cols 1-2); 1 line

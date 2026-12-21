@@ -86,11 +86,11 @@
   {
    "id": "Chapter03/30/01_3_080:01FA",
    "jp": "{icon1}{icon0}{icon0}{icon2}！！？",
-   "en": "",
+   "en": "{icon1}{icon0}{icon0}{icon2}?!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter03/30/01_3_080:0219",

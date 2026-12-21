@@ -86,11 +86,11 @@
   {
    "id": "Chapter01/01/01_3_009:024F",
    "jp": "{speed6}…………。",
-   "en": "",
+   "en": "{speed6}..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_009:02D2",
@@ -113,20 +113,20 @@
   {
    "id": "Chapter01/01/01_3_009:0350",
    "jp": "{speed6}………。",
-   "en": "",
+   "en": "{speed6}.........",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_009:0367",
    "jp": "！！",
-   "en": "",
+   "en": "!!",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/01/01_3_009:0392",

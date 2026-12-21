@@ -70,11 +70,11 @@
   {
    "id": "Chapter01/00/03_2_008:0165",
    "jp": "{speed8}………{speed2}。",
-   "en": "",
+   "en": "{speed8}.........{speed2}",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_008:0180",
@@ -151,11 +151,11 @@
   {
    "id": "Chapter01/00/03_2_008:0343",
    "jp": "…………。",
-   "en": "",
+   "en": "..........",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_008:035C",
@@ -205,11 +205,11 @@
   {
    "id": "Chapter01/00/03_2_008:0492",
    "jp": "{speed8}………。",
-   "en": "",
+   "en": "{speed8}.........",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter01/00/03_2_008:04EC",

@@ -127,6 +127,14 @@ def as_drawn(text: str, group: str, is_jp: bool = False) -> str:
     return s
 
 
+def selected_text(entry: dict, lang: str = "en") -> tuple[str, bool]:
+    """Return (text_shipped_by_build, is_jp_fallback) matching extract.pick_text."""
+    en_raw = entry.get(lang, "")
+    if en_raw:
+        return en_raw, False
+    return entry["jp"], True
+
+
 def export_text_tsv(out_path: Path = TEXT_TSV, lang: str = "en") -> list[tuple[str, str, str, str]]:
     docs = extract.load_docs()
     rows: list[tuple[str, str, str, str]] = []
@@ -134,9 +142,9 @@ def export_text_tsv(out_path: Path = TEXT_TSV, lang: str = "en") -> list[tuple[s
         for e in doc["entries"]:
             grp = group_for(rel, e)
             jp_drawn = as_drawn(e["jp"], grp, is_jp=True).replace("\n", "\\n")
-            en_raw = e.get(lang, "")
-            en_drawn = as_drawn(en_raw, grp, is_jp=False).replace("\n", "\\n") if en_raw else ""
-            rows.append((e["id"], grp, jp_drawn, en_drawn))
+            sel_raw, is_jp = selected_text(e, lang)
+            sel_drawn = as_drawn(sel_raw, grp, is_jp=is_jp).replace("\n", "\\n") if sel_raw else ""
+            rows.append((e["id"], grp, jp_drawn, sel_drawn))
     out_path.parent.mkdir(parents=True, exist_ok=True)
     with out_path.open("w", encoding="utf-8", newline="\n") as f:
         for row in rows:
@@ -144,27 +152,26 @@ def export_text_tsv(out_path: Path = TEXT_TSV, lang: str = "en") -> list[tuple[s
     return rows
 
 
-def check_vwf_and_lines(rows: list[tuple[str, str, str, str]]) -> list[str]:
-    """Check pixel widths and line counts for every translated entry, plus verify torture proof exists."""
+def check_vwf_and_lines(rows: list[tuple[str, str, str, str]], lang: str = "en") -> list[str]:
+    """Check pixel widths, line counts, and byte limits for the exact text the build selects."""
     widths = font.char_width_map()
     errors: list[str] = []
     if not TORTURE_SHOT.is_file():
         errors.append(f"missing glyph torture proof shot: {TORTURE_SHOT}")
 
-    for eid, grp, _jp, en in rows:
-        if not en:
+    for eid, grp, _jp, sel in rows:
+        if not sel:
             continue
         if grp not in GROUP_LIMITS:
             errors.append(f"{eid}: unknown group {grp!r}")
             continue
         max_px, max_lines, _max_b = GROUP_LIMITS[grp]
-        lines = en.split("\\n")
-        # Ignore empty trailing line from trailing {br} only if within limit
+        lines = sel.split("\\n")
         if len(lines) > max_lines:
             errors.append(f"{eid} ({grp}): {len(lines)} lines exceeds max {max_lines}")
         if max_px is not None:
             for li, ln in enumerate(lines, 1):
-                px = font.measure_px(ln, widths)
+                px = font.measure_px(ln.rstrip(" "), widths)
                 if px > max_px:
                     errors.append(f"{eid} ({grp}) line {li}: {px}px exceeds max {max_px}px ({ln!r})")
     return errors

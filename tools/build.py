@@ -55,7 +55,7 @@ ARM9_MARKERS: dict[int, str] = {
     0x020C12A4: "[CL] Clear Data",
     0x020C12B4: "*",
     0x020C12B8: "Final",
-    0x020C12C0: "Ch.%s",
+    0x020C12C0: "Chapter %s",
     0x020C12C8: "Day %s%s",
     0x020C12D4: "End",
     0x020C12DC: "Midnight",

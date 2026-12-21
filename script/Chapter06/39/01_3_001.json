@@ -203,11 +203,11 @@
   {
    "id": "Chapter06/39/01_3_001:043C",
    "jp": "{speed8}……………………{speed2}。",
-   "en": "",
+   "en": "{speed8}........................{speed2}",
    "max": 127,
    "box": "dialogue",
    "speaker": "西村アクジ",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter06/39/01_3_001:045B",

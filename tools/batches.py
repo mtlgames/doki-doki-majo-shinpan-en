@@ -39,7 +39,7 @@ SCRIPT = ROOT / "script"
 GLOSSARY = ROOT / "glossary.md"
 MAX_ENTRIES = 150
 STUB = 6  # a multi-line entry's last line shorter than this is an orphaned word
-JAPANESE = re.compile(r"[぀-ヿ一-鿿]")
+JAPANESE = re.compile(r"[\u3040-\u30ff\u3400-\u9fff\uff66-\uff9f]")
 BLANK = " 　"
 
 # ---- ADAPTER: this game's text format ----
@@ -121,10 +121,15 @@ def write_doc(path, doc):
         w.writerows(doc["rows"])
 
 
+def has_display_text(text):
+    """True if text draws anything visible (characters or inline icons, not only whitespace/zero-width codes)."""
+    shown = re.sub(r"\{icon\d\}", "□", text or "")
+    return bool(TOKEN.sub("", shown).strip(BLANK))
+
+
 def needs_english(entry):
-    """Only JP holding Japanese is "untranslated": codes and blanks ("[color][var][end]", 40 rows in tybo) or text
-    already in English ("THE END") would be re-queued forever and fail lint. Add this game's non-text kinds here."""
-    return bool(JAPANESE.search(TOKEN.sub("", entry.get("jp") or ""))) and not entry.get("en")
+    """Every nonempty display string requires English (or an explicit reasoned entry in script/keep_jp.txt)."""
+    return has_display_text(entry.get("jp", "")) and not entry.get("en")
 
 
 def same_line(entry):
@@ -197,13 +202,13 @@ def width(line, entry):
 
 
 def nbytes(en):
-    """Encoded size: ASCII 1 byte, a fullwidth glyph 2, a control code 2 ({speedN} 4)."""
+    """Encoded size: ASCII/halfwidth-kana 1 byte, a fullwidth glyph 2, a control code 2 ({speedN} 4)."""
     n = 0
     for part in re.split(r"(\{[^}\n]*\})", en):
         if part.startswith("{") and part.endswith("}"):
             n += 4 if part.startswith("{speed") else 2
         else:
-            n += sum(1 if ord(c) < 0x80 else 2 for c in part)
+            n += sum(1 if ord(c) < 0x80 or 0xFF61 <= ord(c) <= 0xFF9F else 2 for c in part)
     return n
 
 
@@ -249,17 +254,18 @@ def greedy(entry, en, px):
     return NEWLINE.join(out)
 
 
-def width_problems(entry, en):
-    """Over the box's measured pixels, lines or bytes (docs/boxes.tsv), after the merge's re-wrap."""
+def width_problems(entry, en, rewrap=True):
+    """Over the box's measured pixels, lines or bytes (docs/boxes.tsv), after optional merge re-wrap."""
     g = group(entry)
     px, nmax, bmax = check_boxes.GROUP_LIMITS[g]
-    shown = lines(wrap(entry, en))
+    text = wrap(entry, en) if rewrap else en
+    shown = lines(text)
     out = []
     if px and (w := max(width(line.rstrip(" "), entry) for line in shown)) > px:  # trailing pad draws nothing
         out.append(f"line {w}px over the {px}px box")
     if len(shown) > nmax:
         out.append(f"{len(shown)} lines over the box's {nmax}")
-    if bmax and (b := nbytes(wrap(entry, en))) > bmax:
+    if bmax and (b := nbytes(text)) > bmax:
         out.append(f"{b} bytes over the {bmax}-byte limit")
     return out
 
@@ -337,7 +343,7 @@ def problems(entry, en, terms):
     """Every rule, on one line of English."""
     jp = entry["jp"]
     if not en.strip():
-        return ["empty English"] if TOKEN.sub("", jp).strip(BLANK) else []  # blank padding stays blank
+        return ["empty English"] if has_display_text(jp) else []  # blank padding stays blank
     out = []
     plain = TOKEN.sub("", en)
     if JAPANESE.search(plain):
@@ -537,8 +543,12 @@ def merge(new, overwrite):
 
 
 def check_all(entries, terms, strict):
-    """All shipped English; strict (lint) also fails JP with no English unless script/keep_jp.txt lists it."""
+    """All shipped text; checks width of the exact text the build selects (including fallback/exceptions), and strict
+    (lint) fails any nonempty display string with no English unless script/keep_jp.txt lists it with a reason."""
     bad = [f"{i}: {p}: {e['en']!r}" for i, e in entries.items() if e.get("en") for p in problems(e, e["en"], terms)]
+    bad += [f"{i}: {p}: {e['jp']!r}" for i, e in entries.items()
+            if not e.get("en") and has_display_text(e.get("jp", ""))
+            for p in width_problems(e, e["jp"], rewrap=False)]
     if strict:
         path = SCRIPT / "keep_jp.txt"
         rows = [line.split(None, 1) for line in path.read_text(encoding="utf-8").splitlines()] if path.exists() else []

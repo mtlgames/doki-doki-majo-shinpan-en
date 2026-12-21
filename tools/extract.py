@@ -844,6 +844,8 @@ def encode_banner(rel, orig, entries):
         out[start:end] = enc + b"\x00" * (BANNER_SLOT_SIZE - len(enc))
     if used != set(entries):
         raise ValueError(f"{rel}: unused entries {sorted(set(entries) - used)[:4]}")
+    import ndspy._common
+    struct.pack_into("<H", out, 0x002, ndspy._common.crc16(out[0x20:0x840]))
     return bytes(out)
 
 

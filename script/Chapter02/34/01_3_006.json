@@ -59,11 +59,11 @@
   {
    "id": "Chapter02/34/01_3_006:00F5",
    "jp": "{speed8}………{speed2}。",
-   "en": "",
+   "en": "{speed8}.........{speed2}",
    "max": 127,
    "box": "dialogue",
    "speaker": "天使ルル",
-   "status": "untranslated"
+   "status": "done"
   },
   {
    "id": "Chapter02/34/01_3_006:0114",
